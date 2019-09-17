@@ -1,76 +1,15 @@
 # R07: Attorney Discipline & Procedure
 
-Effective February 14, 2015 
+Effective September 17, 2019 
  
  
 NORTHERN MARIANA ISLANDS 
 RULES OF ATTORNEY DISCIPLINE AND 
 PROCEDURE 
  
- 
-E-FILED 
-CNMI SUPREME COURT 
-E-filed: Mar 03 2015 04:08PM 
-Clerk Review: Mar 03 2015 04:25PM 
-Filing ID: 56851659 
-Case No.: ADM-2015 
-Nora Borja 
- 
-
- 
- 
-IN THE 
-SUPREME COURT 
-OF THE 
-COMMONWEALTH OF THE NORTHERN MARIANA ISLANDS 
- 
- 
-IN RE THE NORTHERN MARIANA ISLANDS  
- RULES OF ATTORNEY DISCIPLINE AND PROCEDURE 
- 
- 
-ADMINISTRATIVE ORDER 2015-ADM-0005-RUL 
- 
- 
-ORDER  
- 
-¶ 1  On December 15 , 2014 , the attached  proposed Northern Mariana Islands Rules of Attorney 
-Discipline and Procedure  were submitted to the Eighteenth Northern Mariana s Commonwealth 
-Legislature for  approval.  Sixty (60) days ha ve elapsed since submission and neither house of the 
-Legislature has disapproved of the proposed rules. 
-¶2  IT IS HEREBY ORDERED that the Northern Mariana Islands Rules of Attorney Discipline and 
-Procedure are adopted as  permanent pursuant to Article 4, § 9 of the NMI Constitution.  The Rules 
-became effective on February 14, 2015 , and the former Disciplinary Rules and Procedures , which took 
-effect on July 24, 1999, are hereby replaced by these Rules. 
- 
- SO ORDERED this 3rd day of March, 2015. 
- 
- 
-/s/    
-ALEXANDRO C. CASTRO 
-Chief Justice 
- 
- 
-/s/    
-JOHN A. MANGLONA 
-Associate Justice 
- 
- 
-/s/   
-PERRY B. INOS 
-Associate Justice 
- 
-E-FILED 
-CNMI SUPREME COURT 
-E-filed: Mar 03 2015 04:08PM 
-Clerk Review: Mar 03 2015 04:25PM 
-Filing ID: 56851659 
-Case No.: ADM-2015 
-Nora Borja 
- 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
 Table of Contents 
  
 INTRODUCTION .................................................................................................... 1 
@@ -90,24 +29,24 @@ Rule 7. Committee ..............................................................
   (b) Action by Committee .................................................... 4 
   (c) Adoption of Procedural Rules ....................................... 4 
   (d) Duties and Powers ........................................................ 4 
-  (e) Conflict of Interest. ....................................................... 4 
+  (e) Conflict of Interest. ....................................................... 5 
 Rule 8. Interim Suspension ....................................................................... 5 
   (a) Standard ........................................................................ 5 
   (b) Expiration ..................................................................... 5 
 Rule 9. Allegations ..................................................................................... 5 
   (a) Filing ............................................................................. 5 
   (b) Review .......................................................................... 5 
-  (c) Notice............................................................................ 5 
+  (c) Notice............................................................................ 6 
 Rule 10. Investigation .................................................................................. 6 
   (a) Appointing Investigator ................................................ 6 
   (b) Report ........................................................................... 6 
-  (c) Deliberations and Recommendations. .......................... 6 
+  (c) Deliberations and Recommendations. .......................... 7 
 Rule 11. Subpoena Power ........................................................................... 7 
   (a) Scope ............................................................................ 7 
   (b) Oaths ............................................................................. 7 
   (c) Issuance ........................................................................ 7 
-  (d) Enforcement .................................................................. 7 
-  (e) Service .......................................................................... 7 
+  (d) Enforcement .................................................................. 8 
+  (e) Service .......................................................................... 8 
   (f) Limited Depositions. ..................................................... 8 
   (g) Additional Discovery .................................................... 8 
 Rule 12. Prosecuting Counsel ..................................................................... 8 
@@ -121,7 +60,7 @@ Rule 13. Hearing; Appeal .......................................................
   (d) Answer .......................................................................... 9 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
   (e) Hearing Date ................................................................. 9 
   (f) Venue ............................................................................ 9 
   (g) Public Exclusion from Hearing ..................................... 9 
@@ -175,7 +114,7 @@ Rule 22. Suspending Rules ......................................................
  
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  1 
 INTRODUCTION 
 The license to practice law in the Commonwealth of the Northern 
@@ -218,10 +157,10 @@ duties and responsibilities set out in these rules.
 complaint, or incapacity hearing.  
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  2 
 Rule 2. Applicability; Statute of Limitations 
-These rules apply to every attorney and do not d eny any Commonwealth 
+These rules apply to every attorney and do not deny any Commonwealth 
 court their inherent and contempt powers necessary to maintain control 
 over proceedings. 
 The statute of limitations is 10 years from completion of the act that 
@@ -230,10 +169,13 @@ to proceedings triggered by Rule 1 5, proceedings triggered by Rule 16 ,
 or acts that an attorney intentionally concealed.  
 Rule 3. Grounds for Discipline 
 An attorney is subject to discipline for any of the following causes 
-occurring within or outside the Commonwealth: 
+occurring within or outside in the Commonwealth: 
 (1) Any act or omission that violates the most recent version of the 
 Model Rules of Professional Conduct of the American Bar 
-Association. 
+Association, except that a lawyer may counsel or assist a client 
+regarding the CNMI's marijuana and cannabis-related laws. If 
+CNMI law differs from federal law, the lawyer shall also advise the 
+client regarding federal law and policy. 
 (2) The commission of any act involving moral turpitude, dishonesty, 
 or corruption. A criminal conviction is not  a condition precedent to 
 discipline. 
@@ -245,28 +187,28 @@ from doing.
 (5) Willful appearance without authority as an attorney for a party to an 
 action or proceeding. 
 (6) Misrepresentation or concealment of a material fact made in his or 
-her application for admission to the Bar Ass ociation, or for 
+her application for admission to the Bar Associatio n, or for 
 reinstatement, or in support thereof. 
 (7) Failure to voluntarily report suspension, disbarment, or other 
 discipline by competent authority in any state, territory, 
 commonwealth, or federal or foreign jurisdiction. 
-(8) Practicing law with or in coo peration with a disbarred or suspended 
+(8) Practicing law with or in cooperatio n with a disbarred or suspended 
 attorney. This includes, but is not limited to: (1) maintaining an 
 office for the practice of law in a room or office occupied or used in 
 whole or in part by a disbarred or suspended attorney; (2) 
-permitting a disbarred or suspended attorney to use his or her name 
+permitting a disbarred or s uspended attorney to use his or her name 
 for the practice of law; (3) practicing law for or on behalf of a 
 disbarred or suspended attorney; or (4) practicing law under any 
 arrangement or understanding for division of fees or compensation 
-of any kind  with a disbarred or suspended attorney, or with any 
+of any kind with a  disbarred or suspended attorney, or with any 
 person not authorized to practice law. 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 3 
 (9) Repeated acts that evidence a disregard for civility and 
 professionalism and are unbecoming of an officer of the court and a 
 member of the Bar Association. 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 3 
 Rule 4. Types of Discipline 
 (a) Types. Discipline may consist of, but is not limited to, the 
 imposition of one or more of the following: 
@@ -303,15 +245,15 @@ investigated if that informatio n is requested by: (a) a
 corresponding disciplinary authority from another U.S. 
 jurisdiction; (b) a recognized governmental law enforcement 
 agency; or (c) the president, governor, or an entity lawfully 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 4 
 empowered to conduct investigations in connection with  the 
 selection or appointment of judges . Prior to disclosure of the 
 information, the requestor must certify that the information is 
 necessary for: (a) a pending investigation for a disciplinary 
 matter within their jurisdiction; (b) an investigation of an 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 4 
 applicant for admission to that jurisdiction; or (c) a thorough 
 vetting of a potential judicial nominee.  
 (3) Notification; Opportunity to Waive . Before disclosing any 
@@ -348,25 +290,25 @@ investigator;
 further action should be taken; 
 (3) Request interim suspensions; and  
 (4) Recommend discipline. 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 5 
 (e) Conflict of Interest. 
 (1) Ad Hoc Members. After receipt of an allegation, Committee 
 members must inform the Committee chairperson if a conflict 
 of interest prevents the member  from fairly evaluating the 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 5 
 matter. The Chairperson must appoint an ad hoc  member 
 from the Bar Association to replace any member who has a 
 conflict of interest. An ad hoc  member must meet the 
 qualifications for election to the Committee. An ad hoc  
-member is: (1) considered a Committee member; and (2) 
-appointed solely for the pur pose of deliberating, evaluating, 
+member i s: (1) considered a Committee member; and (2) 
+appointed solely for the purpose of deliberating, evaluating, 
 and voting on the matters that gave rise to the conflict of 
 interest.  
 (2) Lack of Quorum.  The Committee must notify the Chief 
-Justice if there is a lack of quorum because sufficient ad hoc 
-members cannot or have not been time ly appointed. 
+Justice if there is a lac k of quorum because sufficient ad hoc 
+members cannot or have not been timely  appointed. 
 Following such notice, the Chief Justice must review the 
 matter pursuant to Rule 10(a)(2). 
 Rule 8. Interim Suspension 
@@ -378,7 +320,7 @@ irreparable harm to his or her clients and/or prospective clients.
 (a) Standard. By clear and convincing evidence, the Superior Court 
 must find the same elements required for the issuance of a 
 Temporary Restraining Order.  
-(b) Expiration. The interim suspension expire s 90 days after t he date 
+(b) Expiration. The interim suspension expire s 90 days after the date 
 entered, unless a further hearing is held and good cause is shown 
 why the interim suspension should be extended. 
 Rule 9. Allegations 
@@ -388,19 +330,19 @@ the Superior Court, Supreme Court, or the Bar Association , the
 recipient must promptly forward the allegation to the Committee.  
 (b) Review.  
 (1) Non-Committee Allegation. The Committee must review an 
-allegation not made by the Committe e and determine if the 
+allegation not made by the Committee and determine if the 
 allegation warrants initiating an investigation pursuant to Rule 
 10(a)(1).  
 (2) Committee Allegation.  The Committee can appoint an 
 investigator if an allegation has not been filed. If the 
-Committee acts without an allegation, the Committ ee must 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 6 
+Committee acts without an allegation, the Committee must 
 state the basis for the investigation.  
 (c) Notice. After voting to initiate an investigation, the Committee must 
 notify the Chief Justice. The notice must state: (1) the respondent’s 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 6 
 name; (2) the date the Committee voted to investigate; and (3) the 
 case number assigned to the investigation within the Committee. 
 Rule 10. Investigation 
@@ -412,17 +354,17 @@ to investigate the allegation.
 pursuant to Rule 7(e)(2) that there is a lack of quorum , the 
 Chief Justice has 45 days from that notification to: (1) 
 determine whether to appoint an investigator for the 
-complaint and (2) if nec essary, appoint an investigator. 
+complaint and (2) if necessary, appoint an investigator. 
 Alternatively, if no further investigation is necessary, the 
-Chief Justice may appoint prosecuting counsel.  The matter is 
+Chief Justice may appoint pros ecuting counsel. The matter is 
 closed if, within 45 days of the Committee’s notice, the Chief 
-Justice does not appoint an investigat or or prosecuting 
+Justice does not appoint an investigator  or prosecuting 
 counsel. 
 (b) Report. The investigator is require d to file a report about his 
 investigation. 
-(1) Submission. If the investigator was appointed under Rule 
+(1) Submission. If the  investigator was appointed under Rule 
 10(a)(1), the report is submitted to the Committee. But if the 
-investigator was appointed und er Rule 10(a)(2), the report is 
+investigator was appointed under Rule 10(a)(2), the report is 
 submitted to the Chief Justice. 
 (2) Contents. The report must address the merits of the allegation 
 and recommend whether to take further action. The report 
@@ -432,30 +374,30 @@ summary of the investigation’s findings.
 (3) Response. The report cannot be submitted until the 
 respondent has had a reasonable opportunity to provide the 
 investigator any evidence relevant to the allegation. This 
-evidence, if  any, must be attached to the report. The 
-investigator must note in the report if the respondent was 
+evidence, if any,  must be attached to the report. The 
+investigator must note in the report if the respo ndent was 
 given an opportunity to respond to the request for information 
 but declined to do so or failed to respond within 45 days of 
-the request. For good cause, th e time to respond may be 
+the request. For good cause, the time to respond may be 
 extended by whoever appointed the investigator. 
 (4) Timeline. The investigator must submit the report within 90 
 days. For good cause, the deadline may be extended by 
 whoever appointed the investigator.  
-(c) Deliberations and Recommendations.  
-(1) Committee. Within a reasonable time after receiving the 
-investigator’s report, the Committee  must vote on whether to 
-recommend appoint ing prosecuting counsel.  The Committee 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  7 
+(c) Deliberations and Recommendations.  
+(1) Committee. Within a reasonable time after receiving the 
+investigator’s report, the Committee must vote on whether to 
+recommend appoint ing prosecuting counsel.  The Committee 
 Chairperson must submit a letter to the Chief Justice  that 
 conveys the Committee’s recommendation and include s the 
 investigator’s report. Disclosure of the report to the court does 
 not make the report discoverable. 
 (A) No Further Action Recommended.  If the Committee 
 recommends against appointing prosecuting counsel , the 
-matter is closed  unless  the Chief Justice, within 20 days 
+matter is closed  unless  the Chief Justice, with in 20 days 
 of receiving the Committee’s recommendation , requests 
 the matter  be forwarded to his or her office  for further 
 review. After the Chief Justice requests the matter, the 
@@ -465,7 +407,7 @@ recommends further action, the Chief Justice must appoint
 prosecuting counsel. 
 (2) Chief Justice. When the Chief Justice acts pursuant to his or 
 her power in Rule 10(a)(2) or has request ed the matter 
-pursuant to Rule 10 (c)(1)(A), the Chief Justice reviews the 
+pursuant to Rule 10 (c)(1)(A), the Chief Justice re views the 
 investigator’s report. Within 45 days  of receiving the report  
 from the investigator or the Committee , the Chief Justice 
 must: (1) determine whether the report warrants appointing 
@@ -488,20 +430,20 @@ may administer oaths and affirmations.
 issue a subpoena permitted under Rule 1 1(a). After a complaint has 
 been filed, the Superior C ourt, at the request of a party,  issues a 
 subpoena permitted under Rule 11(a).  
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 8 
 (d) Enforcement. The failure to comply with a subpoena issued by the 
 Committee will be forwarded to the Superior Court for contempt 
 proceedings.  
 (e) Service. The service of a subpoena is governed by the NMI Rules of 
 Civil Procedure. 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 8 
 (f) Limited Depositions.  
 (1) Availability. Before a complaint has been filed, the 
 Committee may depose any person or entity . After a 
 complaint has been filed, t he respondent and prosecuting 
-counsel may depose any person or entity re levant to the 
+counsel may depose any person or entity relevant to the 
 complaint. Unless good cause is shown, a committee member 
 may not be deposed. A court finding good cause to depose a 
 Committee member must set forth the scope of the deposition. 
@@ -525,7 +467,7 @@ Court acts under Rule 15(c).
 (b) Duties. Prosecuting counsel must: (1) prosecute allegations of 
 misconduct; (2) prepare a complai nt for filing with the  Superior 
 Court; (3)  file a complaint within 60 days of appointment; ( 4) 
-present all evidence relevant to the complaint; and ( 5) if necessary, 
+present all evidence relevant to the complaint; and (5) if necessary, 
 conduct further investigation regarding the respondent’s alleged 
 misconduct. 
 (c) Settlement. Prosecuting counsel can settle the charges only if the 
@@ -534,16 +476,16 @@ Rule 13. Hearing; Appeal
 (a) Hearing Generally.  Except as otherwise provided by these rules, 
 all hearings are conducted by the Superior Court. 
 (b) Service 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 9 
 (1)  Complaint. Consistent with the NMI Rules of Civil Procedure, 
 the prosecuting counsel must serve the complaint by personal 
 service. If the respondent cannot be found or is not in the 
 Commonwealth, prosecuting counsel may conduct service 
 through registered mail to respondent’s last known address.  
  
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 9 
 (2)  Other Documents.  Unless otherwise provided, service of any 
 other paper s or notices required by these r ules is governed by  
 the NMI Rules of Civil Procedure. 
@@ -556,7 +498,7 @@ sufficiently clear and specific so as  to inform the respondent of the
 alleged misconduct. A copy of the complaint must be served upon 
 the respondent. 
 (d) Answer. The respondent must serve an answer on the Superior 
-Court Clerk of Court . Unless granted additional time by th e 
+Court Clerk of Court . Unless granted additiona l time by the 
 Superior Court, the respondent must file the original and two copies 
 with the court within 20 days after service of the complaint. If the 
 respondent fails to answer within the time allowed then the charges 
@@ -578,21 +520,21 @@ Evidence. However, the court may only admit trustworthy evidence.
 (j) Standard. The standard of proof for establishing misconduct is 
 clear and convincing evidence.  
 (k) Findings and Conclusions . Within a reasonable time after the 
-hearing, the Superior C ourt must enter findin gs of fact and 
+hearing, the Superior C ourt must enter findings of fact and 
 conclusions of law in support of its decision. 
 (l) Discipline.  
 (1) Hearing. If it is likely that the Superior C ourt will impose 
 discipline other than a private reprimand , the court must set 
-the matter for a hearing at which the prosecuting counsel and 
+the matter for a hearing at which the prosecuti ng counsel and 
+
+ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
+Effective September 17, 2019 
+ 10 
 the respondent may introduce: (1) aggravating and mitigating 
 factors; and (2) recommended discipline.  
 (2) Committee Recommendation. If the Superior Court orders a 
 hearing pursuant to Rule 1 3(l)(1), the court must notify the 
 Committee so that it can prepare and file a discipline 
-
-ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
- 10 
 recommendation. If the Committee files a recommendation, 
 the Committee must also provide a copy to the respondent and 
 prosecuting counsel no later than 5 days before the Rule 
@@ -601,17 +543,17 @@ consider, among other things, the following factors:
 (A) Prior disciplinary history of the respondent; 
 (B) Cooperation, or lack thereof, of the respondent with the 
 Committee investigation; 
-(C) Attempt by the respondent to mitigate  any damage to 
+(C) Attempt by the respondent to mitigate any damage to 
 clients or the public; 
 (D) Remedial action taken by respondent to minimize the 
 reoccurrence of the same misconduct. 
-(3) Ordering Discipline . A Superior Court order imposing  
+(3) Ordering Discipli ne. A Superior Court order imposing  
 discipline must be forwarded to the Supreme Court Clerk of 
 Court within 7 days of issuance. The order becomes effective 
 when the Supreme Court issues an implementing order.  
 (A) Timeline. Unless the Supreme Court stays the Superior 
 Court’s order, the implementing order must be issued 
-within 7 days after the earlier of  the deadline to file an 
+within 7 days after the earlier of the deadline to file an 
 appeal or the filing of an appeal.  
 (B) Transmittal. After the Supreme Court orders discipline or 
 issues an implementing order, the Supreme Court Clerk of 
@@ -624,7 +566,7 @@ government entities.
 and imposition of discipline within 20 days after the entry of 
 judgment. Unles s otherwise specified in these r ules, the NMI 
 Supreme Court Rules govern the procedure of an appeal. The 
-Supreme Court may: (1) affirm, reverse, or modify the Sup erior 
+Supreme Court may: (1) affirm, reverse, or modify the Superior 
 Court’s decision; or (2) remand the matter for further consideration. 
 (1) Briefing Timeline: The opening brief must be filed within 20 
 days after the certificate of record is filed. The response brief 
@@ -636,7 +578,7 @@ not toll: (1) discipline  imposed by the Superior Court; or (2)
 Rule 17’s requirements for a disbarred or suspended attorney. 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  11 
 Rule 14. Abatement or Deferral 
 (a) Prosecuting Counsel’s Action. Prosecution of a complaint may not 
@@ -648,23 +590,23 @@ respondent have reached a settlement or compromise.
 (c) Respondent’s Action. Investigation of an allegation or prosecution 
 of a complaint may not be abated solely because the respondent 
 made restitution or took other remedial action. 
-(d) Pending Criminal or Civil Action . Unless there is good cause, 
+(d) Pending Criminal or Civil Action. Unless there is good cause, 
 investigation of an allegation or prosecution of a complaint may not 
-be abated or deferred because the  allegation or complaint has 
+be abated or deferred because the allegation or complaint has 
 substantially similar material allegations to any pending criminal or 
 civil action. 
 (e) Acquittal or Favorable Verdict . Investigation of an allegation or 
 prosecution of a complaint may not be abated solely because, in a 
-case with s ubstantially similar material allegations, the respondent 
-was acquitted in a criminal trial or received a favorable civil trial 
+case with substantially similar material allegations, the respondent 
+was acquitted in a criminal trial or received a favorable ci vil trial 
 verdict. 
 Rule 15. Criminal Conviction 
 (a) Suspension. The Supreme Court must enter an order immediately 
-suspending the attorney from enga ging in the practice of law if the 
+suspending the attorney from engaging in the practice of law if the 
 Supreme Court Clerk of Court certifies, based on reliable evidence, 
 that the attorney has been convicted of : (1) a felony; (2) a felony if 
 the act had been committed in th is jurisdiction; or (3) a crime 
-involving dishones ty or a false statement. This suspension order 
+involving dishonesty or a false statement. This suspension order 
 may be modified after the disciplinary procedure is completed. The 
 order must be entered regardless of whether: (1) the conviction 
 came from a guilty or nolo contendere plea; and/or (2) an appeal is 
@@ -672,7 +614,7 @@ pending. This order may be set aside if doing so is in the interest of
 justice. 
 (b) Conclusive Evidence. The final conviction of an attorney for any 
 crime is conclusive evidence of the commission of that crime in any 
-disciplinary proceeding instituted against him or her  based upon the 
+disciplinary proceeding instituted against him or her based upon the 
 conviction. For the purpose of this rule, a conviction is deemed final 
 when the availability of appeal has been exhausted. 
 (c) Initiating Prosecution . After the Supreme Court Clerk of Court 
@@ -680,20 +622,20 @@ verifies an attorney has been convicted of a crime listed in Rule
 15(a) and files a  declaration stating such , the Chief Justice must 
 appoint prosecuting counsel.  
 (1) Judge or Clerk Duties. A clerk or judge of a court within the 
-Commonwealth who, in the course of offi cial duties, learns 
+Commonwealth who, in the course of official duties, learns 
 that a member of the Commonwealth Bar has been convicted 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  12 
-of a crime (other than a non -serious traffic offense) should 
+of a crime (other than a non -serious traffic off ense) should 
 promptly transmit to the Bar Association a declaration 
 attesting to the conviction.  
 (d) Conviction Reversed. A suspension entered pursuant to Rule 1 5(a) 
 must be vacated immediately after a filing with the Supreme Court 
 demonstrating that the conviction triggering the suspension has been 
 reversed. Any pending or ongoing formal proceeding against the 
-attorney founded solely up on such conviction must be terminated. 
+attorney founded solely upon such conviction must be terminated. 
 Any discipline imposed in a formal proceeding based solely on the 
 conviction must be vacated.  
 Rule 16. Reciprocal Discipline 
@@ -717,24 +659,24 @@ later than 30 days from the date of service.
 (c) Hearing. At its discretion, the Supreme Court may sch edule a 
 hearing on the matter. If a hearing is scheduled, the attorney must be 
 served with notice no earlier than 30 days after the order to show 
-cause is served on the attorney  and no later than 30 days after  the 
+cause is served on the attorney  and no later than 30 days after the 
 order to show cause is due. 
 (d) Burden; Criteria. The attorney has to burden to show  by clear and 
 convincing evidence that imposing discipline based on the decision 
 in the other jurisdiction would be improper. The attorney can 
-demonstrate reciprocal discipline is improper by showing: (1) there 
-were procedures so lacking in notice and opportunity to be heard as 
+demonstrate reciprocal discipline is improper  by showing: (1) there 
+were procedures so lacking in notice and oppo rtunity to be heard as 
 to constitute a deprivation of due process; (2) the evidence 
 establishing the misconduct was so insufficient or questionable that 
-it is clear t he Supreme Court should not accept as final the 
+it is clear the Supreme Court should not accept as final the 
 conclusion reached in the original jurisdiction; or (3) the misconduct 
 established warrants substantially different punishment in this 
 jurisdiction.    
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  13 
-(e) Discipline. If the attorney fails to show why reciprocal  discipline is 
+(e) Discipline. If the attorney fails to show why reciprocal discipline is 
 not appropriate, the Court must discipline the attorney  in a manner 
 befitting the misconduct. 
 Rule 17.  Disbarred or Suspended Attorney 
@@ -749,25 +691,25 @@ for any adverse party and must state the place of residence of
 the client of the disbarred or suspended attorney. 
 (3) Contents of Notice.  The notice must: (1) explain the 
 attorney’s disbarment or suspension and his or her inability to 
-act as an attorney after th e effective date of disbarment or 
+act as an attorney after the effective date of disbarment or 
 suspension; and (2 ) advise the client  to seek legal assistance 
 elsewhere. If the attorney represents the client in pending 
 litigation or administrative proceedings , then the attorney 
-must also advise the client that prompt  substitution of another 
-attorney in his or her place is necessary to avoid potential 
+must also advise the client that prompt substitution of another 
+attorney in his or her place is n ecessary to avoid potential 
 prejudice to the client’s pending case.  
 (4) Method of Notice. Any notice referenced in this section must 
 be sent with a return receipt requested and by either registered 
 or certified mail. 
-(b) Leave to Withdraw . The disbarred or suspended attorney must 
+(b) Leave to Withdraw . The disbarred or suspen ded attorney must 
 move for leave to withdraw as attorney of record if the client does 
 not obtain new counsel before the effective date of the attorney’s 
 disbarment or suspension.  
-(c) New Work; Pending Cases. After entry of the disbarment or 
+(c) New Work; Pending Cases . After entry of the disbarment or 
 suspension order, the attorney cannot accept any new retainer or 
 engage as the attorney in any new case or legal matter. However, 
 during the period from the entry date of the order to its effective 
-date, the attorney  may complete on behalf of any client all matters 
+date, the attorney may c omplete on behalf of any client all matters 
 that were pending on the entry date and which are capable of being 
 completed prior to the effective date. 
 (d) Filing of Affidavit . Within 10 days after the effective date of the 
@@ -775,11 +717,11 @@ disbarment or suspension order, the disbarred or suspended attorney
 must file with the Superior Court an affidavit stating the attorney : 
 (1) complied with the provisions of Rule s 17(a)-(c) and (2) notified 
 all other jurisdictions to which the attorney is admitted to practice of 
-the disci pline. The affidavit must also set forth the address where 
+the discipline.  The affidavit must also set forth the address where 
 communications may be sent. 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  14 
 (e) Proof of Compliance . A condition precedent to any petition for 
 reinstatement is proof of compliance with: (1) these rules and (2) the 
@@ -801,17 +743,17 @@ underlying the allegation (or complaint if it has been filed).
 (5) The attorney is not being subjected to coercion or duress. 
 (6) The attorney is fully aware of the implication s of submitting 
 the resignation. 
-(7) Whether or not the attorney has consulted or followed the 
+(7) Whether or not the attorn ey has consulted or followed the 
 advice of counsel in connection with the decision to resign. 
 (8) The attorney acknowledges the Supreme Court may  take 
 further action for the protection of the public, which may 
-include sending  copies of this statement to any jurisdiction 
+include sending  copies of this statement to any ju risdiction 
 where the attorney is admitted or to any other appropriate 
 authorities.  
 (c) Procedure. If an attorney under investigation wishes to resign, the 
 Supreme Court must notify the Committee (and prosecuting counsel 
 if one has been appointed) and give them 15 days from that notice to 
-provide any facts or arguments th at may guide the Court’s  Rule 
+provide any facts or arguments th at may guide the Court’s Rule 
 18(a) decision.  After waiting 15 days, the Court must promptly 
 issue its order accepting or rejecting the attorney’s resignation 
 request. 
@@ -822,27 +764,27 @@ become a matter of public record.
 petition the Supreme Court for reinstatement. 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  15 
 Rule 19. Reinstatement 
 (a) Resuming Practice . No disbarred or suspended attorney may 
 resume practice until reinstated by Supreme Court order. 
 (b) Timeline for Reinstatement Petition . An attorney who has been 
 disbarred may not apply for reinstatement until 5 years after the 
-effective date of disbarment. A n attorney suspended from practice 
+effective date of disbarment. An attorney suspended from practice 
 may not apply for reinstatement until the earlier of 5 years after the 
 effective date of suspension or the expiration of at least one -half of 
-the period of suspension.  An attorney who has resigned under Rule 
-18 may not ap ply for reinstatement until 5 years after the Supreme 
+the period of suspension.  An attorney who has r esigned under Rule 
+18 may not apply for reinstatement until 5 years after the Supreme 
 Court order consenting to the resignation.  
 (c) Petition for Reinstatement . A petition for reinstatement by a 
 disbarred or suspended attorney must be filed with the Supreme 
-Court. The petitioner must pay th e appropriate filing fee to the 
+Court. The petitioner must pay the appropriate filing fee to the 
 Commonwealth Treasurer. The petition must include:  
 (1) The name and residential address of the petitioner;  
 (2) The conduct upon which the disbarment was based;  
 (3) A copy of the suspension or disbarment order;  
-(4) A statement that the p etitioner has made restitution to any 
+(4) A statement that the petitioner has made restitution to any 
 person who suffered financial losses because of the 
 petitioner’s actions that gave rise to the suspension or 
 disbarment;  
@@ -868,7 +810,7 @@ Rule 20.  Incompetency; Incapacity
 incompetency by a preponderance of the evidence.  
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  16 
 (b) Process.  
 (1) Judicial Declaration or Involuntary Commitment.  After 
@@ -914,23 +856,23 @@ suspension should be lifted.
 The Supreme Court can act on it or instruct the Superior Court 
 to act on the petition. After receiving a petition for 
 reinstatement, the court may deny the petition without a 
-hearing if the attorney has failed to make a substantiated 
+hearing if the attorney has fa iled to make a substantiated 
 showing of competency or capacity. If the attorney has made 
 such a showing, the court must set the matter for a hearing. At 
 
 ATTORNEY DISCIPLINE AND PROCEDURE   Cite As: NMI R. ATT’Y DISC. & P. 
-Effective February 14, 2015 
+Effective September 17, 2019 
  17 
-the hearing, the petitioner has the burd en of demonstrating 
+the hearing, the petitioner has the burden of demonstrating 
 competency or capacity by clear and convincing evidence.  
 Rule 21. Costs. 
 The Judiciary and the Bar Association , in equal shares , will pay 
 prosecuting counsel and the investigator according to the rules governing 
-pay for indigent representat ion of felony cases. Independent of that 
+pay for indigent representation of felony cases. Independent of that 
 payment, the Judiciary and the Bar Association in equal shares will 
 reimburse reasonable expenses incurred while investigating an allegation 
 or prosecuting the complaint. Prosecuting counsel and the investigator 
-are responsible for maintaining detailed records and submitting that 
+are responsible for maintaining detailed records and submitting th at 
 information to the Supreme Court C lerk of Court no later than 30 days 
 after their duty is completed. 
 Rule 22. Suspending Rules 
