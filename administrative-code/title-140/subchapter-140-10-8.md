@@ -1,0 +1,20451 @@
+# Subchapter 140-10.8: Schedule of Medical and Other Related Fees
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+SUBCHAPTER 140-10.8
+SCHEDULE OF MEDICAL AND OTHER RELATED FEES
+
+Part 001 General Provisions
+[Reserved]
+
+Part 100 New Chargemaster
+§ 140-10.8-101 CHCC Chargemaster
+Part 200 BEH Fees
+§ 140-10.8-201 BEH Fees
+
+Subchapter Authority: 3 CMC § 2824 (c), (l).
+
+Subchapter History: Amdts Adopted 46 Com. Reg. 51459 (Nov. 15, 2024); Amdts Proposed 45 Com. Reg. 5 1321
+(Sept. 15, 2024); Amdts Adopted 46 Com. Reg. 50760 (Mar. 15, 2024); Amdts Proposed 45 Com. Reg. 50547 (Oct.
+28, 2023); Amdts Adopted 45 Com. Reg. 50325  (Sept. 28, 2023); Amdts Proposed 45 Com. Reg. 50039 (July 28,
+2023); Amdts Adopted 45 Com. Reg. 50322 (Sept. 28, 2023); Amdts Proposed 45 Com. Reg. 50032 (July 28, 2023);
+Amdts Adopted 44 Com. Reg. 49229 (Nov. 28, 2022); Amdts Proposed 44 Com. Reg. 49019 (Sept. 28, 2022); Amdts
+Adopted 44 Com. Reg. 48669 (July 28, 2022); Amdts Proposed 44 Com. Reg. 48397 (Apr. 28, 2022); Amdts Adopted
+43 Com. Reg. 47890 (Nov. 28, 2021); Amdts Proposed 43 Com. Reg. 47718 (Oct. 28, 2021); Amdts Adopted 43 Com.
+Reg. 46395 (June 28, 2021); Amdts Proposed 43 Com. Reg. 45582 (Mar. 28, 2021); Amdts Adopted 43 Com. Reg.
+45069 (Feb. 28, 2021); Amdts Proposed 42 Com. Reg. 44676 (Dec. 28, 2020); Amdts Adopted 42 Com. Reg. 43639
+(June 28, 2020); Amdts Proposed 42 Com. Reg. 43515 (Apr. 28, 2020); Amdts Adopted 42 Com. Reg. 43064 (Jan.
+28, 2020); Amdts Proposed 41 Com. Reg. 42881 (Nov.  28, 2019); Amdts Adopted 41 Com. Reg. 42761 (Aug. 28,
+2019); Amdts Proposed 41 Com. Reg. 42071 (June 28, 2019); Amdts Adopted 41 Com. Reg. 42021 (June 28, 2019);
+Amdts Proposed 41 Com. Reg. 41637 (Apr. 28, 2019); Adopted 41 Com. Reg. 041326 (Jan. 28, 2019) (repealing and
+replacing subchapter 140-10.8); Proposed 40 Com. Reg. 041013 (Nov. 28, 2018) (repealing and replacing subchapter
+140-10.8); Amdts Adopted 39 Com. Reg. 40413 (Dec. 28, 2017); Amdts Proposed 39 Com. Reg. 40290 (Oct. 28,
+2017); Amdts Adopted 39 Com. Reg. 40222 (Oct. 28, 2017); Amdts Proposed 39 Com. Reg. 39410 (Mar. 28, 2017);
+Amdts Adopted 39 Com. Reg. 39218 (Feb. 28, 2017); Amdts Proposed 36 Com. Reg. 35137 (July 28, 2014); Amdts
+Adopted 33 Com. Reg. 32154 (Dec. 29, 2011); Amdts Proposed 33 Com. Reg. 31985 (Oct. 26, 2011); Amdts Adopted
+27 Com. Reg. 25393 (Dec.  30, 2005); Amdts Proposed 27 Com. Reg . 25239 (Nov. 25, 2005);  Amdts Adopted 26
+Com. Reg. 21895 (Feb. 23, 2004); Amdts  Proposed 26 Com. Reg. 21659 (Jan. 22, 2004); Amdts Adopted 25  Com.
+Reg. 20080 (Mar. 31, 2003); Amdts Proposed 24 Com. Reg. 19495 (Aug. 21, 2002); Amdts Proposed 23 Com. Reg.
+18240 (Aug. 16, 2001);* Amdts Proposed 22 Com. Reg. 17094 (Apr. 20,  2000);* Amdts Proposed 21 Com. Reg.
+16899 (Aug. 23, 1999);*  Amdts Proposed 21 Com. Reg. 16594 (Mar. 18, 1999);* Amdts  Adopted 21 Com. Reg.
+16627 (Mar. 18, 1999); Amdts Proposed 21 Com. Reg. 16421 (Jan. 18, 1999); Amdts Adopted 21 Com. Reg. 16444
+(Jan. 18, 1999); Amdts Proposed 20 Com. Reg. 16302 (Nov. 15, 1998); Amdts Adopted 20 Com. Reg. 16300 (Nov.
+15, 1998); Amdts Proposed 20 Com. Reg. 16097 (Aug. 15, 1998);  Amdts Adopted 20 Com. Reg. 16101 (Aug. 15,
+1998); Amdts Proposed 20 Com. Reg. 15922 (June 15, 1998); Amdts Adopted 20 Com. Reg. 15961 (June 15, 1998);
+Amdts Emergency and Proposed 20 Com. Reg. 15878 (Mar. 16, 1998) (effective for 120 days from Mar. 16, 1998);
+Amdts Adopted 20 Com. Reg. 15953 (June 15, 1998); Amdts Proposed 20 Com. Reg. 15861 (Feb. 15, 1998); Amdts
+Adopted 19 Com. Reg. 15733 (Oct. 15, 1997); Amdts Proposed 19 Com. Reg. 15391 (June 15, 1997); Amdts Adopted
+19 Com. Reg. 15420 (July 15, 1997); Amdts Proposed 19 Com. Reg. 15360 (May 15, 1997); Amdts Adopted 19 Com.
+Reg. 15418 (July 15, 1997); Amdts Proposed 19 Com. Reg. 15367  (May 15, 1997); Amdts Adopted 19 Com. Reg.
+14888 (Jan. 15, 1997); Amdts Proposed 18 Com. Reg. 14383 (Oct. 15, 1996); Amdts Adopted 18 Com. Reg. 14203
+and 14209 (July 15, 1996);  Amdts Proposed 18 Com. Reg. 14156 (June 15, 1996); Amdts  Adopted 18 Com. Reg.
+13931 (Jan. 15, 1996); Amdts Proposed 17 Com. Reg. 13915 (Dec. 15, 1995); Amdts Adopted 17 Com. Reg. 13922
+(Dec. 15, 1995); Amdts Proposed 17 Com. Reg. 13816 (Nov. 15, 1995); Amdts Adopted 17 Com. Reg. 13717 (Sept.
+15, 1995); Amdts Proposed 17 Com. Reg. 13657 (Aug. 16, 1995);  Amdts Adopted 17 Com. Reg. 13293 (Apr. 15,
+1995); Amdts Proposed 17 Com. Reg. 12752 (Feb. 15, 1995).
+
+*Notices of adoption for the March 1999, August 1999, April 2000 and August 2001 proposed amendments have not
+been published.
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+Commission Comment: [Historical comments removed]
+
+Public Law 16-51 (effective Jan. 15, 2010), the “Commonwealth Healthcare Corporation Act of 2008,” codified at 3
+CMC § 2801 et seq., established the Commonwealth Healthcare Corporation, which assumed the duties of the
+Department of Public Health as of January 15, 2011.
+
+In January, 2019,  41 Com. Reg. 041326 (Jan. 28, 2019), the Commonwealth Healthcare Corporation adopted its
+proposed regulations that had been published at 40 Com. Reg. 041013 (Nov. 28, 2018) and specifically provided that
+the “current NMIAC Subchapter 140-10.8, Schedule of Medical and Other Related Fees will be repealed and replaced
+in its entirety. Part 100 will be the new Chargemaster. Part 200 will be the new Bureau of Environmental Health Fees.”
+In codifying the adoption of the repeal and replacement, the Commission reserved Part 100 for consistency, provided
+section numbers with in the parts,  and maintained the  source history for the subchapter  and § 140 -10.8-101 for
+reference. The Commission removed the source history for § 140-10.8-201, as it is unrelated to the new section and
+new Part 200. The Commission also removed historical comments that are not directly relevant after the repeal and
+replacement.
+
+Part 001 - General Provisions
+
+[Reserved.]
+
+Commission Comment: The Commission named, numbered, and reserved this Part.
+
+Part 100 - New Chargemaster
+
+§ 140-10.8-101 CHCC Chargemaster [first part]
+
+[Rows 1-1000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+  Room & Board Private, per day (ISOLATION
+ROOM)
+ $2,800.00  110
+  PSTAY/PVT  $3,300.00  114
+  Room & Board Telemetry, per day  $2,800.00  120
+  ROOM-BOARD/SEMI  $3,000.00  120
+  OB/2BED  $2,550.00  122
+  PEDS/2BED  $2,550.00  123
+  PSTAY/2BED  $2,550.00  124
+  OTHER/2BED  $2,550.00  129
+  PSTAY/DLX  $2,800.00  144
+  NURSERY  $710.00  170
+  NURSERY/PREMIE  $2,550.00  172
+  NURSERY/ICU  $2,550.00  174
+  INTENSIVE CARE OR (ICU)  $4,000.00  200
+  ICU/SURGICAL  $4,000.00  201
+  ICU/MEDICAL  $4,000.00  202
+  ICU/OTHER  $4,000.00  209
+  Operating Room, Major Srg, 1st Hr  $10,500.00  360
+  Operating Room (15 MIN)  $2,500.00  360
+  Operating Room, Minor Srg, each addl 15 min  $1,575.00  360
+  Operating Room, Minor Srg, 1st Hr  $6,300.00  360
+  Operating Room, Major Srg, each addl 15 min  $2,625.00  360
+  DELIVERY ROOM  $1,347.00  722
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  DELIVROOM/LABOR  $1,347.00  720
+  LR-OUTPT OBSERVATION NO DELIVERY  $216.30  762
+  Recovery Room/OB  $210.00  710
+  Recovery Room 15 min  $210.00  710
+  Recovery Room 1st 1/2 hour  $250.00  710
+  Recovery Room 1st hour  $315.00  710
+  Recovery Room each addl 15 min  $210.00  710
+  Observation Bed, Labor Room, NO Delivery, per day  $525.00  762
+  L&D Mid-level Professional Services, per hour  $105.00  960
+  Observation Services at L&D, NO Delivery, per day  $525.00  960
+  Non CHCC Provider, per day  $210.00  960
+  PT ESCORT/DAY-HI, SF, US  $400.00  270
+  PT ESCORT/DAY-ALL OTHERS  $350.00  270
+  PT ESCORT/DAY- GUAM  $300.00  270
+  OFF-ISLAND TRANSPORT -INTERMEDIATE
+CARE
+ $2,245.95  540
+  OFF-ISLAND TRANSPORT-CRITICAL CARE  $3,608.85  540
+  AMBULANCE BILLING FEE, CHARGED TO
+AMBULANCE COMPANY
+ $52.50  540
+  OFF-ISLAND TRANSPORT-MINIMAL CARE  $1,373.40  540
+  DIET CONSULTATION  $39.90  940
+  SPECIAL CHARGES  $-    220
+  LEAVE OF ABSENCE OR LOA  $-    180
+  LATE DISCHARGE  $-    996
+  Burial Plot Child (Below 15 years)  $75.00  999
+  Burial Plot Adult  $150.00  999
+  ISSUANCE OF A BURIAL TRANSIT PERMIT  $10.00  999
+  ISSUANCE OF A REMOVAL OF HUMAN
+REMAIN PERMIT
+ $10.00  999
+  MEALS, BREAKFAST, LUNCH, OR DINNER,
+PROVIDED TO NON-PATIENTS
+ $10.00  999
+  ISSUANCE OF A QUARANTINE PERMIT  $10.00  999
+  CERTIFIED COPY OF DEATH CERTIFICATE  $20.00  999
+  EXPEDITED CERTIFCATE SERVICES THAT
+REQUIRE SPECIAL ATTENTION
+ $350.00  999
+  CERTIFCATION LETTER OF AUTHENTICITY
+OF VITAL RECORD
+ $10.00  999
+  REPLACEMENT OF A BIRTH CERTIFICATE
+SUBSEQUENT TO ADOPTION,
+LEGITIMATION…
+ $15.00  999
+  MAILING AN OFF-ISLAND REQUEST VIA US
+POSTAL SERVICE
+ $5.00  999
+  CERTIFIED COPY OF BIRTH CERTIFICATE  $25.00  999
+  APPLICATION TO AMEND A VITAL  $15.00  999
+  ADDITIONAL CHARGES FOR EXPEDITED
+CORRECTION AND AMENDMENT SERVICES
+ $10.00  999
+  CERTIFICATION LETTER WHEN NO VITAL
+RECORD IS FOUND
+ $10.00  999
+  HOSP PRIVILEGES - REAPPLICATION FEE  $200.00  999
+  HOSP PRIVILEGES APPL FEE  $250.00  999
+  INCINERATOR USE  $100.00  999
+  RESTOCKING FEE  $10.00  999
+  COMPOUNDING FEE  $35.00  999
+  MEDICAL RECORDS, FOR EACH COPY >5 &
+THEREAFTER
+ $0.25  999
+  MEDICAL RECORDS, UP TO 5 COPIES  $10.00  999
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  Immunization Summary  $5.00  999
+  X-RAY COPY-CD  $8.00  999
+  X-RAY COPY-FILM&IMAGING, INIT  $35.00  999
+  Transitional Living Center Fee - Daily Occupancy
+Rate
+ $100.00  999
+  MORGUE, PER DAY  $50.00  999
+  Chapel, Per Day  $50.00  999
+  No Show Fee  $50.00  999
+  Pillow  $21.00  999
+  Lamp Light Bulb  $5.00  999
+  Wall mounted BP App  $800.00  999
+  Television  $1,000.00  999
+  Oxygen Flowmeter  $400.00  999
+  Pillow Case  $7.00  999
+  Bedside Stand  $1,124.00  999
+  Step Stool  $74.80  999
+  Trash Can  $68.00  999
+  Alaris IV System  $4,000.00  999
+  Health Certificate  $5.00  999
+  Wall Clock  $360.00  999
+  BLANKET BABY  $9.00  999
+  Fitted Bed Sheet  $16.00  999
+  Bath Towel  $20.00  999
+  Telephone  $125.00  999
+  Blanket/Flat sheets  $15.00  999
+  Patient Gown  $10.00  999
+  Air Mattress  $500.00  999
+  Vacuum Regulator  $500.00  999
+  Bed  $1,653.00  999
+  Over-Bed Table  $1,080.00  999
+  Call Light Pillow  $1,008.00  999
+  Bedside Chair  $986.00  999
+  Shower Curtain  $50.00  999
+  Anesthesia, Major Srg, 1st hr  $525.00  370
+  Anesthesia Regional (per minute)  $15.75  370
+  Anesthesia, Major Srg, each addl 15 min  $210.00  370
+  Anesthesia MAC (per minute)  $15.75  370
+  Anesthesia per 15 min  $210.00  370
+  Anesthesia, Minor Srg, 1st hr  $262.50  370
+  Anesthesia, Minor Srg, each addl 15 min  $157.50  370
+A9270  Non-covered item or service  $50.00  999
+0003A  ADM SARSCOV2 30MCG/0.3ML 3RD $85.17
+0004A  ADM SARSCOV2 30MCG/0.3ML BST $85.17
+0013A  ADM SARSCOV2 100MCG/0.5ML 3RD $85.17
+0021A  IMM ADMN SARSCOV2 5X10"10VP/.SML 1 $50.82
+0022A  IMM ADMN SARSCOV2 5X10"10VP/.SML 2 $85.17
+0031A  IMM ADMN SARSCOV2 VAC AD26 .5ML $85.17
+0034A  ADM SARSCOV2 VAC AD26 .5ML B $85.17
+0041A  ADM SARSCOV2 5MCG/0.5ML 1ST $85.17
+0042A  ADM SARSCOV2 5MCG/0.5ML 2ND $85.17
+0051A  ADM SARSCV2 30MCG TRS-SUCR 1 $85.17
+0052A  ADM SARSCV2 30MCG TRS-SUCR 2 $85.17
+0053A  ADM SARSCV2 30MCG TRS-SUCR 3 $85.17
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+0054A  ADM SARSCV2 30MCG TRS-SUCR B $85.17
+0064A  ADM SARSCOV2 50MCG/0.25MLBST $85.17
+0071A  ADM SARSCV2 10MCG TRS-SUCR 1 $85.17
+0072A  ADM SARSCV2 10MCG TRS-SUCR 2 $85.17
+0081A  ADM SARSCV2 3MCG TRS-SUCR l $85.17
+0082A  ADM SARSCV2 3MCG TRS-SUCR 2 $85.17
+0083A  ADM SARSCV2 3MCG TRS-SUCR 3 $85.17
+0091A  ADM SARSCOV2 50 MCG/.5 ML 1ST $85.17
+0092A  ADM SARSCOV2 50 MCG/.5 ML 2ND $85.17
+0093A  ADM SARSCOV2 50 MCG/.5 ML 3RD $85.17
+0111A  ADM SARSCOV2 25MCG/0.25 ML 1ST DOSE $85.17 771
+0112A  ADM SARSCOV2 25MCG/0.25 ML 2ND DOSE $85.17
+0113A  ADM SARSCOV2 25MCG/0.25 ML 3RD $85.17
+0124A  ADM SARSCV2 BVL 30MCG/.3ML B $85.17
+0134A  IMM ADMN SARSCOV2 BIVALENT 50 MCG/0.5
+ML BST
+$85.17 771
+0144A  ADM SRSCV2 BVL 25MCG/.25ML A $85.17 771
+0154A  ADM SARSCV2 BVL 10MCG/.2ML A $85.17 771
+00100  ANESTH SALIVARY GLAND  $221.90  963
+00102  ANESTH REPAIR OF CLEFT LIP  $266.30  963
+00103  ANESTH BLEPHAROPLASTY  $221.90  963
+00120  ANESTH EAR SURGERY  $1,144.50  963
+00120  ANESTH EAR SURGERY  $222.80  370
+00124  ANESTH EAR EXAM  $177.50  963
+00126  ANESTH TYMPANOTOMY  $177.50  963
+00140  ANESTH PROCEDURES ON EYE  $221.90  963
+00142  ANESTH LENS SURGERY (ANEST)  $177.50  963
+00145  ANESTH VITREORETINAL SURG (ANEST)  $266.30  963
+00147  ANESTH IRIDECTOMY  $177.50  963
+00148  ANESTH EYE EXAM  $177.50  963
+00160  ANESTH NOSE/SINUS SURGERY  $52.50  963
+00160  ANESTH NOSE/SINUS SURGERY NOS  $52.50  963
+00160  ANESTH NOSE/SINUS SURGERY  $222.80  370
+00162  ANESTH NOSE/SINUS SURGERY RADICAL  $310.65  963
+00164  ANESTH BIOPSY OF NOSE  $177.50  963
+00170  ANESTH PROCEDURE ON MOUTH (ANEST)  $221.90  963
+00172  ANESTH CLEFT PALATE REPAIR  $266.30  963
+00174  ANESTH PHARYNGEAL SURG EXCISION  $266.30  963
+00174A  ADM SARSCV2 NVL 3MCH/.2ML A $85.17
+00176  ANESTH PHARYNGEAL SURG RADICAL  $310.65  963
+00190  ANESTH FACE/SKULL BONE SURG  $221.90  963
+00211  ANESTH CRAN SURG HEMOTOMA  $445.60  370
+00214  ANESTHESIA SKULL DRAINAGE $362.16
+00214 26 ANESTHESIA FOR INTRACRANIAL
+PROCEDURES BURR HOLES
+$588.06
+00300  ANESTH HEAD/NECK/PTRUNK (ANEST)  $221.90  963
+00320  ANESTH NECK ORGAN 1YR/> (ANEST)  $266.30  963
+00322  ANESTH BIOPSY OF THYROID  $133.15  963
+00350  ANESTHESIA MAJOR VESSELS NECK NOS $423.60 370
+00352  ANESTH NECK VESSEL SURGERY (ANEST)  $221.90  963
+00400  ANESTH SKIN EXT/PER/ATRUNK (ANEST)  $133.15  963
+00402  ANESTH SURGERY OF BREAST (ANEST)  $221.90  963
+00404  ANESTH SURGERY OF BREAST RADICAL  $221.90  963
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+00406  ANESTH SURGERY OF BREAST (ANEST)  $576.95  963
+00450  ANESTH SURGERY OF SHOULDER NOS  $221.90  963
+00454  ANESTH COLLAR BONE BIOPSY  $133.15  963
+00472  ANESTH CHEST WALL REPAIR  $443.80  963
+00520  ANESTH CHEST PROCEDURE (ANEST)  $266.30  963
+00524  ANESTH CHEST DRAINAGE  $177.50  963
+00529 26 ANES MEDIASTINOSCOPY&
+THORACOSCOPY W/1 LUNG VNT
+$496.54
+00532  ANESTH VASCULAR ACCESS (ANEST)  $177.50  963
+00541  ANES THORACOTOMY & THORACOSCOPY
+W/1 LUNG VNTJ
+$635.40
+00548  ANESTH TRACHEA BRONCHI SURG  $754.45  963
+00550  ANESTH STERNAL DEBRIDEMENT  $443.80  963
+00632  ANESTH LUMBAR REMOVAL OF NERVES  $310.65  963
+00635  ANESTH LUMBAR PUNCTURE  $177.50  963
+00700  ANESTH ABDOMINAL WALL SURG (ANEST)  $177.50  963
+00702  ANESTH FOR LIVER BIOPSY  $177.50  963
+00730  ANESTH ABDOMINAL WALL SURG (ANEST)  $221.90  963
+00731  ANESTH UPPER GI VISUALIZE (ANEST)  $221.90  963
+00732  ANES UPR GI NDSC PX ERCP  $266.30  963
+00750  ANESTH REPAIR OF HERNIA (ANEST)  $177.50  963
+00752  ANESTH REPAIR OF HERNIA  $266.30  963
+00754  ANESTH REPAIR OF HERNIA AMPHALOCELE  $310.65  963
+00756  ANESTH REPAIR OF HERNIA TRANSABDO  $310.65  963
+00770  ANESTH BLOOD VESSEL REPAIR  $665.70  963
+00790  ANESTH SURG UPPER ABDOMEN (ANEST)  $310.65  963
+00794  ANESTH PANCREAS REMOVAL  $355.05  963
+00800  ANESTH ABDOMINAL WALL SURG (ANEST)  $177.50  963
+00811  ANESTH LOW INTESTINE SCOPE (ANEST)  $177.50  963
+00812  ANES LWR INTST SCR COLSC  $133.15  963
+00813  ANES UPR LWR GI NDSC PX  $221.90  963
+00820  ANESTH ABDOMINAL WALL SURG LOWER
+POST
+ $221.90  963
+00830  ANESTH REPAIR OF HERNIA (ANEST)  $177.50  963
+00832  ANESTH REPAIR OF HERNIA V&A  $266.30  963
+00840  ANESTH SURG LOWER ABDOMEN (ANEST)  $266.30  963
+00842  ANESTH AMNIOCENTESIS  $177.50  963
+00844  ANESTH PELVIS SURGERY  $310.65  963
+00846  ANESTH HYSTERECTOMY  $355.05  963
+00848  ANESTH PELVIC ORGAN SURG  $355.05  963
+00851  ANESTH TUBAL LIGATION (ANEST)  $266.30  963
+00860  ANESTH SURGERY OF ABDOMEN  $266.30  963
+00862  ANESTH KIDNEY/URETER SURG  $310.65  963
+00865  ANESTH REMOVAL OF PROSTATE RADICAL  $310.65  963
+00870  ANESTH BLADDER STONE SURG  $221.90  963
+00880  ANESTHESIA MAJOR LOWER ABDOMINAL
+VESSELS NOS
+$635.40 370
+00882  ANESTH MAJOR VEIN LIGATION  $443.80  963
+00902  ANESTH ANORECTAL SURGERY (ANEST)  $221.90  963
+00904  ANESTH PERINEAL SURGERY  $310.65  963
+00906  ANESTH REMOVAL OF VULVA  $177.50  963
+00908  ANESTH REMOVAL OF PROSTATE PERINEAL  $266.30  963
+00910  ANESTH BLADDER SURGERY (ANEST)  $133.15  963
+00912  ANESTH BLADDER TUMOR SURG  $221.90  963
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+00914  ANESTH REMOVAL OF PROSTATE
+RESECTION
+ $221.90  963
+00916  ANESTH BLEEDING CONTROL  $221.90  963
+00918  ANESTH STONE REMOVAL  $221.90  963
+00920  ANESTH GENITALIA SURGERY (ANEST)  $133.15  963
+00921  ANESTH VASECTOMY  $133.15  963
+00922  ANESTH SPERM DUCT SURGERY  $266.30  963
+00924  ANESTH TESTIS EXPLORATION (ANEST)  $177.50  963
+00926  ANESTH REMOVAL OF TESTIS INGUINAL  $177.50  963
+00928  ANESTH REMOVAL OF TESTIS ABDOMINAL  $266.30  963
+00930  ANESTH TESTIS SUSPENSION  $177.50  963
+0094A  IMM ADMN SARSCOV2 SO MCG/0.S ML
+BOOSTER DOSE
+$85.17
+00940  ANESTH VAGINAL PROCEDURES (ANEST)  $133.15  963
+00942  ANESTH SURG ON VAG/URETHRAL  $177.50  963
+00944  ANESTH VAGINAL HYSTERECTOMY (ANEST)  $266.30  963
+00948  ANESTH REPAIR OF CERVIX  $177.50  963
+00950  ANESTH VAGINAL ENDOSCOPY  $221.90  963
+00952  ANESTH HYSTEROSCOPE/GRAPH  $177.50  963
+01112  ANESTH BONE ASPIRATE/BX  $221.90  963
+01130  ANESTHESIA BODY CAST APPLICATION OR
+REVISION
+$124.14 370
+01150  ANESTH PELVIC TUMOR SURGERY  $443.80  963
+01160  ANESTH PELVIS PROCEDURE  $177.50  963
+01170  ANESTH PELVIS SURGERY (ANEST)  $355.05  963
+01200  ANESTH HIP JOINT PROCEDURE  $177.50  963
+01202  ANESTH ARTHROSCOPY OF HIP  $177.50  963
+01210  ANESTH HIP JOINT SURGERY  $266.30  963
+01214  ANESTH HIP ARTHROPLASTY  $355.05  963
+01220  ANESTH PROCEDURE ON FEMUR  $177.50  963
+01230  ANESTH SURGERY OF FEMUR  $266.30  963
+01232  ANESTH AMPUTATION OF FEMUR (ANEST)  $221.90  963
+01250  ANESTH UPPER LEG SURGERY (ANEST)  $177.50  963
+01260  ANESTH UPPER LEG VEINS SURG  $133.15  963
+01270  ANESTH THIGH ARTERIES SURG (ANEST)  $355.05  963
+01272  ANESTH FEMORAL ARTERY SURG  $177.50  963
+01274  ANESTH FEMORAL EMBOLECTOMY  $266.30  963
+01320  ANESTH KNEE AREA SURGERY  $177.50  963
+01340  ANESTH KNEE AREA PROCEDURE LOWER  $177.50  963
+01360  ANESTH KNEE AREA SURGERY LOWER  $221.90  963
+01380  ANESTH KNEE JOINT PROCEDURE  $133.15  963
+01382  ANESTH DX KNEE ARTHROSCOPY  $133.15  963
+01390  ANESTH KNEE AREA PROCEDURE UPPER  $133.15  963
+01392  ANESTH KNEE AREA SURGERY UPPER  $177.50  963
+01400  ANESTH KNEE JOINT SURGERY (ANEST)  $177.50  963
+01402  ANESTH KNEE ARTHROPLASTY  $310.65  963
+01404  ANESTH AMPUTATION AT KNEE  $221.90  963
+01420  ANESTH KNEE JOINT CASTING  $133.15  963
+01440  ANES ARTERIES OF KNEE & POPLITEAL
+AREA NOS
+$534.72
+01462  ANESTH LOWER LEG PROCEDURE (ANEST)  $133.15  963
+01464  ANESTH ANKLE/FT ARTHROSCOPY  $133.15  963
+01470  ANESTH LOWER LEG SURGERY (ANEST)  $133.15  963
+01472  ANESTH ACHILLES TENDON SURG  $221.90  963
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+01474  ANESTH LOWER LEG SURGERY  $221.90  963
+01480  ANESTH LOWER LEG BONE SURG (ANEST)  $133.15  963
+01482  ANESTH RADICAL LEG SURGERY (ANEST)  $177.50  963
+01484  ANESTH LOWER LEG REVISION  $177.50  963
+01520  ANESTH LOWER LEG VEIN SURG NOS  $133.15  963
+01522  ANESTH LOWER LEG VEIN SURG  $221.90  963
+01610  ANESTH SURGERY OF SHOULDER  $221.90  963
+01620  ANESTH SHOULDER PROCEDURE  $177.50  963
+01622  ANES DX SHOULDER ARTHROSCOPY  $177.50  963
+01630  ANESTH SURGERY OF SHOULDER NOS  $221.90  963
+01710  ANESTH ELBOW AREA SURGERY  $133.15  963
+01712  ANESTH UPPR ARM TENDON SURG OPEN  $221.90  963
+01714  ANESTH UPPR ARM TENDON SURG  $221.90  963
+01716  ANESTH BICEPS TENDON REPAIR  $221.90  963
+01730  ANESTH UPPR ARM PROCEDURE  $133.15  963
+01732  ANESTH DX ELBOW ARTHROSCOPY  $133.15  963
+01740  ANESTH UPPER ARM SURGERY (ANEST)  $177.50  963
+01742  ANESTH HUMERUS SURGERY  $221.90  963
+01744  ANESTH HUMERUS REPAIR  $221.90  963
+01758  ANESTH HUMERAL LESION SURG  $221.90  963
+01770  ANESTH UPPR ARM ARTERY SURG (ANEST)  $266.30  963
+01810  ANESTH LOWER ARM SURGERY (ANEST)  $133.15  963
+01820  ANESTH LOWER ARM PROCEDURE (ANEST)  $133.15  963
+01829  ANESTH DX WRIST ARTHROSCOPY  $133.15  963
+01830  ANESTH LOWER ARM SURGERY (ANEST)  $133.15  963
+01840  ANESTH LWR ARM ARTERY SURG (ANEST)  $266.30  963
+01844  ANESTH VASCULAR SHUNT SURG (ANEST)  $266.30  963
+01850  ANESTH LOWER ARM VEIN SURG  $133.15  963
+01852  ANESTH LWR ARM VEIN REPAIR  $177.50  963
+01916  ANESTH DX ARTERIOGRAPHY  $221.90  963
+01958  ANESTH ANTEPARTUM MANIPUL  $221.90  963
+01960  ANESTH VAGINAL DELIVERY  $221.90  963
+01961  ANESTH CS DELIVERY (ANEST)  $310.65  963
+01962  ANESTH EMER HYSTERECTOMY  $355.05  963
+01963  ANESTH CS HYSTERECTOMY  $355.05  963
+01965  ANESTH INC/MISSED AB PROC (ANEST)  $177.50  963
+01966  ANESTH INDUCED AB PROCEDURE  $177.50  963
+01967  ANESTH/ANALG VAG DELIVERY  $221.90  963
+01968  ANES/ANALG CS DELIVER ADD-ON  $88.75  963
+01969  ANESTH/ANALG CS HYST ADD-ON  $221.90  963
+01991  ANESTH NERVE BLOCK/INJ  $133.15  963
+01992  ANESTH N BLOCK/INJ PRONE  $221.90  963
+01922  ANES NON -INVASIVE IMAGING/RADIATION
+THERAPY
+$269.52 636
+01996  HOSP MANAGE CONT DRUG ADMIN  $133.15  963
+01999  UNLISTED ANESTH PROCEDURE  $-    963
+0202U  NFCT OS BCT/VIR RESPIR DNA/RNA 22 TRGT
+SARSCOV2
+$1,250.34
+0240U  INFCT DS RNA 3 TARGETS UPPER RESP
+SPECIMEN XPERT
+$427.89
+0241U  INFCT DS RNA 4 TARGETS UPPER RESP
+SPECIMEN XPERT
+$427.89
+0254T  EVASC RPR ILIAC ART BIFUR  $-    360
+10004  FNA BX W/O IMG GDN EA ADDL  $136.01  320
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+10005  FNA BX W/US GDN 1ST LES  $228.68  360
+10006  FNA BX W/US GDN EA ADDL  $155.75  360
+10007  FNA BX W/FLUOR GDN 1ST LES  $295.23  320
+10008  FNA BX W/FLUOR GDN EA ADDL  $192.67  320
+10009  FNA BX W/CT GDN 1ST LES  $357.08  350
+10010  FNA BX W/CT GDN EA ADDL  $267.06  350
+10021 26 Midlevel Fna w/o image  $217.77  969
+10021 26 Fna w/o image  $256.20  969
+10021  Fna w/o image  $256.20  360
+10022 26 Fna w/image  $235.20  969
+10022 26 Midlevel Fna w/image  $199.90  969
+10022  FNA W/IMAGE  $235.20  360
+10030 26 GUIDE CATHET FLUID DRAINAGE  $434.40  975
+10040 26 Midlevel Acne surgery  $274.90  969
+10040 26 Acne surgery  $323.40  969
+10040  ACNE SURGERY MILIA CYSTS  $323.40  360
+10060 26 Drainage of skin abscess  $342.30  983
+10060 26 Midlevel Drainage of skin abscess  $290.95  969
+10060  Drainage of skin abscess  $342.30  510
+10061 26 Midlevel Drainage of skin abscess  $535.50  969
+10061 26 Drainage of skin abscess  $630.00  969
+10061  Drainage of skin abscess  $630.00  360
+10080 26 Drainage of pilonidal cyst  $367.50  969
+10080 26 Midlevel Drainage of pilonidal cyst  $312.40  969
+10080  I&D PILONID CYS; SMPL  $367.50  360
+10081 26 Midlevel Drainage of pilonidal cyst  $528.35  969
+10081 26 Drainage of pilonidal cyst  $621.60  969
+10081  I&D PILONID CYST; CPLX  $621.60  360
+10120 26 Midlevel Remove foreign body  $286.50  969
+10120 26 Remove foreign body  $337.05  969
+10120  INC & REM FB SQ; SMPL  $337.05  360
+10121 26 Remove foreign body  $673.05  969
+10121 26 Midlevel Remove foreign body  $572.10  969
+10121  INC & REM FB SQ; COMPL  $673.05  360
+10140 26 Drainage of hematoma/fluid  $817.95  969
+10140 26 Midlevel Drainage of hematoma/fluid  $695.25  969
+10140  I&D HEMATOMA/FLUID  $817.95  360
+10160 26 Puncture drainage of lesion  $346.50  969
+10160 26 Midlevel Puncture drainage of lesion  $294.55  969
+10160  PUNCT ASP - ABSC HEMAT CYST  $346.50  360
+10180 26 Complex drainage, wound  $649.95  969
+10180 26 Midlevel Complex drainage, wound  $552.45  969
+10180  I&D CPLX POSTOP WND INF  $649.95  360
+11000 26 Debride infected skin  $128.10  969
+11000 26 Midlevel Debride infected skin  $108.90  969
+11000  DEBR EXZ/INF SKIN <=10% BS  $128.10  360
+11001 26 Midlevel Debride infected skin add-on  $43.75  969
+11001 26 Debride infected skin add-on  $51.45  969
+11001  DEBRIDE INFECTED SKIN EA ADDL =<10% BS  $51.45  360
+11004 26 Debride genitalia & perineum  $2,114.70  969
+11004 26 Midlevel Debride genitalia & perineum  $1,797.50  969
+11004  Debride genitalia & perineum  $2,114.70  360
+11005 26 Debride abdom wall  $2,848.65  969
+11005 26 Midlevel Debride abdom wall  $2,421.35  969
+11005  Debride abdom wall  $2,848.65  360
+11006 26 Midlevel Debride genit/per/abdom wall  $2,189.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+11006 26 Debride genit/per/abdom wall  $2,575.65  969
+11006  Debride genit/per/abdom wall  $2,575.65  360
+11008 26 Remove mesh from abd wall  $999.60  969
+11008 26 Midlevel Remove mesh from abd wall  $849.65  969
+11008  Remove mesh from abd wall  $999.60  360
+11010 26 Debride skin, fx  $1,025.85  969
+11010 26 Midlevel Debride skin, fx  $871.95  969
+11010  DEBRIDE SKIN AT FX SITE  $1,025.85  360
+11011 26 Debride skin/muscle, fx  $1,096.20  969
+11011 26 Midlevel Debride skin/muscle, fx  $931.75  969
+11011  DEBRIDE SKIN MUSC AT FX SITE  $1,096.20  360
+11012 26 Midlevel Debride skin/muscle/bone, fx  $1,321.80  969
+11012 26 Debride skin/muscle/bone, fx  $1,555.05  969
+11012  DEB SKIN BONE AT FX SITE  $1,555.05  360
+11042 26 Midlevel Debride skin/tissue  $196.35  969
+11042 26 Debride skin/tissue  $231.00  969
+11042  Deb subq tissue 20 sq cm/<  $231.00  360
+11043 26 Midlevel Debride tissue/muscle  $489.10  969
+11043 26 Debride tissue/muscle  $575.40  969
+11043  Deb musc/fascia 20 sq cm/<  $575.40  360
+11044 26 Debride tissue/muscle/bone  $859.95  969
+11044 26 Midlevel Debride tissue/muscle/bone  $730.95  969
+11044  Deb bone 20 sq cm/<  $859.95  360
+11045  DEB SUBQ TISSUE ADD-ON =<20 SQ CM  $97.65  360
+11045 26 DEBRIDEMENT SUBCUTANEOUS TISSUE EA
+ADDL 20 SQ CM
+$73.92 960
+11046  DEB MUSC/FASCIA ADD-ON =<20 SQ CM  $200.55  360
+11047  DEB BONE ADD-ON =<20 SQ CM  $354.90  360
+11055 26 Trim skin lesion  $73.50  969
+11055 26 Midlevel Trim skin lesion  $62.50  969
+11055  PARE BENIGN LES; SGL  $73.50  360
+11056 26 Trim skin lesions, 2 to 4  $84.00  969
+11056 26 Midlevel Trim skin lesions, 2 to 4  $71.40  969
+11056  TRIM SKIN LESIONS 2 TO 4  $84.00  360
+11057 26 Midlevel Trim skin lesions, over 4  $112.45  969
+11057 26 Trim skin lesions, over 4  $132.30  969
+11057  TRIM SKIN LESIONS OVER 4  $132.30  360
+11100 26 Midlevel Biopsy, skin lesion  $152.60  969
+11100 26 Biopsy, skin lesion  $179.55  969
+11100  BX-SKIN SQ/MM; SGL  $179.55  360
+11101 26 Biopsy, skin add-on  $90.30  969
+11101 26 Midlevel Biopsy, skin add-on  $76.75  969
+11101  BX-SKIN SQ/MM; EA ADDL  $90.30  360
+11104 26 PUNCH BX SKIN SINGLE LESION  $157.84  960
+11105 26 PUNCH BX SKIN EA SEP/ADDL  $86.14  960
+11106 26 INCISIONAL BIOPSY SKIN SINGLE LESION  $191.70  960
+11107 26 INCISIONAL BIOPSY SKIN EA
+SEP/ADDITIONAL LESION
+ $102.74  960
+11200 26 Midlevel Removal of skin tags  $223.15  969
+11200 26 Removal of skin tags  $262.50  969
+11200  REM SKIN TAGS; <=15 LESIONS  $262.50  360
+11201 26 Remove skin tags add-on  $60.90  969
+11201 26 Midlevel Remove skin tags add-on  $51.75  969
+11201  REMOVE SKIN TAGS ADD-ON =<10 LESIONS  $60.90  360
+1123F  Acp discuss/dscn mkr docd  $-    000
+1123F 26 ADV CARE PLN TLKD & ALT DCSN MARKER
+OOCD
+$0.00
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+1124F  Acp discuss-no dscnmkr docd  $-    000
+1124F 26 ADV CARE PLN/NO ALT DCSN MKR DOCD OR
+REFUSAL
+$50.00
+11300 26 Shave skin lesion  $109.20  969
+11300 26 Midlevel Shave skin lesion  $92.80  969
+11300  SHAVE LES T/A/L; 0.5CM/<  $109.20  360
+11301 26 Midlevel Shave skin lesion  $157.10  969
+11301 26 Shave skin lesion  $184.80  969
+11301  SHAVE LES T/A/L; 0.6-1.0CM  $184.80  360
+11302 26 Midlevel Shave skin lesion  $194.55  969
+11302 26 Shave skin lesion  $228.90  969
+11302  SHAVE LES T/A/L; 1.1-2.0CM  $228.90  360
+11303 26 Midlevel Shave skin lesion  $230.25  969
+11303 26 Shave skin lesion  $270.90  969
+11303  SHAVE LES T/A/L; > 2.0CM  $270.90  360
+11305 26 Midlevel Shave skin lesion  $101.75  969
+11305 26 Shave skin lesion  $119.70  969
+11305  SHAVE LES S/N/H/F/G; 0.5CM/<  $119.70  360
+11306 26 Shave skin lesion  $194.25  969
+11306 26 Midlevel Shave skin lesion  $165.10  969
+11306  SHAVE LES S/N/H/F/G; 0.6-1.0CM  $194.25  360
+11307 26 Midlevel Shave skin lesion  $198.15  969
+11307 26 Shave skin lesion  $233.10  969
+11307  SHAVE LES S/N/H/F/G; 1.1-2.0CM  $233.10  360
+11308 26 Midlevel Shave skin lesion  $227.60  969
+11308 26 Shave skin lesion  $267.75  969
+11308  SHAVE LES S/N/H/F/G; > 2.0CM  $267.75  360
+11310 26 Shave skin lesion  $157.50  969
+11310 26 Midlevel Shave skin lesion  $133.90  969
+11310  SHAVE LES F/E/N/L; 0.5CM/<  $157.50  360
+11311 26 Shave skin lesion  $229.95  969
+11311 26 Midlevel Shave skin lesion  $195.45  969
+11311  SHAVE LES F/E/N/L; 0.6-1.0CM  $229.95  360
+11312 26 Shave skin lesion  $265.65  969
+11312 26 Midlevel Shave skin lesion  $225.80  969
+11312  SHAVE LES F/E/N/L; 1.1-2.0CM  $265.65  360
+11313 26 Midlevel Shave skin lesion  $301.65  969
+11313 26 Shave skin lesion  $354.90  969
+11313  SHAVE LES F/E/N/L; > 2.0CM  $354.90  360
+11400 26 Midlevel Exc tr-ext b9+marg 0.5 < cm  $243.65  969
+11400 26 Exc tr-ext b9+marg 0.5 < cm  $286.65  969
+11400  EXC TR-EXT B9+MARG 0.5CM/<  $286.65  360
+11401 26 Midlevel Exc tr-ext b9+marg 0.6-1 cm  $319.50  969
+11401 26 Exc tr-ext b9+marg 0.6-1 cm  $375.90  969
+11401  EXC TR-EXT B9+MARG 0.6-1 CM  $375.90  360
+11402 26 Midlevel Exc tr-ext b9+marg 1.1-2 cm  $351.65  969
+11402 26 Exc tr-ext b9+marg 1.1-2 cm  $413.70  969
+11402  EXC TR-EXT B9+MARG 1.1-2 CM  $413.70  360
+11403 26 Midlevel Exc tr-ext b9+marg 2.1-3 cm  $451.60  969
+11403 26 Exc tr-ext b9+marg 2.1-3 cm  $531.30  969
+11403  EXC TR-EXT B9+MARG 2.1-3CM  $531.30  360
+11404 26 Midlevel Exc tr-ext b9+marg 3.1-4 cm  $496.25  969
+11404 26 Exc tr-ext b9+marg 3.1-4 cm  $583.80  969
+11404  EXC TR-EXT B9+MARG 3.1-4 CM  $583.80  360
+11406 26 Exc tr-ext b9+marg > 4.0 cm  $882.00  969
+11406 26 Midlevel Exc tr-ext b9+marg > 4.0 cm  $749.70  969
+11406  EXC TR-EXT B9+MARG >4.0 CM  $882.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+11420 26 Exc h-f-nk-sp b9+marg 0.5 <  $296.10  969
+11420 26 Midlevel Exc h-f-nk-sp b9+marg 0.5 <  $251.70  969
+11420  EXC BLES S/N/EX G; 0.5CM/<  $296.10  360
+11421 26 Exc h-f-nk-sp b9+marg 0.6-1  $402.15  969
+11421 26 Midlevel Exc h-f-nk-sp b9+marg 0.6-1  $341.85  969
+11421  EXC BLES S/N/EX G; 0.6-1.0CM  $402.15  360
+11422 26 Midlevel Exc h-f-nk-sp b9+marg 1.1-2  $416.80  969
+11422 26 Exc h-f-nk-sp b9+marg 1.1-2  $490.35  969
+11422  EXC BLES S/N/EX G; 1.1-2.0CM  $490.35  360
+11423 26 Midlevel Exc h-f-nk-sp b9+marg 2.1-3  $484.65  969
+11423 26 Exc h-f-nk-sp b9+marg 2.1-3  $570.15  969
+11423  EXC BLES S/N/EX G; 2.1-3.0CM  $570.15  360
+11424 26 Midlevel Exc h-f-nk-sp b9+marg 3.1-4  $552.45  969
+11424 26 Exc h-f-nk-sp b9+marg 3.1-4  $649.95  969
+11424  EXC BLES S/N/EX G; 3.1-4.0CM  $649.95  360
+11426 26 Midlevel Exc h-f-nk-sp b9+marg > 4 cm  $841.65  969
+11426 26 Exc h-f-nk-sp b9+marg > 4 cm  $990.15  969
+11426  EXC BLES S/N/EX G; > 4.0CM  $990.15  360
+11440 26 Exc face-mm b9+marg 0.5 < cm  $372.75  969
+11440 26 Midlevel Exc face-mm b9+marg 0.5 < cm  $316.85  969
+11440  EXC FACE-MM B9+MARG 0.5CM/<  $372.75  360
+11441 26 Midlevel Exc face-mm b9+marg 0.6-1 cm  $406.10  969
+11441 26 Exc face-mm b9+marg 0.6-1 cm  $477.75  969
+11441  EXC FACE-MM B9+MARG 0.6-1 CM  $477.75  360
+11442 26 Exc face-mm b9+marg 1.1-2 cm  $531.30  969
+11442 26 Midlevel Exc face-mm b9+marg 1.1-2 cm  $451.60  969
+11442  EXC FACE-MM B9+MARG 1.1-2 CM  $531.30  360
+11443 26 Exc face-mm b9+marg 2.1-3 cm  $649.95  969
+11443 26 Midlevel Exc face-mm b9+marg 2.1-3 cm  $552.45  969
+11443  EXC FACE-MM B9+MARG 2.1-3 CM  $649.95  360
+11444 26 Midlevel Exc face-mm b9+marg 3.1-4 cm  $702.40  969
+11444 26 Exc face-mm b9+marg 3.1-4 cm  $826.35  969
+11444  EXC FACE-MM B9+MARG 3.1-4 CM  $826.35  360
+11446 26 Exc face-mm b9+marg > 4 cm  $1,174.95  969
+11446 26 Midlevel Exc face-mm b9+marg > 4 cm  $998.70  969
+11446  EXC FACE-MM B9+MARG > 4 CM  $1,174.95  360
+11450 26 Removal, sweat gland lesion  $899.85  969
+11450 26 Midlevel Removal, sweat gland lesion  $764.85  969
+11450  EXC HIDRAD AXIL; S/I REP  $899.85  360
+11451 26 Midlevel Removal, sweat gland lesion  $988.90  969
+11451 26 Removal, sweat gland lesion  $1,163.40  969
+11451  EXC HIDRAD AXIL; CPLX REP  $1,163.40  360
+11462 26 Midlevel Removal, sweat gland lesion  $739.00  969
+11462 26 Removal, sweat gland lesion  $869.40  969
+11462  EXC HIDRAD ING; S/I REP  $869.40  360
+11463 26 Removal, sweat gland lesion  $1,172.85  969
+11463 26 Midlevel Removal, sweat gland lesion  $996.90  969
+11463  EXC HIDRAD ING; CPLX REP  $1,172.85  360
+11470 26 Midlevel Removal, sweat gland lesion  $858.60  969
+11470 26 Removal, sweat gland lesion  $1,010.10  969
+11470  EXC HIDRAD UMBIL; S/I REP  $1,010.10  360
+11471 26 Midlevel Removal, sweat gland lesion  $1,067.45  969
+11471 26 Removal, sweat gland lesion  $1,255.80  969
+11471  EXC HIDRAD UMBIL; CPLX REP  $1,255.80  360
+11600 26 Exc tr-ext mlg+marg 0.5 < cm  $430.50  969
+11600 26 Midlevel Exc tr-ext mlg+marg 0.5 < cm  $365.95  969
+11600  EXC TR-EXT MAL+MARG <= 0.5 CM  $430.50  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+11601 26 Midlevel Exc tr-ext mlg+marg 0.6-1 cm  $460.55  969
+11601 26 Exc tr-ext mlg+marg 0.6-1 cm  $541.80  969
+11601  EXC TR-EXT MAL+MARG 0.6-1 CM  $541.80  360
+11602 26 Exc tr-ext mlg+marg 1.1-2 cm  $596.40  969
+11602 26 Midlevel Exc tr-ext mlg+marg 1.1-2 cm  $506.95  969
+11602  EXC TR-EXT MAL+MARG 1.1-2 CM  $596.40  360
+11603 26 Midlevel Exc tr-ext mlg+marg 2.1-3 cm  $602.45  969
+11603 26 Exc tr-ext mlg+marg 2.1-3 cm  $708.75  969
+11603  EXC TR-EXT MAL+MARG 2.1-3 CM  $708.75  360
+11604 26 Exc tr-ext mlg+marg 3.1-4 cm  $781.20  969
+11604 26 Midlevel Exc tr-ext mlg+marg 3.1-4 cm  $664.00  969
+11604  EXC TR-EXT MAL+MARG 3.1-4 CM  $781.20  360
+11606 26 Midlevel Exc tr-ext mlg+marg > 4 cm  $980.85  969
+11606 26 Exc tr-ext mlg+marg > 4 cm  $1,153.95  969
+11606  EXC TR-EXT MAL+MARG > 4 CM  $1,153.95  360
+11620 26 Midlevel Exc h-f-nk-sp mlg+marg 0.5 <  $371.30  969
+11620 26 Exc h-f-nk-sp mlg+marg 0.5 <  $436.80  969
+11620  EXC H-F-NK-SP MAL+MARG <=0.5 CM  $436.80  360
+11621 26 Midlevel Exc h-f-nk-sp mlg+marg 0.6-1  $465.00  969
+11621 26 Exc h-f-nk-sp mlg+marg 0.6-1  $547.05  969
+11621  EXC S/N/H/F/G MAL+MRG 0.6-1 CM  $547.05  360
+11622 26 Exc h-f-nk-sp mlg+marg 1.1-2  $626.85  969
+11622 26 Midlevel Exc h-f-nk-sp mlg+marg 1.1-2  $532.80  969
+11622  EXC S/N/H/F/G MAL+MRG 1.1-2 CM  $626.85  360
+11623 26 Exc h-f-nk-sp mlg+marg 2.1-3  $772.80  969
+11623 26 Midlevel Exc h-f-nk-sp mlg+marg 2.1-3  $656.90  969
+11623  EXC S/N/H/F/G MAL+MRG 2.1-3 CM  $772.80  360
+11624 26 Midlevel Exc h-f-nk-sp mlg+marg 3.1-4  $744.35  969
+11624 26 Exc h-f-nk-sp mlg+marg 3.1-4  $875.70  969
+11624  EXC S/N/H/F/G MAL+MRG 3.1-4 CM  $875.70  360
+11626 26 Exc h-f-nk-sp mlg+mar > 4 cm  $1,076.25  969
+11626 26 Midlevel Exc h-f-nk-sp mlg+mar > 4 cm  $914.80  969
+11626  EXC S/N/H/F/G MAL+MRG > 4 CM  $1,076.25  360
+11640 26 Exc face-mm malig+marg 0.5 <  $455.70  969
+11640 26 Midlevel Exc face-mm malig+marg 0.5 <  $387.35  969
+11640  EXC F/E/E/N/L MAL+MRG <= 0.5 CM  $455.70  360
+11641 26 Midlevel Exc face-mm malig+marg 0.6-1  $488.20  969
+11641 26 Exc face-mm malig+marg 0.6-1  $574.35  969
+11641  EXC F/E/E/N/L MAL+MRG 0.6-1 CM  $574.35  360
+11642 26 Midlevel Exc face-mm malig+marg 1.1-2  $573.00  969
+11642 26 Exc face-mm malig+marg 1.1-2  $674.10  969
+11642  EXC F/E/E/N/L MAL+MRG 1.1-2 CM  $674.10  360
+11643 26 Exc face-mm malig+marg 2.1-3  $845.25  969
+11643 26 Midlevel Exc face-mm malig+marg 2.1-3  $718.45  969
+11643  EXC F/E/E/N/L MAL+MRG 2.1-3 CM  $845.25  360
+11644 26 Midlevel Exc face-mm malig+marg 3.1-4  $890.70  969
+11644 26 Exc face-mm malig+marg 3.1-4  $1,047.90  969
+11644  EXC F/E/E/N/L MAL+MRG 3.1-4 CM  $1,047.90  360
+11646 26 Midlevel Exc face-mm mlg+marg > 4 cm  $1,236.10  969
+11646 26 Exc face-mm mlg+marg > 4 cm  $1,454.25  969
+11646  EXC F/E/E/N/L MAL+MRG > 4 CM  $1,454.25  360
+11719 26 Trim nail(s)  $63.00  969
+11719 26 Midlevel Trim nail(s)  $53.55  969
+11719  TRIM ND NAILS  $63.00  360
+11720 26 Midlevel Debride nail, 1-5  $66.95  969
+11720 26 Debride nail, 1-5  $78.75  969
+11720  DEBRIDE NAIL 1-5  $78.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+11721 26 Debride nail, 6 or more  $94.50  969
+11721 26 Midlevel Debride nail, 6 or more  $80.35  969
+11721  DEBRIDE NAIL 6 OR MORE  $94.50  360
+11730 26 Removal of nail plate  $185.85  983
+11730 26 Midlevel Removal of nail plate  $157.95  969
+11730  Removal of nail plate  $185.85  510
+11732 26 Remove nail plate, add-on  $89.25  983
+11732 26 Midlevel Remove nail plate, add-on  $75.85  969
+11732  Remove nail plate add-on  $89.25  510
+11740 26 Drain blood from under nail  $116.55  969
+11740 26 Midlevel Drain blood from under nail  $99.05  969
+11740  EVAC SU HEMATOMA  $116.55  360
+11750 26 Removal of nail bed  $625.80  983
+11750 26 Midlevel Removal of nail bed  $531.95  969
+11750  Removal of nail bed  $625.80  510
+11755 26 Midlevel Biopsy, nail unit  $312.40  969
+11755 26 Biopsy, nail unit  $367.50  969
+11755  BX NAIL UNIT  $367.50  360
+11760 26 Midlevel Repair of nail bed  $414.10  969
+11760 26 Repair of nail bed  $487.20  969
+11760  Repair of nail bed  $487.20  360
+11762 26 Reconstruction of nail bed  $678.30  969
+11762 26 Midlevel Reconstruction of nail bed  $576.55  969
+11762  RECONST NAIL BED W GRFT  $678.30  360
+11765 26 Midlevel Excision of nail fold, toe  $278.45  969
+11765 26 Excision of nail fold, toe  $327.60  969
+11765  Excision of nail fold toe  $327.60  360
+11770 26 Removal of pilonidal lesion  $660.45  969
+11770 26 Midlevel Removal of pilonidal lesion  $561.40  969
+11770  EXC PILONID CYST; SMPL  $660.45  360
+11771 26 Midlevel Removal of pilonidal lesion  $1,322.70  969
+11771 26 Removal of pilonidal lesion  $1,556.10  969
+11771  EXC PILONID CYST; EXTENS  $1,556.10  360
+11772 26 Midlevel Removal of pilonidal lesion  $1,752.85  969
+11772 26 Removal of pilonidal lesion  $2,062.20  969
+11772  EXC PILONID CYT; COMPL  $2,062.20  360
+11900 26 Injection into skin lesions  $115.50  969
+11900 26 Midlevel Injection into skin lesions  $98.15  969
+11900  INJECTION INTO SKIN LESIONS =<7  $115.50  360
+11901 26 Midlevel Added skin lesions injection  $151.70  969
+11901 26 Added skin lesions injection  $178.50  969
+11901  ADDED SKIN LESIONS INJECTION >7  $178.50  360
+11920 26 Correct skin color defects  $427.35  969
+11920 26 Midlevel Correct skin color defects  $363.25  969
+11920  TATTOO <= 6.0 SQ CM  $427.35  360
+11921 26 Correct skin color defects  $499.80  969
+11921 26 Midlevel Correct skin color defects  $424.85  969
+11921  CORRECT SKN COLOR 6.1-20.0CM  $499.80  360
+11922 26 Midlevel Correct skin color defects  $92.80  969
+11922 26 Correct skin color defects  $109.20  969
+11922  CORRECT SKIN COLOR DEFECTS ADDL =<20
+SQ CM
+ $109.20  360
+11950 26 Midlevel Therapy for contour defects  $150.85  969
+11950 26 Therapy for contour defects  $177.45  969
+11950  SQ COLLAGEN; <= 1 CC  $177.45  360
+11951 26 Therapy for contour defects  $276.15  969
+11951 26 Midlevel Therapy for contour defects  $234.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+11951  SQ COLLAGEN; 1.1-5.0CC  $276.15  360
+11952 26 Midlevel Therapy for contour defects  $322.20  969
+11952 26 Therapy for contour defects  $379.05  969
+11952  SQ COLLAGEN; 5.1-10.0 CC  $379.05  360
+11954 26 Therapy for contour defects  $427.35  969
+11954 26 Midlevel Therapy for contour defects  $363.25  969
+11954  SQ COLLAGEN; 10+ CC  $427.35  360
+11960 26 Midlevel Insert tissue expander(s)  $2,799.75  969
+11960 26 Insert tissue expander(s)  $3,293.85  969
+11960  INS TISS EXP NOT BREAST  $3,293.85  360
+11970 26 Replace tissue expander  $2,252.25  969
+11970 26 Midlevel Replace tissue expander  $1,914.40  969
+11970  REPL TE W PERM PROSTH  $2,252.25  360
+11971 26 Midlevel Remove tissue expander(s)  $990.70  969
+11971 26 Remove tissue expander(s)  $1,165.50  969
+11971  REM TE WO INS PERM PROSTH  $1,165.50  360
+11976 26 Midlevel Removal of contraceptive cap  $299.00  969
+11976 26 Removal of contraceptive cap  $351.75  969
+11976  REM IMPL CONTRACEP CAPS  $351.75  360
+11980 26 Midlevel Implant hormone pellet(s)  $249.90  969
+11980 26 Implant hormone pellet(s)  $294.00  969
+11980  SQ HORMONE PELLET IMPL  $294.00  360
+11981 26 Midlevel Insert drug implant device  $253.45  969
+11981 26 Insert drug implant device  $298.20  969
+11981  INSERT DRUG IMPLANT  $298.20  360
+11982 26 Midlevel Remove drug implant device  $301.65  969
+11982 26 Remove drug implant device  $354.90  969
+11982  REMOVE DRUG IMPLANT  $354.90  360
+11983 26 Remove/insert drug implant  $623.70  969
+11983 26 Midlevel Remove/insert drug implant  $530.15  969
+11983  REMOVE W INS DRUG IMPLANT  $623.70  360
+12001 26 Repair superficial wound(s)  $210.00  969
+12001 26 Midlevel Repair superficial wound(s)  $178.50  969
+12001  SREP S/N/A/G/TR/E; 2.5CM/<  $210.00  360
+12002 26 Midlevel Repair superficial wound(s)  $199.90  969
+12002 26 Repair superficial wound(s)  $235.20  969
+12002  SREPS/N/A/G/TR/E; 2.6-7.5CM  $235.20  360
+12004 26 Repair superficial wound(s)  $289.80  969
+12004 26 Midlevel Repair superficial wound(s)  $246.35  969
+12004  SREP S/N/A/G/TR/E; 7.6-12.5CM  $289.80  360
+12005 26 Repair superficial wound(s)  $386.40  969
+12005 26 Midlevel Repair superficial wound(s)  $328.45  969
+12005  SREP S/N/A/G/TR/E; 12.6-20.0CM  $386.40  360
+12006 26 Midlevel Repair superficial wound(s)  $400.75  969
+12006 26 Repair superficial wound(s)  $471.45  969
+12006  SREP S/N/A/G/TR/E; 20.1-30.0CM  $471.45  360
+12007 26 Midlevel Repair superficial wound(s)  $489.10  969
+12007 26 Repair superficial wound(s)  $575.40  969
+12007  SREP S/N/A/G/TR/E; > 30CM  $575.40  360
+12011 26 Repair superficial wound(s)  $221.55  969
+12011 26 Midlevel Repair superficial wound(s)  $188.30  969
+12011  SREP F/E/N/L/MM; 2.5CM/<  $221.55  360
+12013 26 Midlevel Repair superficial wound(s)  $211.50  969
+12013 26 Repair superficial wound(s)  $248.85  969
+12013  SREP F/E/N/L/MM; 2.6-5.0CM  $248.85  360
+12014 26 Midlevel Repair superficial wound(s)  $265.05  969
+12014 26 Repair superficial wound(s)  $311.85  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+12014  SREP F/E/N/L/MM; 5.1-7.5CM  $311.85  360
+12015 26 Repair superficial wound(s)  $384.30  969
+12015 26 Midlevel Repair superficial wound(s)  $326.65  969
+12015  SREP F/E/N/L/MM; 7.6-12.5CM  $384.30  360
+12016 26 Midlevel Repair superficial wound(s)  $440.00  969
+12016 26 Repair superficial wound(s)  $517.65  969
+12016  SREP F/E/N/L/MM; 12.6-20.0CM  $517.65  360
+12017 26 Repair superficial wound(s)  $592.20  969
+12017 26 Midlevel Repair superficial wound(s)  $503.35  969
+12017  SREP F/E/N/L/MM; 20.1-30.0CM  $592.20  360
+12018 26 Midlevel Repair superficial wound(s)  $584.60  969
+12018 26 Repair superficial wound(s)  $687.75  969
+12018  SREP F/E/N/L/MM; > 30.0CM  $687.75  360
+12020 26 Closure of split wound  $679.35  969
+12020 26 Midlevel Closure of split wound  $577.45  969
+12020  TX S WND DEHISC; SMPL  $679.35  360
+12021 26 Midlevel Closure of split wound  $434.65  969
+12021 26 Closure of split wound  $511.35  969
+12021  TX S WND DEHIS; W PACK  $511.35  360
+12031 26 Midlevel Layer closure of wound(s)  $473.05  969
+12031 26 Layer closure of wound(s)  $556.50  969
+12031  NTMD WND REPAIR S/A/T/EXT <=2.5 CM  $556.50  360
+12032 26 Midlevel Layer closure of wound(s)  $606.90  969
+12032 26 Layer closure of wound(s)  $714.00  969
+12032  Intmd wnd repair s/a/t/ext 2.6-7.5 cm  $714.00  360
+12034 26 Layer closure of wound(s)  $749.70  969
+12034 26 Midlevel Layer closure of wound(s)  $637.25  969
+12034  INTMD WND REPAIR S/TR/EXT 7.6-12.5 CM  $749.70  360
+12035 26 Midlevel Layer closure of wound(s)  $741.65  969
+12035 26 Layer closure of wound(s)  $872.55  969
+12035  Intmd wnd repair s/a/t/ext 12.6-20 cm  $872.55  360
+12036 26 Midlevel Layer closure of wound(s)  $868.40  969
+12036 26 Layer closure of wound(s)  $1,021.65  969
+12036  INTMD WND REPAIR S/A/T/EXT 20.1-30 CM  $1,021.65  360
+12037 26 Layer closure of wound(s)  $1,192.80  969
+12037 26 Midlevel Layer closure of wound(s)  $1,013.90  969
+12037  INTMD WND REPAIR S/TR/EXT 30.0+ CM  $1,192.80  360
+12041 26 Midlevel Layer closure of wound(s)  $484.65  969
+12041 26 Layer closure of wound(s)  $570.15  969
+12041  INTMD WND REPAIR N-HF/GENIT =< 2.5 CM  $570.15  360
+12042 26 Midlevel Layer closure of wound(s)  $620.30  969
+12042 26 Layer closure of wound(s)  $729.75  969
+12042  Intmd wnd repair n-hf/genit 2.6-7.5 cm  $729.75  360
+12044 26 Midlevel Layer closure of wound(s)  $662.25  969
+12044 26 Layer closure of wound(s)  $779.10  969
+12044  Intmd wnd repair n-hf/genit 7.6-12.5 CM  $779.10  360
+12045 26 Layer closure of wound(s)  $961.80  969
+12045 26 Midlevel Layer closure of wound(s)  $817.55  969
+12045  INTMD WND REPAIR N-HF/GENIT 12.6-20 CM  $961.80  360
+12046 26 Midlevel Layer closure of wound(s)  $933.55  969
+12046 26 Layer closure of wound(s)  $1,098.30  969
+12046  INTMD WND REPAIR N-HF/GENIT 20.1-30 CM  $1,098.30  360
+12047 26 Layer closure of wound(s)  $1,234.80  969
+12047 26 Midlevel Layer closure of wound(s)  $1,049.60  969
+12047  INTMD WND REPAIR N-HF/GENIT >30 CM  $1,234.80  360
+12051 26 Layer closure of wound(s)  $630.00  969
+12051 26 Midlevel Layer closure of wound(s)  $535.50  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+12051  INTMD WND REPAIR FACE/MM =< 2.5 CM  $630.00  360
+12052 26 Layer closure of wound(s)  $754.95  969
+12052 26 Midlevel Layer closure of wound(s)  $641.70  969
+12052  INTMD WND REPAIR FACE/MM 2.6-5.0 CM  $754.95  360
+12053 26 Midlevel Layer closure of wound(s)  $673.85  969
+12053 26 Layer closure of wound(s)  $792.75  969
+12053  INTMD WND REPAIR FACE/MM 5.1-7.5 CM  $792.75  360
+12054 26 Midlevel Layer closure of wound(s)  $708.65  969
+12054 26 Layer closure of wound(s)  $833.70  969
+12054  INTMD WND REPAIR FACE/MM 7.6-12.5 CM  $833.70  360
+12055 26 Layer closure of wound(s)  $1,079.40  969
+12055 26 Midlevel Layer closure of wound(s)  $917.50  969
+12055  INTMD WND REPAIR FACE/MM 12.6-20.0 CM  $1,079.40  360
+12056 26 Layer closure of wound(s)  $1,347.15  969
+12056 26 Midlevel Layer closure of wound(s)  $1,145.10  969
+12056  INTMD WND REPAIR FACE/MM 20.1-30.0 CM  $1,347.15  360
+12057 26 Midlevel Layer closure of wound(s)  $1,243.25  969
+12057 26 Layer closure of wound(s)  $1,462.65  969
+12057  INTMD WND REPAIR FACE/MM 30.0+ CM  $1,462.65  360
+13100 26 Midlevel Repair of wound or lesion  $726.50  969
+13100 26 Repair of wound or lesion  $854.70  969
+13100  C REP TRUNK; 1.1-2.5CM  $854.70  360
+13101 26 Midlevel Repair of wound or lesion  $882.70  969
+13101 26 Repair of wound or lesion  $1,038.45  969
+13101  CREP TRUNK; 2.6-7.5CM  $1,038.45  360
+13102 26 Midlevel Repair wound/lesion add-on  $233.85  969
+13102 26 Repair wound/lesion add-on  $275.10  969
+13102  C REP TRUNK; EA ADDTL 5 CM/<  $275.10  360
+13120 26 Midlevel Repair of wound or lesion  $761.30  969
+13120 26 Repair of wound or lesion  $895.65  969
+13120  C REP S/A/L; 1.1-2.5CM  $895.65  360
+13121 26 Midlevel Repair of wound or lesion  $1,016.55  969
+13121 26 Repair of wound or lesion  $1,195.95  969
+13121  CREP S/A/L; 2.6-7.5CM  $1,195.95  360
+13122 26 Midlevel Repair wound/lesion add-on  $266.85  969
+13122 26 Repair wound/lesion add-on  $313.95  969
+13122  C REP S/A/L; EA ADD 5 CM/<  $313.95  360
+13131 26 Repair of wound or lesion  $1,005.90  969
+13131 26 Midlevel Repair of wound or lesion  $855.00  969
+13131  CREP F/G/H/F; 1.1-2.5CM  $1,005.90  360
+13132 26 Repair of wound or lesion  $1,715.70  969
+13132 26 Midlevel Repair of wound or lesion  $1,458.35  969
+13132  CREP F/G/H/F; 2.6-7.5CM  $1,715.70  360
+13133 26 Midlevel Repair wound/lesion add-on  $411.45  969
+13133 26 Repair wound/lesion add-on  $484.05  969
+13133  CREP H/A/G/EXTR; EA ADD 5 CM/<  $484.05  360
+13151 26 Midlevel Repair of wound or lesion  $984.45  969
+13151 26 Repair of wound or lesion  $1,158.15  969
+13151  CREP E/N/E/L; 1.1-2.5CM  $1,158.15  360
+13152 26 Repair of wound or lesion  $1,547.70  969
+13152 26 Midlevel Repair of wound or lesion  $1,315.55  969
+13152  CREP E/N/E/L; 2.6-7.5CM  $1,547.70  360
+13153 26 Midlevel Repair wound/lesion add-on  $444.45  969
+13153 26 Repair wound/lesion add-on  $522.90  969
+13153  CREP E/N/E/L; EA ADDTL 5 CM/<  $522.90  360
+13160 26 Midlevel Late closure of wound  $2,505.25  969
+13160 26 Late closure of wound  $2,947.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+13160  LCL SURG WND/DEH EXTENS  $2,947.35  360
+14000 26 Skin tissue rearrangement  $1,854.30  969
+14000 26 Midlevel Skin tissue rearrangement  $1,576.15  969
+14000  ATT TRUNK; D 10 SQ CM/<  $1,854.30  360
+14001 26 Skin tissue rearrangement  $2,419.20  969
+14001 26 Midlevel Skin tissue rearrangement  $2,056.30  969
+14001  ATT TRUNK; D 10.1-30 SQ  $2,419.20  360
+14020 26 Skin tissue rearrangement  $2,106.30  969
+14020 26 Midlevel Skin tissue rearrangement  $1,790.35  969
+14020  ATT S/A/L; D 10 SQ CM/<  $2,106.30  360
+14021 26 Skin tissue rearrangement  $2,669.10  969
+14021 26 Midlevel Skin tissue rearrangement  $2,268.75  969
+14021  ATT S/A/L; D 10.1-30 SQ CM  $2,669.10  360
+14040 26 Midlevel Skin tissue rearrangement  $2,000.10  969
+14040 26 Skin tissue rearrangement  $2,353.05  969
+14040  ATT F/C/M/N/A/G/H/F; <=10 SQ CM  $2,353.05  360
+14041 26 Midlevel Skin tissue rearrangement  $2,454.40  969
+14041 26 Skin tissue rearrangement  $2,887.50  969
+14041  ATT F/C/M/N/A/G/H/F; 10.1-30SQCM  $2,887.50  360
+14060 26 Skin tissue rearrangement  $2,492.70  969
+14060 26 Midlevel Skin tissue rearrangement  $2,118.80  969
+14060  ATT E/N/E/L; D 10 SQ CM  $2,492.70  360
+14061 26 Skin tissue rearrangement  $3,083.85  969
+14061 26 Midlevel Skin tissue rearrangement  $2,621.25  969
+14061  ATT E/N/E/L; D 10.1-30  $3,083.85  360
+14301  SKIN TISSUE REARRANGEMENT 30.1-60.0 SQ
+CM
+ $3,294.90  360
+14302  TIS TRNFR EA ADDL UP TO 30 SQ CM  $823.20  360
+14350 26 Skin tissue rearrangement  $2,628.15  969
+14350 26 Midlevel Skin tissue rearrangement  $2,233.95  969
+14350  FILLETED FGR/TOE FLAP  $2,628.15  360
+15002 26 Wnd prep, ch/inf, trk/arm/lg  $829.50  969
+15002 26 Midlevel Wnd prep, ch/inf, trk/arm/lg  $705.10  969
+15002  WOUND PREP TRK/ARM/LEG 100 SQ CM/1%
+BA
+ $829.50  360
+15003 26 Wnd prep, ch/inf addl 100 cm  $166.95  969
+15003 26 Midlevel Wnd prep, ch/inf addl 100 cm  $141.90  969
+15003  WOUND PREP E ADDL UP TO 100 CM  $166.95  360
+15004 26 Midlevel Wnd prep ch/inf, f/n/hf/g  $840.75  969
+15004 26 Wnd prep ch/inf, f/n/hf/g  $989.10  969
+15004  WOUND PREP F/N/HF/G 100 SQ CM/1% BA  $989.10  360
+15005 26 Midlevel Wnd prep, f/n/hf/g, addl cm  $283.80  969
+15005 26 Wnd prep, f/n/hf/g, addl cm  $333.90  969
+15005  WND PREP F/N/HF/G EA ADDL UP TO 100 SQ
+CM/1% BA
+ $333.90  360
+15040 26 Harvest cultured skin graft  $464.10  969
+15040 26 Midlevel Harvest cultured skin graft  $394.50  969
+15040  HARVEST CULTURED SKIN GRAFT =< 100 SQ
+CM
+ $464.10  360
+15050 26 Midlevel Skin pinch graft  $10,318.20  969
+15050 26 Skin pinch graft  $12,139.05  969
+15050  PINCH GRFT SM; DEFECT TO 2CM  $12,139.05  360
+15100 26 Midlevel Skin splt grft, trnk/arm/leg  $2,241.95  969
+15100 26 Skin splt grft, trnk/arm/leg  $2,637.60  969
+15100  SKIN SPLT GRFT TRNK/ARM/LEG 100 SQ
+CM/1% BA
+ $2,637.60  360
+15101 26 Midlevel Skin splt grft t/a/l, add-on  $345.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15101 26 Skin splt grft t/a/l, add-on  $406.35  969
+15101  SKIN SPLT GRFT T/A/L ADDL 100 SQ CM/1%
+BA
+ $406.35  360
+15110 26 Midlevel Epidrm autogrft trnk/arm/leg  $2,331.20  969
+15110 26 Epidrm autogrft trnk/arm/leg  $2,742.60  969
+15110  EPIDRM AUTOGRFT TRNK/ARM/LEG 100 SQ
+CM/1% BA
+ $2,742.60  360
+15111 26 Midlevel Epidrm autogrft t/a/l add-on  $316.85  969
+15111 26 Epidrm autogrft t/a/l add-on  $372.75  969
+15111  EPIDRM AUTOGRFT T/A/L ADDL 100 SQ
+CM/1% BA
+ $372.75  360
+15115 26 Midlevel Epidrm a-grft face/nck/hf/g  $2,362.45  969
+15115 26 Epidrm a-grft face/nck/hf/g  $2,779.35  969
+15115  EPIDRM A -GRFT FACE/NCK/HF/G <=100 SQ
+CM/1% BA
+ $2,779.35  360
+15116 26 Midlevel Epidrm a-grft f/n/hf/g addl  $481.05  969
+15116 26 Epidrm a-grft f/n/hf/g addl  $565.95  969
+15116  EPIDRM A -GRFT F/N/HF/G ADDL 100 SQ
+CM/1% BA
+ $565.95  360
+15120 26 Midlevel Skn splt a-grft fac/nck/hf/g  $2,216.95  969
+15120 26 Skn splt a-grft fac/nck/hf/g  $2,608.20  969
+15120  SKN SPLT A -GRFT FAC/NCK/HF/G  <=100 SQ
+CM/1% BA
+ $2,608.20  360
+15121 26 Skn splt a-grft f/n/hf/g add  $494.55  969
+15121 26 Midlevel Skn splt a-grft f/n/hf/g add  $420.35  969
+15121  SKN SPLT A -GRFT F/N/HF/G ADDL 100 SQ
+CM/1% BA
+ $494.55  360
+15130 26 Derm autograft, trnk/arm/leg  $2,075.85  969
+15130 26 Midlevel Derm autograft, trnk/arm/leg  $1,764.45  969
+15130  DERM AUTOGRAFT TRNK/ARM/LEG 100 SQ
+CM/1% BA
+ $2,075.85  360
+15131 26 Midlevel Derm autograft t/a/l add-on  $288.30  969
+15131 26 Derm autograft t/a/l add-on  $339.15  969
+15131  DERM AUTOGRAFT T/A/L ADDL 100 SQ
+CM/1% BA
+ $339.15  360
+15135 26 Midlevel Derm autograft face/nck/hf/g  $2,386.55  969
+15135 26 Derm autograft face/nck/hf/g  $2,807.70  969
+15135  DERM AUTOGRAFT FACE/NCK/HF/G 100 SQ
+CM/1% BA
+ $2,807.70  360
+15136 26 Midlevel Derm autograft, f/n/hf/g add  $248.10  969
+15136 26 Derm autograft, f/n/hf/g add  $291.90  969
+15136  DERM AUTOGRAFT F/N/HF/G ADDL 100 SQ
+CM/1% BA
+ $291.90  360
+15150 26 Cult epiderm grft t/arm/leg  $2,302.65  969
+15150 26 Midlevel Cult epiderm grft t/arm/leg  $1,957.25  969
+15150  CULT SKIN GRFT T/ARM/LEG <=25 SQ CM  $2,302.65  360
+15151 26 Cult epiderm grft t/a/l addl  $403.20  969
+15151 26 Midlevel Cult epiderm grft t/a/l addl  $342.70  969
+15151  CULT SKIN GRFT T/A/L ADDL 1-75 SQ CM  $403.20  360
+15152 26 Cult epiderm graft t/a/l +%  $569.10  969
+15152 26 Midlevel Cult epiderm graft t/a/l +%  $483.75  969
+15152  CULT SKIN GRAFT T/A/L +% EA ADDL UP TO
+100 CM
+ $569.10  360
+15155 26 Cult epiderm graft, f/n/hf/g  $2,287.95  969
+15155 26 Midlevel Cult epiderm graft, f/n/hf/g  $1,944.75  969
+15155  CULT SKIN GRAFT F/N/HF/G <=25 SQ CM  $2,287.95  360
+15156 26 Cult epidrm grft f/n/hfg add  $618.45  969
+15156 26 Midlevel Cult epidrm grft f/n/hfg add  $525.70  969
+15156  CULT SKIN GRFT F/N/HFG ADDL 1-75 SQ CM  $618.45  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15157 26 Midlevel Cult epiderm grft f/n/hfg +%  $519.45  969
+15157 26 Cult epiderm grft f/n/hfg +%  $611.10  969
+15157  CULT EPIDERM GRFT F/N/HFG +% EA ADDL
+UP TO 100 CM
+ $611.10  360
+15200 26 Skin full graft, trunk  $2,454.90  969
+15200 26 Midlevel Skin full graft, trunk  $2,086.65  969
+15200  SKIN FULL GRAFT TRUNK =< 20 SQ CM  $2,454.90  360
+15201 26 Skin full graft trunk add-on  $294.00  969
+15201 26 Midlevel Skin full graft trunk add-on  $249.90  969
+15201  SKIN FULL GRAFT TRUNK ADDL =<20 SQ CM  $294.00  360
+15220 26 Skin full graft sclp/arm/leg  $2,274.30  969
+15220 26 Midlevel Skin full graft sclp/arm/leg  $1,933.15  969
+15220  SKIN FULL GRAFT SCLP/ARM/LEG =< 20 SQ
+CM
+ $2,274.30  360
+15221 26 Midlevel Skin full graft add-on  $225.80  969
+15221 26 Skin full graft add-on  $265.65  969
+15221  SKIN FULL GRAFT S/A/L ADDL =<20 SQ CM  $265.65  360
+15240 26 Skin full grft face/genit/hf  $2,952.60  969
+15240 26 Midlevel Skin full grft face/genit/hf  $2,509.70  969
+15240  SKIN FULL GRFT FACE/GENIT/HF =< 20 SQ CM  $2,952.60  360
+15241 26 Skin full graft add-on  $413.70  969
+15241 26 Midlevel Skin full graft add-on  $351.65  969
+15241  SKIN FULL GRAFT F/C/C/M/N/AX/G/H/F ADDL
+=<20 SQ CM
+ $413.70  360
+15260 26 Midlevel Skin full graft een & lips  $2,695.35  969
+15260 26 Skin full graft een & lips  $3,171.00  969
+15260  SKIN FULL GRAFT EEN & LIPS =< 20 SQ CM  $3,171.00  360
+15261 26 Skin full graft add-on  $522.90  969
+15261 26 Midlevel Skin full graft add-on  $444.45  969
+15261  SKIN FULL GRAFT N/E/E/L ADDL =<20 SQ CM  $522.90  360
+15271  SKIN SUB GRAFT TRNK/ARM/LEG <=25 SQ CM  $319.20  360
+15272  SKIN SUB GRAFT T/A/L EA ADDL UP TO 25 CM  $63.00  360
+15273  SKIN SUB GRFT T/ARM/LG CHILD <=100 SQ
+CM
+ $761.25  360
+15274  SKN SUB GRFT T/A/L CHILD EA ADDL UP TO
+100 CM
+ $160.65  360
+15275  SKIN SUB GRAFT FACE/NK/HF/G ,=25 SQ CM  $369.60  360
+15276  SKIN SUB GRAFT F/N/HF/G EA ADDL UP TO 25
+CM
+ $90.30  360
+15277  SKN SUB GRFT F/N/HF/G CHILD <=100 CM  $785.40  360
+15278  SKN SUB GRFT F/N/HF/G CH EA ADDL UP TO
+100 CM
+ $199.50  360
+15570 26 Midlevel Form skin pedicle flap  $2,287.50  969
+15570 26 Form skin pedicle flap  $2,691.15  969
+15570  PEDICLE FLAP; TRUNK  $2,691.15  360
+15572 26 Form skin pedicle flap  $2,721.60  969
+15572 26 Midlevel Form skin pedicle flap  $2,313.35  969
+15572  PEDICLE FLAP; SCALP/ARM/LEG  $2,721.60  360
+15574 26 Form skin pedicle flap  $2,816.10  969
+15574 26 Midlevel Form skin pedicle flap  $2,393.70  969
+15574  PEDICLE FLAP; FC/CK/MTH  $2,816.10  360
+15576 26 Midlevel Form skin pedicle flap  $2,105.40  969
+15576 26 Form skin pedicle flap  $2,476.95  969
+15576  PEDICLE FAP; EL/NS/ER/LIP  $2,476.95  360
+15600 26 Midlevel Skin graft  $652.40  969
+15600 26 Skin graft  $767.55  969
+15600  DELAY FLAP; TRUNK  $767.55  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15610 26 Midlevel Skin graft  $756.85  969
+15610 26 Skin graft  $890.40  969
+15610  DELAY FLAP; SCALP/ARM/LEG  $890.40  360
+15620 26 Midlevel Skin graft  $1,015.65  969
+15620 26 Skin graft  $1,194.90  969
+15620  DELAY FLAP; FH/CK/CH/N/A/HD  $1,194.90  360
+15630 26 Midlevel Skin graft  $1,089.75  969
+15630 26 Skin graft  $1,282.05  969
+15630  DELAY FLAP; EL/NS/ER/LIP  $1,282.05  360
+15650 26 Transfer skin pedicle flap  $1,422.75  969
+15650 26 Midlevel Transfer skin pedicle flap  $1,209.35  969
+15650  INT TRANSF PEDICLE FLAP  $1,422.75  360
+15731 26 Midlevel Forehead flap w/vasc pedicle  $3,196.95  969
+15731 26 Forehead flap w/vasc pedicle  $3,761.10  969
+15731  FOREHEAD FLAP W/VASC PEDICLE  $3,761.10  360
+15733  MUSC MYOQ/FSCQ FLP H&N PEDCL  $5,420.95  360
+15734 26 Midlevel Muscle-skin graft, trunk  $4,179.60  969
+15734 26 Muscle-skin graft, trunk  $4,917.15  969
+15734  MUSCLE FLAP; TRUNK  $4,917.15  360
+15736 26 Midlevel Muscle-skin graft, arm  $3,619.10  969
+15736 26 Muscle-skin graft, arm  $4,257.75  969
+15736  MUSCLE FLAP; UPPER EXTREMITY  $4,257.75  360
+15738 26 Muscle-skin graft, leg  $4,606.35  969
+15738 26 Midlevel Muscle-skin graft, leg  $3,915.40  969
+15738  MUSCLE FLAP; LOWER EXTREMITY  $4,606.35  360
+15740 26 Midlevel Island pedicle flap graft  $2,686.45  969
+15740 26 Island pedicle flap graft  $3,160.50  969
+15740  ISLAND PEDICLE FLAP GRAFT  $3,160.50  360
+15750 26 Neurovascular pedicle graft  $3,362.10  969
+15750 26 Midlevel Neurovascular pedicle graft  $2,857.80  969
+15750  FLAP; NV PEDICLE  $3,362.10  360
+15756 26 Free myo/skin flap microvasc  $8,692.95  969
+15756 26 Midlevel Free myo/skin flap microvasc  $7,389.00  969
+15756  Free myo/skin flap microvasc  $8,692.95  360
+15757 26 Free skin flap, microvasc  $8,537.55  969
+15757 26 Midlevel Free skin flap, microvasc  $7,256.90  969
+15757  Free skin flap, microvasc  $8,537.55  360
+15758 26 Free fascial flap, microvasc  $8,554.35  969
+15758 26 Midlevel Free fascial flap, microvasc  $7,271.20  969
+15758  Free fascial flap, microvasc  $8,554.35  360
+15760 26 Midlevel Composite skin graft  $2,226.80  969
+15760 26 Composite skin graft  $2,619.75  969
+15760  GRAFT; COMPOSITE  $2,619.75  360
+15770 26 Derma-fat-fascia graft  $2,469.60  969
+15770 26 Midlevel Derma-fat-fascia graft  $2,099.15  969
+15770  GRAFT; DFF  $2,469.60  360
+15775 26 Hair transplant punch grafts  $774.90  969
+15775 26 Midlevel Hair transplant punch grafts  $658.65  969
+15775  PUNCH GRAFT HAIR; 1-15 PUNCH  $774.90  360
+15776 26 Hair transplant punch grafts  $1,071.00  969
+15776 26 Midlevel Hair transplant punch grafts  $910.35  969
+15776  PUNCH GRAFT HAIR; > 15 PUNCH  $1,071.00  360
+15777  ACELLULAR DERM MATRIX IMPLT  $778.05  360
+15780 26 Abrasion treatment of skin  $2,308.95  969
+15780 26 Midlevel Abrasion treatment of skin  $1,962.60  969
+15780  DERMABRASION; TOTAL FACE  $2,308.95  360
+15781 26 Abrasion treatment of skin  $1,582.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15781 26 Midlevel Abrasion treatment of skin  $1,345.00  969
+15781  DERMABRASION; SEGM FACE  $1,582.35  360
+15782 26 Midlevel Abrasion treatment of skin  $1,332.50  969
+15782 26 Abrasion treatment of skin  $1,567.65  969
+15782  DERMABRASION; REGIONAL FACE  $1,567.65  360
+15783 26 Abrasion treatment of skin  $1,372.35  969
+15783 26 Midlevel Abrasion treatment of skin  $1,166.50  969
+15783  ABRASION TREATMENT OF SKIN  $1,372.35  360
+15786 26 Midlevel Abrasion, lesion, single  $429.30  969
+15786 26 Abrasion, lesion, single  $505.05  969
+15786  ABRASION; SGL LERS  $505.05  360
+15787 26 Abrasion, lesions, add-on  $64.05  969
+15787 26 Midlevel Abrasion, lesions, add-on  $54.45  969
+15787  ABRASION LESIONS ADDL =<4  $64.05  360
+
+[Rows 1001-2000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+15788 26 Chemical peel, face, epiderm  $913.50  969
+15788 26 Midlevel Chemical peel, face, epiderm  $776.50  969
+15788  CHEM FACE PEEL; EPIDERM  $913.50  360
+15789 26 Chemical peel, face, dermal  $1,547.70  969
+15789 26 Midlevel Chemical peel, face, dermal  $1,315.55  969
+15789  CHEM FACE PEEL; DERM  $1,547.70  360
+15792 26 Midlevel Chemical peel, nonfacial  $822.00  969
+15792 26 Chemical peel, nonfacial  $967.05  969
+15792  CHEM PEEL; EPIDERM  $967.05  360
+15793 26 Midlevel Chemical peel, nonfacial  $1,134.35  969
+15793 26 Chemical peel, nonfacial  $1,334.55  969
+15793  CHEM PEEL; DERMAL  $1,334.55  360
+15819 26 Plastic surgery, neck  $2,768.85  969
+15819 26 Midlevel Plastic surgery, neck  $2,353.50  969
+15819  Plastic surgery, neck  $2,768.85  360
+15820 26 Revision of lower eyelid  $1,879.50  969
+15820 26 Midlevel Revision of lower eyelid  $1,597.60  969
+15820  BLEPHAROPLASTY L EYELID;  $1,879.50  360
+15821 26 Midlevel Revision of lower eyelid  $1,698.45  969
+15821 26 Revision of lower eyelid  $1,998.15  969
+15821  BLEPHAROPL LL; W EXT FAT PAD  $1,998.15  360
+15822 26 Midlevel Revision of upper eyelid  $1,211.10  969
+15822 26 Revision of upper eyelid  $1,424.85  969
+15822  BLEPHAROPLASTY U EYELID;  $1,424.85  360
+15823 26 Revision of upper eyelid  $2,026.50  969
+15823 26 Midlevel Revision of upper eyelid  $1,722.55  969
+15823  BLEPHAROPL UL; W EXC SKIN  $2,026.50  360
+15824  RHYTIDECTOMY; FH  $1,785.00  360
+15825  RHYTIDECTOMY; NECK W TIGHTEN  $3,255.00  360
+15826  RHYTIDECTOMY; FOWN LINES  $1,995.00  360
+15828  RHYTIDECT; CK/CH/NK  $5,775.00  360
+15829  RHYTIDECTOMY; SMAS FLAP  $5,775.00  360
+15830 26 Exc skin abd  $4,286.10  969
+15830 26 Midlevel Exc skin abd  $3,643.20  969
+15830  EXC SKIN ABD  $4,286.10  360
+15832 26 Midlevel Excise excessive skin tissue  $2,820.30  969
+15832 26 Excise excessive skin tissue  $3,318.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15832  EXCISE EXCESS SKIN TISSUE; THIGH  $3,318.00  360
+15833 26 Excise excessive skin tissue  $3,214.05  969
+15833 26 Midlevel Excise excessive skin tissue  $2,731.95  969
+15833  EXCISE EXCESS SKIN TISSUE; LEG  $3,214.05  360
+15834 26 Midlevel Excise excessive skin tissue  $2,769.45  969
+15834 26 Excise excessive skin tissue  $3,258.15  969
+15834  EXCISE EXCESS SKIN TISSUE; HIP  $3,258.15  360
+15835 26 Excise excessive skin tissue  $3,115.35  969
+15835 26 Midlevel Excise excessive skin tissue  $2,648.05  969
+15835  EXCISE EXCESS SKIN TISSUE; BUTTOCK  $3,115.35  360
+15836 26 Midlevel Excise excessive skin tissue  $2,340.15  969
+15836 26 Excise excessive skin tissue  $2,753.10  969
+15836  EXCISE EXCESS SKIN TISSUE; ARM  $2,753.10  360
+15837 26 Excise excessive skin tissue  $2,593.50  969
+15837 26 Midlevel Excise excessive skin tissue  $2,204.45  969
+15837  EXCISE EXCESS SKIN TISSUE: FA/HAND  $2,593.50  360
+15838 26 Midlevel Excise excessive skin tissue  $1,793.05  969
+15838 26 Excise excessive skin tissue  $2,109.45  969
+15838  EXCISE EXCESS SKIN TISSUE: FAT PAD  $2,109.45  360
+15839 26 Midlevel Excise excessive skin tissue  $2,282.10  969
+15839 26 Excise excessive skin tissue  $2,684.85  969
+15839  EXCISE EXCESS SKIN TISSUE; OTHER  $2,684.85  360
+15840 26 Midlevel Graft for face nerve palsy  $3,188.90  969
+15840 26 Graft for face nerve palsy  $3,751.65  969
+15840  FFG - FACE NRV PARALYSIS  $3,751.65  360
+15841 26 Graft for face nerve palsy  $5,949.30  969
+15841 26 Midlevel Graft for face nerve palsy  $5,056.90  969
+15841  FMG - FACE NRV PARALYSIS  $5,949.30  360
+15842 26 Flap for face nerve palsy  $9,120.30  969
+15842 26 Midlevel Flap for face nerve palsy  $7,752.25  969
+15842  M MG - FACE NRV PARALYSIS  $9,120.30  360
+15845 26 Skin and muscle repair, face  $3,605.70  969
+15845 26 Midlevel Skin and muscle repair, face  $3,064.85  969
+15845  REGION MT - FACE NRV PARALYSIS  $3,605.70  360
+15847  EXC SKIN ABD ADD-ON  $1,659.00  360
+15850  REM SUTURE W AN; SS  $142.80  360
+15851 26 Removal of sutures  $168.00  969
+15851 26 Midlevel Removal of sutures  $142.80  969
+15851  REM SUTURE W AN; OS  $168.00  360
+15852 26 Midlevel Dressing change not for burn  $145.50  969
+15852 26 Dressing change not for burn  $171.15  969
+15852  DRESSNG CHG NOT FOR BURN  $171.15  360
+15860 26 Test for blood flow in graft  $404.25  969
+15860 26 Midlevel Test for blood flow in graft  $343.60  969
+15860  GRAFT BLD FLOW TEST  $404.25  360
+15876  SUCTION LIPECTOMY; HD & NECK  $1,785.00  360
+15877  SUCTION LIPECTOMY; TRUNK  $2,520.00  360
+15878  SUCTION LIPECTOMY; U EXTR  $1,995.00  360
+15879  SUCTION LIPECTOMY; L EXTR  $2,100.00  360
+15920 26 Midlevel Removal of tail bone ulcer  $1,893.00  969
+15920 26 Removal of tail bone ulcer  $2,227.05  969
+15920  EXC C P ULCER; W 1' SUTURE  $2,227.05  360
+15922 26 Removal of tail bone ulcer  $2,866.50  969
+15922 26 Midlevel Removal of tail bone ulcer  $2,436.55  969
+15922  EXC C P ULCER; W FLAP  $2,866.50  360
+15931 26 Midlevel Remove sacrum pressure sore  $2,099.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+15931 26 Remove sacrum pressure sore  $2,469.60  969
+15931  REMOVE SACRUM PRESSURE SORE  $2,469.60  360
+15933 26 Midlevel Remove sacrum pressure sore  $2,604.30  969
+15933 26 Remove sacrum pressure sore  $3,063.90  969
+15933  EXC S P ULCER W OSTECTOMY  $3,063.90  360
+15934 26 Remove sacrum pressure sore  $3,368.40  969
+15934 26 Midlevel Remove sacrum pressure sore  $2,863.15  969
+15934  EXC S P ULCER W SKIN FLAP  $3,368.40  360
+15935 26 Remove sacrum pressure sore  $4,050.90  969
+15935 26 Midlevel Remove sacrum pressure sore  $3,443.25  969
+15935  EXC S P ULCER W SF OSTECTOMY  $4,050.90  360
+15936 26 Midlevel Remove sacrum pressure sore  $2,784.60  969
+15936 26 Remove sacrum pressure sore  $3,276.00  969
+15936  EXC S P ULCER PREP FOR FLAP  $3,276.00  360
+15937 26 Remove sacrum pressure sore  $3,815.70  969
+15937 26 Midlevel Remove sacrum pressure sore  $3,243.35  969
+15937  EXC S P ULCER-PREP FOR FLAP/GRAFT  $3,815.70  360
+15940 26 Midlevel Remove hip pressure sore  $2,151.80  969
+15940 26 Remove hip pressure sore  $2,531.55  969
+15940  EXC I P ULCER W 1' SUTURE  $2,531.55  360
+15941 26 Midlevel Remove hip pressure sore  $2,794.40  969
+15941 26 Remove hip pressure sore  $3,287.55  969
+15941  EXC I P ULCER W 1' SUTURE W OSTECTOMY  $3,287.55  360
+15944 26 Midlevel Remove hip pressure sore  $2,796.20  969
+15944 26 Remove hip pressure sore  $3,289.65  969
+15944  EXC I P ULCER W SKIN FLAP  $3,289.65  360
+15945 26 Remove hip pressure sore  $3,641.40  969
+15945 26 Midlevel Remove hip pressure sore  $3,095.20  969
+15945  EXC I P ULCER W SKIN FLAP W OSTECTOMY  $3,641.40  360
+15946 26 Remove hip pressure sore  $6,030.15  969
+15946 26 Midlevel Remove hip pressure sore  $5,125.65  969
+15946  ESC I P ULCER W OSTECT & FLAP  $6,030.15  360
+15950 26 Midlevel Remove thigh pressure sore  $1,803.75  969
+15950 26 Remove thigh pressure sore  $2,122.05  969
+15950  EXC T P ULCER 1' SUTURE  $2,122.05  360
+15951 26 Remove thigh pressure sore  $3,203.55  969
+15951 26 Midlevel Remove thigh pressure sore  $2,723.00  969
+15951  EXC T P ULCER W OSTECTOMY  $3,203.55  360
+15952 26 Remove thigh pressure sore  $3,336.90  969
+15952 26 Midlevel Remove thigh pressure sore  $2,836.35  969
+15952  EXC T P ULCER W FLAP  $3,336.90  360
+15953 26 Midlevel Remove thigh pressure sore  $3,105.00  969
+15953 26 Remove thigh pressure sore  $3,652.95  969
+15953  EXC T P ULCER W SF & OSTECT  $3,652.95  360
+15956 26 Midlevel Remove thigh pressure sore  $3,603.00  969
+15956 26 Remove thigh pressure sore  $4,238.85  969
+15956  EXC T P ULCER; W FLAP  $4,238.85  360
+15958 26 Midlevel Remove thigh pressure sore  $3,678.00  969
+15958 26 Remove thigh pressure sore  $4,327.05  969
+15958  EXC T P ULCER; W OSTECTOMY  $4,327.05  360
+15999  Removal of pressure sore  $1,145.70  360
+16000 26 Midlevel Initial treatment of burn(s)  $141.90  969
+16000 26 Initial treatment of burn(s)  $166.95  969
+16000  INIT TX 1ST DEGR BURN  $166.95  360
+16020 26 Dress/debrid p-thick burn, s  $195.30  983
+16020 26 Midlevel Dress/debrid p-thick burn, s  $166.00  969
+16020  DRESS/DEBRID P-THICK BURN S  $195.30  510
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+16025 26 Dress/debrid p-thick burn, m  $407.40  969
+16025 26 Midlevel Dress/debrid p-thick burn, m  $346.30  969
+16025  DRESS/DEBRID P-THICK BURN M  $407.40  360
+16030 26 Dress/debrid p-thick burn, l  $483.00  969
+16030 26 Midlevel Dress/debrid p-thick burn, l  $410.55  969
+16030  DRESS/DEBRID P-THICK BURN L  $483.00  360
+16035 26 Midlevel Incision of burn scab, initi  $620.30  969
+16035 26 Incision of burn scab, initi  $729.75  969
+16035  ESCHAROTOMY; INIT INC  $729.75  360
+16036 26 Escharotomy; add'l incision  $304.50  969
+16036 26 Midlevel Escharotomy; add'l incision  $258.80  969
+16036  Escharotomy; add'l incision  $304.50  360
+17000 26 Destruct premalg lesion  $203.70  969
+17000 26 Midlevel Destruct premalg lesion  $173.15  969
+17000  Destruct premalg lesion  $203.70  360
+17003 26 Destruct premalg les, 2-14  $15.75  969
+17003 26 Midlevel Destruct premalg les, 2-14  $13.40  969
+17003  Destruct premalg les 2-14  $15.75  360
+17004 26 Destroy premlg lesions 15+  $483.00  969
+17004 26 Midlevel Destroy premlg lesions 15+  $410.55  969
+17004  DESTROY PREMAL LESIONS >=15  $483.00  360
+17106 26 Destruction of skin lesions  $1,004.85  969
+17106 26 Midlevel Destruction of skin lesions  $854.10  969
+17106  DESTR CUT VASC LES; <=10 SQ CM  $1,004.85  360
+17107 26 Destruction of skin lesions  $1,288.35  969
+17107 26 Midlevel Destruction of skin lesions  $1,095.10  969
+17107  DESTR CV LES; 10 - 50 SQCM  $1,288.35  360
+17108 26 Midlevel Destruction of skin lesions  $1,634.15  969
+17108 26 Destruction of skin lesions  $1,922.55  969
+17108  DESTR CV LES; > 50 SQ CM  $1,922.55  360
+17110 26 Destruct b9 lesion, 1-14  $254.10  983
+17110 26 Midlevel Destruct b9 lesion, 1-14  $216.00  969
+17110  DESTRUCT B9 LESION 1-14  $254.10  510
+17111 26 Destruct lesion, 15 or more  $311.85  983
+17111 26 Midlevel Destruct lesion, 15 or more  $265.05  969
+17111  DESTRUCT LESION 15 OR MORE  $311.85  510
+17250 26 Chemical cautery, tissue  $132.30  983
+17250 26 Midlevel Chemical cautery, tissue  $112.45  969
+17250  Chemical cautery tissue  $132.30  510
+17260 26 Midlevel Destruction of skin lesions  $214.20  969
+17260 26 Destruction of skin lesions  $252.00  969
+17260  DESTR MLES T/A/L; 0.5 CM/<  $252.00  360
+17261 26 Midlevel Destruction of skin lesions  $286.50  969
+17261 26 Destruction of skin lesions  $337.05  969
+17261  DESTR MLES T/A/L; 0.6-1.0 CM  $337.05  360
+17262 26 Destruction of skin lesions  $427.35  969
+17262 26 Midlevel Destruction of skin lesions  $363.25  969
+17262  DESTR MLES T/A/L; 1.1-2.0 CM  $427.35  360
+17263 26 Destruction of skin lesions  $473.55  969
+17263 26 Midlevel Destruction of skin lesions  $402.50  969
+17263  DESTR MLES T/A/L; 2.1-3.0 CM  $473.55  360
+17264 26 Destruction of skin lesions  $506.10  969
+17264 26 Midlevel Destruction of skin lesions  $430.20  969
+17264  DESTR MLES T/A/L; 3.1-4.0 CM  $506.10  360
+17266 26 Destruction of skin lesions  $589.05  969
+17266 26 Midlevel Destruction of skin lesions  $500.70  969
+17266  DESTR MLES T/A/L; > 4.0 CM  $589.05  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+17270 26 Midlevel Destruction of skin lesions  $311.50  969
+17270 26 Destruction of skin lesions  $366.45  969
+17270  DESTR M LES S/N/H/F/G; 0.5 CM/<  $366.45  360
+17271 26 Destruction of skin lesions  $408.45  969
+17271 26 Midlevel Destruction of skin lesions  $347.20  969
+17271  DESTR MLES S/N/H/F/G; 0.6 - 1 CM  $408.45  360
+17272 26 Midlevel Destruction of skin lesions  $399.85  969
+17272 26 Destruction of skin lesions  $470.40  969
+17272  DESTR MLES S/N/H/F/G; 1.1-2.0 CM  $470.40  360
+17273 26 Midlevel Destruction of skin lesions  $451.60  969
+17273 26 Destruction of skin lesions  $531.30  969
+17273  DESTR MLES S/N/H/F/G; 2.1-3.0 CM  $531.30  360
+17274 26 Destruction of skin lesions  $647.85  969
+17274 26 Midlevel Destruction of skin lesions  $550.65  969
+17274  DESTR MLES S/N/H/F/G; 3.1-4.0 CM  $647.85  360
+17276 26 Destruction of skin lesions  $779.10  969
+17276 26 Midlevel Destruction of skin lesions  $662.25  969
+17276  DESTR MLES LS/N/H/F/G; > 4.0 CM  $779.10  360
+17280 26 Midlevel Destruction of skin lesions  $282.90  969
+17280 26 Destruction of skin lesions  $332.85  969
+17280  DESTR MLES F/E/E/N/L/MM; 0.5/<  $332.85  360
+17281 26 Midlevel Destruction of skin lesions  $390.00  969
+17281 26 Destruction of skin lesions  $458.85  969
+17281  DESTR MLES F/E/E/N/L/MM; 0.6-1CM  $458.85  360
+17282 26 Midlevel Destruction of skin lesions  $449.80  969
+17282 26 Destruction of skin lesions  $529.20  969
+17282  DESTR MLES F/E/E/N/L/MM; 1.1-2CM  $529.20  360
+17283 26 Midlevel Destruction of skin lesions  $561.40  969
+17283 26 Destruction of skin lesions  $660.45  969
+17283  DESTR MLES F/E/E/N/L/MM; 2.1-3CM  $660.45  360
+17284 26 Midlevel Destruction of skin lesions  $653.30  969
+17284 26 Destruction of skin lesions  $768.60  969
+17284  DESTR MLES F/E/E/N/L/MM; 3.1-4CM  $768.60  360
+17286 26 Midlevel Destruction of skin lesions  $894.30  969
+17286 26 Destruction of skin lesions  $1,052.10  969
+17286  DESTR MLES F/E/E/N/L/MM; > 4CM  $1,052.10  360
+17311 26 Midlevel Mohs, 1 stage, h/n/hf/g  $1,182.55  969
+17311 26 Mohs, 1 stage, h/n/hf/g  $1,391.25  969
+17311  MOHS 1 STAGE H/N/HF/G  $1,391.25  360
+17312 26 Mohs addl stage  $738.15  969
+17312 26 Midlevel Mohs addl stage  $627.45  969
+17312  MOHS ADDL STAGE  $738.15  360
+17313 26 Midlevel Mohs, 1 stage, t/a/l  $1,060.30  969
+17313 26 Mohs, 1 stage, t/a/l  $1,247.40  969
+17313  MOHS 1 STAGE T/A/L  $1,247.40  360
+17314 26 Midlevel Mohs, addl stage, t/a/l  $582.80  969
+17314 26 Mohs, addl stage, t/a/l  $685.65  969
+17314  MOHS ADDL STAGE T/A/L  $685.65  360
+17315 26 Mohs surg, addl block  $194.25  969
+17315 26 Midlevel Mohs surg, addl block  $165.10  969
+17315  MOHS SURG ADDL BLOCK  $194.25  360
+17340 26 Cryotherapy of skin  $174.30  969
+17340 26 Midlevel Cryotherapy of skin  $148.15  969
+17340  ACNE CRYOTHERAPY  $174.30  360
+17360 26 Midlevel Skin peel therapy  $307.00  969
+17360 26 Skin peel therapy  $361.20  969
+17360  CHEMICAL EXFOLIATION - ACNE  $361.20  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+17380  HAIR REMOVAL BY ELECTROLYSIS 30 MINS  $105.00  360
+17999  Skin tissue procedure  $210.00  360
+19000 26 Midlevel Drainage of breast lesion  $134.75  969
+19000 26 Drainage of breast lesion  $158.55  969
+19000  PUNCT ASP BRST CYST - INITIAL  $158.55  360
+19001 26 Midlevel Drain breast lesion add-on  $66.05  969
+19001 26 Drain breast lesion add-on  $77.70  969
+19001  PUNCT ASP BRST CYST - EA ADDTL  $77.70  360
+19020 26 Midlevel Incision of breast lesion  $930.90  969
+19020 26 Incision of breast lesion  $1,095.15  969
+19020  Incision of breast lesion  $1,095.15  360
+19030 26 Injection for breast x-ray  $278.25  969
+19030 26 Midlevel Injection for breast x-ray  $236.50  969
+19030  MAMMARY DUCT INJ  $278.25  329
+19081  BX BREAST 1ST LESION STRTCTC  $-    360
+19081  BX BREAST W/DEVICE 1ST LESION
+STEREOTACTIC GUID
+$495.48 960
+19082  BX BREAST ADD LESION STRTCTC  $177.65  329
+19083  BX BREAST 1ST LESION US IMAG  $2,251.15  360
+19083  BX BREAST W/ DEVICE 1ST LESION
+ULTRASOUND GUID
+$466.05 960
+19084  BX BREAST ADD LESION US IMAG  $1,840.50  360
+19100 26 Bx breast percut w/o image  $250.95  969
+19100 26 Midlevel Bx breast percut w/o image  $213.30  969
+19100  Bx breast percut w/o image  $250.95  360
+19101 26 Biopsy of breast, open  $796.95  969
+19101 26 Midlevel Biopsy of breast, open  $677.40  969
+19101  Biopsy of breast open  $796.95  360
+19105 26 Cryosurg ablate fa, each  $717.15  969
+19105 26 Midlevel Cryosurg ablate fa, each  $609.60  969
+19105  CRYOSURG ABLATE FA EACH  $717.15  360
+19110 26 Midlevel Nipple exploration  $1,039.75  969
+19110 26 Nipple exploration  $1,223.25  969
+19110  NIPPLE EXPL W/WO EXC DUCT  $1,223.25  360
+19112 26 Excise breast duct fistula  $1,117.20  969
+19112 26 Midlevel Excise breast duct fistula  $949.60  969
+19112  EXC LACTIFEROUS DUCT FISTULA  $1,117.20  360
+19120 26 Removal of breast lesion  $1,477.35  969
+19120 26 Midlevel Removal of breast lesion  $1,255.75  969
+19120  REMOVAL OF BREAST LESION 1+  $1,477.35  360
+19125 26 Excision, breast lesion  $1,641.15  969
+19125 26 Midlevel Excision, breast lesion  $1,395.00  969
+19125  EXC BREAST LES BY N LOC; SGL  $1,641.15  360
+19126 26 Midlevel Excision, addl breast lesion  $494.45  969
+19126 26 Excision, addl breast lesion  $581.70  969
+19126  EXC BREAST LES N LOC; EA ADDTL  $581.70  360
+19260 26 Midlevel Removal of chest wall lesion  $3,730.65  969
+19260 26 Removal of chest wall lesion  $4,389.00  969
+19260  Removal of chest wall lesion  $4,389.00  360
+19271 26 Revision of chest wall  $5,985.00  969
+19271 26 Midlevel Revision of chest wall  $5,087.25  969
+19271  Revision of chest wall  $5,985.00  360
+19272 26 Extensive chest wall surgery  $6,597.15  969
+19272 26 Midlevel Extensive chest wall surgery  $5,607.60  969
+19272  Extensive chest wall surgery  $6,597.15  360
+19281  PERQ DEVICE BREAST 1ST IMAG  $97.65  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+19282  PERQ DEVICE BREAST EA ADDL IMAG  $106.60  360
+19283  PERQ DEV BREAST 1ST STRTCTC  $244.65  360
+19284  PERQ DEV BREAST ADD STRTCTC  $107.50  360
+19285  PERQ DEV BREAST 1ST US IMAG  $1,145.70  360
+19286  PERQ DEV BREAST EA ADDL US IMAG  $90.80  360
+19296 26 Place po breast cath for rad  $757.05  969
+19296 26 Midlevel Place po breast cath for rad  $643.50  969
+19297 26 Midlevel Place breast cath for rad  $289.15  969
+19297 26 Place breast cath for rad  $340.20  969
+19298 26 Midlevel Place breast rad tube/caths  $986.20  969
+19298 26 Place breast rad tube/caths  $1,160.25  969
+19298  PLACE BREAST RAD TUBE/CATHS  $1,160.25  360
+19300 26 Midlevel Removal of breast tissue  $1,248.60  969
+19300 26 Removal of breast tissue  $1,468.95  969
+19300  REMOVAL OF BREAST TISSUE  $1,468.95  360
+19301 26 Midlevel Partical mastectomy  $1,978.65  969
+19301 26 Partical mastectomy  $2,327.85  969
+19301  PARTIAL MASTECTOMY  $2,327.85  360
+19302 26 Midlevel P-mastectomy w/ln removal  $2,735.50  969
+19302 26 P-mastectomy w/ln removal  $3,218.25  969
+19302  P-MASTECTOMY W/LN REMOVAL  $3,218.25  360
+19303 26 Mast, simple, complete  $3,605.70  969
+19303 26 Midlevel Mast, simple, complete  $3,064.85  969
+19303  MAST SIMPLE COMPLETE  $3,605.70  360
+19304 26 Mast, subq  $2,059.05  969
+19304 26 Midlevel Mast, subq  $1,750.20  969
+19304  MAST SUBQ  $2,059.05  360
+19305 26 Mast, radical  $4,062.45  969
+19305 26 Midlevel Mast, radical  $3,453.10  969
+19305  Mast, radical  $4,062.45  360
+19306 26 Midlevel Mast, rad, urban type  $3,653.90  969
+19306 26 Mast, rad, urban type  $4,298.70  969
+19306  Mast, rad, urban type  $4,298.70  360
+19307 26 Mast, mod rad  $4,285.05  969
+19307 26 Midlevel Mast, mod rad  $3,642.30  969
+19307  Mast mod rad  $4,285.05  360
+19316 26 Suspension of breast  $2,844.45  969
+19316 26 Midlevel Suspension of breast  $2,417.80  969
+19316  MASTOPEXY  $2,844.45  360
+19318 26 Midlevel Reduction of large breast  $3,495.05  969
+19318 26 Reduction of large breast  $4,111.80  969
+19318  REDUCTION MAMMAPLASTY  $4,111.80  360
+19324 26 Midlevel Enlarge breast  $1,504.75  969
+19324 26 Enlarge breast  $1,770.30  969
+19324  MAMMAPL; WO PROSTHETIC  $1,770.30  360
+19325 26 Midlevel Enlarge breast with implant  $2,030.45  969
+19325 26 Enlarge breast with implant  $2,388.75  969
+19325  MAMMAPL; W PROSTHETIC  $2,388.75  360
+19328 26 Midlevel Removal of breast implant  $1,554.75  969
+19328 26 Removal of breast implant  $1,829.10  969
+19328  REM MAMMARY IMPLANT  $1,829.10  360
+19330 26 Midlevel Removal of implant material  $1,984.90  969
+19330 26 Removal of implant material  $2,335.20  969
+19330  REM MAMMARY IMPL MATERIAL  $2,335.20  360
+19340 26 Midlevel Immediate breast prosthesis  $2,955.05  969
+19340 26 Immediate breast prosthesis  $3,476.55  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+19340  IM INS BREAST PROSTH S/P  M  $3,476.55  360
+19342 26 Midlevel Delayed breast prosthesis  $2,906.00  969
+19342 26 Delayed breast prosthesis  $3,418.80  969
+19342  DLY INS BREAST PROSTH S/P  M  $3,418.80  360
+19350 26 Midlevel Breast reconstruction  $2,121.45  969
+19350 26 Breast reconstruction  $2,495.85  969
+19350  NIPPLE/AREOLA RECONSTRUCTION  $2,495.85  360
+19355 26 Correct inverted nipple(s)  $2,065.35  969
+19355 26 Midlevel Correct inverted nipple(s)  $1,755.55  969
+19355  CORRECT INVERTED NIPPLES  $2,065.35  360
+19357 26 Breast reconstruction  $5,541.90  969
+19357 26 Midlevel Breast reconstruction  $4,710.60  969
+19357  BREAST RECONST W TISS EXP  $5,541.90  360
+19361 26 Midlevel Breast reconstr w/lat flap  $5,041.75  969
+19361 26 Breast reconstr w/lat flap  $5,931.45  969
+19361  Breast reconstr w/lat flap  $5,931.45  360
+19364 26 Breast reconstruction  $10,259.55  969
+19364 26 Midlevel Breast reconstruction  $8,720.60  969
+19364  Breast reconstruction  $10,259.55  360
+19366 26 Midlevel Breast reconstruction  $4,296.50  969
+19366 26 Breast reconstruction  $5,054.70  969
+19366  BREAST RECONSTRUCT W  OTHR  $5,054.70  360
+19367 26 Breast reconstruction  $6,663.30  969
+19367 26 Midlevel Breast reconstruction  $5,663.80  969
+19367  Breast reconstruction  $6,663.30  360
+19368 26 Midlevel Breast reconstruction  $6,984.70  969
+19368 26 Breast reconstruction  $8,217.30  969
+19368  Breast reconstruction  $8,217.30  360
+19369 26 Breast reconstruction  $7,607.25  969
+19369 26 Midlevel Breast reconstruction  $6,466.15  969
+19369  Breast reconstruction  $7,607.25  360
+19370 26 Surgery of breast capsule  $2,537.85  969
+19370 26 Midlevel Surgery of breast capsule  $2,157.15  969
+19370  OP BREAST CAPSULOTOMY  $2,537.85  360
+19371 26 Removal of breast capsule  $2,904.30  969
+19371 26 Midlevel Removal of breast capsule  $2,468.65  969
+19371  PERIPROSTH CAPSULECT BREAST  $2,904.30  360
+19380 26 Midlevel Revise breast reconstruction  $2,432.95  969
+19380 26 Revise breast reconstruction  $2,862.30  969
+19380  REVISE RECONSTR BREAST  $2,862.30  360
+19396 26 Design custom breast implant  $534.45  969
+19396 26 Midlevel Design custom breast implant  $454.30  969
+19396  PREP MOULAGE CUST BREAST IMPL  $534.45  360
+19499  Breast surgery procedure  $5,455.70  360
+20005 26 Incision of deep abscess  $840.00  969
+20005 26 Midlevel Incision of deep abscess  $714.00  969
+20005  INC ST ABSC; DEEP  $840.00  360
+20100 26 Explore wound, neck  $2,182.95  969
+20100 26 Midlevel Explore wound, neck  $1,855.50  969
+20100  Explore wound, neck  $2,182.95  360
+20101 26 Midlevel Explore wound, chest  $639.05  969
+20101 26 Explore wound, chest  $751.80  969
+20101  Explore wound, chest  $751.80  360
+20102 26 Explore wound, abdomen  $914.55  969
+20102 26 Midlevel Explore wound, abdomen  $777.35  969
+20102  Explore wound, abdomen  $914.55  360
+20103 26 Explore wound, extremity  $1,282.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+20103 26 Midlevel Explore wound, extremity  $1,089.75  969
+20103  EXPL P WND; EXTREM  $1,282.05  360
+20150 26 Excise epiphyseal bar  $3,625.65  969
+20150 26 Midlevel Excise epiphyseal bar  $3,081.80  969
+20150  EXC EPIPHYSEAL AR  $3,625.65  360
+20200 26 Midlevel Muscle biopsy  $293.65  969
+20200 26 Muscle biopsy  $345.45  969
+20200  MUSCLE BX; SUPERF  $345.45  360
+20205 26 Midlevel Deep muscle biopsy  $472.15  969
+20205 26 Deep muscle biopsy  $555.45  969
+20205  MUSCLE BX; DEEP  $555.45  360
+20206 26 Needle biopsy, muscle  $215.25  969
+20206 26 Midlevel Needle biopsy, muscle  $182.95  969
+20206  MUSCLE BX; PERC NDL  $215.25  360
+20220 26 Midlevel Bone biopsy, trocar/needle  $224.90  969
+20220 26 Bone biopsy, trocar/needle  $264.60  969
+20220  BONE BX TR/NDL; SUPERF  $264.60  360
+20225 26 Bone biopsy, trocar/needle  $404.25  969
+20225 26 Midlevel Bone biopsy, trocar/needle  $343.60  969
+20225  DEEP BONE BX TRCR/NDL  $404.25  360
+20240 26 Bone biopsy, excisional  $806.40  969
+20240 26 Midlevel Bone biopsy, excisional  $685.45  969
+20240  BONE BIOPSY OPEN SUPERFICIAL  $806.40  360
+20245 26 Bone biopsy, excisional  $2,284.80  969
+20245 26 Midlevel Bone biopsy, excisional  $1,942.10  969
+20245  BONE BIOPSY OPEN DEEP  $2,284.80  360
+20250 26 Open bone biopsy  $1,392.30  969
+20250 26 Midlevel Open bone biopsy  $1,183.45  969
+20250  O VB BX; THORACIC  $1,392.30  360
+20251 26 Midlevel Open bone biopsy  $1,283.40  969
+20251 26 Open bone biopsy  $1,509.90  969
+20251  O BV BX; LUMB/CERV  $1,509.90  360
+20500 26 Midlevel Injection of sinus tract  $270.45  969
+20500 26 Injection of sinus tract  $318.15  969
+20500  SINUS TRACT INJ; THERAPEUTIC  $318.15  329
+20501 26 Inject sinus tract for x-ray  $138.60  969
+20501 26 Midlevel Inject sinus tract for x-ray  $117.80  969
+20501  SINUS TRACT INJ; DX  $138.60  329
+20520 26 Midlevel Removal of foreign body  $451.60  969
+20520 26 Removal of foreign body  $531.30  969
+20520  REM FB MUSCLE; SMPL  $531.30  360
+20525 26 Midlevel Removal of foreign body  $772.90  969
+20525 26 Removal of foreign body  $909.30  969
+20525  REM FB MUSCLE; DEEP  $909.30  360
+20526 26 Midlevel Ther injection, carp tunnel  $177.60  969
+20526 26 Ther injection, carp tunnel  $208.95  969
+20526  CARPAL TUNNEL  TX  INJ  $208.95  360
+20527  INJ DUPUYTREN CORD W/ENZYME  $216.30  360
+20550 26 Midlevel Inj tendon sheath/ligament  $160.65  969
+20550 26 Inj tendon sheath/ligament  $189.00  969
+20550  INJ SGL TENDON SHTH OR LIGAMENT  $189.00  360
+20551 26 Inj tendon origin/insertion  $189.00  969
+20551 26 Midlevel Inj tendon origin/insertion  $160.65  969
+20551  INJ TENDON ORIGIN/INSERT  $189.00  360
+20552 26 Midlevel Inj trigger point, 1/2 muscl  $160.65  969
+20552 26 Inj trigger point, 1/2 muscl  $189.00  969
+20552  INJ TRIGGER POINT 1/2 MUSC  $189.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+20553 26 Inject trigger points, =/> 3  $189.00  969
+20553 26 Midlevel Inject trigger points, =/> 3  $160.65  969
+20553  INJECT TRIGGER POINTS >=3 MUSC  $189.00  360
+20555  PLACE NDL MUSC/TIS FOR RT  $1,199.10  360
+20600 26 Drain/inject, joint/bursa  $219.45  969
+20600 26 Midlevel Drain/inject, joint/bursa  $186.55  969
+20600  DRAIN/INJ SMALL JOINT/BURSA W/O US  $219.45  360
+20604  DRAIN/INJ SMALL JOINT/BURSA W/US  $489.40  360
+20605 26 Midlevel Drain/inject, joint/bursa  $205.30  969
+20605 26 Drain/inject, joint/bursa  $241.50  969
+20605  DRAIN/INJ INTER JOINT/BURSA W/O US  $241.50  360
+20606 26 DRAIN/INJ INTER JOINT/BURSA W/US  $166.99  960
+20606  DRAIN/INJ INTER JOINT/BURSA W/US  $1,086.75  360
+20610 26 Drain/inject, joint/bursa  $180.60  983
+20610 26 Midlevel Drain/inject, joint/bursa  $153.50  969
+20610  DRAIN/INJ MAJOR JOINT/BURSA W/O US  $180.60  510
+20611  DRAIN/INJ MAJOR JOINT/BURSA W/US  $202.30  360
+20611 26 ARTHROCENTESIS ASPIR&/INJ MAJOR
+JT/BURSA W/US
+$173.88 960
+20612 26 Aspirate/inj ganglion cyst  $151.20  969
+20612 26 Midlevel Aspirate/inj ganglion cyst  $128.50  969
+20612  ASPIRATE/INJ GANGLION CYST  $151.20  360
+20615 26 Midlevel Treatment of bone cyst  $491.75  969
+20615 26 Treatment of bone cyst  $578.55  969
+20615  ASP & INJ TX OF BONE CYST  $578.55  360
+20650 26 Midlevel Insert and remove bone pin  $470.35  969
+20650 26 Insert and remove bone pin  $553.35  969
+20650  INS WIRE/PIN W SK TRACT  $553.35  360
+20660 26 Apply, rem fixation device  $886.20  969
+20660 26 Midlevel Apply, rem fixation device  $753.25  969
+20660  Apply, rem fixation device  $886.20  360
+20661 26 Midlevel Application of head brace  $1,554.75  969
+20661 26 Application of head brace  $1,829.10  969
+20661  Application of head brace  $1,829.10  360
+20662 26 Midlevel Application of pelvis brace  $1,344.10  969
+20662 26 Application of pelvis brace  $1,581.30  969
+20662  APPY HALO; PELVIC  $1,581.30  360
+20663 26 Midlevel Application of thigh brace  $1,260.20  969
+20663 26 Application of thigh brace  $1,482.60  969
+20663  APPLY HALO; FEMORAL  $1,482.60  360
+20664 26 Midlevel Halo brace application  $2,668.60  969
+20664 26 Halo brace application  $3,139.50  969
+20664  Halo brace application  $3,139.50  360
+20665 26 Midlevel Removal of fixation device  $275.80  969
+20665 26 Removal of fixation device  $324.45  969
+20665  REMOVAL OF FIXATION DEVICE  $324.45  360
+20670 26 Removal of support implant  $539.70  969
+20670 26 Midlevel Removal of support implant  $458.75  969
+20670  REMOVAL OF SUPPORT IMPLANT  $539.70  360
+20680 26 Midlevel Removal of support implant  $1,313.75  969
+20680 26 Removal of support implant  $1,545.60  969
+20680  REM IMPL; DEEP  $1,545.60  360
+20690 26 Apply bone fixation device  $2,110.50  969
+20690 26 Midlevel Apply bone fixation device  $1,793.95  969
+20690  APPLY BONE FIXATION DEVICE 1 PLANE  $2,110.50  360
+20692 26 Apply bone fixation device  $3,994.20  969
+20692 26 Midlevel Apply bone fixation device  $3,395.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+20692  APPLY BONE FIXATION DEVICE >1 PLANE  $3,994.20  360
+20693 26 Adjust bone fixation device  $1,651.65  969
+20693 26 Midlevel Adjust bone fixation device  $1,403.90  969
+20693  ADJUST BONE FIXATION DEVICE  $1,651.65  360
+20694 26 Remove bone fixation device  $1,225.35  969
+20694 26 Midlevel Remove bone fixation device  $1,041.55  969
+20694  REM EXT FIX SYS W ANESTH  $1,225.35  360
+20696  COMP MULTIPLANE EXT FIXATION >1 PLANE  $4,003.65  360
+20697  COMP EXT FIXATE STRUT CHANGE >1 PLANE  $7,079.10  360
+20802 26 Midlevel Replantation, arm, complete  $7,093.60  969
+20802 26 Replantation, arm, complete  $8,345.40  969
+20802  Replantation, arm, complete  $8,345.40  360
+20805 26 Replant forearm, complete  $10,487.40  969
+20805 26 Midlevel Replant forearm, complete  $8,914.30  969
+20805  Replant forearm, complete  $10,487.40  360
+20808 26 Midlevel Replantation hand, complete  $12,401.30  969
+20808 26 Replantation hand, complete  $14,589.75  969
+20808  Replantation hand, complete  $14,589.75  360
+20816 26 Midlevel Replantation digit, complete  $6,567.90  969
+20816 26 Replantation digit, complete  $7,726.95  969
+20816  Replantation digit, complete  $7,726.95  360
+20822 26 Midlevel Replantation digit, complete  $5,600.45  969
+20822 26 Replantation digit, complete  $6,588.75  969
+20822  REPL D TIP TO ST  $6,588.75  360
+20824 26 Replantation thumb, complete  $8,010.45  969
+20824 26 Midlevel Replantation thumb, complete  $6,808.90  969
+20824  Replantation thumb, complete  $8,010.45  360
+20827 26 Replantation thumb, complete  $6,805.05  969
+20827 26 Midlevel Replantation thumb, complete  $5,784.30  969
+20827  Replantation thumb, complete  $6,805.05  360
+20838 26 Midlevel Replantation foot, complete  $7,919.15  969
+20838 26 Replantation foot, complete  $9,316.65  969
+20838  Replantation foot, complete  $9,316.65  360
+20900 26 Midlevel Removal of bone for graft  $683.65  969
+20900 26 Removal of bone for graft  $804.30  969
+20900  BONE GRFT; MINOR/SM  $804.30  360
+20902 26 Removal of bone for graft  $1,151.85  969
+20902 26 Midlevel Removal of bone for graft  $979.05  969
+20902  BONE GRFT; MAJ/LG  $1,151.85  360
+20910 26 Remove cartilage for graft  $1,643.25  969
+20910 26 Midlevel Remove cartilage for graft  $1,396.75  969
+20910  CARTILAGE GRAFT; COSTOCHONDRAL  $1,643.25  360
+20912 26 Remove cartilage for graft  $1,780.80  969
+20912 26 Midlevel Remove cartilage for graft  $1,513.70  969
+20912  CARTILAGE FRAFT; N SEPTUM  $1,780.80  360
+20920 26 Midlevel Removal of fascia for graft  $1,245.05  969
+20920 26 Removal of fascia for graft  $1,464.75  969
+20920  FL GRAFT; STRIPPER  $1,464.75  360
+20922 26 Midlevel Removal of fascia for graft  $1,534.20  969
+20922 26 Removal of fascia for graft  $1,804.95  969
+20922  FL GRAFT; INC COMPLEX  $1,804.95  360
+20924 26 Midlevel Removal of tendon for graft  $1,566.35  969
+20924 26 Removal of tendon for graft  $1,842.75  969
+20924  DISTANCE TENDON GRAFT  $1,842.75  360
+20926 26 Midlevel Removal of tissue for graft  $1,355.70  969
+20926 26 Removal of tissue for graft  $1,594.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+20926  TISSUE GRAFTS OTHER  $1,594.95  360
+20930  SP BONE ALGRFT MORSEL ADD-ON  $598.50  360
+20931 26 Spinal bone allograft  $411.60  969
+20931 26 Midlevel Spinal bone allograft  $349.85  969
+20931  SP BONE ALGRFT STRUCT ADD-ON  $411.60  360
+20936  SP BONE AGRFT LOCAL ADD-ON  $892.50  360
+20937 26 Spinal bone autograft  $616.35  969
+20937 26 Midlevel Spinal bone autograft  $523.90  969
+20937  SP BONE AGRFT MORSEL ADD-ON  $616.35  360
+20938 26 Midlevel Spinal bone autograft  $575.65  969
+20938 26 Spinal bone autograft  $677.25  969
+20938  SP BONE AGRFT STRUCT ADD-ON  $677.25  360
+20950 26 Midlevel Fluid pressure, muscle  $281.15  969
+20950 26 Fluid pressure, muscle  $330.75  969
+20950  MONITOR INTERST FLD PRESSURE  $330.75  360
+20955 26 Fibula bone graft, microvasc  $9,286.20  969
+20955 26 Midlevel Fibula bone graft, microvasc  $7,893.25  969
+20955  Fibula bone graft, microvasc  $9,286.20  360
+20956 26 Midlevel Iliac bone graft, microvasc  $8,186.90  969
+20956 26 Iliac bone graft, microvasc  $9,631.65  969
+20956  Iliac bone graft, microvasc  $9,631.65  360
+20957 26 Mt bone graft, microvasc  $9,803.85  969
+20957 26 Midlevel Mt bone graft, microvasc  $8,333.25  969
+20957  Mt bone graft, microvasc  $9,803.85  360
+20962 26 Other bone graft, microvasc  $8,268.75  969
+20962 26 Midlevel Other bone graft, microvasc  $7,028.45  969
+20962  Other bone graft, microvasc  $8,268.75  360
+20969 26 Bone/skin graft, microvasc  $10,285.80  969
+20969 26 Midlevel Bone/skin graft, microvasc  $8,742.95  969
+20969  Bone/skin graft, microvasc  $10,285.80  360
+20970 26 Midlevel Bone/skin graft, iliac crest  $8,670.65  969
+20970 26 Bone/skin graft, iliac crest  $10,200.75  969
+20970  Bone/skin graft, iliac crest  $10,200.75  360
+20972 26 Bone/skin graft, metatarsal  $8,123.85  969
+20972 26 Midlevel Bone/skin graft, metatarsal  $6,905.25  969
+20972  FREE O FAP; METATARSAL  $8,123.85  360
+20973 26 Bone/skin graft, great toe  $10,003.35  969
+20973 26 Midlevel Bone/skin graft, great toe  $8,502.85  969
+20973  FREE O FLAP; GREAT TOE  $10,003.35  360
+20974 26 Electrical bone stimulation  $179.55  969
+20974 26 Midlevel Electrical bone stimulation  $152.60  969
+20974  Electrical bone stimulation  $179.55  360
+20975 26 Midlevel Electrical bone stimulation  $548.00  969
+20975 26 Electrical bone stimulation  $644.70  969
+20975  ELECTR BONE STIM; IV  $644.70  360
+20979 26 Us bone stimulation  $120.75  969
+20979 26 Midlevel Us bone stimulation  $102.65  969
+20979  US STIM FOR BONE HEALING  $120.75  360
+20982 26 Ablate, bone tumor(s) perq  $1,386.00  969
+20982 26 Midlevel Ablate, bone tumor(s) perq  $1,178.10  969
+20982  ABLATE BONE TUMOR(S) PERQ  $1,386.00  360
+20985  CPTR-ASST DIR MS PX  $538.65  360
+20999  Musculoskeletal surgery  $429.80  360
+21010 26 Incision of jaw joint  $2,683.80  969
+21010 26 Midlevel Incision of jaw joint  $2,281.25  969
+21010  TMJ ARTHROTOMY  $2,683.80  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21011  Exc face les sc < 2 cm  $955.50  360
+21012  EXC FACE LES SBQ 2 CM/>  $1,239.00  360
+21013  EXC FACE TUM DEEP < 2 CM  $1,488.90  360
+21014  EXC FACE TUM DEEP 2 CM/>  $1,919.40  360
+21015 26 Midlevel Resection of facial tumor  $2,136.65  969
+21015 26 Resection of facial tumor  $2,513.70  969
+21015  RESECT FACE/SCALP TUM < 2 CM  $2,513.70  360
+21016  RESECT FACE/SCALP TUM 2 CM/>  $3,826.20  360
+21025 26 Midlevel Excision of bone, lower jaw  $2,316.95  969
+21025 26 Excision of bone, lower jaw  $2,725.80  969
+21025  EXC BONE; MANDIBLE  $2,725.80  360
+21026 26 Excision of facial bone(s)  $1,812.30  969
+21026 26 Midlevel Excision of facial bone(s)  $1,540.45  969
+21026  EXC BONE; FACIAL BONE(S)  $1,812.30  360
+21029 26 Midlevel Contour of face bone lesion  $2,016.15  969
+21029 26 Contour of face bone lesion  $2,371.95  969
+21029  CONTOUR B TUMOR FACE  $2,371.95  360
+21030 26 Excise max/zygoma b9 tumor  $1,510.95  969
+21030 26 Midlevel Excise max/zygoma b9 tumor  $1,284.30  969
+21030  EXC MAX/ZYGOMA TUMOR  $1,510.95  360
+21031 26 Midlevel Remove exostosis, mandible  $896.95  969
+21031 26 Remove exostosis, mandible  $1,055.25  969
+21031  EXC TORUS MANDIBULARIS  $1,055.25  360
+21032 26 Remove exostosis, maxilla  $1,044.75  969
+21032 26 Midlevel Remove exostosis, maxilla  $888.05  969
+21032  EXC MAXILLARY TORUS PALATINUS  $1,044.75  360
+21034 26 Midlevel Excise max/zygoma mlg tumor  $3,645.85  969
+21034 26 Excise max/zygoma mlg tumor  $4,289.25  969
+21034  EXCISE MAX/ZYGOMA MAL TUMOR  $4,289.25  360
+21040 26 Midlevel Excise mandible lesion  $1,284.30  969
+21040 26 Excise mandible lesion  $1,510.95  969
+21040  EXC MANDIBLE TUMOR/CYST  $1,510.95  360
+21044 26 Removal of jaw bone lesion  $3,240.30  969
+21044 26 Midlevel Removal of jaw bone lesion  $2,754.25  969
+21044  EXC M TUMOR MANDIBLE  $3,240.30  360
+21045 26 Extensive jaw surgery  $4,521.30  969
+21045 26 Midlevel Extensive jaw surgery  $3,843.10  969
+21045  Extensive jaw surgery  $4,521.30  360
+21046 26 Midlevel Remove mandible cyst complex  $3,402.20  969
+21046 26 Remove mandible cyst complex  $4,002.60  969
+21046  EXC MANDIBL TUMOR W OSTEOT  $4,002.60  360
+21047 26 Midlevel Excise lwr jaw cyst w/repair  $4,036.80  969
+21047 26 Excise lwr jaw cyst w/repair  $4,749.15  969
+21047  EXC MANDIB TUMOR W EOO  $4,749.15  360
+21048 26 Midlevel Remove maxilla cyst complex  $3,483.45  969
+21048 26 Remove maxilla cyst complex  $4,098.15  969
+21048  EXC MAXILLA TUMOR CMPLX  $4,098.15  360
+21049 26 Midlevel Excis uppr jaw cyst w/repair  $3,845.80  969
+21049 26 Excis uppr jaw cyst w/repair  $4,524.45  969
+21049  Excis uppr jaw cyst w/repair  $4,524.45  360
+21050 26 Removal of jaw joint  $3,210.90  969
+21050 26 Midlevel Removal of jaw joint  $2,729.25  969
+21050  CONDYLECTOMY TMJ  $3,210.90  360
+21060 26 Midlevel Remove jaw joint cartilage  $2,575.75  969
+21060 26 Remove jaw joint cartilage  $3,030.30  969
+21060  MENISCECTOMY TMJ  $3,030.30  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21070 26 Remove coronoid process  $2,281.65  969
+21070 26 Midlevel Remove coronoid process  $1,939.40  969
+21070  CORONOIDECTOMY  $2,281.65  360
+21073  MNPJ OF TMJ W/ANESTH  $929.25  360
+21076 26 Prepare face/oral prosthesis  $2,995.65  969
+21076 26 Midlevel Prepare face/oral prosthesis  $2,546.30  969
+21076  PREP; SURG OBTURATOR PROSTH  $2,995.65  360
+21077 26 Prepare face/oral prosthesis  $7,563.15  969
+21077 26 Midlevel Prepare face/oral prosthesis  $6,428.70  969
+21077  PREP; ORBITAL PROSTH  $7,563.15  360
+21079 26 Midlevel Prepare face/oral prosthesis  $4,275.05  969
+21079 26 Prepare face/oral prosthesis  $5,029.50  969
+21079  PREP; INTERIM OBTURATOR PROSTH  $5,029.50  360
+21080 26 Prepare face/oral prosthesis  $5,601.75  969
+21080 26 Midlevel Prepare face/oral prosthesis  $4,761.50  969
+21080  PREP; DEFINITIVE OBTURATOR PROSTH  $5,601.75  360
+21081 26 Midlevel Prepare face/oral prosthesis  $4,358.10  969
+21081 26 Prepare face/oral prosthesis  $5,127.15  969
+21081  PREP; MANDIBULAR RESECTION PROSTH  $5,127.15  360
+21082 26 Prepare face/oral prosthesis  $4,802.70  969
+21082 26 Midlevel Prepare face/oral prosthesis  $4,082.30  969
+21082  PREP; PALATAL AUGMENTATION PROSTH  $4,802.70  360
+21083 26 Prepare face/oral prosthesis  $4,321.80  969
+21083 26 Midlevel Prepare face/oral prosthesis  $3,673.55  969
+21083  PREP; PALATAL LIFT PROSTHESIS  $4,321.80  360
+21084 26 Prepare face/oral prosthesis  $5,174.40  969
+21084 26 Midlevel Prepare face/oral prosthesis  $4,398.25  969
+21084  PREP; SPEECH AID PROSTHESIS  $5,174.40  360
+21085 26 Prepare face/oral prosthesis  $2,310.00  969
+21085 26 Midlevel Prepare face/oral prosthesis  $1,963.50  969
+21085  PREP; ORAL SURGICAL SPLINT  $2,310.00  360
+21086 26 Midlevel Prepare face/oral prosthesis  $4,726.70  969
+21086 26 Prepare face/oral prosthesis  $5,560.80  969
+21086  PREP; AURICULAR PROSTHESIS  $5,560.80  360
+21087 26 Midlevel Prepare face/oral prosthesis  $4,688.30  969
+21087 26 Prepare face/oral prosthesis  $5,515.65  969
+21087  PREP; NASAL PROSTHESIS  $5,515.65  360
+21088  PREP; FACIAL PROSTHESIS  $2,310.00  360
+21089  Prepare face/oral prosthesis  $357.00  360
+21100 26 Midlevel Maxillofacial fixation  $1,203.10  969
+21100 26 Maxillofacial fixation  $1,415.40  969
+21100  APPLY HALO MAXILLOFACIAL  $1,415.40  360
+21110 26 Interdental fixation  $2,408.70  969
+21110 26 Midlevel Interdental fixation  $2,047.40  969
+21110  APPLY INTERDENTAL FIXATION DEVICE  $2,408.70  360
+21116 26 Midlevel Injection, jaw joint x-ray  $129.40  969
+21116 26 Injection, jaw joint x-ray  $152.25  969
+21116  TMJ ARTHROGRAPHY INJ  $152.25  360
+21120 26 Midlevel Reconstruction of chin  $1,693.05  969
+21120 26 Reconstruction of chin  $1,991.85  969
+21120  GENIOPLASTY; AUGMENTATION  $1,991.85  360
+21121 26 Reconstruction of chin  $2,302.65  969
+21121 26 Midlevel Reconstruction of chin  $1,957.25  969
+21121  GENIOPLASTY; SO SGL  $2,302.65  360
+21122 26 Reconstruction of chin  $2,354.10  969
+21122 26 Midlevel Reconstruction of chin  $2,001.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21122  RECONSTRUCTION OF CHIN 2+
+OSTEOTOMIES
+ $2,354.10  360
+21123 26 Reconstruction of chin  $3,070.20  969
+21123 26 Midlevel Reconstruction of chin  $2,609.65  969
+21123  GENIOPLASTY; SL W BN GRFT  $3,070.20  360
+21125 26 Midlevel Augmentation, lower jaw bone  $2,456.15  969
+21125 26 Augmentation, lower jaw bone  $2,889.60  969
+21125  AUGMENT MAND; PROSTHETIC  $2,889.60  360
+21127 26 Augmentation, lower jaw bone  $3,118.50  969
+21127 26 Midlevel Augmentation, lower jaw bone  $2,650.70  969
+21127  AUGMENT MAND; BONE GRFT  $3,118.50  360
+21137 26 Midlevel Reduction of forehead  $2,362.45  969
+21137 26 Reduction of forehead  $2,779.35  969
+21137  REDUCE FH; CONTOUR  $2,779.35  360
+21138 26 Midlevel Reduction of forehead  $2,768.55  969
+21138 26 Reduction of forehead  $3,257.10  969
+21138  REDUCE FH; PROSTH  $3,257.10  360
+21139 26 Midlevel Reduction of forehead  $3,301.35  969
+21139 26 Reduction of forehead  $3,883.95  969
+21139  REDUCE FH; SETBACK ASWL  $3,883.95  360
+21141 26 Reconstruct midface, lefort  $5,083.05  969
+21141 26 Midlevel Reconstruct midface, lefort  $4,320.60  969
+21141  Reconstruct midface, lefort  $5,083.05  360
+21142 26 Midlevel Reconstruct midface, lefort  $4,403.60  969
+21142 26 Reconstruct midface, lefort  $5,180.70  969
+21142  Reconstruct midface, lefort  $5,180.70  360
+21143 26 Reconstruct midface, lefort  $5,373.90  969
+21143 26 Midlevel Reconstruct midface, lefort  $4,567.80  969
+21143  Reconstruct midface, lefort  $5,373.90  360
+21145 26 Reconstruct midface, lefort  $5,589.15  969
+21145 26 Midlevel Reconstruct midface, lefort  $4,750.80  969
+21145  Reconstruct midface, lefort  $5,589.15  360
+21146 26 Reconstruct midface, lefort  $6,390.30  969
+21146 26 Midlevel Reconstruct midface, lefort  $5,431.75  969
+21146  Reconstruct midface, lefort  $6,390.30  360
+21147 26 Reconstruct midface, lefort  $6,011.25  969
+21147 26 Midlevel Reconstruct midface, lefort  $5,109.55  969
+21147  Reconstruct midface, lefort  $6,011.25  360
+21150 26 Midlevel Reconstruct midface, lefort  $5,121.15  969
+21150 26 Reconstruct midface, lefort  $6,024.90  969
+21150  LEFORT II; ANT INTRUSION  $6,024.90  360
+21151 26 Reconstruct midface, lefort  $7,014.00  969
+21151 26 Midlevel Reconstruct midface, lefort  $5,961.90  969
+21151  Reconstruct midface, lefort  $7,014.00  360
+21154 26 Reconstruct midface, lefort  $7,922.25  969
+21154 26 Midlevel Reconstruct midface, lefort  $6,733.90  969
+21154  Reconstruct midface, lefort  $7,922.25  360
+21155 26 Midlevel Reconstruct midface, lefort  $6,729.45  969
+21155 26 Reconstruct midface, lefort  $7,917.00  969
+21155  Reconstruct midface, lefort  $7,917.00  360
+21159 26 Midlevel Reconstruct midface, lefort  $7,777.25  969
+21159 26 Reconstruct midface, lefort  $9,149.70  969
+21159  Reconstruct midface, lefort  $9,149.70  360
+21160 26 Reconstruct midface, lefort  $9,559.20  969
+21160 26 Midlevel Reconstruct midface, lefort  $8,125.30  969
+21160  Reconstruct midface, lefort  $9,559.20  360
+21172 26 Reconstruct orbit/forehead  $6,616.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21172 26 Midlevel Reconstruct orbit/forehead  $5,623.65  969
+21172  Reconstruct orbit/forehead  $6,616.05  360
+21175 26 Midlevel Reconstruct orbit/forehead  $7,116.80  969
+21175 26 Reconstruct orbit/forehead  $8,372.70  969
+21175  Reconstruct orbit/forehead  $8,372.70  360
+21179 26 Reconstruct entire forehead  $5,297.25  969
+21179 26 Midlevel Reconstruct entire forehead  $4,502.65  969
+21179  Reconstruct entire forehead  $5,297.25  360
+21180 26 Midlevel Reconstruct entire forehead  $4,876.60  969
+21180 26 Reconstruct entire forehead  $5,737.20  969
+21180  Reconstruct entire forehead  $5,737.20  360
+21181 26 Midlevel Contour cranial bone lesion  $2,203.60  969
+21181 26 Contour cranial bone lesion  $2,592.45  969
+21181  CONTOUR B CRANIAL BONES TUMOR  $2,592.45  360
+21182 26 Reconstruct cranial bone  $7,153.65  969
+21182 26 Midlevel Reconstruct cranial bone  $6,080.60  969
+21182  RECONSTR CRANIAL BONE  < 40 CM  $7,153.65  360
+21183 26 Reconstruct cranial bone  $8,526.00  969
+21183 26 Midlevel Reconstruct cranial bone  $7,247.10  969
+21183  RECONSTR CRAN BN  40-80 SQ CM  $8,526.00  360
+21184 26 Midlevel Reconstruct cranial bone  $7,399.70  969
+21184 26 Reconstruct cranial bone  $8,705.55  969
+21184  RECONSTR CRANIAL BN > 80CM  $8,705.55  360
+21188 26 Reconstruction of midface  $5,862.15  969
+21188 26 Midlevel Reconstruction of midface  $4,982.85  969
+21188  Reconstruction of midface  $5,862.15  360
+21193 26 Midlevel Reconst lwr jaw w/o graft  $4,085.85  969
+21193 26 Reconst lwr jaw w/o graft  $4,806.90  969
+21193  Reconst lwr jaw w/o graft  $4,806.90  360
+21194 26 Reconst lwr jaw w/graft  $5,074.65  969
+21194 26 Midlevel Reconst lwr jaw w/graft  $4,313.45  969
+21194  Reconst lwr jaw w/graft  $5,074.65  360
+21195 26 Reconst lwr jaw w/o fixation  $4,938.15  969
+21195 26 Midlevel Reconst lwr jaw w/o fixation  $4,197.45  969
+21195  Reconst lwr jaw w/o fixation  $4,938.15  360
+21196 26 Reconst lwr jaw w/fixation  $5,405.40  969
+21196 26 Midlevel Reconst lwr jaw w/fixation  $4,594.60  969
+21196  Reconst lwr jaw w/fixation  $5,405.40  360
+21198 26 Reconstr lwr jaw segment  $4,253.55  969
+21198 26 Midlevel Reconstr lwr jaw segment  $3,615.50  969
+21198  OSTEOTOMY MANDIBLE SEGM  $4,253.55  360
+21199 26 Midlevel Reconstr lwr jaw w/advance  $3,166.60  969
+21199 26 Reconstr lwr jaw w/advance  $3,725.40  969
+21199  RECONST L JAW W ADV  $3,725.40  360
+21206 26 Midlevel Reconstruct upper jaw bone  $3,724.40  969
+21206 26 Reconstruct upper jaw bone  $4,381.65  969
+21206  OSTEOTOMY MAXILLA SEGMENT  $4,381.65  360
+21208 26 Augmentation of facial bones  $3,110.10  969
+21208 26 Midlevel Augmentation of facial bones  $2,643.60  969
+21208  OSTEOPL FB; AAGMENT  $3,110.10  360
+21209 26 Reduction of facial bones  $2,409.75  969
+21209 26 Midlevel Reduction of facial bones  $2,048.30  969
+21209  OSTEOPLAST FB; REDUCTION  $2,409.75  360
+21210 26 Face bone graft  $3,087.00  969
+21210 26 Midlevel Face bone graft  $2,623.95  969
+21210  GRAFT BONE; NOSE/MAXIL/MALAR  $3,087.00  360
+21215 26 Midlevel Lower jaw bone graft  $2,811.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21215 26 Lower jaw bone graft  $3,307.50  969
+21215  GRAFT BONE; MANDIBLE  $3,307.50  360
+21230 26 Rib cartilage graft  $2,848.65  969
+21230 26 Midlevel Rib cartilage graft  $2,421.35  969
+21230  GRAFT; RIB CARTILAGE  $2,848.65  360
+21235 26 Ear cartilage graft  $2,103.15  969
+21235 26 Midlevel Ear cartilage graft  $1,787.70  969
+21235  GRAFT; EAR CARTILAGE  $2,103.15  360
+21240 26 Midlevel Reconstruction of jaw joint  $3,395.95  969
+21240 26 Reconstruction of jaw joint  $3,995.25  969
+21240  TMJ ARTHROPLASTY  $3,995.25  360
+21242 26 Midlevel Reconstruction of jaw joint  $3,117.50  969
+21242 26 Reconstruction of jaw joint  $3,667.65  969
+21242  ARTHROPL TMJ W ALLOGRAFT  $3,667.65  360
+21243 26 Midlevel Reconstruction of jaw joint  $5,172.95  969
+21243 26 Reconstruction of jaw joint  $6,085.80  969
+21243  ARTHROPL TMJ W PROSTH JNT  $6,085.80  360
+21244 26 Midlevel Reconstruction of lower jaw  $3,318.30  969
+21244 26 Reconstruction of lower jaw  $3,903.90  969
+21244  RECONSTR MANDIBL W TT BONE PL  $3,903.90  360
+21245 26 Midlevel Reconstruction of jaw  $2,807.80  969
+21245 26 Reconstruction of jaw  $3,303.30  969
+21245  RECONST MAND/MAXILLA; PARTIAL  $3,303.30  360
+21246 26 Midlevel Reconstruction of jaw  $2,590.05  969
+21246 26 Reconstruction of jaw  $3,047.10  969
+21246  RECONSTR MAND/MAXILLAL; COMPL  $3,047.10  360
+21247 26 Midlevel Reconstruct lower jaw bone  $5,223.80  969
+21247 26 Reconstruct lower jaw bone  $6,145.65  969
+21247  Reconstruct lower jaw bone  $6,145.65  360
+21248 26 Reconstruction of jaw  $3,235.05  969
+21248 26 Midlevel Reconstruction of jaw  $2,749.80  969
+21248  RECONSTR MAND/MAXILLA; PARTIAL  $3,235.05  360
+21249 26 Reconstruction of jaw  $4,474.05  969
+21249 26 Midlevel Reconstruction of jaw  $3,802.95  969
+21249  RECONST MAND/MAXILLA; COMPL  $4,474.05  360
+21255 26 Midlevel Reconstruct lower jaw bone  $4,341.10  969
+21255 26 Reconstruct lower jaw bone  $5,107.20  969
+21255  Reconstruct lower jaw bone  $5,107.20  360
+21256 26 Midlevel Reconstruction of orbit  $3,713.70  969
+21256 26 Reconstruction of orbit  $4,369.05  969
+21256  Reconstruction of orbit  $4,369.05  360
+21260 26 Revise eye sockets  $4,494.00  969
+21260 26 Midlevel Revise eye sockets  $3,819.90  969
+21260  PERIORBIT OSTEOT W BG; EXCRAN  $4,494.00  360
+21261 26 Revise eye sockets  $7,964.25  969
+21261 26 Midlevel Revise eye sockets  $6,769.60  969
+21261  Revise eye sockets  $7,964.25  360
+21263 26 Midlevel Revise eye sockets  $5,808.40  969
+21263 26 Revise eye sockets  $6,833.40  969
+21263  Revise eye sockets  $6,833.40  360
+21267 26 Revise eye sockets  $5,703.60  969
+21267 26 Midlevel Revise eye sockets  $4,848.05  969
+21267  ORBITAL REPOSITION; EXTRACRANIAL  $5,703.60  360
+21268 26 Midlevel Revise eye sockets  $5,608.45  969
+21268 26 Revise eye sockets  $6,598.20  969
+21268  Revise eye sockets  $6,598.20  360
+21270 26 Midlevel Augmentation, cheek bone  $2,281.25  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21270 26 Augmentation, cheek bone  $2,683.80  969
+21270  MALAR AUGMENT W PROSTH MAT  $2,683.80  360
+21275 26 Revision, orbitofacial bones  $3,101.70  969
+21275 26 Midlevel Revision, orbitofacial bones  $2,636.45  969
+21275  2' REVISION ORBITOCRAN RECONSTR  $3,101.70  360
+21280 26 Revision of eyelid  $2,102.10  969
+21280 26 Midlevel Revision of eyelid  $1,786.80  969
+21280  MEDIAL CANTHOPEXY  $2,102.10  360
+21282 26 Midlevel Revision of eyelid  $1,179.00  969
+21282 26 Revision of eyelid  $1,387.05  969
+21282  LATERAL CANTHOPEXY  $1,387.05  360
+21295 26 Midlevel Revision of jaw muscle/bone  $573.00  969
+21295 26 Revision of jaw muscle/bone  $674.10  969
+21295  RED MASSETER M & B; EXTRAORAL  $674.10  360
+21296 26 Midlevel Revision of jaw muscle/bone  $1,334.30  969
+21296 26 Revision of jaw muscle/bone  $1,569.75  969
+21296  REDUCE MASSETER M & B; INTRAORAL  $1,569.75  360
+21299  Cranio/maxillofacial surgery  $357.00  360
+21310 26 Midlevel Treatment of nose fracture  $312.40  969
+21310 26 Treatment of nose fracture  $367.50  969
+21310  CL TXT OF NASAL BONE FX WO MANIP  $367.50  360
+21315 26 Treatment of nose fracture  $563.85  969
+21315 26 Midlevel Treatment of nose fracture  $479.25  969
+21315  CL TX OF NASAL BONE FX; WO STABILIZ  $563.85  360
+21320 26 Treatment of nose fracture  $501.90  969
+21320 26 Midlevel Treatment of nose fracture  $426.60  969
+21320  CL TX OF NASAL BONE FX; W STABILIZ  $501.90  360
+21325 26 Treatment of nose fracture  $1,746.15  969
+21325 26 Midlevel Treatment of nose fracture  $1,484.25  969
+21325  OP TX OF NASAL FX; UNCOMPLICATED  $1,746.15  360
+21330 26 Treatment of nose fracture  $2,110.50  969
+21330 26 Midlevel Treatment of nose fracture  $1,793.95  969
+21330  OP TX OF NASAL FX; COMPLIC W FIX  $2,110.50  360
+21335 26 Midlevel Treatment of nose fracture  $2,295.50  969
+21335 26 Treatment of nose fracture  $2,700.60  969
+21335  OP TX OF NASAL FX; W OP TX SEPTAL FX  $2,700.60  360
+21336 26 Midlevel Treat nasal septal fracture  $2,040.25  969
+21336 26 Treat nasal septal fracture  $2,400.30  969
+21336  OP TX NASAL SEPTAL FX  $2,400.30  360
+21337 26 Treat nasal septal fracture  $1,089.90  969
+21337 26 Midlevel Treat nasal septal fracture  $926.40  969
+21337  CL TX NASAL SEPTAL FX  $1,089.90  360
+21338 26 Midlevel Treat nasoethmoid fracture  $2,376.75  969
+21338 26 Treat nasoethmoid fracture  $2,796.15  969
+21338  OP TX NASOETHM FX; WO EXT FIX  $2,796.15  360
+21339 26 Midlevel Treat nasoethmoid fracture  $2,491.85  969
+21339 26 Treat nasoethmoid fracture  $2,931.60  969
+21339  OP TX  NASOETHM FX; W EXT FIX  $2,931.60  360
+21340 26 Treatment of nose fracture  $3,003.00  969
+21340 26 Midlevel Treatment of nose fracture  $2,552.55  969
+21340  PERC TX NASOETHMD CPLX FX W FIX  $3,003.00  360
+21343 26 Midlevel Treatment of sinus fracture  $3,822.60  969
+21343 26 Treatment of sinus fracture  $4,497.15  969
+21343  Treatment of sinus fracture  $4,497.15  360
+21344 26 Treatment of sinus fracture  $5,822.25  969
+21344 26 Midlevel Treatment of sinus fracture  $4,948.90  969
+21344  Treatment of sinus fracture  $5,822.25  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21345 26 Treat nose/jaw fracture  $2,346.75  969
+21345 26 Midlevel Treat nose/jaw fracture  $1,994.75  969
+21345  CL TX LEFORT II FX; W FIXATION  $2,346.75  360
+21346 26 Treat nose/jaw fracture  $3,403.05  969
+21346 26 Midlevel Treat nose/jaw fracture  $2,892.60  969
+21346  Treat nose/jaw fracture  $3,403.05  360
+21347 26 Treat nose/jaw fracture  $4,103.40  969
+21347 26 Midlevel Treat nose/jaw fracture  $3,487.90  969
+
+[Rows 2001-3000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+21347  Treat nose/jaw fracture  $4,103.40  360
+21348 26 Midlevel Treat nose/jaw fracture  $3,436.15  969
+21348 26 Treat nose/jaw fracture  $4,042.50  969
+21348  Treat nose/jaw fracture  $4,042.50  360
+21355 26 Treat cheek bone fracture  $1,192.80  969
+21355 26 Midlevel Treat cheek bone fracture  $1,013.90  969
+21355  PERC TX  MALAR FX NOT ZYG ARCH  $1,192.80  360
+21356 26 Treat cheek bone fracture  $1,388.10  969
+21356 26 Midlevel Treat cheek bone fracture  $1,179.90  969
+21356  OP TX DEPR ZYGOMATIC ARCH FX  $1,388.10  360
+21360 26 Midlevel Treat cheek bone fracture  $1,659.15  969
+21360 26 Treat cheek bone fracture  $1,951.95  969
+21360  OP TX DEPR MALAR FX INCL ZYGOM ARCH  $1,951.95  360
+21365 26 Midlevel Treat cheek bone fracture  $3,483.45  969
+21365 26 Treat cheek bone fracture  $4,098.15  969
+21365  Treat cheek bone fracture  $4,098.15  360
+21366 26 Treat cheek bone fracture  $4,422.60  969
+21366 26 Midlevel Treat cheek bone fracture  $3,759.20  969
+21366  Treat cheek bone fracture  $4,422.60  360
+21385 26 Treat eye socket fracture  $2,547.30  969
+21385 26 Midlevel Treat eye socket fracture  $2,165.20  969
+21385  Treat eye socket fracture  $2,547.30  360
+21386 26 Midlevel Treat eye socket fracture  $2,052.75  969
+21386 26 Treat eye socket fracture  $2,415.00  969
+21386  Treat eye socket fracture  $2,415.00  360
+21387 26 Treat eye socket fracture  $2,738.40  969
+21387 26 Midlevel Treat eye socket fracture  $2,327.65  969
+21387  Treat eye socket fracture  $2,738.40  360
+21390 26 Treat eye socket fracture  $2,929.50  969
+21390 26 Midlevel Treat eye socket fracture  $2,490.10  969
+21390  OP TX ORBIT FLR FX; PERIORBIT W IMPL  $2,929.50  360
+21395 26 Treat eye socket fracture  $3,608.85  969
+21395 26 Midlevel Treat eye socket fracture  $3,067.50  969
+21395  Treat eye socket fracture  $3,608.85  360
+21400 26 Midlevel Treat eye socket fracture  $481.95  969
+21400 26 Treat eye socket fracture  $567.00  969
+21400  CL TX ORBIT FX NOT "BOT"; WO MANIP  $567.00  360
+21401 26 Midlevel Treat eye socket fracture  $951.40  969
+21401 26 Treat eye socket fracture  $1,119.30  969
+21401  CL TX ORBIT FX NOT "BO"; W MANIP  $1,119.30  360
+21406 26 Midlevel Treat eye socket fracture  $1,743.95  969
+21406 26 Treat eye socket fracture  $2,051.70  969
+21406  OP TX ORBIT FX NOT "BO"; WO IMPL  $2,051.70  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21407 26 Treat eye socket fracture  $2,388.75  969
+21407 26 Midlevel Treat eye socket fracture  $2,030.45  969
+21407  OP TX ORBIT FX NOT "BO"; W IMPL  $2,388.75  360
+21408 26 Midlevel Treat eye socket fracture  $2,840.85  969
+21408 26 Treat eye socket fracture  $3,342.15  969
+21408  Treat eye socket fracture  $3,342.15  360
+21421 26 Midlevel Treat mouth roof fracture  $2,051.85  969
+21421 26 Treat mouth roof fracture  $2,413.95  969
+21421  CL TX LEFORT I  FX; W ID W FIX  $2,413.95  360
+21422 26 Midlevel Treat mouth roof fracture  $2,079.55  969
+21422 26 Treat mouth roof fracture  $2,446.50  969
+21423 26 Midlevel Treat mouth roof fracture  $2,500.80  969
+21423 26 Treat mouth roof fracture  $2,942.10  969
+21431 26 Midlevel Treat craniofacial fracture  $2,120.60  969
+21431 26 Treat craniofacial fracture  $2,494.80  969
+21432 26 Treat craniofacial fracture  $2,630.25  969
+21432 26 Midlevel Treat craniofacial fracture  $2,235.70  969
+21433 26 Treat craniofacial fracture  $6,088.95  969
+21433 26 Midlevel Treat craniofacial fracture  $5,175.60  969
+21435 26 Treat craniofacial fracture  $5,035.80  969
+21435 26 Midlevel Treat craniofacial fracture  $4,280.45  969
+21436 26 Midlevel Treat craniofacial fracture  $6,450.10  969
+21436 26 Treat craniofacial fracture  $7,588.35  969
+21440 26 Midlevel Treat dental ridge fracture  $1,449.40  969
+21440 26 Treat dental ridge fracture  $1,705.20  969
+21440  CL TX MAND/MAXILL ALVEOLAR RIDGE FX  $1,705.20  360
+21445 26 Midlevel Treat dental ridge fracture  $1,921.55  969
+21445 26 Treat dental ridge fracture  $2,260.65  969
+21445  OP TX MANDIB/MAXILL ALV RIDGE FX  $2,260.65  360
+21450 26 Midlevel Treat lower jaw fracture  $1,517.25  969
+21450 26 Treat lower jaw fracture  $1,785.00  969
+21450  CL TX MANDIBULAR FX; WO MANIP  $1,785.00  360
+21451 26 Midlevel Treat lower jaw fracture  $1,958.15  969
+21451 26 Treat lower jaw fracture  $2,303.70  969
+21451  CL TX MANDIBULAR FX; W MANIP  $2,303.70  360
+21452 26 Midlevel Treat lower jaw fracture  $1,102.25  969
+21452 26 Treat lower jaw fracture  $1,296.75  969
+21452  PERC TX OF MAND FX W EXT FIX  $1,296.75  360
+21453 26 Midlevel Treat lower jaw fracture  $2,422.25  969
+21453 26 Treat lower jaw fracture  $2,849.70  969
+21453  CL TX OF MAND FX W ID FIX  $2,849.70  360
+21454 26 Midlevel Treat lower jaw fracture  $1,824.25  969
+21454 26 Treat lower jaw fracture  $2,146.20  969
+21454  OP TX OF MAND FX W EXT FIX  $2,146.20  360
+21461 26 Treat lower jaw fracture  $3,462.90  969
+21461 26 Midlevel Treat lower jaw fracture  $2,943.45  969
+21461  OP TX MANDIBULAR FX; WO ID FIX  $3,462.90  360
+21462 26 Midlevel Treat lower jaw fracture  $3,211.20  969
+21462 26 Treat lower jaw fracture  $3,777.90  969
+21462  OP TX MANDIBULAR FX; W ID FIX  $3,777.90  360
+21465 26 Midlevel Treat lower jaw fracture  $2,960.40  969
+21465 26 Treat lower jaw fracture  $3,482.85  969
+21465  OP TX MANDIB CONDYLAR FX  $3,482.85  360
+21470 26 Treat lower jaw fracture  $4,420.50  969
+21470 26 Midlevel Treat lower jaw fracture  $3,757.45  969
+21470  Treat lower jaw fracture  $4,420.50  360
+21480 26 Midlevel Reset dislocated jaw  $99.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21480 26 Reset dislocated jaw  $117.60  969
+21480  Reset dislocated jaw  $117.60  360
+21485 26 Midlevel Reset dislocated jaw  $1,788.55  969
+21485 26 Reset dislocated jaw  $2,104.20  969
+21485  CL TX TMJ DISLOCATION; COMPLIC  $2,104.20  360
+21490 26 Repair dislocated jaw  $3,396.75  969
+21490 26 Midlevel Repair dislocated jaw  $2,887.25  969
+21490  OP TX TMJ DISLOCATION  $3,396.75  360
+21497 26 Interdental wiring  $2,226.00  969
+21497 26 Midlevel Interdental wiring  $1,892.10  969
+21497  IDL WIRING FOR OTHER THAN FX  $2,226.00  360
+21499  Head surgery procedure  $357.00  360
+21501 26 Drain neck/chest lesion  $1,174.95  969
+21501 26 Midlevel Drain neck/chest lesion  $998.70  969
+21501  I&D DEEP ABSC SFT TISS NK/THOR  $1,174.95  360
+21502 26 Midlevel Drain chest lesion  $1,650.25  969
+21502 26 Drain chest lesion  $1,941.45  969
+21502  I&D DEEP ABSC ST NK/TH W RIB O  $1,941.45  360
+21510 26 Midlevel Drainage of bone lesion  $1,604.70  969
+21510 26 Drainage of bone lesion  $1,887.90  969
+21550 26 Biopsy of neck/chest  $576.45  969
+21550 26 Midlevel Biopsy of neck/chest  $490.00  969
+21550  SFT TISS BX - NECK/THORAX  $576.45  360
+21552  EXC NECK LES SC 3 CM/>  $1,631.70  360
+21554  EXC NECK TUM DEEP 5 CM/>  $2,670.15  360
+21555 26 Remove lesion, neck/chest  $1,127.70  969
+21555 26 Midlevel Remove lesion, neck/chest  $958.55  969
+21555  Exc neck les sc < 3 cm  $1,127.70  360
+21556 26 Midlevel Remove lesion, neck/chest  $1,634.15  969
+21556 26 Remove lesion, neck/chest  $1,922.55  969
+21556  EXC NECK TUM DEEP < 5 CM  $1,922.55  360
+21557 26 Remove tumor, neck/chest  $3,390.45  969
+21557 26 Midlevel Remove tumor, neck/chest  $2,881.90  969
+21557  RESECT NECK THORAX TUMOR<5CM  $3,390.45  360
+21558  RESECT NECK TUMOR 5 CM/>  $4,939.20  360
+21600 26 Midlevel Partial removal of rib  $1,775.20  969
+21600 26 Partial removal of rib  $2,088.45  969
+21600  PARTIAL EXC RIB  $2,088.45  360
+21610 26 Midlevel Partial removal of rib  $3,679.80  969
+21610 26 Partial removal of rib  $4,329.15  969
+21610  COSTOTRANSVERSECTOMY  $4,329.15  360
+21615 26 Midlevel Removal of rib  $2,030.45  969
+21615 26 Removal of rib  $2,388.75  969
+21616 26 Midlevel Removal of rib and nerves  $2,634.65  969
+21616 26 Removal of rib and nerves  $3,099.60  969
+21620 26 Midlevel Partial removal of sternum  $1,615.45  969
+21620 26 Partial removal of sternum  $1,900.50  969
+21627 26 Midlevel Sternal debridement  $1,719.85  969
+21627 26 Sternal debridement  $2,023.35  969
+21630 26 Extensive sternum surgery  $4,599.00  969
+21630 26 Midlevel Extensive sternum surgery  $3,909.15  969
+21632 26 Extensive sternum surgery  $4,529.70  969
+21632 26 Midlevel Extensive sternum surgery  $3,850.25  969
+21685 26 Hyoid myotomy & suspension  $3,678.15  969
+21685 26 Midlevel Hyoid myotomy & suspension  $3,126.45  969
+21685  HYOID MYOTOMY & SUSPENSION  $3,678.15  360
+21700 26 Revision of neck muscle  $1,431.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+21700 26 Midlevel Revision of neck muscle  $1,216.50  969
+21700  DIV S ANTICUS; WO CERV RIB RESECT  $1,431.15  360
+21705 26 Midlevel Revision of neck muscle/rib  $1,945.65  969
+21705 26 Revision of neck muscle/rib  $2,289.00  969
+21705  Revision of neck muscle/rib  $2,289.00  360
+21720 26 Midlevel Revision of neck muscle  $1,568.10  969
+21720 26 Revision of neck muscle  $1,844.85  969
+21720  DIVIDE SCM; WO CAST  $1,844.85  360
+21725 26 Revision of neck muscle  $1,745.10  969
+21725 26 Midlevel Revision of neck muscle  $1,483.35  969
+21725  DIVIDE SCM; W CAST  $1,745.10  360
+21740 26 Reconstruction of sternum  $4,378.50  969
+21740 26 Midlevel Reconstruction of sternum  $3,721.75  969
+21740  Reconstruction of sternum  $4,378.50  360
+21742  Repair stern/nuss w/o scope  $3,780.00  360
+21743  Repair sternum/nuss w/scope  $4,200.00  360
+21750 26 Repair of sternum separation  $2,572.50  969
+21750 26 Midlevel Repair of sternum separation  $2,186.65  969
+21750  Repair of sternum separation  $2,572.50  360
+21820 26 Midlevel Treat sternum fracture  $440.00  969
+21820 26 Treat sternum fracture  $517.65  969
+21820  CL TX STERNUM FX  $517.65  360
+21825 26 Treat sternum fracture  $2,037.00  969
+21825 26 Midlevel Treat sternum fracture  $1,731.45  969
+21825  Treat sternum fracture  $2,037.00  360
+21899  Neck/chest surgery procedure  $357.00  360
+21920 26 Biopsy soft tissue of back  $592.20  969
+21920 26 Midlevel Biopsy soft tissue of back  $503.35  969
+21920  ST BX BACK/FLANK; SUPERF  $592.20  360
+21925 26 Biopsy soft tissue of back  $1,274.70  969
+21925 26 Midlevel Biopsy soft tissue of back  $1,083.50  969
+21925  ST BX BACK/FLANK; DEEP  $1,274.70  360
+21930 26 Remove lesion, back or flank  $1,331.40  969
+21930 26 Midlevel Remove lesion, back or flank  $1,131.70  969
+21930  EXC BACK LES SC < 3 CM  $1,331.40  360
+21931  EXC BACK LES SC 3 CM/>  $1,718.85  360
+21931  EXCISION TUMOR SOFT TIS BACK/FLANK
+SUBQ 3 CM/>
+$1,457.97 960
+21932  Exc back tum deep < 5 cm  $2,415.00  360
+21933  Exc back tum deep 5 cm/>  $2,703.75  360
+21935 26 Remove tumor, back  $3,756.90  969
+21935 26 Midlevel Remove tumor, back  $3,193.35  969
+21935  RESECT BACK TUM < 5 CM  $3,756.90  360
+21936  RESECT BACK TUM 5 CM/>  $5,138.70  360
+22010 26 Midlevel I&d, p-spine, c/t/cerv-thor  $2,918.45  969
+22010 26 I&d, p-spine, c/t/cerv-thor  $3,433.50  969
+22010  I&d, p-spine, c/t/cerv-thor  $3,433.50  360
+22015 26 I&d, p-spine, l/s/ls  $3,372.60  969
+22015 26 Midlevel I&d, p-spine, l/s/ls  $2,866.70  969
+22015  I&d, p-spine, l/s/ls  $3,372.60  360
+22100 26 Remove part of neck vertebra  $3,336.90  969
+22100 26 Midlevel Remove part of neck vertebra  $2,836.35  969
+22100  Remove part of neck vertebra  $3,336.90  360
+22101 26 Remove part, thorax vertebra  $3,351.60  969
+22101 26 Midlevel Remove part, thorax vertebra  $2,848.85  969
+22101  Remove part, thorax vertebra  $3,351.60  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+22102 26 Midlevel Remove part, lumbar vertebra  $2,530.25  969
+22102 26 Remove part, lumbar vertebra  $2,976.75  969
+22102  PEXC PVC B LES 1 SEGM; LUMB  $2,976.75  360
+22103 26 Remove extra spine segment  $521.85  969
+22103 26 Midlevel Remove extra spine segment  $443.55  969
+22103  PEXC PVC B LES; EA ADDL SEGM  $521.85  360
+22110 26 Midlevel Remove part of neck vertebra  $3,350.45  969
+22110 26 Remove part of neck vertebra  $3,941.70  969
+22110  Remove part of neck vertebra  $3,941.70  360
+22112 26 Remove part, thorax vertebra  $3,870.30  969
+22112 26 Midlevel Remove part, thorax vertebra  $3,289.75  969
+22112  Remove part, thorax vertebra  $3,870.30  360
+22114 26 Remove part, lumbar vertebra  $3,623.55  969
+22114 26 Midlevel Remove part, lumbar vertebra  $3,080.00  969
+22114  Remove part, lumbar vertebra  $3,623.55  360
+22116 26 Remove extra spine segment  $514.50  969
+22116 26 Midlevel Remove extra spine segment  $437.35  969
+22116  Remove extra spine segment  $514.50  360
+22206  Cut spine 3 col thor  $8,578.50  360
+22207  Cut spine 3 col lumb  $8,713.95  360
+22208  Cut spine 3 col addl seg  $2,154.60  360
+22210 26 Revision of neck spine  $6,453.30  969
+22210 26 Midlevel Revision of neck spine  $5,485.30  969
+22210  Revision of neck spine  $6,453.30  360
+22212 26 Midlevel Revision of thorax spine  $4,549.95  969
+22212 26 Revision of thorax spine  $5,352.90  969
+22212  Revision of thorax spine  $5,352.90  360
+22214 26 Midlevel Revision of lumbar spine  $4,584.75  969
+22214 26 Revision of lumbar spine  $5,393.85  969
+22214  Revision of lumbar spine  $5,393.85  360
+22216 26 Midlevel Revise, extra spine segment  $1,137.05  969
+22216 26 Revise, extra spine segment  $1,337.70  969
+22216  Revise, extra spine segment  $1,337.70  360
+22220 26 Revision of neck spine  $5,901.00  969
+22220 26 Midlevel Revision of neck spine  $5,015.85  969
+22220  Revision of neck spine  $5,901.00  360
+22222 26 Revision of thorax spine  $5,551.35  969
+22222 26 Midlevel Revision of thorax spine  $4,718.65  969
+22222  Revision of thorax spine  $5,551.35  360
+22224 26 Midlevel Revision of lumbar spine  $4,892.70  969
+22224 26 Revision of lumbar spine  $5,756.10  969
+22224  Revision of lumbar spine  $5,756.10  360
+22226 26 Revise, extra spine segment  $1,340.85  969
+22226 26 Midlevel Revise, extra spine segment  $1,139.70  969
+22226  Revise, extra spine segment  $1,340.85  360
+22310 26 Midlevel Treat spine fracture  $863.05  969
+22310 26 Treat spine fracture  $1,015.35  969
+22310  CL TX VERTEBRAL BODY FX WO MANIP  $1,015.35  360
+22315 26 Treat spine fracture  $2,807.70  969
+22315 26 Midlevel Treat spine fracture  $2,386.55  969
+22315  CL TX VERTEBR FX/DISLOC W CAST/BRACE  $2,807.70  360
+22318  Treat odontoid fx w/o graft  $5,966.10  360
+22319  Treat odontoid fx w/graft  $6,661.20  360
+22325  Treat spine fracture  $5,241.60  360
+22326  Treat neck spine fracture  $5,423.25  360
+22327  Treat thorax spine fracture  $5,397.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+22328  Treat each add spine fx  $1,041.60  360
+22505 26 Manipulation of spine  $432.60  969
+22505 26 Midlevel Manipulation of spine  $367.70  969
+22505  MANIPULATE SPINE REQ ANESTH  $432.60  360
+22526 26 Midlevel Idet, single level  $1,024.60  960
+22526 26 Idet, single level  $1,205.40  960
+22526  Idet, single level  $1,205.40  360
+22527 26 Idet, 1 or more levels  $540.75  960
+22527 26 Midlevel Idet, 1 or more levels  $459.65  960
+22527  Idet, 1 or more levels  $540.75  360
+22532 26 Midlevel Lat thorax spine fusion  $5,534.40  969
+22532 26 Lat thorax spine fusion  $6,511.05  969
+22533 26 Lat lumbar spine fusion  $6,132.00  969
+22533 26 Midlevel Lat lumbar spine fusion  $5,212.20  969
+22534 26 Lat thor/lumb, addÆl seg  $1,333.50  969
+22534 26 Midlevel Lat thor/lumb, addÆl seg  $1,133.50  969
+22548 26 Neck spine fusion  $7,151.55  969
+22548 26 Midlevel Neck spine fusion  $6,078.80  969
+22551  NECK SPINE FUSE&REMOV BEL C2  $6,313.65  360
+22552  SPINE FUSE&REMV CERV BELW C2, EA ADDL  $1,446.90  360
+22554 26 Neck spine fusion  $4,669.35  969
+22554 26 Midlevel Neck spine fusion  $3,968.95  969
+22554  SPINE FUSION WO DECOMPRS CERV BELW
+C2
+ $4,669.35  360
+22556 26 Midlevel Thorax spine fusion  $5,169.35  969
+22556 26 Thorax spine fusion  $6,081.60  969
+22558 26 Midlevel Lumbar spine fusion  $4,782.90  969
+22558 26 Lumbar spine fusion  $5,626.95  969
+22585 26 Midlevel Additional spinal fusion  $1,053.15  969
+22585 26 Additional spinal fusion  $1,239.00  969
+22585  ADDITIONAL SPINAL FUSION  $1,239.00  360
+22590 26 Midlevel Spine & skull spinal fusion  $4,901.60  969
+22590 26 Spine & skull spinal fusion  $5,766.60  969
+22595 26 Midlevel Neck spinal fusion  $4,668.65  969
+22595 26 Neck spinal fusion  $5,492.55  969
+22600 26 Neck spine fusion  $4,701.90  969
+22600 26 Midlevel Neck spine fusion  $3,996.60  969
+22610 26 Thorax spine fusion  $4,592.70  969
+22610 26 Midlevel Thorax spine fusion  $3,903.80  969
+22612 26 Lumbar spine fusion  $5,832.75  969
+22612 26 Midlevel Lumbar spine fusion  $4,957.85  969
+22612  LUMBAR SPINE FUSION  $5,832.75  360
+22614 26 Midlevel Spine fusion, extra segment  $1,225.40  969
+22614 26 Spine fusion, extra segment  $1,441.65  969
+22614  ARTHRODESIS POSTERIOR; EA ADDL LEVEL  $1,441.65  360
+22630 26 Lumbar spine fusion  $5,644.80  969
+22630 26 Midlevel Lumbar spine fusion  $4,798.10  969
+22632 26 Midlevel Spine fusion, extra segment  $1,000.50  969
+22632 26 Spine fusion, extra segment  $1,177.05  969
+22633  Lumbar spine fusion combined  $6,778.80  360
+22634  Spine fusion extra segment  $1,829.10  360
+22800 26 Fusion of spine  $4,944.45  969
+22800 26 Midlevel Fusion of spine  $4,202.80  969
+22802 26 Fusion of spine  $7,679.70  969
+22802 26 Midlevel Fusion of spine  $6,527.75  969
+22804 26 Midlevel Fusion of spine  $7,506.80  969
+22804 26 Fusion of spine  $8,831.55  969
+22808 26 Fusion of spine  $6,661.20  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+22808 26 Midlevel Fusion of spine  $5,662.00  969
+22810 26 Midlevel Fusion of spine  $6,313.55  969
+22810 26 Fusion of spine  $7,427.70  969
+22812 26 Fusion of spine  $8,045.10  969
+22812 26 Midlevel Fusion of spine  $6,838.35  969
+22818 26 Midlevel Kyphectomy, 1-2 segments  $6,728.55  969
+22818 26 Kyphectomy, 1-2 segments  $7,915.95  969
+22819 26 Kyphectomy, 3 or more  $10,021.20  969
+22819 26 Midlevel Kyphectomy, 3 or more  $8,518.00  969
+22830 26 Exploration of spinal fusion  $2,959.95  969
+22830 26 Midlevel Exploration of spinal fusion  $2,515.95  969
+22840 26 Insert spine fixation device  $2,808.75  969
+22840 26 Midlevel Insert spine fixation device  $2,387.45  969
+22840  INSERT SPINE FIXATION DEVICE POSTERIOR  $2,808.75  360
+22841  Insert spine fixation device  $2,415.00  360
+22842 26 Midlevel Insert spine fixation device  $2,390.10  969
+22842 26 Insert spine fixation device  $2,811.90  969
+22842  INSERT SPINE FIXATION DEVICE 3 -6
+SEGMENTS
+ $2,811.90  360
+22843 26 Insert spine fixation device  $2,988.30  969
+22843 26 Midlevel Insert spine fixation device  $2,540.05  969
+22844 26 Midlevel Insert spine fixation device  $3,059.50  969
+22844 26 Insert spine fixation device  $3,599.40  969
+22845 26 Midlevel Insert spine fixation device  $2,306.20  969
+22845 26 Insert spine fixation device  $2,713.20  969
+22845  INSERT SPINE FIXATION DEVICE 2 -3
+SEGMENTS
+ $2,713.20  360
+22846 26 Insert spine fixation device  $2,815.05  969
+22846 26 Midlevel Insert spine fixation device  $2,392.80  969
+22847 26 Insert spine fixation device  $3,246.60  969
+22847 26 Midlevel Insert spine fixation device  $2,759.60  969
+22848 26 Insert pelv fixation device  $1,317.75  969
+22848 26 Midlevel Insert pelv fixation device  $1,120.10  969
+22849 26 Reinsert spinal fixation  $4,759.65  969
+22849 26 Midlevel Reinsert spinal fixation  $4,045.70  969
+22850 26 Remove spine fixation device  $2,635.50  969
+22850 26 Midlevel Remove spine fixation device  $2,240.20  969
+22852 26 Midlevel Remove spine fixation device  $2,141.10  969
+22852 26 Remove spine fixation device  $2,518.95  969
+22855 26 Remove spine fixation device  $4,095.00  969
+22855 26 Midlevel Remove spine fixation device  $3,480.75  969
+22856  CERV ARTIFIC DISKECTOMY  $6,087.90  360
+22857 26 Lumbar artif diskectomy  $6,050.10  969
+22857 26 Midlevel Lumbar artif diskectomy  $5,142.60  969
+22861  Revise cerv artific disc  $7,303.80  360
+22862 26 Revise lumbar artif disc  $7,657.65  969
+22862 26 Midlevel Revise lumbar artif disc  $6,509.00  969
+22864  Remove cerv artif disc  $7,018.20  360
+22865 26 Remove lumb artif disc  $7,505.40  969
+22865 26 Midlevel Remove lumb artif disc  $6,379.60  969
+22900 26 Remove abdominal wall lesion  $1,991.85  969
+22900 26 Midlevel Remove abdominal wall lesion  $1,693.05  969
+22900  EXC ABDL TUM DEEP < 5 CM  $1,991.85  360
+22901  EXC ABDL TUM DEEP 5 CM/>  $2,432.85  360
+22902  EXC ABD LES SC < 3 CM  $1,187.55  360
+22903  EXC ABD LES SC 3 CM/>  $1,589.70  360
+22904  RADICAL RESECT ABD TUMOR<5CM  $3,845.10  360
+22905  RAD RESECT ABD TUMOR 5 CM/>  $4,878.30  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+22999  Abdomen surgery procedure  $429.80  360
+23000 26 Removal of calcium deposits  $1,329.30  969
+23000 26 Midlevel Removal of calcium deposits  $1,129.90  969
+23000  OPEN REM SD CALCIUM DEP  $1,329.30  360
+23020 26 Release shoulder joint  $2,504.25  969
+23020 26 Midlevel Release shoulder joint  $2,128.60  969
+23020  CAPSULAR CONTRACTURE RELEASE  $2,504.25  360
+23030 26 Midlevel Drain shoulder lesion  $786.30  969
+23030 26 Drain shoulder lesion  $925.05  969
+23030  I & D SHLDR; DEEP ABSC  $925.05  360
+23031 26 Midlevel Drain shoulder bursa  $667.60  969
+23031 26 Drain shoulder bursa  $785.40  969
+23031  I & D SHLDR; INF BURSA  $785.40  360
+23035 26 Midlevel Drain shoulder bone lesion  $2,103.60  969
+23035 26 Drain shoulder bone lesion  $2,474.85  969
+23035  INCISE BONE CORTEX SHOULDER  $2,474.85  360
+23040 26 Exploratory shoulder surgery  $2,610.30  969
+23040 26 Midlevel Exploratory shoulder surgery  $2,218.75  969
+23040  ARTHROTOMY GHJ FOR INFECTION  $2,610.30  360
+23044 26 Exploratory shoulder surgery  $2,082.15  969
+23044 26 Midlevel Exploratory shoulder surgery  $1,769.85  969
+23044  ARTHROT  ACL SCL  INF JNT  $2,082.15  360
+23065 26 Biopsy shoulder tissues  $619.50  969
+23065 26 Midlevel Biopsy shoulder tissues  $526.60  969
+23065  ST BX SHOULDER; SUPERFICIAL  $619.50  360
+23066 26 Biopsy shoulder tissues  $1,265.25  969
+23066 26 Midlevel Biopsy shoulder tissues  $1,075.45  969
+23066  ST BX SHOULDER; DEEP  $1,265.25  360
+23071  EXC SHOULDER LES SC 3 CM/>  $1,527.75  360
+23073  EXC SHOULDER TUM DEEP 5 CM/>  $2,530.50  360
+23075 26 Removal of shoulder lesion  $1,127.70  969
+23075 26 Midlevel Removal of shoulder lesion  $958.55  969
+23075  EXC SHOULDER LES SC < 3 CM  $1,127.70  360
+23076 26 Midlevel Removal of shoulder lesion  $1,673.45  969
+23076 26 Removal of shoulder lesion  $1,968.75  969
+23076  EXC SHOULDER TUM DEEP < 5 CM  $1,968.75  360
+23077 26 Remove tumor of shoulder  $4,196.85  969
+23077 26 Midlevel Remove tumor of shoulder  $3,567.30  969
+23077  RESECT SHOULDER TUMOR < 5 CM  $4,196.85  360
+23078  RESECT SHOULDER TUMOR 5 CM/>  $5,193.30  360
+23100 26 Midlevel Biopsy of shoulder joint  $1,531.55  969
+23100 26 Biopsy of shoulder joint  $1,801.80  969
+23100  ARTHROTOMY W BX GHJ  $1,801.80  360
+23101 26 Shoulder joint surgery  $1,644.30  969
+23101 26 Midlevel Shoulder joint surgery  $1,397.65  969
+23101  ARTHROTOMY W BX/EXC; ACJ/SCJ  $1,644.30  360
+23105 26 Remove shoulder joint lining  $2,312.10  969
+23105 26 Midlevel Remove shoulder joint lining  $1,965.30  969
+23105  ARTHROT W SYNOV; GHJ  $2,312.10  360
+23106 26 Incision of collarbone joint  $1,780.80  969
+23106 26 Midlevel Incision of collarbone joint  $1,513.70  969
+23106  ARTHROT W SYNOV; SCJ  $1,780.80  360
+23107 26 Explore treat shoulder joint  $2,394.00  969
+23107 26 Midlevel Explore treat shoulder joint  $2,034.90  969
+23107  ARTHROTOMY; GHJ W JNT EXPL  $2,394.00  360
+23120 26 Partial removal, collar bone  $2,119.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+23120 26 Midlevel Partial removal, collar bone  $1,801.95  969
+23120  CLAVICULECTOMY; PARTIAL  $2,119.95  360
+23125 26 Midlevel Removal of collar bone  $2,175.90  969
+23125 26 Removal of collar bone  $2,559.90  969
+23125  CLAVICULECTOMY; TOTAL  $2,559.90  360
+23130 26 Remove shoulder bone, part  $2,203.95  969
+23130 26 Midlevel Remove shoulder bone, part  $1,873.35  969
+23130  ACROMIOPL/ACROMIONECT PARTIAL  $2,203.95  360
+23140 26 Removal of bone lesion  $1,917.30  969
+23140 26 Midlevel Removal of bone lesion  $1,629.70  969
+23140  EXC BC/B TUMOR CLAV/SCAPULA  $1,917.30  360
+23145 26 Removal of bone lesion  $2,513.70  969
+23145 26 Midlevel Removal of bone lesion  $2,136.65  969
+23145  EXC BC/BT  CLAV/SCAP W AUTOGRFT  $2,513.70  360
+23146 26 Removal of bone lesion  $2,231.25  969
+23146 26 Midlevel Removal of bone lesion  $1,896.55  969
+23146  EXC BC/BT CLAV/SCAP W ALLOGRF  $2,231.25  360
+23150 26 Removal of humerus lesion  $2,387.70  969
+23150 26 Midlevel Removal of humerus lesion  $2,029.55  969
+23150  EXC BC/BT PROX HUMERUS;  $2,387.70  360
+23155 26 Removal of humerus lesion  $2,870.70  969
+23155 26 Midlevel Removal of humerus lesion  $2,440.10  969
+23155  EXC BC/BT PROX HUM W AUTOGRFT  $2,870.70  360
+23156 26 Removal of humerus lesion  $2,450.70  969
+23156 26 Midlevel Removal of humerus lesion  $2,083.10  969
+23156  EXC BC/BT PROX HUM W ALLOGRFT  $2,450.70  360
+23170 26 Midlevel Remove collar bone lesion  $1,702.90  969
+23170 26 Remove collar bone lesion  $2,003.40  969
+23170  SEQUESTRECTOMY; CLAVICLE  $2,003.40  360
+23172 26 Remove shoulder blade lesion  $2,037.00  969
+23172 26 Midlevel Remove shoulder blade lesion  $1,731.45  969
+23172  SEQUESTRECTOMY; SCAPULA  $2,037.00  360
+23174 26 Midlevel Remove humerus lesion  $2,330.30  969
+23174 26 Remove humerus lesion  $2,741.55  969
+23174  SEQUESTRECT; HUM HD TO SURG NCK  $2,741.55  360
+23180 26 Midlevel Remove collar bone lesion  $2,081.30  969
+23180 26 Remove collar bone lesion  $2,448.60  969
+23180  PARTIAL EXC BONE; CLAVICLE  $2,448.60  360
+23182 26 Midlevel Remove shoulder blade lesion  $2,029.55  969
+23182 26 Remove shoulder blade lesion  $2,387.70  969
+23182  PARTIAL EXC BONE; SCAPULA  $2,387.70  360
+23184 26 Midlevel Remove humerus lesion  $2,272.30  969
+23184 26 Remove humerus lesion  $2,673.30  969
+23184  PARTIAL EXC BONE; PROX HUMERUS  $2,673.30  360
+23190 26 Partial removal of scapula  $2,052.75  969
+23190 26 Midlevel Partial removal of scapula  $1,744.85  969
+23190  OSTECTOMY OF SCAPULA PARTIAL  $2,052.75  360
+23195 26 Midlevel Removal of head of humerus  $2,322.30  969
+23195 26 Removal of head of humerus  $2,732.10  969
+23195  RESECT HUMERAL HEAD  $2,732.10  360
+23200 26 Midlevel Removal of collar bone  $4,520.50  969
+23200 26 Removal of collar bone  $5,318.25  969
+23200  Removal of collar bone  $5,318.25  360
+23210 26 Removal of shoulder blade  $6,233.85  969
+23210 26 Midlevel Removal of shoulder blade  $5,298.75  969
+23210  Removal of shoulder blade  $6,233.85  360
+23220 26 Midlevel Partial removal of humerus  $5,809.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+23220 26 Partial removal of humerus  $6,834.45  969
+23220  Partial removal of humerus  $6,834.45  360
+23330 26 Remove shoulder foreign body  $552.30  969
+23330 26 Midlevel Remove shoulder foreign body  $469.45  969
+23330  REM FB SHOULDER; SQ  $552.30  360
+23350 26 Injection for shoulder x-ray  $184.80  969
+23350 26 Midlevel Injection for shoulder x-ray  $157.10  969
+23350  SHOULDER ARTHROGRAM INJ  $184.80  360
+23395 26 Midlevel Muscle transfer,shoulder/arm  $3,978.75  969
+23395 26 Muscle transfer,shoulder/arm  $4,680.90  969
+23395  MUSCLE TRANSF UARM/SHLDR; SGL  $4,680.90  360
+23397 26 Muscle transfers  $4,146.45  969
+23397 26 Midlevel Muscle transfers  $3,524.50  969
+23397  MUSCLE TRANSF U ARM/SHLDR; MULTI  $4,146.45  360
+23400 26 Fixation of shoulder blade  $3,524.85  969
+23400 26 Midlevel Fixation of shoulder blade  $2,996.10  969
+23400  SCAPULOPEXY  $3,524.85  360
+23405 26 Midlevel Incision of tendon & muscle  $1,940.30  969
+23405 26 Incision of tendon & muscle  $2,282.70  969
+23405  TENOMYOTOMY SHOULDER; SINGLE  $2,282.70  360
+23406 26 Midlevel Incise tendon(s) & muscle(s)  $2,401.70  969
+23406 26 Incise tendon(s) & muscle(s)  $2,825.55  969
+23406  TENOMYOT SHOULDER; MULTI  $2,825.55  360
+23410 26 Midlevel Repair rotator cuff, acute  $2,541.85  969
+23410 26 Repair rotator cuff, acute  $2,990.40  969
+23410  OPEN REPAIR ROTATOR CUFF  $2,990.40  360
+23412 26 Midlevel Repair rotator cuff, chronic  $2,640.90  969
+23412 26 Repair rotator cuff, chronic  $3,106.95  969
+23412  REPAIR ROTATOR CUFF; CHRONIC  $3,106.95  360
+23415 26 Release of shoulder ligament  $2,523.15  969
+23415 26 Midlevel Release of shoulder ligament  $2,144.70  969
+23415  CORACOACROMIAL LIGAMENT RELEASE  $2,523.15  360
+23420 26 Midlevel Repair of shoulder  $2,997.00  969
+23420 26 Repair of shoulder  $3,525.90  969
+23420  RECONSTR RC AVULSION CHRONIC  $3,525.90  360
+23430 26 Repair biceps tendon  $2,712.15  969
+23430 26 Midlevel Repair biceps tendon  $2,305.35  969
+23430  TENODESIS LG TENDON OF BICEPS  $2,712.15  360
+23440 26 Remove/transplant tendon  $2,748.90  969
+23440 26 Midlevel Remove/transplant tendon  $2,336.55  969
+23440  RESECT/TRANSPL BICEPS LG TENDON  $2,748.90  360
+23450 26 Repair shoulder capsule  $3,442.95  969
+23450 26 Midlevel Repair shoulder capsule  $2,926.50  969
+23450  CAPSULORRHAPHY; PUTTI-PLATT/MAGNUS  $3,442.95  360
+23455 26 Midlevel Repair shoulder capsule  $3,102.35  969
+23455 26 Repair shoulder capsule  $3,649.80  969
+23455  CAPSULORRHAPHY; BANKART  $3,649.80  360
+23460 26 Repair shoulder capsule  $3,961.65  969
+23460 26 Midlevel Repair shoulder capsule  $3,367.40  969
+23460  CAPSULORRHAPHY ANTERIOR W BB  $3,961.65  360
+23462 26 Repair shoulder capsule  $3,897.60  969
+23462 26 Midlevel Repair shoulder capsule  $3,312.95  969
+23462  CAPSULORRHAPHY ANT; W CPT  $3,897.60  360
+23465 26 Repair shoulder capsule  $4,071.90  969
+23465 26 Midlevel Repair shoulder capsule  $3,461.10  969
+23465  CAPSULORRHAPHY GHJ POSTERIOR  $4,071.90  360
+23466 26 Midlevel Repair shoulder capsule  $3,469.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+23466 26 Repair shoulder capsule  $4,081.35  969
+23466  CAPSULORRHAPHY GHJ MULTIDIR
+UNSTABLE
+ $4,081.35  360
+23470 26 Reconstruct shoulder joint  $4,399.50  969
+23470 26 Midlevel Reconstruct shoulder joint  $3,739.60  969
+23470  Reconstruct shoulder joint  $4,399.50  360
+23472 26 Midlevel Reconstruct shoulder joint  $4,632.05  969
+23472 26 Reconstruct shoulder joint  $5,449.50  969
+23472  Reconstruct shoulder joint  $5,449.50  360
+23473  REVIS RECONST SHOULDER JOINT  $5,322.10  360
+23474  REVIS RECONST SHOULDER JOINT  $5,742.35  360
+23480 26 Midlevel Revision of collar bone  $2,528.45  969
+23480 26 Revision of collar bone  $2,974.65  969
+23480  OSTEOTOMY CLAVICLE W OR WO INT FIX  $2,974.65  360
+23485 26 Revision of collar bone  $3,490.20  969
+23485 26 Midlevel Revision of collar bone  $2,966.65  969
+23485  OSTEOTOMY CLAVICLE; W BONE GRAFT  $3,490.20  360
+23490 26 Reinforce clavicle  $3,223.50  969
+23490 26 Midlevel Reinforce clavicle  $2,739.95  969
+23490  NAIL/PIN/PLATE/WIRE; CLAVICLE  $3,223.50  360
+23491 26 Reinforce shoulder bones  $3,682.35  969
+23491 26 Midlevel Reinforce shoulder bones  $3,130.00  969
+23491  NAIL/PIN/PLATE/WIRE; PROX HUMERUS  $3,682.35  360
+23500 26 Treat clavicle fracture  $794.85  969
+23500 26 Midlevel Treat clavicle fracture  $675.60  969
+23500  CL TX CLAVICULAR FX; WO MANIP  $794.85  360
+23505 26 Midlevel Treat clavicle fracture  $1,006.75  969
+23505 26 Treat clavicle fracture  $1,184.40  969
+23505  CL TX CLAVICULAR FX; W MANIP  $1,184.40  360
+23515 26 Midlevel Treat clavicle fracture  $286.80  969
+23515 26 Treat clavicle fracture  $337.05  969
+23515  TREAT CLAVICLE FRACTURE  $2,610.30  360
+23520 26 Treat clavicle dislocation  $832.65  969
+23520 26 Midlevel Treat clavicle dislocation  $707.75  969
+23520  CL TX SCLAV DISLOC WO MANIP  $832.65  360
+23525 26 Treat clavicle dislocation  $1,249.50  969
+23525 26 Midlevel Treat clavicle dislocation  $1,062.10  969
+23525  CL TX SCCLAV  DISLOC W MANIP  $1,249.50  360
+23530 26 Treat clavicle dislocation  $2,044.35  969
+23530 26 Midlevel Treat clavicle dislocation  $1,737.70  969
+23530  OP TX SCLAV DISL ACUTE/CHR  $2,044.35  360
+23532 26 Midlevel Treat clavicle dislocation  $1,917.10  969
+23532 26 Treat clavicle dislocation  $2,255.40  969
+23532  OP TX SCLAV DISLOC W FASC GRFT  $2,255.40  360
+23540 26 Treat clavicle dislocation  $811.65  969
+23540 26 Midlevel Treat clavicle dislocation  $689.90  969
+23540  CL TX  ACLAV DISLOC; WO MANIP  $811.65  360
+23545 26 Treat clavicle dislocation  $1,100.40  969
+23545 26 Midlevel Treat clavicle dislocation  $935.35  969
+23545  CL TX ACLAV DISLOC; W MANIP  $1,100.40  360
+23550 26 Midlevel Treat clavicle dislocation  $1,756.45  969
+23550 26 Treat clavicle dislocation  $2,066.40  969
+23550  OP TX ACLAV DISLOC ACUTE/CHRONIC  $2,066.40  360
+23552 26 Midlevel Treat clavicle dislocation  $2,028.65  969
+23552 26 Treat clavicle dislocation  $2,386.65  969
+23552  OP TX ACLAV DISLOC W GRAFT  $2,386.65  360
+23570 26 Midlevel Treat shoulder blade fx  $725.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+23570 26 Treat shoulder blade fx  $853.65  969
+23570  CL TX SCAPULAR FX; WO MANIP  $853.65  360
+23575 26 Treat shoulder blade fx  $1,340.85  969
+23575 26 Midlevel Treat shoulder blade fx  $1,139.70  969
+23575  Treat shoulder blade fx  $1,340.85  360
+23585 26 Midlevel Treat scapula fracture  $3,028.25  969
+23585 26 Treat scapula fracture  $3,562.65  969
+23585  TREAT SCAPULA FRACTURE  $3,562.65  360
+23600 26 Treat humerus fracture  $1,088.85  969
+23600 26 Midlevel Treat humerus fracture  $925.50  969
+23600  CL TX PROX HUMERAL FX; WO MANIP  $1,088.85  360
+23605 26 Midlevel Treat humerus fracture  $1,308.40  969
+23605 26 Treat humerus fracture  $1,539.30  969
+23605  CL TX PROX HUMERAL  FX; W MANIP  $1,539.30  360
+23615 26 Midlevel Treat humerus fracture  $2,731.05  969
+23615 26 Treat humerus fracture  $3,213.00  969
+23615  OPEN TX PROXIMAL HUMERAL FRACTURE  $3,213.00  360
+23616 26 Treat humerus fracture  $4,543.35  969
+23616 26 Midlevel Treat humerus fracture  $3,861.85  969
+23616  OPEN PROX HUMERAL FRACT PROSTH
+RPLCMT
+ $4,543.35  360
+23620 26 Treat humerus fracture  $919.80  969
+23620 26 Midlevel Treat humerus fracture  $781.85  969
+23620  CL TX GR TUBEROSITY FX; WO MANIP  $919.80  360
+23625 26 Midlevel Treat humerus fracture  $1,077.25  969
+23625 26 Treat humerus fracture  $1,267.35  969
+23625  CL TX GR TUBEROSITY FX; W MANIP  $1,267.35  360
+23630 26 Midlevel Treat humerus fracture  $2,403.50  969
+23630 26 Treat humerus fracture  $2,827.65  969
+23630  OPEN TX GRTER HUMERAL TUBEROSITY
+FRACT
+ $2,827.65  360
+23650 26 Midlevel Treat shoulder dislocation  $863.05  969
+23650 26 Treat shoulder dislocation  $1,015.35  969
+23650  Treat shoulder dislocation  $1,015.35  360
+23655 26 Midlevel Treat shoulder dislocation  $1,211.10  969
+23655 26 Treat shoulder dislocation  $1,424.85  969
+23655  Treat shoulder dislocation  $1,424.85  360
+23660 26 Treat shoulder dislocation  $2,114.70  969
+23660 26 Midlevel Treat shoulder dislocation  $1,797.50  969
+23660  OPEN TX ACUTE SHOULDER DISLOCAT  $2,114.70  360
+23665 26 Treat dislocation/fracture  $1,421.70  969
+23665 26 Midlevel Treat dislocation/fracture  $1,208.45  969
+23665  CL TX SHLDR DISLOC & FX GT; W MAN  $1,421.70  360
+23670 26 Midlevel Treat dislocation/fracture  $2,683.75  969
+23670 26 Treat dislocation/fracture  $3,157.35  969
+23670  OPEN TX SHLDER DISLC W HUMERAL
+TUBEROSITY FX
+ $3,157.35  360
+23675 26 Treat dislocation/fracture  $1,802.85  969
+23675 26 Midlevel Treat dislocation/fracture  $1,532.40  969
+23675  CL TX SHDR DISLOC W NK FX W MANIP  $1,802.85  360
+23680 26 Treat dislocation/fracture  $3,364.20  969
+23680 26 Midlevel Treat dislocation/fracture  $2,859.55  969
+23680  OPEN TX SHLDER DISLC W NECK FRACTURE  $3,364.20  360
+23700 26 Fixation of shoulder  $706.65  969
+23700 26 Midlevel Fixation of shoulder  $600.65  969
+23700  MANIP SHLDR JOINT UNDER ANESTH  $706.65  360
+23800 26 Midlevel Fusion of shoulder joint  $3,165.70  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+23800 26 Fusion of shoulder joint  $3,724.35  969
+23800  ARTHRODESIS SHOULDER JOINT;  $3,724.35  360
+23802 26 Midlevel Fusion of shoulder joint  $3,938.60  969
+23802 26 Fusion of shoulder joint  $4,633.65  969
+23802  ARTHRODESIS SHLDR JNT; W AG  $4,633.65  360
+23900 26 Amputation of arm & girdle  $4,984.35  969
+23900 26 Midlevel Amputation of arm & girdle  $4,236.70  969
+23900  Amputation of arm & girdle  $4,984.35  360
+23920 26 Midlevel Amputation at shoulder joint  $3,442.35  969
+23920 26 Amputation at shoulder joint  $4,049.85  969
+23920  Amputation at shoulder joint  $4,049.85  360
+23921 26 Amputation follow-up surgery  $1,545.60  969
+23921 26 Midlevel Amputation follow-up surgery  $1,313.75  969
+23921  AMPUTATION 2 FOLLOW-UP  $1,545.60  360
+23929  Shoulder surgery procedure  $429.80  360
+23930 26 Drainage of arm lesion  $784.35  969
+23930 26 Midlevel Drainage of arm lesion  $666.70  969
+23930  Drainage of arm lesion  $784.35  360
+23931 26 Midlevel Drainage of arm bursa  $491.75  969
+23931 26 Drainage of arm bursa  $578.55  969
+23931  INF BURSA I&D - UA/ELBOW  $578.55  360
+23935 26 Midlevel Drain arm/elbow bone lesion  $1,554.75  969
+23935 26 Drain arm/elbow bone lesion  $1,829.10  969
+23935  DEEP INC W OBC - ELBOW  $1,829.10  360
+24000 26 Midlevel Exploratory elbow surgery  $1,468.15  969
+24000 26 Exploratory elbow surgery  $1,727.25  969
+24000  EXPL INF/REM FB - ELBOW  $1,727.25  360
+24006 26 Midlevel Release elbow joint  $2,198.25  969
+24006 26 Release elbow joint  $2,586.15  969
+24006  CAPSULAR RELEASE - ELBOW  $2,586.15  360
+24065 26 Biopsy arm/elbow soft tissue  $615.30  969
+24065 26 Midlevel Biopsy arm/elbow soft tissue  $523.00  969
+24065  ST BX U ARM/ELB; SUPERF  $615.30  360
+24066 26 Midlevel Biopsy arm/elbow soft tissue  $1,262.00  969
+24066 26 Biopsy arm/elbow soft tissue  $1,484.70  969
+24066  DEEP ST BX - UA OR ELBOW  $1,484.70  360
+24071  EXC ARM/ELBOW LES SC 3 CM/>  $1,485.75  360
+24073  EX ARM/ELBOW TUM DEEP 5 CM/>  $2,532.60  360
+24075 26 Midlevel Remove arm/elbow lesion  $1,014.75  969
+24075 26 Remove arm/elbow lesion  $1,193.85  969
+24075  EXC ARM/ELBOW LES SC < 3 CM  $1,193.85  360
+24076 26 Remove arm/elbow lesion  $1,957.20  969
+24076 26 Midlevel Remove arm/elbow lesion  $1,663.60  969
+24076  EX ARM/ELBOW TUM DEEP < 5 CM  $1,957.20  360
+24077 26 Midlevel Remove tumor of arm/elbow  $3,177.30  969
+24077 26 Remove tumor of arm/elbow  $3,738.00  969
+24077  RESECT ARM/ELBOW TUM < 5 CM  $3,738.00  360
+24079  RESECT ARM/ELBOW TUM 5 CM/>  $4,863.60  360
+24100 26 Biopsy elbow joint lining  $1,500.45  969
+24100 26 Midlevel Biopsy elbow joint lining  $1,275.40  969
+24100  SYNOVIAL BX OF ELBOW  $1,500.45  360
+24101 26 Midlevel Explore/treat elbow joint  $1,536.90  969
+24101 26 Explore/treat elbow joint  $1,808.10  969
+24101  ELBOW JOINT EXPLORATION  $1,808.10  360
+24102 26 Midlevel Remove elbow joint lining  $1,896.55  969
+24102 26 Remove elbow joint lining  $2,231.25  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24102  SYNOVECTOMY OF ELBOW  $2,231.25  360
+24105 26 Midlevel Removal of elbow bursa  $1,069.20  969
+24105 26 Removal of elbow bursa  $1,257.90  969
+24105  EXCISE OLECRANON BURSA  $1,257.90  360
+24110 26 Midlevel Remove humerus lesion  $1,803.75  969
+24110 26 Remove humerus lesion  $2,122.05  969
+24110  EXCISE CYST/TUMOR - HUMERUS  $2,122.05  360
+24115 26 Midlevel Remove/graft bone lesion  $2,264.25  969
+24115 26 Remove/graft bone lesion  $2,663.85  969
+24115  EXC HUMERUS CYST/TUMOR W AUTOGRFT  $2,663.85  360
+24116 26 Midlevel Remove/graft bone lesion  $2,655.20  969
+24116 26 Remove/graft bone lesion  $3,123.75  969
+24116  EXC HUMERUS CYST/TUMOR W ALLOGRFT  $3,123.75  360
+24120 26 Remove elbow lesion  $1,912.05  969
+24120 26 Midlevel Remove elbow lesion  $1,625.25  969
+24120  EXC CYST/TUMOR - RADIUS  $1,912.05  360
+24125 26 Midlevel Remove/graft bone lesion  $1,899.25  969
+24125 26 Remove/graft bone lesion  $2,234.40  969
+24125  EXC CYST/TUMOR RADIUS HD W AUTOGRFT  $2,234.40  360
+24126 26 Remove/graft bone lesion  $2,344.65  969
+24126 26 Midlevel Remove/graft bone lesion  $1,992.95  969
+24126  EXC CYST/TUMOR RADIUS HD W ALLOGRFT  $2,344.65  360
+24130 26 Removal of head of radius  $1,839.60  969
+24130 26 Midlevel Removal of head of radius  $1,563.65  969
+24130  EXCISION RADIAL HEAD  $1,839.60  360
+24134 26 Removal of arm bone lesion  $2,711.10  969
+24134 26 Midlevel Removal of arm bone lesion  $2,304.45  969
+24134  SEQUESTRECT SHAFT/DISTAL HUMERUS  $2,711.10  360
+24136 26 Remove radius bone lesion  $2,250.15  969
+24136 26 Midlevel Remove radius bone lesion  $1,912.65  969
+24136  SEQUESTRECT RADIAL HEAD OR NECK  $2,250.15  360
+24138 26 Remove elbow bone lesion  $2,433.90  969
+24138 26 Midlevel Remove elbow bone lesion  $2,068.80  969
+24138  SEQUESTRECT OLECRANON PROCESS  $2,433.90  360
+24140 26 Partial removal of arm bone  $2,564.10  969
+24140 26 Midlevel Partial removal of arm bone  $2,179.50  969
+24140  PARTIAL EXCISION - HUMERUS BONE  $2,564.10  360
+24145 26 Partial removal of radius  $2,154.60  969
+24145 26 Midlevel Partial removal of radius  $1,831.40  969
+24145  PARTIAL EXC BONE - RADIAL HD/NK  $2,154.60  360
+24147 26 Midlevel Partial removal of elbow  $1,924.25  969
+24147 26 Partial removal of elbow  $2,263.80  969
+24147  PART EXC OLECRANON PROCESS BONE  $2,263.80  360
+24149 26 Radical resection of elbow  $4,254.60  969
+24149 26 Midlevel Radical resection of elbow  $3,616.40  969
+24149  RAD RESECT ELBOW CAPS/SR BONE W RELS  $4,254.60  360
+24150 26 Midlevel Extensive humerus surgery  $4,670.45  969
+24150 26 Extensive humerus surgery  $5,494.65  969
+24150  Extensive humerus surgery  $5,494.65  360
+24152 26 Extensive radius surgery  $4,725.00  969
+24152 26 Midlevel Extensive radius surgery  $4,016.25  969
+24152  RESECT RADIUS TUMOR  $4,725.00  360
+24155 26 Removal of elbow joint  $3,089.10  969
+24155 26 Midlevel Removal of elbow joint  $2,625.75  969
+24155  REMOVE ELBOW JOINT  $3,089.10  360
+24160 26 Midlevel Remove elbow joint implant  $1,864.45  969
+24160 26 Remove elbow joint implant  $2,193.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24160  REMOVE ELBOW JOINT IMPLANT  $2,193.45  360
+24164 26 Midlevel Remove radius head implant  $1,528.85  969
+24164 26 Remove radius head implant  $1,798.65  969
+24164  REMOVE RADIUS HEAD IMPLANT  $1,798.65  360
+24200 26 Removal of arm foreign body  $504.00  969
+24200 26 Midlevel Removal of arm foreign body  $428.40  969
+24200  REM FB UP ARM OR ELBOW; SQ  $504.00  360
+24201 26 Removal of arm foreign body  $1,324.05  969
+24201 26 Midlevel Removal of arm foreign body  $1,125.45  969
+24201  DEEP REM FB FROM UA/ELBOW  $1,324.05  360
+24220 26 Injection for elbow x-ray  $244.65  969
+24220 26 Midlevel Injection for elbow x-ray  $207.95  969
+24220  ELBOW ARTHROGRAM INJ  $244.65  360
+24300 26 Manipulate elbow w/anesth  $1,478.40  969
+24300 26 Midlevel Manipulate elbow w/anesth  $1,256.65  969
+24300  MANIP ELBOW W ANESTH  $1,478.40  360
+24301 26 Muscle/tendon transfer  $2,733.15  969
+24301 26 Midlevel Muscle/tendon transfer  $2,323.20  969
+24301  SGL MSCL TRANSF - UA/ELBOW  $2,733.15  360
+24305 26 Arm tendon lengthening  $2,101.05  969
+24305 26 Midlevel Arm tendon lengthening  $1,785.90  969
+24305  LENGTHEN EA TENDON - UA/ELBOW  $2,101.05  360
+24310 26 Revision of arm tendon  $1,728.30  969
+24310 26 Midlevel Revision of arm tendon  $1,469.05  969
+24310  OP REVISN TENDON - ELB TO SHLDR  $1,728.30  360
+24320 26 Midlevel Repair of arm tendon  $2,400.85  969
+24320 26 Repair of arm tendon  $2,824.50  969
+24320  RPR TENDON W MSCL TRANSF - ELB TO
+SHLDR
+ $2,824.50  360
+24330 26 Midlevel Revision of arm muscles  $2,207.15  969
+24330 26 Revision of arm muscles  $2,596.65  969
+24330  ELBOW FLEXOR-PLSTY  $2,596.65  360
+24331 26 Midlevel Revision of arm muscles  $2,272.30  969
+24331 26 Revision of arm muscles  $2,673.30  969
+24331  ELBOW FLEXOR-PLSTY W EXT ADVANCMNT  $2,673.30  360
+24332 26 Midlevel Tenolysis, triceps  $1,879.60  969
+24332 26 Tenolysis, triceps  $2,211.30  969
+24332  TENOLYSIS TRICEPS  $2,211.30  360
+24340 26 Midlevel Repair of biceps tendon  $1,893.90  969
+24340 26 Repair of biceps tendon  $2,228.10  969
+24340  TENODESIS OF BICEPS TENDON AT ELBOW  $2,228.10  360
+24341 26 Midlevel Repair arm tendon/muscle  $2,299.95  969
+24341 26 Repair arm tendon/muscle  $2,705.85  969
+24341  REPAIR UA/ELBOW TENDON/MUSCLE  $2,705.85  360
+24342 26 Midlevel Repair of ruptured tendon  $2,403.50  969
+24342 26 Repair of ruptured tendon  $2,827.65  969
+24342  REINSERT RUPTRD BIC/TRIC TENDON  $2,827.65  360
+24343 26 Midlevel Repr elbow lat ligmnt w/tiss  $2,173.25  969
+24343 26 Repr elbow lat ligmnt w/tiss  $2,556.75  969
+24343  REPR ELBOW LAT LIGMNT W/TISS  $2,556.75  360
+24344 26 Midlevel Reconstruct elbow lat ligmnt  $3,399.55  969
+24344 26 Reconstruct elbow lat ligmnt  $3,999.45  969
+24344  RECONSTR ELBOW W TEND GRFT  $3,999.45  360
+24345 26 Repr elbw med ligmnt w/tissu  $2,541.00  969
+24345 26 Midlevel Repr elbw med ligmnt w/tissu  $2,159.85  969
+24345  REPR ELBW MED LIGMNT W LCL TISS  $2,541.00  360
+24346 26 Midlevel Reconstruct elbow med ligmnt  $3,384.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24346 26 Reconstruct elbow med ligmnt  $3,981.60  969
+24346  RECONSTR ELBOW ML W GRFT  $3,981.60  360
+24357  REPAIR ELBOW PERC  $1,607.55  360
+24358  REPAIR ELBOW W/DEB OPEN  $1,896.30  360
+24359  REPAIR ELBOW DEB/ATTCH OPEN  $2,387.70  360
+24360 26 Reconstruct elbow joint  $3,260.25  969
+24360 26 Midlevel Reconstruct elbow joint  $2,771.20  969
+24360  ELBOW ARTHROPLSTY W MEMBRANE  $3,260.25  360
+24361 26 Midlevel Reconstruct elbow joint  $3,105.90  969
+24361 26 Reconstruct elbow joint  $3,654.00  969
+24361  ELBOW ARTHROPLSTY W D HUM PROSTH
+REPL
+ $3,654.00  360
+24362 26 Reconstruct elbow joint  $3,848.25  969
+24362 26 Midlevel Reconstruct elbow joint  $3,271.00  969
+24362  ELBOW ARTHROPLSTY W IMPL AND
+RECONSTR
+ $3,848.25  360
+24363 26 Midlevel Replace elbow joint  $4,629.40  969
+24363 26 Replace elbow joint  $5,446.35  969
+24363  ELBOW ARTHROPLSTY W PROSTH
+REPLACEMNT
+ $5,446.35  360
+24365 26 Reconstruct head of radius  $2,314.20  969
+24365 26 Midlevel Reconstruct head of radius  $1,967.05  969
+24365  RADIAL HEAD ARTHROPLASTY  $2,314.20  360
+24366 26 Reconstruct head of radius  $2,473.80  969
+24366 26 Midlevel Reconstruct head of radius  $2,102.75  969
+24366  RADIAL HD ARTHROPLSTY W IMPLANT  $2,473.80  360
+24370  REVISE RECONST ELBOW JOINT  $5,042.50  360
+24371  REVISE RECONST ELBOW JOINT  $5,800.45  360
+24400 26 Midlevel Revision of humerus  $2,535.60  969
+24400 26 Revision of humerus  $2,983.05  969
+24400  HUMERUS OSTEOTOMY  $2,983.05  360
+24410 26 Revision of humerus  $3,467.10  969
+24410 26 Midlevel Revision of humerus  $2,947.05  969
+24410  MULTI HUM SHFT OSTEOTMY W REALIGNM  $3,467.10  360
+24420 26 Midlevel Revision of humerus  $3,054.15  969
+24420 26 Revision of humerus  $3,593.10  969
+24420  SHORTEN OR LENGTHEN HUMERUS  $3,593.10  360
+24430 26 Midlevel Repair of humerus  $3,268.35  969
+24430 26 Repair of humerus  $3,845.10  969
+24430  REPAIR HUMERUS MALUNION WO GRAFT  $3,845.10  360
+24435 26 Midlevel Repair humerus with graft  $3,327.25  969
+24435 26 Repair humerus with graft  $3,914.40  969
+24435  REPAIR HUMERUS MALUNION W
+AUTOGRAFT
+ $3,914.40  360
+24470 26 Midlevel Revision of elbow joint  $2,034.90  969
+24470 26 Revision of elbow joint  $2,394.00  969
+24470  HEMIPIPHYSEAL ARREST DISTAL HUMERUS  $2,394.00  360
+24495 26 Midlevel Decompression of forearm  $2,032.20  969
+24495 26 Decompression of forearm  $2,390.85  969
+24495  FOREARM DECOMPRESSN FAXSCIOTOMY  $2,390.85  360
+24498 26 Midlevel Reinforce humerus  $2,676.60  969
+24498 26 Reinforce humerus  $3,148.95  969
+24498  NAIL PIN OR WIRE HUMERUS  $3,148.95  360
+24500 26 Midlevel Treat humerus fracture  $988.90  969
+24500 26 Treat humerus fracture  $1,163.40  969
+24500  CL TX HUMERUS FX WO MANIP  $1,163.40  360
+24505 26 Midlevel Treat humerus fracture  $1,390.50  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24505 26 Treat humerus fracture  $1,635.90  969
+24505  CL TX HUMERUS FX W MANIP  $1,635.90  360
+24515 26 Treat humerus fracture  $3,182.55  969
+24515 26 Midlevel Treat humerus fracture  $2,705.15  969
+24515  OP TX HUMERUS SHFT FX W PLATE/SCREWS  $3,182.55  360
+24516 26 Midlevel Treat humerus fracture  $2,657.85  969
+24516 26 Treat humerus fracture  $3,126.90  969
+24516  TX HUMERUS SH FX W IMLANT  $3,126.90  360
+24530 26 Treat humerus fracture  $1,234.80  969
+24530 26 Midlevel Treat humerus fracture  $1,049.60  969
+24530  CL TX SC/TC HUMERUS FX WO MANIPL  $1,234.80  360
+24535 26 Midlevel Treat humerus fracture  $1,745.75  969
+24535 26 Treat humerus fracture  $2,053.80  969
+24535  CL TX SC/TX HUMERUS SHFT FX W MANIP  $2,053.80  360
+24538 26 Treat humerus fracture  $2,695.35  969
+24538 26 Midlevel Treat humerus fracture  $2,291.05  969
+24538  PERC FIX SC/TC HUMERUS FX  $2,695.35  360
+24545 26 Midlevel Treat humerus fracture  $2,864.95  969
+24545 26 Treat humerus fracture  $3,370.50  969
+24545  TREAT HUMERUS FRACTURE WO EXTN  $3,370.50  360
+24546 26 Treat humerus fracture  $3,788.40  969
+24546 26 Midlevel Treat humerus fracture  $3,220.15  969
+24546  TREAT HUMERUS FRACTURE W EXTN  $3,788.40  360
+24560 26 Treat humerus fracture  $1,027.95  969
+24560 26 Midlevel Treat humerus fracture  $873.75  969
+24560  CL TX EC HUMERUS FX WO MANIP  $1,027.95  360
+24565 26 Treat humerus fracture  $1,746.15  969
+24565 26 Midlevel Treat humerus fracture  $1,484.25  969
+24565  CL TX EC HUMERUS FX W MANIP  $1,746.15  360
+24566 26 Midlevel Treat humerus fracture  $2,202.70  969
+24566 26 Treat humerus fracture  $2,591.40  969
+24566  PERC FIX EP HUMERUS FX W MANIP  $2,591.40  360
+24575 26 Midlevel Treat humerus fracture  $2,263.40  969
+24575 26 Treat humerus fracture  $2,662.80  969
+24575  TREAT HUMERUS EPICONDYLAR FRACTURE  $2,662.80  360
+24576 26 Treat humerus fracture  $1,090.95  969
+24576 26 Midlevel Treat humerus fracture  $927.30  969
+24576  CL TX C HUMERUS FX WO MANIP  $1,090.95  360
+24577 26 Treat humerus fracture  $1,797.60  969
+24577 26 Midlevel Treat humerus fracture  $1,527.95  969
+24577  CL TX C HUMERUS FX W MANIP  $1,797.60  360
+24579 26 Treat humerus fracture  $3,031.35  969
+24579 26 Midlevel Treat humerus fracture  $2,576.65  969
+24579  TREAT HUMERUS CONDYLAR FRACTURE  $3,031.35  360
+24582 26 Midlevel Treat humerus fracture  $2,474.90  969
+24582 26 Treat humerus fracture  $2,911.65  969
+24582  PERC SK FIX HUMERAL C FX; W MANIP  $2,911.65  360
+24586 26 Midlevel Treat elbow fracture  $3,360.25  969
+24586 26 Treat elbow fracture  $3,953.25  969
+24586  OP TX ELBOW PA FX/DISLOC  $3,953.25  360
+24587 26 Midlevel Treat elbow fracture  $3,344.20  969
+24587 26 Treat elbow fracture  $3,934.35  969
+24587  OP TX PA ELBOW FX/DISLOC W IMPL  $3,934.35  360
+24600 26 Midlevel Treat elbow dislocation  $1,016.55  969
+24600 26 Treat elbow dislocation  $1,195.95  969
+24600  RX CL ELBOW DISLOC WO ANESTH  $1,195.95  360
+24605 26 Midlevel Treat elbow dislocation  $1,436.90  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24605 26 Treat elbow dislocation  $1,690.50  969
+24605  Treat elbow dislocation  $1,690.50  360
+24615 26 Treat elbow dislocation  $2,578.80  969
+24615 26 Midlevel Treat elbow dislocation  $2,192.00  969
+24615  OP TX ACUTE/CHRONIC ELBOW DISLOC  $2,578.80  360
+24620 26 Treat elbow fracture  $1,995.00  969
+24620 26 Midlevel Treat elbow fracture  $1,695.75  969
+24620  CL TX MONTEGGIA ELB FX W MANIP  $1,995.00  360
+24635 26 Treat elbow fracture  $2,497.95  969
+24635 26 Midlevel Treat elbow fracture  $2,123.25  969
+24635  TREAT ELBOW FRACTURE  $2,497.95  360
+24640 26 Midlevel Treat elbow dislocation  $283.80  969
+24640 26 Treat elbow dislocation  $333.90  969
+24640  Treat elbow dislocation  $333.90  360
+24650 26 Midlevel Treat radius fracture  $729.15  969
+24650 26 Treat radius fracture  $857.85  969
+24650  CL  TX RADIAL HD/NECK FX; WO MANIP  $857.85  360
+24655 26 Midlevel Treat radius fracture  $1,228.10  969
+24655 26 Treat radius fracture  $1,444.80  969
+24655  CL TX RADIAL HD/NECK FX; W MANIP  $1,444.80  360
+24665 26 Midlevel Treat radius fracture  $2,005.45  969
+24665 26 Treat radius fracture  $2,359.35  969
+24665  OPEN TX RADIAL HEAD/NECK FRACTURE  $2,359.35  360
+24666 26 Treat radius fracture  $2,657.55  969
+24666 26 Midlevel Treat radius fracture  $2,258.90  969
+24666  OPEN TX RADIAL HEAD/NECK FRACTURE
+PROSTH
+ $2,657.55  360
+24670 26 Treat ulnar fracture  $940.80  969
+24670 26 Midlevel Treat ulnar fracture  $799.70  969
+24670  CLOSED TX ULNAR FRACTURE PROXIMAL
+END WO MNP
+ $940.80  360
+24675 26 Treat ulnar fracture  $1,506.75  969
+24675 26 Midlevel Treat ulnar fracture  $1,280.75  969
+24675  CLOSED TX ULNAR FRACTURE PROXIMAL
+END W MNP
+ $1,506.75  360
+24685 26 Treat ulnar fracture  $2,369.85  969
+24685 26 Midlevel Treat ulnar fracture  $2,014.35  969
+24685  OPEN TX ULNAR FRACTURE PROXIMAL END  $2,369.85  360
+24800 26 Midlevel Fusion of elbow joint  $2,532.90  969
+24800 26 Fusion of elbow joint  $2,979.90  969
+24800  ELBOW JOINT ARTHRODESIS  $2,979.90  360
+24802 26 Fusion/graft of elbow joint  $3,629.85  969
+24802 26 Midlevel Fusion/graft of elbow joint  $3,085.35  969
+24802  ELBOW JNT ARTHRODESIS W AUTOGFT  $3,629.85  360
+24900 26 Midlevel Amputation of upper arm  $2,241.05  969
+24900 26 Amputation of upper arm  $2,636.55  969
+24900  Amputation of upper arm  $2,636.55  360
+24920 26 Midlevel Amputation of upper arm  $2,087.55  969
+24920 26 Amputation of upper arm  $2,455.95  969
+24920  Amputation of upper arm  $2,455.95  360
+24925 26 Midlevel Amputation follow-up surgery  $1,735.00  969
+24925 26 Amputation follow-up surgery  $2,041.20  969
+24925  AMPUTATION 2' CLOSURE/SCAR REVISE  $2,041.20  360
+24930 26 Midlevel Amputation follow-up surgery  $2,370.50  969
+24930 26 Amputation follow-up surgery  $2,788.80  969
+24930  Amputation follow-up surgery  $2,788.80  360
+24931 26 Amputate upper arm & implant  $2,781.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+24931 26 Midlevel Amputate upper arm & implant  $2,364.25  969
+24931  Amputate upper arm & implant  $2,781.45  360
+24935 26 Midlevel Revision of amputation  $3,124.65  969
+24935 26 Revision of amputation  $3,676.05  969
+24935  Revision of amputation  $3,676.05  360
+24940  Revision of upper arm  $2,740.50  360
+24999  Upper arm/elbow surgery  $429.80  360
+
+[Rows 3001-4000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+25000 26 Incision of tendon sheath  $1,234.80  969
+25000 26 Midlevel Incision of tendon sheath  $1,049.60  969
+25000  INCISION OF TENDON SHEATH  $1,234.80  360
+25001 26 Midlevel Incise flexor carpi radialis  $1,051.35  969
+25001 26 Incise flexor carpi radialis  $1,236.90  969
+25001  INC FTS WRIST  $1,236.90  360
+25020 26 Midlevel Decompress forearm 1 space  $1,788.55  969
+25020 26 Decompress forearm 1 space  $2,104.20  969
+25020  DECOMPRESS FRARM/WRIST; 1 COMPARTM  $2,104.20  360
+25023 26 Midlevel Decompress forearm 1 space  $3,421.85  969
+25023 26 Decompress forearm 1 space  $4,025.70  969
+25023  DECOMPR FARM/WRIST W DEBRIDEM  $4,025.70  360
+25024 26 Midlevel Decompress forearm 2 spaces  $2,416.90  969
+25024 26 Decompress forearm 2 spaces  $2,843.40  969
+25024  DECOMPR FARM/WRIST FLEX & EXT  $2,843.40  360
+25025 26 Midlevel Decompress forearm 2 spaces  $3,759.20  969
+25025 26 Decompress forearm 2 spaces  $4,422.60  969
+25025  DECOMPR FA/WRIST FLEX & EXT W DEBR  $4,422.60  360
+25028 26 Midlevel Drainage of forearm lesion  $1,610.95  969
+25028 26 Drainage of forearm lesion  $1,895.25  969
+25028  DEEP I&D ABSC - FARM/WRIST  $1,895.25  360
+25031 26 Drainage of forearm bursa  $1,332.45  969
+25031 26 Midlevel Drainage of forearm bursa  $1,132.60  969
+25031  INF BURSA I&D - FARM/WRIST  $1,332.45  360
+25035 26 Midlevel Treat forearm bone lesion  $1,851.05  969
+25035 26 Treat forearm bone lesion  $2,177.70  969
+25035  DEEP INC TO BONE OF FOREARM/WRIST  $2,177.70  360
+25040 26 Midlevel Explore/treat wrist joint  $1,744.85  969
+25040 26 Explore/treat wrist joint  $2,052.75  969
+25040  EXPL/TX RADIOCARPAL/MIDCARPAL JNT  $2,052.75  360
+25065 26 Biopsy forearm soft tissues  $602.70  969
+25065 26 Midlevel Biopsy forearm soft tissues  $512.30  969
+25065  ST BX FA/WRIST; SUPERFICIAL  $602.70  360
+25066 26 Biopsy forearm soft tissues  $1,319.85  969
+25066 26 Midlevel Biopsy forearm soft tissues  $1,121.85  969
+25066  DEEP STISS BX FOREARM/WRIST  $1,319.85  360
+25071  EXC FOREARM LES SC 3 CM/>  $1,559.25  360
+25073  EXC FOREARM TUM DEEP 3 CM/>  $1,948.80  360
+25075 26 Midlevel Removal forearm lesion subcu  $995.15  969
+25075 26 Removal forearm lesion subcu  $1,170.75  969
+25075  EXC FOREARM LES SC < 3 CM  $1,170.75  360
+25076 26 Removal forearm lesion deep  $1,882.65  969
+25076 26 Midlevel Removal forearm lesion deep  $1,600.25  969
+25076  EXC FOREARM TUM DEEP < 3 CM  $1,882.65  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25077 26 Remove tumor, forearm/wrist  $3,209.85  969
+25077 26 Midlevel Remove tumor, forearm/wrist  $2,728.35  969
+25077  RESECT FOREARM/WRIST TUM<3CM  $3,209.85  360
+25078  RESECT FORARM/WRIST TUM >=3 CM  $4,293.45  360
+25085 26 Midlevel Incision of wrist capsule  $1,401.25  969
+25085 26 Incision of wrist capsule  $1,648.50  969
+25085  CAPSULOTOMY WRIST  $1,648.50  360
+25100 26 Biopsy of wrist joint  $1,252.65  969
+25100 26 Midlevel Biopsy of wrist joint  $1,064.75  969
+25100  BIOPSY OF WRIST JOINT  $1,252.65  360
+25101 26 Explore/treat wrist joint  $1,464.75  969
+25101 26 Midlevel Explore/treat wrist joint  $1,245.05  969
+25101  WRIST JOINT EXPLORATION  $1,464.75  360
+25105 26 Remove wrist joint lining  $1,757.70  969
+25105 26 Midlevel Remove wrist joint lining  $1,494.05  969
+25105  SYNOVECTOMY WRIST JOINT  $1,757.70  360
+25107 26 Remove wrist joint cartilage  $2,240.70  969
+25107 26 Midlevel Remove wrist joint cartilage  $1,904.60  969
+25107  REPAIR WRIST JOINT CARTILAGE  $2,240.70  360
+25109 26 Midlevel Excise tendon forearm/wrist  $1,648.45  969
+25109 26 Excise tendon forearm/wrist  $1,939.35  969
+25109  EXCISE TENDON FOREARM/WRIST  $1,939.35  360
+25110 26 Remove wrist tendon lesion  $1,254.75  969
+25110 26 Midlevel Remove wrist tendon lesion  $1,066.55  969
+25110  EXC TENDON SHTH LESION - FARM/WRIST  $1,254.75  360
+25111 26 Remove wrist tendon lesion  $1,159.20  969
+25111 26 Midlevel Remove wrist tendon lesion  $985.30  969
+25111  EXC 1' WRIST GANGLION  $1,159.20  360
+25112 26 Reremove wrist tendon lesion  $1,403.85  969
+25112 26 Midlevel Reremove wrist tendon lesion  $1,193.25  969
+25112  EXC RECURRENT WRIST GANGLION  $1,403.85  360
+25115 26 Midlevel Remove wrist/forearm lesion  $2,388.35  969
+25115 26 Remove wrist/forearm lesion  $2,809.80  969
+25115  RAD EXC WRIST BURSA/FARM TEND SHTH  $2,809.80  360
+25116 26 Midlevel Remove wrist/forearm lesion  $1,897.45  969
+25116 26 Remove wrist/forearm lesion  $2,232.30  969
+25116  RAD EXC WRIST/FARM EXTENSORS  $2,232.30  360
+25118 26 Midlevel Excise wrist tendon sheath  $1,179.90  969
+25118 26 Excise wrist tendon sheath  $1,388.10  969
+25118  WRIST SYNOVECTOMY - 1 COMPARTM  $1,388.10  360
+25119 26 Partial removal of ulna  $1,825.95  969
+25119 26 Midlevel Partial removal of ulna  $1,552.05  969
+25119  RESECTION OF DISTAL ULNA  $1,825.95  360
+25120 26 Midlevel Removal of forearm lesion  $1,581.50  969
+25120 26 Removal of forearm lesion  $1,860.60  969
+25120  EXC BN CYST/TUMOR - RADIUS/ULNA  $1,860.60  360
+25125 26 Remove/graft forearm lesion  $2,247.00  969
+25125 26 Midlevel Remove/graft forearm lesion  $1,909.95  969
+25125  EXC CYT/TMR RADS/ULNA W AUTOGRFT  $2,247.00  360
+25126 26 Midlevel Remove/graft forearm lesion  $1,880.50  969
+25126 26 Remove/graft forearm lesion  $2,212.35  969
+25126  EXC CYST/TMR - RADS/ULNA W ALLOGRFT  $2,212.35  360
+25130 26 Midlevel Removal of wrist lesion  $1,384.25  969
+25130 26 Removal of wrist lesion  $1,628.55  969
+25130  EXC BN CYST/TUMOR - CARPAL BONES  $1,628.55  360
+25135 26 Midlevel Remove & graft wrist lesion  $1,756.45  969
+25135 26 Remove & graft wrist lesion  $2,066.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25135  EXC CYST/TMR CARPAL BONES W
+AUTOGRFT
+ $2,066.40  360
+25136 26 Remove & graft wrist lesion  $1,787.10  969
+25136 26 Midlevel Remove & graft wrist lesion  $1,519.05  969
+25136  EXC CYST/TMR CARPAL BONES W
+ALLOGRFT
+ $1,787.10  360
+25145 26 Remove forearm bone lesion  $1,921.50  969
+25145 26 Midlevel Remove forearm bone lesion  $1,633.30  969
+25145  REM BN ABSC/OSTEOMY - FOREARM.WRIST  $1,921.50  360
+25150 26 Partial removal of ulna  $2,065.35  969
+25150 26 Midlevel Partial removal of ulna  $1,755.55  969
+25150  PARTIAL EXCISION OF ULNA BONE  $2,065.35  360
+25151 26 Midlevel Partial removal of radius  $1,852.85  969
+25151 26 Partial removal of radius  $2,179.80  969
+25151  PARTIAL EXC OF RADIUS BONE  $2,179.80  360
+25170 26 Extensive forearm surgery  $5,250.00  969
+25170 26 Midlevel Extensive forearm surgery  $4,462.50  969
+25170  Extensive forearm surgery  $5,250.00  360
+25210 26 Removal of wrist bone  $1,780.80  969
+25210 26 Midlevel Removal of wrist bone  $1,513.70  969
+25210  REMOVAL OF WRIST BONE; 1 BONE  $1,780.80  360
+25215 26 Removal of wrist bones  $2,252.25  969
+25215 26 Midlevel Removal of wrist bones  $1,914.40  969
+25215  CARPECTOMY; ALL BONES PROX ROW  $2,252.25  360
+25230 26 Partial removal of radius  $1,567.65  969
+25230 26 Midlevel Partial removal of radius  $1,332.50  969
+25230  RADIAL STYLOIDECTOMY  $1,567.65  360
+25240 26 Partial removal of ulna  $1,566.60  969
+25240 26 Midlevel Partial removal of ulna  $1,331.60  969
+25240  EXCISION OF DISTAL ULNA  $1,566.60  360
+25246 26 Midlevel Injection for wrist x-ray  $229.35  969
+25246 26 Injection for wrist x-ray  $269.85  969
+25246  WRIST ARTHROGRAPHY INJ  $269.85  360
+25248 26 Midlevel Remove forearm foreign body  $1,309.30  969
+25248 26 Remove forearm foreign body  $1,540.35  969
+25248  DEEP FB REM - FOREARM/WRIST  $1,540.35  360
+25250 26 Midlevel Removal of wrist prosthesis  $1,626.15  969
+25250 26 Removal of wrist prosthesis  $1,913.10  969
+25250  REMOVE WRIST PROSTHESIS  $1,913.10  360
+25251 26 Midlevel Removal of wrist prosthesis  $2,212.50  969
+25251 26 Removal of wrist prosthesis  $2,602.95  969
+25251  COMPLICATED REM WRIST PROSTH  $2,602.95  360
+25259 26 Manipulate wrist w/anesthes  $1,488.90  969
+25259 26 Midlevel Manipulate wrist w/anesthes  $1,265.55  969
+25259  MANIPULATE WRIST W ANESTH  $1,488.90  360
+25260 26 Midlevel Repair forearm tendon/muscle  $1,992.95  969
+25260 26 Repair forearm tendon/muscle  $2,344.65  969
+25260  REP TENDN/MSCL - FARM.WRIST  $2,344.65  360
+25263 26 Midlevel Repair forearm tendon/muscle  $1,974.20  969
+25263 26 Repair forearm tendon/muscle  $2,322.60  969
+25263  REP T/M FLEXOR FA/WRIST; 2' EA  $2,322.60  360
+25265 26 Repair forearm tendon/muscle  $2,764.65  969
+25265 26 Midlevel Repair forearm tendon/muscle  $2,349.95  969
+25265  REP T/M FLEXOR FA/W; 2' W GRAFT  $2,764.65  360
+25270 26 Repair forearm tendon/muscle  $1,846.95  969
+25270 26 Midlevel Repair forearm tendon/muscle  $1,569.90  969
+25270  REP T/M EXTENSOR FA/W ; 1' EA  $1,846.95  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25272 26 Midlevel Repair forearm tendon/muscle  $1,762.70  969
+25272 26 Repair forearm tendon/muscle  $2,073.75  969
+25272  REP T/M EXTENSOR FA/W; 2' EA  $2,073.75  360
+25274 26 Repair forearm tendon/muscle  $2,497.95  969
+25274 26 Midlevel Repair forearm tendon/muscle  $2,123.25  969
+25274  REP TEND/MSCL F/W W FG  $2,497.95  360
+25275 26 Repair forearm tendon sheath  $2,463.30  969
+25275 26 Midlevel Repair forearm tendon sheath  $2,093.80  969
+25275  REP TS FA/WR W FGRAFT  $2,463.30  360
+25280 26 Midlevel Revise wrist/forearm tendon  $1,786.80  969
+25280 26 Revise wrist/forearm tendon  $2,102.10  969
+25280  LENGTH/SH FLEX/EXT TENDON F/W; EA  $2,102.10  360
+25290 26 Midlevel Incise wrist/forearm tendon  $1,420.85  969
+25290 26 Incise wrist/forearm tendon  $1,671.60  969
+25290  OP TENOT FLEX/EXT TENDON FA/W EA  $1,671.60  360
+25295 26 Release wrist/forearm tendon  $1,951.95  969
+25295 26 Midlevel Release wrist/forearm tendon  $1,659.15  969
+25295  TENOLYSIS FL/EX TEND FA/W EA TEND  $1,951.95  360
+25300 26 Midlevel Fusion of tendons at wrist  $2,158.05  969
+25300 26 Fusion of tendons at wrist  $2,538.90  969
+25300  TENODESIS WRIST; FLEXORS OF FINGERS  $2,538.90  360
+25301 26 Midlevel Fusion of tendons at wrist  $1,992.05  969
+25301 26 Fusion of tendons at wrist  $2,343.60  969
+25301  WRIST TENODESIS - FINGER EXTENSORS  $2,343.60  360
+25310 26 Midlevel Transplant forearm tendon  $1,955.45  969
+25310 26 Transplant forearm tendon  $2,300.55  969
+25310  TRANSPLANT FOREARM TENDON  $2,300.55  360
+25312 26 Midlevel Transplant forearm tendon  $2,268.75  969
+25312 26 Transplant forearm tendon  $2,669.10  969
+25312  TEND TRANSF FLEX/EXT F/W W GRAFTS  $2,669.10  360
+25315 26 Revise palsy hand tendon(s)  $2,850.75  969
+25315 26 Midlevel Revise palsy hand tendon(s)  $2,423.15  969
+25315  FLEXOR ORIGIN SLIDE FA AND/OR WRIST  $2,850.75  360
+25316 26 Revise palsy hand tendon(s)  $3,246.60  969
+25316 26 Midlevel Revise palsy hand tendon(s)  $2,759.60  969
+25316  FLEXOR ORIG SLIDE FA/W; W TT  $3,246.60  360
+25320 26 Repair/revise wrist joint  $3,587.85  969
+25320 26 Midlevel Repair/revise wrist joint  $3,049.65  969
+25320  OPEN REPAIR WRIST JOINT  $3,587.85  360
+25332 26 Midlevel Revise wrist joint  $2,614.15  969
+25332 26 Revise wrist joint  $3,075.45  969
+25332  WRIST ARTHROPLASTY  $3,075.45  360
+25335 26 Realignment of hand  $3,225.60  969
+25335 26 Midlevel Realignment of hand  $2,741.75  969
+25335  CENTRALIZATION OF WRIST ON ULNA  $3,225.60  360
+25337 26 Reconstruct ulna/radioulnar  $3,232.95  969
+25337 26 Midlevel Reconstruct ulna/radioulnar  $2,748.00  969
+25337  RECONSTR ULNA/RADIOULNAR JNT  $3,232.95  360
+25350 26 Revision of radius  $2,504.25  969
+25350 26 Midlevel Revision of radius  $2,128.60  969
+25350  OSTEOTOMY RADIUS; DISTAL THIRD  $2,504.25  360
+25355 26 Revision of radius  $2,832.90  969
+25355 26 Midlevel Revision of radius  $2,407.95  969
+25355  OSTEOTOMY RADIUS; MID OR PROX 3RD  $2,832.90  360
+25360 26 Revision of ulna  $2,433.90  969
+25360 26 Midlevel Revision of ulna  $2,068.80  969
+25360  OSTEOTOMY; ULNA  $2,433.90  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25365 26 Revise radius & ulna  $3,366.30  969
+25365 26 Midlevel Revise radius & ulna  $2,861.35  969
+25365  OSTEOTOMY; RADIUS AND ULNA  $3,366.30  360
+25370 26 Revise radius or ulna  $3,354.75  969
+25370 26 Midlevel Revise radius or ulna  $2,851.55  969
+25370  MULTI OSTEOT W  REALIG; RADIUS/ULNA  $3,354.75  360
+25375 26 Midlevel Revise radius & ulna  $2,453.50  969
+25375 26 Revise radius & ulna  $2,886.45  969
+25375  MULTI OSTEOT W REALIGN; RADIUS & ULNA  $2,886.45  360
+25390 26 Midlevel Shorten radius or ulna  $2,423.15  969
+25390 26 Shorten radius or ulna  $2,850.75  969
+25390  SHORTENING OF RADIUS OR ULNA  $2,850.75  360
+25391 26 Lengthen radius or ulna  $3,668.70  969
+25391 26 Midlevel Lengthen radius or ulna  $3,118.40  969
+25391  LENGTHEN RADIUS OR ULNA W AUTOGRFT  $3,668.70  360
+25392 26 Shorten radius & ulna  $3,736.95  969
+25392 26 Midlevel Shorten radius & ulna  $3,176.40  969
+25392  SHORTEN RADIUS AND ULNA  $3,736.95  360
+25393 26 Lengthen radius & ulna  $4,163.25  969
+25393 26 Midlevel Lengthen radius & ulna  $3,538.75  969
+25393  LENGTHEN RADIUS AND ULNA W
+AUTOGRFT
+ $4,163.25  360
+25394 26 Midlevel Repair carpal bone, shorten  $2,410.65  969
+25394 26 Repair carpal bone, shorten  $2,836.05  969
+25394  SHORTEN CARPAL BONE  $2,836.05  360
+25400 26 Midlevel Repair radius or ulna  $2,535.60  969
+25400 26 Repair radius or ulna  $2,983.05  969
+25400  REPAIR NONUNION OF RADIUS OR ULNA  $2,983.05  360
+25405 26 Midlevel Repair/graft radius or ulna  $2,357.10  969
+25405 26 Repair/graft radius or ulna  $2,773.05  969
+25405  REPAIR NONUNION RADIUS/ULNA W
+AUTOGRFT
+ $2,773.05  360
+25415 26 Repair radius & ulna  $3,576.30  969
+25415 26 Midlevel Repair radius & ulna  $3,039.85  969
+25415  REPAIR NONUNION RADIUS AND ULNA  $3,576.30  360
+25420 26 Midlevel Repair/graft radius & ulna  $3,659.25  969
+25420 26 Repair/graft radius & ulna  $4,305.00  969
+25420  REPAIR NONUNION RADIUS AND ULNA W
+AUTOGRFT
+ $4,305.00  360
+25425 26 Midlevel Repair/graft radius or ulna  $3,055.05  969
+25425 26 Repair/graft radius or ulna  $3,594.15  969
+25425  REPAIR RADIUS OR ULNA W AUTOGRAFT  $3,594.15  360
+25426 26 Midlevel Repair/graft radius & ulna  $3,461.10  969
+25426 26 Repair/graft radius & ulna  $4,071.90  969
+25426  REPAIR RADIUS AND ULNA W AUTOGRFT  $4,071.90  360
+25430 26 Vasc graft into carpal bone  $2,550.45  969
+25430 26 Midlevel Vasc graft into carpal bone  $2,167.90  969
+25430  VASC GRAFT INTO CARPAL BONE  $2,550.45  360
+25431 26 Midlevel Repair nonunion carpal bone  $2,423.15  969
+25431 26 Repair nonunion carpal bone  $2,850.75  969
+25431  REP NU CARPAL BONE EACH  $2,850.75  360
+25440 26 Midlevel Repair/graft wrist bone  $2,382.10  969
+25440 26 Repair/graft wrist bone  $2,802.45  969
+25440  REPAIR NONUNION CARPAL NAVICULAR
+BONE
+ $2,802.45  360
+25441 26 Reconstruct wrist joint  $3,280.20  969
+25441 26 Midlevel Reconstruct wrist joint  $2,788.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25441  PROSTH REPL DISTAL RADIUS  $3,280.20  360
+25442 26 Midlevel Reconstruct wrist joint  $2,430.30  969
+25442 26 Reconstruct wrist joint  $2,859.15  969
+25442  PROSTH REPL DISTAL ULNA  $2,859.15  360
+25443 26 Midlevel Reconstruct wrist joint  $2,406.20  969
+25443 26 Reconstruct wrist joint  $2,830.80  969
+25443  PROSTH REPL SCAPHOID  $2,830.80  360
+25444 26 Midlevel Reconstruct wrist joint  $2,456.15  969
+25444 26 Reconstruct wrist joint  $2,889.60  969
+25444  PROSTH REPL LUNATE BONE  $2,889.60  360
+25445 26 Reconstruct wrist joint  $2,615.55  969
+25445 26 Midlevel Reconstruct wrist joint  $2,223.20  969
+25445  PROSTH REPL TRAPEZIUM BONE  $2,615.55  360
+25446 26 Wrist replacement  $4,256.70  969
+25446 26 Midlevel Wrist replacement  $3,618.20  969
+25446  PROSTH REPL - TOTAL WRIST  $4,256.70  360
+25447 26 Repair wrist joint(s)  $2,997.75  969
+25447 26 Midlevel Repair wrist joint(s)  $2,548.10  969
+25447  REPAIR WRIST JOINTS  $2,997.75  360
+25449 26 Remove wrist joint implant  $3,788.40  969
+25449 26 Midlevel Remove wrist joint implant  $3,220.15  969
+25449  REVISE WRIST JNT ARTHROPL INCL IMPL
+REMOV
+ $3,788.40  360
+25450 26 Midlevel Revision of wrist joint  $1,886.75  969
+25450 26 Revision of wrist joint  $2,219.70  969
+25450  EPIPHYSEAL ARREST; D RADIUS/ ULNA  $2,219.70  360
+25455 26 Revision of wrist joint  $2,458.05  969
+25455 26 Midlevel Revision of wrist joint  $2,089.35  969
+25455  EPIPHYSEAL ARREST; D RADIUS W ULNA  $2,458.05  360
+25490 26 Reinforce radius  $2,463.30  969
+25490 26 Midlevel Reinforce radius  $2,093.80  969
+25490  PROPHYLACTIC TX; RADIUS  $2,463.30  360
+25491 26 Midlevel Reinforce ulna  $2,326.75  969
+25491 26 Reinforce ulna  $2,737.35  969
+25491  PROPHYLACTIC TX; ULNA  $2,737.35  360
+25492 26 Midlevel Reinforce radius and ulna  $2,828.35  969
+25492 26 Reinforce radius and ulna  $3,327.45  969
+25492  PROPHYLACTIC TX; RADIUS AND ULNA  $3,327.45  360
+25500 26 Treat fracture of radius  $888.30  969
+25500 26 Midlevel Treat fracture of radius  $755.05  969
+25500  CL TX OF RADIAL SHAFT FX; WO MANIP  $888.30  360
+25505 26 Midlevel Treat fracture of radius  $1,413.70  969
+25505 26 Treat fracture of radius  $1,663.20  969
+25505  Treat fracture of radius  $1,663.20  360
+25515 26 Treat fracture of radius  $2,422.35  969
+25515 26 Midlevel Treat fracture of radius  $2,059.00  969
+25515  OPEN TX RADIAL SHAFT FRACTURE  $2,422.35  360
+25520 26 Midlevel Treat fracture of radius  $1,634.15  969
+25520 26 Treat fracture of radius  $1,922.55  969
+25520  GALEAZZI FX/DISLOC  $1,922.55  360
+25525 26 Treat fracture of radius  $2,856.00  969
+25525 26 Midlevel Treat fracture of radius  $2,427.60  969
+25525  OPEN RDL SHAFT FX CLOSED RAD/ULN JT
+DISLC
+ $2,856.00  360
+25526 26 Midlevel Treat fracture of radius  $2,966.65  969
+25526 26 Treat fracture of radius  $3,490.20  969
+25526  OPEN RDL SHAFT FX OPEN RAD/ULN JT  $3,490.20  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+DISLC
+25530 26 Treat fracture of ulna  $845.25  969
+25530 26 Midlevel Treat fracture of ulna  $718.45  969
+25530  CL TX ULNAR SHAFT FX; WO MANIP  $845.25  360
+25535 26 Treat fracture of ulna  $1,636.95  969
+25535 26 Midlevel Treat fracture of ulna  $1,391.40  969
+25535  CL TX ULNAR SHFT FX W MANIP  $1,636.95  360
+25545 26 Midlevel Treat fracture of ulna  $1,921.55  969
+25545 26 Treat fracture of ulna  $2,260.65  969
+25545  TREAT FRACTURE OF ULNA  $2,260.65  360
+25560 26 Midlevel Treat fracture radius & ulna  $754.15  969
+25560 26 Treat fracture radius & ulna  $887.25  969
+25560  CL TX RADIAL & ULNAR SHFT FX; WO MANIP  $887.25  360
+25565 26 Treat fracture radius & ulna  $1,708.35  969
+25565 26 Midlevel Treat fracture radius & ulna  $1,452.10  969
+25565  Treat fracture radius & ulna  $1,708.35  360
+25574 26 Treat fracture radius & ulna  $2,429.70  969
+25574 26 Midlevel Treat fracture radius & ulna  $2,065.25  969
+25574  TREAT FRACTURE RADIUS & ULNA  $2,429.70  360
+25575 26 Midlevel Treat fracture radius/ulna  $2,770.30  969
+25575 26 Treat fracture radius/ulna  $3,259.20  969
+25575  OPEN TX RADIAL & ULNAR SHAFT FX FIXJ
+RADIUS/ULNA
+ $3,259.20  360
+25600 26 Treat fracture radius/ulna  $1,076.25  969
+25600 26 Midlevel Treat fracture radius/ulna  $914.80  969
+25600  Treat fracture radius/ulna  $1,076.25  360
+25605 26 Midlevel Treat fracture radius/ulna  $1,607.40  969
+25605 26 Treat fracture radius/ulna  $1,891.05  969
+25605  CLTX DSTL RDL FX/EPIPHYSL SEP W MNP  $1,891.05  360
+25606 26 Midlevel Treat fx distal radial  $2,043.85  969
+25606 26 Treat fx distal radial  $2,404.50  969
+25606  TREAT FX DISTAL RADIAL  $2,404.50  360
+25607 26 Treat fx rad extra-articul  $2,654.40  969
+25607 26 Midlevel Treat fx rad extra-articul  $2,256.25  969
+25607  TREAT FX RAD EXTRA-ARTICUL  $2,654.40  360
+25608 26 Treat fx rad intra-articul  $2,976.75  969
+25608 26 Midlevel Treat fx rad intra-articul  $2,530.25  969
+25608  TREAT FX RAD INTRA-ARTICUL; 2 FRAGS  $2,976.75  360
+25609 26 Treat fx radial 3+ frag  $3,788.40  969
+25609 26 Midlevel Treat fx radial 3+ frag  $3,220.15  969
+25609  TREAT FX RADIAL 3+ FRAG  $3,788.40  360
+25622 26 Midlevel Treat wrist bone fracture  $842.50  969
+25622 26 Treat wrist bone fracture  $991.20  969
+25622  CL TX CARPAL SCAPHOID FX; WO MANIP  $991.20  360
+25624 26 Treat wrist bone fracture  $1,547.70  969
+25624 26 Midlevel Treat wrist bone fracture  $1,315.55  969
+25624  CL TX CARPL SCAPHOID FX W MANIP  $1,547.70  360
+25628 26 Midlevel Treat wrist bone fracture  $2,218.75  969
+25628 26 Treat wrist bone fracture  $2,610.30  969
+25628  OPEN TX CARPAL SCAPHOID NAVICULAR
+FRACT
+ $2,610.30  360
+25630 26 Treat wrist bone fracture  $1,005.90  969
+25630 26 Midlevel Treat wrist bone fracture  $855.00  969
+25630  CLTX CARPL BONE FX WO MNP EA BONE  $1,005.90  360
+25635 26 Midlevel Treat wrist bone fracture  $1,250.40  969
+25635 26 Treat wrist bone fracture  $1,471.05  969
+25635  CLTX CARPL BONE FX W MNP EA BONE  $1,471.05  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25645 26 Midlevel Treat wrist bone fracture  $1,746.60  969
+25645 26 Treat wrist bone fracture  $2,054.85  969
+25645  OPEN TX CARPAL BONE FRACT OTH/THN
+SCAPHOID EA
+ $2,054.85  360
+25650 26 Midlevel Treat wrist bone fracture  $914.80  969
+25650 26 Treat wrist bone fracture  $1,076.25  969
+25650  CLOSED TX OF ULNAR STYLOID FX  $1,076.25  360
+25651 26 Pin ulnar styloid fracture  $1,754.55  969
+25651 26 Midlevel Pin ulnar styloid fracture  $1,491.35  969
+25651  PIN ULNAR STYLOID FX  $1,754.55  360
+25652 26 Treat fracture ulnar styloid  $2,253.30  969
+25652 26 Midlevel Treat fracture ulnar styloid  $1,915.30  969
+25652  OP TX ULNAR STYL FX  $2,253.30  360
+25660 26 Midlevel Treat wrist dislocation  $1,250.40  969
+25660 26 Treat wrist dislocation  $1,471.05  969
+25660  CLTX RDCRPL/INTERCARPL DISLC 1+ BONES
+W MNP
+ $1,471.05  360
+25670 26 Treat wrist dislocation  $2,190.30  969
+25670 26 Midlevel Treat wrist dislocation  $1,861.75  969
+25670  OPEN TX RADIOCARPAL/INTERCARPAL
+DISLC 1+ BONES
+ $2,190.30  360
+25671 26 Midlevel Pin radioulnar dislocation  $1,625.25  969
+25671 26 Pin radioulnar dislocation  $1,912.05  969
+25671  PIN RADIOULNAR DISLOC  $1,912.05  360
+25675 26 Treat wrist dislocation  $1,442.70  969
+25675 26 Midlevel Treat wrist dislocation  $1,226.30  969
+25675  CL TX DSTL RADIOULNAR DISLOC W MANIP  $1,442.70  360
+25676 26 Midlevel Treat wrist dislocation  $1,938.50  969
+25676 26 Treat wrist dislocation  $2,280.60  969
+25676  OP TX DSTL RADIOULNAR DISLOCATION  $2,280.60  360
+25680 26 Midlevel Treat wrist fracture  $1,451.20  969
+25680 26 Treat wrist fracture  $1,707.30  969
+25680  CL TX TRANS-SPL FX DISL; W MANIP  $1,707.30  360
+25685 26 Treat wrist fracture  $2,657.55  969
+25685 26 Midlevel Treat wrist fracture  $2,258.90  969
+25685  OP TX TRANS-SCAPHOPERIL FX DISLOCAT;  $2,657.55  360
+25690 26 Midlevel Treat wrist dislocation  $1,464.60  969
+25690 26 Treat wrist dislocation  $1,723.05  969
+25690  CL TX LUNATE DISLOC W MANIP  $1,723.05  360
+25695 26 Midlevel Treat wrist dislocation  $1,945.65  969
+25695 26 Treat wrist dislocation  $2,289.00  969
+25695  OPEN TX OF LUNATE DISLOCATION  $2,289.00  360
+25800 26 Fusion of wrist joint  $2,663.85  969
+25800 26 Midlevel Fusion of wrist joint  $2,264.25  969
+25800  FUSION OF WRIST JOINT WO GRAFT  $2,663.85  360
+25805 26 Midlevel Fusion/graft of wrist joint  $2,611.45  969
+25805 26 Fusion/graft of wrist joint  $3,072.30  969
+25805  FUSION WRIST JNT W SLIDING GRAFT  $3,072.30  360
+25810 26 Midlevel Fusion/graft of wrist joint  $2,683.75  969
+25810 26 Fusion/graft of wrist joint  $3,157.35  969
+25810  FUSION  WRIST JOINT W AUTOGRAFT  $3,157.35  360
+25820 26 Fusion of hand bones  $2,234.40  969
+25820 26 Midlevel Fusion of hand bones  $1,899.25  969
+25820  INTERCARPAL FUSION; WO BONE GRAFT  $2,234.40  360
+25825 26 Fuse hand bones with graft  $2,751.00  969
+25825 26 Midlevel Fuse hand bones with graft  $2,338.35  969
+25825  INTERCARPAL FUSION; W AUTOGRAFT  $2,751.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+25830 26 Midlevel Fusion, radioulnar jnt/ulna  $2,941.70  969
+25830 26 Fusion, radioulnar jnt/ulna  $3,460.80  969
+25830  RADIOULNAR JNT FUSION W ULNA
+RESECTION
+ $3,460.80  360
+25900 26 Amputation of forearm  $2,622.90  969
+25900 26 Midlevel Amputation of forearm  $2,229.45  969
+25900  Amputation of forearm  $2,622.90  360
+25905 26 Amputation of forearm  $2,578.80  969
+25905 26 Midlevel Amputation of forearm  $2,192.00  969
+25905  Amputation of forearm  $2,578.80  360
+25907 26 Amputation follow-up surgery  $2,103.15  969
+25907 26 Midlevel Amputation follow-up surgery  $1,787.70  969
+25907  FOREARM AMPUT 2' CLOSURE  $2,103.15  360
+25909 26 Amputation follow-up surgery  $2,522.10  969
+25909 26 Midlevel Amputation follow-up surgery  $2,143.80  969
+25909  Amputation follow-up surgery  $2,522.10  360
+25915 26 Amputation of forearm  $3,850.35  969
+25915 26 Midlevel Amputation of forearm  $3,272.80  969
+25915  Amputation of forearm  $3,850.35  360
+25920 26 Midlevel Amputate hand at wrist  $2,138.45  969
+25920 26 Amputate hand at wrist  $2,515.80  969
+25920  Amputate hand at wrist  $2,515.80  360
+25922 26 Midlevel Amputate hand at wrist  $1,757.35  969
+25922 26 Amputate hand at wrist  $2,067.45  969
+25922  WRIST AMPUTATION W 2' CLOSURE  $2,067.45  360
+25924 26 Amputation follow-up surgery  $2,281.65  969
+25924 26 Midlevel Amputation follow-up surgery  $1,939.40  969
+25924  Amputation follow-up surgery  $2,281.65  360
+25927 26 Amputation of hand  $2,920.05  969
+25927 26 Midlevel Amputation of hand  $2,482.05  969
+25927  Amputation of hand  $2,920.05  360
+25929 26 Amputation follow-up surgery  $2,176.65  969
+25929 26 Midlevel Amputation follow-up surgery  $1,850.15  969
+25929  TRANSMETACARPL AMPUTATE 2' CLOSURE  $2,176.65  360
+25931 26 Amputation follow-up surgery  $2,496.90  969
+25931 26 Midlevel Amputation follow-up surgery  $2,122.35  969
+25931  TRANS MC; RE-AMPUTATION  $2,496.90  360
+25999  Forearm or wrist surgery  $429.80  360
+26010 26 Drainage of finger abscess  $496.65  969
+26010 26 Midlevel Drainage of finger abscess  $422.15  969
+26010  DRAIN FINGER ABSC; SIMPLE  $496.65  360
+26011 26 Drainage of finger abscess  $670.95  969
+26011 26 Midlevel Drainage of finger abscess  $570.30  969
+26011  DRAIN FINGER ABSC; COMPLICATED  $670.95  360
+26020 26 Drain hand tendon sheath  $1,569.75  969
+26020 26 Midlevel Drain hand tendon sheath  $1,334.30  969
+26020  DR  TENDON SHEATH 1 DIG AND/PALM  $1,569.75  360
+26025 26 Drainage of palm bursa  $1,525.65  969
+26025 26 Midlevel Drainage of palm bursa  $1,296.80  969
+26025  DRAIN PALMAR BURSA SGL  $1,525.65  360
+26030 26 Drainage of palm bursa(s)  $1,791.30  969
+26030 26 Midlevel Drainage of palm bursa(s)  $1,522.60  969
+26030  DRAINAGE OF PALM BURSAS  $1,791.30  360
+26034 26 Midlevel Treat hand bone lesion  $1,655.60  969
+26034 26 Treat hand bone lesion  $1,947.75  969
+26034  DEEP INCISION OF HAND/FINGER  $1,947.75  360
+26035 26 Midlevel Decompress fingers/hand  $2,618.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26035 26 Decompress fingers/hand  $3,080.70  969
+26035  DECOMPR FINGERS/HAND INJ INJURY  $3,080.70  360
+26037 26 Decompress fingers/hand  $2,073.75  969
+26037 26 Midlevel Decompress fingers/hand  $1,762.70  969
+26037  DECOMPR FASCIOTOMY HAND  $2,073.75  360
+26040 26 Release palm contracture  $1,123.50  969
+26040 26 Midlevel Release palm contracture  $955.00  969
+26040  PERC RELEASE - DUPUYTREN'S CONTRACTR  $1,123.50  360
+26045 26 Midlevel Release palm contracture  $1,436.90  969
+26045 26 Release palm contracture  $1,690.50  969
+26045  P OP RELEASE DUPUYTREN'S CONTRACTR  $1,690.50  360
+26055 26 Incise finger tendon sheath  $1,116.15  969
+26055 26 Midlevel Incise finger tendon sheath  $948.75  969
+26055  TENDON SHEATH INCISION  $1,116.15  360
+26060 26 Incision of finger tendon  $964.95  969
+26060 26 Midlevel Incision of finger tendon  $820.20  969
+26060  PERC INC FINGER TENDON EA DIGIT  $964.95  360
+26070 26 Midlevel Explore/treat hand joint  $956.75  969
+26070 26 Explore/treat hand joint  $1,125.60  969
+26070  EXPL/REM FB CMC JOINT  $1,125.60  360
+26075 26 Explore/treat finger joint  $1,174.95  969
+26075 26 Midlevel Explore/treat finger joint  $998.70  969
+26075  EXPL/REM FB MCP JOINT  $1,174.95  360
+26080 26 Midlevel Explore/treat finger joint  $1,195.05  969
+26080 26 Explore/treat finger joint  $1,405.95  969
+26080  EXPL/REM FB IPH JOINT EA  $1,405.95  360
+26100 26 Midlevel Biopsy hand joint lining  $1,018.35  969
+26100 26 Biopsy hand joint lining  $1,198.05  969
+26100  SYNOVIAL BX CMC JOINT  $1,198.05  360
+26105 26 Midlevel Biopsy finger joint lining  $1,031.75  969
+26105 26 Biopsy finger joint lining  $1,213.80  969
+26105  SYNOVIAL BX MCP JOINT  $1,213.80  360
+26110 26 Biopsy finger joint lining  $1,160.25  969
+26110 26 Midlevel Biopsy finger joint lining  $986.20  969
+26110  SYNOVIAL BX IP JOINT  $1,160.25  360
+26111  EXC HAND LES SC 1.5 CM/>  $1,534.05  360
+26111 26 EX TUM/VASC MALF SFT TISS HAND/FNGR
+SUBQ l.5CM/>
+$1,316.07 960
+26113  EXC HAND TUM DEEP 1.5 CM/>  $2,011.80  360
+26115 26 Removal hand lesion subcut  $1,227.45  969
+26115 26 Midlevel Removal hand lesion subcut  $1,043.35  969
+26115  EXC HAND LES SC < 1.5 CM  $1,227.45  360
+26116 26 Midlevel Removal hand lesion, deep  $1,621.65  969
+26116 26 Removal hand lesion, deep  $1,907.85  969
+26116  EXC HAND TUM DEEP < 1.5 CM  $1,907.85  360
+26117 26 Midlevel Remove tumor, hand/finger  $2,286.60  969
+26117 26 Remove tumor, hand/finger  $2,690.10  969
+26117  RAD RESECT HAND TUMOR < 3 CM  $2,690.10  360
+26118  RAD RESECT HAND TUMOR 3 CM/>  $3,898.65  360
+26121 26 Midlevel Release palm contracture  $1,841.25  969
+26121 26 Release palm contracture  $2,166.15  969
+26121  FASCIECTOMY PALM ONLY  $2,166.15  360
+26123 26 Midlevel Release palm contracture  $2,564.15  969
+26123 26 Release palm contracture  $3,016.65  969
+26123  PALM W SGL DIGIT RELEASE  $3,016.65  360
+26125 26 Release palm contracture  $1,005.90  969
+26125 26 Midlevel Release palm contracture  $855.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26125  PALM RELEASE W EA ADDTL DIGIT  $1,005.90  360
+26130 26 Remove wrist joint lining  $1,667.40  969
+26130 26 Midlevel Remove wrist joint lining  $1,417.30  969
+26130  SYNOVECTOMY CMC JOINT  $1,667.40  360
+26135 26 Revise finger joint, each  $1,997.10  969
+26135 26 Midlevel Revise finger joint, each  $1,697.55  969
+26135  SYNOVECTOMY MCP JNT ; EA DIGIT  $1,997.10  360
+26140 26 Revise finger joint, each  $1,830.15  969
+26140 26 Midlevel Revise finger joint, each  $1,555.65  969
+26140  SYNOVECTOMY PIP JNT; EA IP JOINT  $1,830.15  360
+26145 26 Tendon excision, palm/finger  $1,857.45  969
+26145 26 Midlevel Tendon excision, palm/finger  $1,578.85  969
+26145  SYNOVECTOMY TENDON SHTH RADICAL  $1,857.45  360
+26160 26 Midlevel Remove tendon sheath lesion  $1,023.70  969
+26160 26 Remove tendon sheath lesion  $1,204.35  969
+26160  EXC TNDN SHTH LES HND/FING  $1,204.35  360
+26170 26 Midlevel Removal of palm tendon, each  $1,250.40  969
+26170 26 Removal of palm tendon, each  $1,471.05  969
+26170  REMOVAL OF PALM TENDON EACH  $1,471.05  360
+26180 26 Midlevel Removal of finger tendon  $1,365.55  969
+26180 26 Removal of finger tendon  $1,606.50  969
+26180  REMOVAL OF FINGER TENDON  $1,606.50  360
+26185 26 Midlevel Remove finger bone  $1,709.15  969
+26185 26 Remove finger bone  $2,010.75  969
+26185  SESAMOIDECTOMY THUMB OR FINGER  $2,010.75  360
+26200 26 Remove hand bone lesion  $1,634.85  969
+26200 26 Midlevel Remove hand bone lesion  $1,389.60  969
+26200  EXC CYST/TUMOR MCP  $1,634.85  360
+26205 26 Midlevel Remove/graft bone lesion  $1,851.05  969
+26205 26 Remove/graft bone lesion  $2,177.70  969
+26205  EXC MCP CYST/TUMOR W AUTOGRFT  $2,177.70  360
+26210 26 Midlevel Removal of finger lesion  $1,360.15  969
+26210 26 Removal of finger lesion  $1,600.20  969
+26210  EXC CYST/TUMOR FINGER PHALANX  $1,600.20  360
+26215 26 Midlevel Remove/graft finger lesion  $1,726.10  969
+26215 26 Remove/graft finger lesion  $2,030.70  969
+26215  EXC CYST/TUMOR FING PHALANX W
+AUTOGRFT
+ $2,030.70  360
+26230 26 Midlevel Partial removal of hand bone  $1,537.80  969
+26230 26 Partial removal of hand bone  $1,809.15  969
+26230  PARTIAL EXC MCP BONE  $1,809.15  360
+26235 26 Partial removal, finger bone  $1,788.15  969
+26235 26 Midlevel Partial removal, finger bone  $1,519.95  969
+26235  PARTL EXC MDL PHALANX BONE  $1,788.15  360
+26236 26 Midlevel Partial removal, finger bone  $1,357.50  969
+26236 26 Partial removal, finger bone  $1,597.05  969
+26236  PART EXC BONE; DISTAL PHALANX  $1,597.05  360
+26250 26 Midlevel Extensive hand surgery  $3,175.50  969
+26250 26 Extensive hand surgery  $3,735.90  969
+26250  EXTENSIVE HAND SURGERY  $3,735.90  360
+26260 26 Midlevel Extensive finger surgery  $2,407.95  969
+26260 26 Extensive finger surgery  $2,832.90  969
+26260  RESECT PROX FINGER TUMOR  $2,832.90  360
+26262 26 Partial removal of finger  $2,281.65  969
+26262 26 Midlevel Partial removal of finger  $1,939.40  969
+26262  RESECT DISTAL FINGER TUMOR  $2,281.65  360
+26320 26 Midlevel Removal of implant from hand  $1,066.55  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26320 26 Removal of implant from hand  $1,254.75  969
+26320  REM IMPLANT FROM FINGER OR HAND  $1,254.75  360
+26340 26 Midlevel Manipulate finger w/anesth  $1,019.25  969
+26340 26 Manipulate finger w/anesth  $1,199.10  969
+26340  MANIP FING JNT W AN EA  $1,199.10  360
+26341  MANIPULAT PALM CORD POST INJ  $270.90  360
+26350 26 Midlevel Repair finger/hand tendon  $2,189.30  969
+26350 26 Repair finger/hand tendon  $2,575.65  969
+26350  REP FLXR TENDON NOT ZONE 2 WO GRFT EA  $2,575.65  360
+26352 26 Repair/graft hand tendon  $2,934.75  969
+26352 26 Midlevel Repair/graft hand tendon  $2,494.55  969
+26352  REP FLXR TENDON NOT ZONE 2 W GRFT EA  $2,934.75  360
+26356 26 Midlevel Repair finger/hand tendon  $3,359.35  969
+26356 26 Repair finger/hand tendon  $3,952.20  969
+26356  FLEX TENDON REP ZONE 2 EACH  $3,952.20  360
+26357 26 Repair finger/hand tendon  $3,127.95  969
+26357 26 Midlevel Repair finger/hand tendon  $2,658.75  969
+26357  2NDRY TENDON REP NO MAN'S EACH  $3,127.95  360
+26358 26 Midlevel Repair/graft hand tendon  $2,808.70  969
+26358 26 Repair/graft hand tendon  $3,304.35  969
+26358  REP FLXR TENDN ZONE 2 SECNDRY W GRF
+EA
+ $3,304.35  360
+26370 26 Repair finger/hand tendon  $2,756.25  969
+26370 26 Midlevel Repair finger/hand tendon  $2,342.80  969
+26370  1' PROFUNDUS TENDON REPAIR  $2,756.25  360
+26372 26 Repair/graft hand tendon  $3,189.90  969
+26372 26 Midlevel Repair/graft hand tendon  $2,711.40  969
+26372  PROFUNDUS TEND REP/ADV; 2' W FG  $3,189.90  360
+26373 26 Midlevel Repair finger/hand tendon  $2,596.30  969
+26373 26 Repair finger/hand tendon  $3,054.45  969
+26373  PROFUNDUS TEND REP/ADV'; 2' WO FG EA TD  $3,054.45  360
+26390 26 Revise hand/finger tendon  $3,001.95  969
+26390 26 Midlevel Revise hand/finger tendon  $2,551.65  969
+26390  EXC TEND H/F W ROD EA  $3,001.95  360
+26392 26 Midlevel Repair/graft hand tendon  $3,013.10  969
+26392 26 Repair/graft hand tendon  $3,544.80  969
+26392  REM ROD W INS G HND/FING  $3,544.80  360
+26410 26 Repair hand tendon  $2,044.35  969
+26410 26 Midlevel Repair hand tendon  $1,737.70  969
+26410  Repair hand tendon  $2,044.35  360
+26412 26 Midlevel Repair/graft hand tendon  $2,100.05  969
+26412 26 Repair/graft hand tendon  $2,470.65  969
+26412  REP ET HAND; W FG EA TENDON  $2,470.65  360
+26415 26 Excision, hand/finger tendon  $2,466.45  969
+26415 26 Midlevel Excision, hand/finger tendon  $2,096.50  969
+26415  EXC ET W ROD H/F EA  $2,466.45  360
+26416 26 Midlevel Graft hand or finger tendon  $2,632.00  969
+26416 26 Graft hand or finger tendon  $3,096.45  969
+26416  REM ROD W TG H/F EA  $3,096.45  360
+26418 26 Midlevel Repair finger tendon  $1,775.20  969
+26418 26 Repair finger tendon  $2,088.45  969
+26418  EXTENSOR TENDON REPAIR EACH  $2,088.45  360
+26420 26 Midlevel Repair/graft finger tendon  $2,197.35  969
+26420 26 Repair/graft finger tendon  $2,585.10  969
+26420  EXTENSOR TENDON REPAIR W FG EACH
+TENDON
+ $2,585.10  360
+26426 26 Repair finger/hand tendon  $1,882.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26426 26 Midlevel Repair finger/hand tendon  $1,600.25  969
+26426  2" REPAIR  EXTENSOR TENDON  $1,882.65  360
+26428 26 Repair/graft finger tendon  $2,719.50  969
+26428 26 Midlevel Repair/graft finger tendon  $2,311.60  969
+26428  EXTENSOR TENDON REPAIR W FG EACH
+FINGER
+ $2,719.50  360
+26432 26 Repair finger tendon  $1,798.65  969
+26432 26 Midlevel Repair finger tendon  $1,528.85  969
+26432  CL TX "MALLET FINGER"  $1,798.65  360
+26433 26 Midlevel Repair finger tendon  $1,634.15  969
+26433 26 Repair finger tendon  $1,922.55  969
+26433  REPAIR "MALLET FINGER"; WO GRAFT  $1,922.55  360
+26434 26 Repair/graft finger tendon  $2,321.55  969
+26434 26 Midlevel Repair/graft finger tendon  $1,973.30  969
+26434  REPAIR "MALLET FINGER" W FREE GRAFT  $2,321.55  360
+26437 26 Realignment of tendons  $2,241.75  969
+26437 26 Midlevel Realignment of tendons  $1,905.50  969
+26437  EXTENSOR TENDON REALIGNMENT  $2,241.75  360
+26440 26 Midlevel Release palm/finger tendon  $1,911.75  969
+26440 26 Release palm/finger tendon  $2,249.10  969
+26440  RELEASE FLEXOR TENDON PALM/FINGER  $2,249.10  360
+26442 26 Release palm & finger tendon  $3,483.90  969
+26442 26 Midlevel Release palm & finger tendon  $2,961.30  969
+26442  RELEASE FLEXOR TENDON PALM & FINGER  $3,483.90  360
+26445 26 Midlevel Release hand/finger tendon  $1,778.75  969
+26445 26 Release hand/finger tendon  $2,092.65  969
+26445  RELEASE EXTENSOR TENDON HAND/FINGER  $2,092.65  360
+26449 26 Midlevel Release forearm/hand tendon  $2,204.45  969
+26449 26 Release forearm/hand tendon  $2,593.50  969
+26449  COMPLEX RELEASE OF EXTENSOR TENDON  $2,593.50  360
+26450 26 Midlevel Incision of palm tendon  $1,238.80  969
+26450 26 Incision of palm tendon  $1,457.40  969
+26450  OP INC PALM FLEXOR  $1,457.40  360
+26455 26 Midlevel Incision of finger tendon  $1,237.90  969
+26455 26 Incision of finger tendon  $1,456.35  969
+26455  OP INC FINGER FLEXOR  $1,456.35  360
+26460 26 Midlevel Incise hand/finger tendon  $1,204.00  969
+26460 26 Incise hand/finger tendon  $1,416.45  969
+26460  OP INC HAND/FINGER EXTENSOR  $1,416.45  360
+26471 26 Midlevel Fusion of finger tendons  $1,884.95  969
+26471 26 Fusion of finger tendons  $2,217.60  969
+26471  FUSION FOR PROX IP JNT STABLIZ  $2,217.60  360
+26474 26 Midlevel Fusion of finger tendons  $1,467.25  969
+26474 26 Fusion of finger tendons  $1,726.20  969
+26474  FUSION FOR DISTL JNT STABILIZ  $1,726.20  360
+26476 26 Tendon lengthening  $2,116.80  969
+26476 26 Midlevel Tendon lengthening  $1,799.30  969
+26476  LENGTHEN EXTENSOR TENDON  $2,116.80  360
+26477 26 Tendon shortening  $2,110.50  969
+26477 26 Midlevel Tendon shortening  $1,793.95  969
+26477  SHORTEN EXTENSOR TENDON  $2,110.50  360
+26478 26 Midlevel Lengthening of hand tendon  $1,914.40  969
+26478 26 Lengthening of hand tendon  $2,252.25  969
+26478  LENGTHEN FLEXOR TENDON  $2,252.25  360
+26479 26 Shortening of hand tendon  $2,247.00  969
+26479 26 Midlevel Shortening of hand tendon  $1,909.95  969
+26479  SHORTEN FLEXOR TENDON  $2,247.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26480 26 Transplant hand tendon  $2,724.75  969
+26480 26 Midlevel Transplant hand tendon  $2,316.05  969
+26480  CMC TENDON TRANSFER/TRANSPL  $2,724.75  360
+26483 26 Transplant/graft hand tendon  $3,063.90  969
+26483 26 Midlevel Transplant/graft hand tendon  $2,604.30  969
+26483  CMP TENDON TRANF/TRANSPL W GRAFT  $3,063.90  360
+26485 26 Midlevel Transplant palm tendon  $2,486.50  969
+26485 26 Transplant palm tendon  $2,925.30  969
+26485  PALM TENDON TRANSFER/TRANSPL  $2,925.30  360
+26489 26 Midlevel Transplant/graft palm tendon  $2,820.30  969
+26489 26 Transplant/graft palm tendon  $3,318.00  969
+26489  PALM TENDON TRANSFER/TRANSPL W
+GRAFT
+ $3,318.00  360
+26490 26 Revise thumb tendon  $2,854.95  969
+26490 26 Midlevel Revise thumb tendon  $2,426.70  969
+26490  SUBLIMIS TENDON TRANSFER  $2,854.95  360
+26492 26 Tendon transfer with graft  $3,165.75  969
+26492 26 Midlevel Tendon transfer with graft  $2,690.90  969
+26492  OPPONENSPL; TENDON TRANSFER W GRFT  $3,165.75  360
+26494 26 Midlevel Hand tendon/muscle transfer  $2,439.20  969
+26494 26 Hand tendon/muscle transfer  $2,869.65  969
+26494  HYPOTHENAR MUSCLE TRANSFER  $2,869.65  360
+26496 26 Revise thumb tendon  $3,093.30  969
+26496 26 Midlevel Revise thumb tendon  $2,629.30  969
+26496  OPPONENSPLASTY; OTHER METHODS  $3,093.30  360
+26497 26 Midlevel Finger tendon transfer  $2,641.80  969
+26497 26 Finger tendon transfer  $3,108.00  969
+26497  RING & SM FINGER TENDON TRANSFER  $3,108.00  360
+26498 26 Finger tendon transfer  $4,112.85  969
+26498 26 Midlevel Finger tendon transfer  $3,495.90  969
+26498  FINGER TENDON TRANSFER; 4 FINGERS  $4,112.85  360
+26499 26 Revision of finger  $2,980.95  969
+26499 26 Midlevel Revision of finger  $2,533.80  969
+26499  CORRECT CLAW FINGER OTHR METHODS  $2,980.95  360
+26500 26 Hand tendon reconstruction  $2,269.05  969
+26500 26 Midlevel Hand tendon reconstruction  $1,928.70  969
+26500  TENDON PULLEY RECONSTRUCTION  $2,269.05  360
+26502 26 Midlevel Hand tendon reconstruction  $2,167.90  969
+26502 26 Hand tendon reconstruction  $2,550.45  969
+26502  TENDON PULLEY RECONSTR; W GRAFT  $2,550.45  360
+26508 26 Release thumb contracture  $2,244.90  969
+26508 26 Midlevel Release thumb contracture  $1,908.15  969
+26508  RELEASE THENAR MUSCLE THUMB
+CONTRACTR
+ $2,244.90  360
+26510 26 Midlevel Thumb tendon transfer  $1,831.40  969
+26510 26 Thumb tendon transfer  $2,154.60  969
+26510  CROSS INTR TRANSFER  EA TENDON  $2,154.60  360
+26516 26 Fusion of knuckle joint  $2,535.75  969
+26516 26 Midlevel Fusion of knuckle joint  $2,155.40  969
+26516  CAPSULODESIS MCP JNT; 1 DIGIT  $2,535.75  360
+26517 26 Fusion of knuckle joints  $3,006.15  969
+26517 26 Midlevel Fusion of knuckle joints  $2,555.25  969
+26517  FUSION OF KNUCKLE JOINTS 2 DIGITS  $3,006.15  360
+26518 26 Midlevel Fusion of knuckle joints  $2,553.45  969
+26518 26 Fusion of knuckle joints  $3,004.05  969
+26518  FUSION OF KNUCKLE JOINTS 3-4 DIGITS  $3,004.05  360
+26520 26 Midlevel Release knuckle contracture  $2,003.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26520 26 Release knuckle contracture  $2,357.25  969
+26520  RELEASE MCP JNT CONTRACTURE EA  $2,357.25  360
+26525 26 Midlevel Release finger contracture  $2,006.35  969
+26525 26 Release finger contracture  $2,360.40  969
+26525  RELEASE IP JNT CONTRACTURE - EA  $2,360.40  360
+26530 26 Revise knuckle joint  $1,943.55  969
+26530 26 Midlevel Revise knuckle joint  $1,652.00  969
+26530  ARTHROPLASTY MCP JOINT; EA JOINT  $1,943.55  360
+26531 26 Revise knuckle with implant  $2,258.55  969
+26531 26 Midlevel Revise knuckle with implant  $1,919.75  969
+26531  MCP ARTHROPL W IMPL EACH  $2,258.55  360
+26535 26 Midlevel Revise finger joint  $1,265.55  969
+26535 26 Revise finger joint  $1,488.90  969
+26535  IP JNT ARTHROPLASTY - EA  $1,488.90  360
+26536 26 Midlevel Revise/implant finger joint  $2,153.60  969
+26536 26 Revise/implant finger joint  $2,533.65  969
+26536  IP JNT ARTHROPL W IMPL - EACH  $2,533.65  360
+26540 26 Midlevel Repair hand joint  $2,020.60  969
+26540 26 Repair hand joint  $2,377.20  969
+26540  REP MCP/IP JNT COLLAT LIGAMENT  $2,377.20  360
+26541 26 Repair hand joint with graft  $2,887.50  969
+26541 26 Midlevel Repair hand joint with graft  $2,454.40  969
+26541  RECONSTR MCP JNT COL LIGAM W GRAFT  $2,887.50  360
+26542 26 Midlevel Repair hand joint with graft  $2,086.65  969
+26542 26 Repair hand joint with graft  $2,454.90  969
+26542  RECONSTR MCP JNT COLL LIGAM W LTISS
+GRAFT
+ $2,454.90  360
+26545 26 Reconstruct finger joint  $2,508.45  969
+26545 26 Midlevel Reconstruct finger joint  $2,132.20  969
+26545  RECONSTR IP JNT COLL LIGAM - EA  $2,508.45  360
+26546 26 Repair nonunion hand  $3,577.35  969
+26546 26 Midlevel Repair nonunion hand  $3,040.75  969
+26546  REPAIR NONUNION HAND  $3,577.35  360
+26548 26 Reconstruct finger joint  $2,756.25  969
+26548 26 Midlevel Reconstruct finger joint  $2,342.80  969
+26548  REP & RECONSTR FINGER VP IP JNT  $2,756.25  360
+26550 26 Construct thumb replacement  $5,796.00  969
+26550 26 Midlevel Construct thumb replacement  $4,926.60  969
+26550  CONSTRUCT THUMB REPLACEMENT  $5,796.00  360
+26551 26 Midlevel Great toe-hand transfer  $9,157.95  969
+26551 26 Great toe-hand transfer  $10,774.05  969
+26551  Great toe-hand transfer  $10,774.05  360
+26553 26 Midlevel Single transfer, toe-hand  $8,273.50  969
+26553 26 Single transfer, toe-hand  $9,733.50  969
+26553  Single transfer, toe-hand  $9,733.50  360
+26554 26 Midlevel Double transfer, toe-hand  $9,846.95  969
+26554 26 Double transfer, toe-hand  $11,584.65  969
+26554  Double transfer, toe-hand  $11,584.65  360
+26555 26 Midlevel Positional change of finger  $4,198.30  969
+26555 26 Positional change of finger  $4,939.20  969
+26555  POSITIONAL CHANGE OF OTHER FINGER  $4,939.20  360
+26556 26 Toe joint transfer  $10,420.20  969
+26556 26 Midlevel Toe joint transfer  $8,857.15  969
+26556  Toe joint transfer  $10,420.20  360
+26560 26 Midlevel Repair of web finger  $1,790.35  969
+26560 26 Repair of web finger  $2,106.30  969
+26560  REP WEB FINGER W SKIN FLAPS  $2,106.30  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26561 26 Repair of web finger  $3,427.20  969
+26561 26 Midlevel Repair of web finger  $2,913.10  969
+26561  REP WEB FINGER W FLAPS & GRAFTS  $3,427.20  360
+26562 26 Midlevel Repair of web finger  $3,955.55  969
+26562 26 Repair of web finger  $4,653.60  969
+26562  COMPLEX REPAIR OF WEB FINGER  $4,653.60  360
+26565 26 Correct metacarpal flaw  $2,462.25  969
+26565 26 Midlevel Correct metacarpal flaw  $2,092.90  969
+26565  OSTEOTOMY CORRECT DEFORMITY; MCP  $2,462.25  360
+26567 26 Correct finger deformity  $2,453.85  969
+26567 26 Midlevel Correct finger deformity  $2,085.75  969
+26567  OSTEOTOMY CORRECT DEFORMITY;
+PHALANX
+ $2,453.85  360
+26568 26 Lengthen metacarpal/finger  $3,234.00  969
+26568 26 Midlevel Lengthen metacarpal/finger  $2,748.90  969
+26568  LENGTHEN METACARPAL OR PHALANX  $3,234.00  360
+26580 26 Repair hand deformity  $5,478.90  969
+26580 26 Midlevel Repair hand deformity  $4,657.05  969
+26580  REPAIR CLEFT HAND  $5,478.90  360
+26587 26 Reconstruct extra finger  $3,362.10  969
+26587 26 Midlevel Reconstruct extra finger  $2,857.80  969
+26587  RECONS EXTRA FINGER  $3,362.10  360
+26590 26 Midlevel Repair finger deformity  $3,907.35  969
+26590 26 Repair finger deformity  $4,596.90  969
+26590  REPAIR MACRODACTYLIA  $4,596.90  360
+26591 26 Repair muscles of hand  $1,586.55  969
+26591 26 Midlevel Repair muscles of hand  $1,348.55  969
+26591  REPAIR INTRINSIC MUSCLES OF HAND  $1,586.55  360
+26593 26 Midlevel Release muscles of hand  $1,838.55  969
+26593 26 Release muscles of hand  $2,163.00  969
+26593  RELEASE INTRINSIC MUSCLES OF HAND  $2,163.00  360
+26596 26 Excision constricting tissue  $2,716.35  969
+26596 26 Midlevel Excision constricting tissue  $2,308.90  969
+26596  EXC CONSTRICT RING- FINGER W Z-PLASTY  $2,716.35  360
+26600 26 Midlevel Treat metacarpal fracture  $835.40  969
+26600 26 Treat metacarpal fracture  $982.80  969
+26600  CL TX MC FX SGL; WO MANIP EA BONE  $982.80  360
+26605 26 Midlevel Treat metacarpal fracture  $896.05  969
+26605 26 Treat metacarpal fracture  $1,054.20  969
+26605  Treat metacarpal fracture  $1,054.20  360
+26607 26 Treat metacarpal fracture  $1,645.35  969
+26607 26 Midlevel Treat metacarpal fracture  $1,398.55  969
+26607  CL TX MC FX W M+F EA  $1,645.35  360
+26608 26 Treat metacarpal fracture  $1,728.30  969
+26608 26 Midlevel Treat metacarpal fracture  $1,469.05  969
+26608  PERC SK FIXATION MC FX; EA BONE  $1,728.30  360
+26615 26 Midlevel Treat metacarpal fracture  $1,759.10  969
+26615 26 Treat metacarpal fracture  $2,069.55  969
+26615  TREAT METACARPAL FRACTURE  $2,069.55  360
+26641 26 Treat thumb dislocation  $1,193.85  969
+26641 26 Midlevel Treat thumb dislocation  $1,014.75  969
+26641  CL TX CMC DISLOC THUMB W MANIP  $1,193.85  360
+26645 26 Treat thumb fracture  $1,396.50  969
+26645 26 Midlevel Treat thumb fracture  $1,187.05  969
+26645  CL TX CMC FX DISLOC THUMB W MANIP  $1,396.50  360
+26650 26 Midlevel Treat thumb fracture  $1,471.75  969
+26650 26 Treat thumb fracture  $1,731.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26650  PRQ SKEL FIXATION CARP/MTCRPL FX DISLC
+THUMB
+ $1,731.45  360
+26665 26 Midlevel Treat thumb fracture  $1,926.00  969
+26665 26 Treat thumb fracture  $2,265.90  969
+26665  OPEN TX CARPOMETACARPAL FRACTURE
+DISLC THUMB
+ $2,265.90  360
+26670 26 Midlevel Treat hand dislocation  $919.30  969
+26670 26 Treat hand dislocation  $1,081.50  969
+26670  CL TX CMC DISL W M EA  $1,081.50  360
+26675 26 Treat hand dislocation  $1,489.95  969
+26675 26 Midlevel Treat hand dislocation  $1,266.45  969
+26675  CL TX CMC DISLOC W MANIP & ANESTH  $1,489.95  360
+26676 26 Midlevel Pin hand dislocation  $1,543.15  969
+26676 26 Pin hand dislocation  $1,815.45  969
+26676  PIN CMC DISL EA JNT  $1,815.45  360
+26685 26 Midlevel Treat hand dislocation  $1,770.70  969
+26685 26 Treat hand dislocation  $2,083.20  969
+26685  OPEN TX CARPOMETACARPAL DISLC NOT
+THUMB
+ $2,083.20  360
+26686 26 Treat hand dislocation  $2,252.25  969
+26686 26 Midlevel Treat hand dislocation  $1,914.40  969
+26686  OPTX CARP/MTCRPL DISLC THMB CPLX
+MLT/DLYD RDCT
+ $2,252.25  360
+26700 26 Midlevel Treat knuckle dislocation  $913.90  969
+26700 26 Treat knuckle dislocation  $1,075.20  969
+26700  CL TX MCP DISLOC SGL W MANIP  $1,075.20  360
+26705 26 Treat knuckle dislocation  $1,353.45  969
+26705 26 Midlevel Treat knuckle dislocation  $1,150.45  969
+26705  CL TX MCP DISLOC W MANIP & ANESTH  $1,353.45  360
+26706 26 Pin knuckle dislocation  $1,592.85  969
+26706 26 Midlevel Pin knuckle dislocation  $1,353.90  969
+26706  PERC SK FIX MCP DISL W MANIP  $1,592.85  360
+26715 26 Treat knuckle dislocation  $2,069.55  969
+26715 26 Midlevel Treat knuckle dislocation  $1,759.10  969
+26715  TREAT KNUCKLE DISLOCATION  $2,069.55  360
+26720 26 Treat finger fracture, each  $658.35  969
+26720 26 Midlevel Treat finger fracture, each  $559.60  969
+26720  Treat finger fracture each  $658.35  360
+26725 26 Treat finger fracture, each  $1,098.30  969
+26725 26 Midlevel Treat finger fracture, each  $933.55  969
+26725  CL TX PHALANG SHFT FX; W MANIP  $1,098.30  360
+26727 26 Midlevel Treat finger fracture, each  $1,444.95  969
+26727 26 Treat finger fracture, each  $1,699.95  969
+26727  PERC SK FIX UNST PHAL SHFT FX PR/MID PH  $1,699.95  360
+26735 26 Midlevel Treat finger fracture, each  $1,828.75  969
+26735 26 Treat finger fracture, each  $2,151.45  969
+26735  OPEN TX PHALANG SHAFT FRACT
+PROX/MIDDLE EA
+ $2,151.45  360
+26740 26 Treat finger fracture, each  $768.60  969
+26740 26 Midlevel Treat finger fracture, each  $653.30  969
+26740  CL TX ART FX MCP/IP JNT; WO MAN  $768.60  360
+26742 26 Treat finger fracture, each  $1,207.50  969
+26742 26 Midlevel Treat finger fracture, each  $1,026.40  969
+26742  CL TX ARTFX MCP/IP JNT; W MANIP  $1,207.50  360
+26746 26 Treat finger fracture, each  $2,671.20  969
+26746 26 Midlevel Treat finger fracture, each  $2,270.50  969
+26746  OPEN TX ARTICULAR FRACT MCP/IP JOINT
+EA
+ $2,671.20  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26750 26 Midlevel Treat finger fracture, each  $558.70  969
+26750 26 Treat finger fracture, each  $657.30  969
+26750  CL TX D PHAL FX FGR/THMB; WO MANIP  $657.30  360
+26755 26 Treat finger fracture, each  $985.95  969
+26755 26 Midlevel Treat finger fracture, each  $838.05  969
+26755  CL TX D PHAL FX FGRR/THMB; W MANIP  $985.95  360
+26756 26 Midlevel Pin finger fracture, each  $1,287.00  969
+26756 26 Pin finger fracture, each  $1,514.10  969
+26756  PERC SKTL FIX D PHALANG FX
+FINGER/THUMB
+ $1,514.10  360
+26765 26 Treat finger fracture, each  $1,797.60  969
+26765 26 Midlevel Treat finger fracture, each  $1,527.95  969
+26765  OPEN TX DISTAL PHALANG FRACT EA  $1,797.60  360
+26770 26 Treat finger dislocation  $906.15  969
+26770 26 Midlevel Treat finger dislocation  $770.25  969
+26770  CL TX IP JNT D W MANIP ; WO ANESTH  $906.15  360
+26775 26 Midlevel Treat finger dislocation  $1,059.40  969
+26775 26 Treat finger dislocation  $1,246.35  969
+26775  CL TX IP JT D W MANIP; W ANESTH  $1,246.35  360
+26776 26 Midlevel Pin finger dislocation  $1,361.05  969
+26776 26 Pin finger dislocation  $1,601.25  969
+26776  PERC SK FIX IP JNT DISL SGL; W MANIP  $1,601.25  360
+26785 26 Midlevel Treat finger dislocation  $1,661.85  969
+26785 26 Treat finger dislocation  $1,955.10  969
+26785  TREAT FINGER DISLOCATION  $1,955.10  360
+26820 26 Thumb fusion with graft  $2,829.75  969
+26820 26 Midlevel Thumb fusion with graft  $2,405.30  969
+26820  FUSE IN OPPOSITION THUMB W AUTOG
+GRAFT
+ $2,829.75  360
+26841 26 Midlevel Fusion of thumb  $2,230.35  969
+26841 26 Fusion of thumb  $2,623.95  969
+26841  ARTHROD CMC JNT THUMB W/WO FIX  $2,623.95  360
+26842 26 Thumb fusion with graft  $2,845.50  969
+26842 26 Midlevel Thumb fusion with graft  $2,418.70  969
+26842  ARTHROD CMC JOINT THUMB W GRAFT  $2,845.50  360
+26843 26 Fusion of hand joint  $2,650.20  969
+26843 26 Midlevel Fusion of hand joint  $2,252.65  969
+26843  CMC JNT FUSION EA  $2,650.20  360
+26844 26 Midlevel Fusion/graft of hand joint  $2,536.50  969
+26844 26 Fusion/graft of hand joint  $2,984.10  969
+26844  ARTHROD CMC JNT NOT THUMB W GRAFT  $2,984.10  360
+26850 26 Midlevel Fusion of knuckle  $2,122.35  969
+26850 26 Fusion of knuckle  $2,496.90  969
+26850  ARTHROD MCP JOINT W/WO FIXATION  $2,496.90  360
+26852 26 Fusion of knuckle with graft  $2,863.35  969
+26852 26 Midlevel Fusion of knuckle with graft  $2,433.85  969
+26852  ARTHROD MCP JOINT W AUTOGRAFT  $2,863.35  360
+26860 26 Midlevel Fusion of finger joint  $1,727.00  969
+26860 26 Fusion of finger joint  $2,031.75  969
+26860  ARTHROD IP JOINT W/WO FIXATION  $2,031.75  360
+26861 26 Midlevel Fusion of finger jnt, add-on  $322.20  969
+26861 26 Fusion of finger jnt, add-on  $379.05  969
+26861  ARTHROD IP JOINT; EA ADDTL IP JNT  $379.05  360
+26862 26 Midlevel Fusion/graft of finger joint  $2,228.55  969
+26862 26 Fusion/graft of finger joint  $2,621.85  969
+26862  ARTHROD IP JOINT W AUTOGRAFT  $2,621.85  360
+26863 26 Fuse/graft added joint  $840.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+26863 26 Midlevel Fuse/graft added joint  $714.00  969
+26863  ARTHROD IP JNT W A-GRAFT; EA ADDTL  $840.00  360
+26910 26 Amputate metacarpal bone  $2,595.60  969
+26910 26 Midlevel Amputate metacarpal bone  $2,206.25  969
+26910  AMPUTATION MC W FING/THUMB  $2,595.60  360
+26951 26 Midlevel Amputation of finger/thumb  $1,986.70  969
+26951 26 Amputation of finger/thumb  $2,337.30  969
+26951  Amputation of finger/thumb  $2,337.30  360
+26952 26 Amputation of finger/thumb  $2,338.35  969
+26952 26 Midlevel Amputation of finger/thumb  $1,987.60  969
+26952  AMPUTATE FING/TH SGL; W LOC ADV FLAP  $2,338.35  360
+26989  Hand/finger surgery  $429.80  360
+26990 26 Drainage of pelvis lesion  $2,260.65  969
+26990 26 Midlevel Drainage of pelvis lesion  $1,921.55  969
+26990  I&D PELV/HIP JNT ABSC; DEEP  $2,260.65  360
+26991 26 Midlevel Drainage of pelvis bursa  $1,619.90  969
+26991 26 Drainage of pelvis bursa  $1,905.75  969
+26991  I&D PELV/HIP JNT; INF BURSA  $1,905.75  360
+26992 26 Drainage of bone lesion  $3,476.55  969
+
+[Rows 4001-5000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+26992 26 Midlevel Drainage of bone lesion  $2,955.05  969
+26992  Drainage of bone lesion  $3,476.55  360
+27000 26 Midlevel Incision of hip tendon  $1,345.90  969
+27000 26 Incision of hip tendon  $1,583.40  969
+27000  PERC INC HIP ADDUCTOR  $1,583.40  360
+27001 26 Midlevel Incision of hip tendon  $1,669.00  969
+27001 26 Incision of hip tendon  $1,963.50  969
+27001  OPEN INC HIP ADDUCTOR  $1,963.50  360
+27003 26 Incision of hip tendon  $2,148.30  969
+27003 26 Midlevel Incision of hip tendon  $1,826.05  969
+27003  TENOT ADDUCT SQ OP W NEURECT  $2,148.30  360
+27005 26 Midlevel Incision of hip tendon  $2,242.85  969
+27005 26 Incision of hip tendon  $2,638.65  969
+27005  Incision of hip tendon  $2,638.65  360
+27006 26 Incision of hip tendons  $2,675.40  969
+27006 26 Midlevel Incision of hip tendons  $2,274.10  969
+27006  Incision of hip tendons  $2,675.40  360
+27025 26 Midlevel Incision of hip/thigh fascia  $2,837.25  969
+27025 26 Incision of hip/thigh fascia  $3,337.95  969
+27025  Incision of hip/thigh fascia  $3,337.95  360
+27027  Buttock fasciotomy  $3,045.00  360
+27030 26 Midlevel Drainage of hip joint  $2,887.25  969
+27030 26 Drainage of hip joint  $3,396.75  969
+27030  Drainage of hip joint  $3,396.75  360
+27033 26 Exploration of hip joint  $3,541.65  969
+27033 26 Midlevel Exploration of hip joint  $3,010.40  969
+27033  EXPL/REM FB FROM HIP  $3,541.65  360
+27035 26 Denervation of hip joint  $3,740.10  969
+27035 26 Midlevel Denervation of hip joint  $3,179.10  969
+27035  DEVERV HIP JNT - SCIATIC FEM OBTURA  $3,740.10  360
+27036 26 Excision of hip joint/muscle  $3,663.45  969
+27036 26 Midlevel Excision of hip joint/muscle  $3,113.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27036  Excision of hip joint/muscle  $3,663.45  360
+27040 26 Midlevel Biopsy of soft tissues  $618.50  969
+27040 26 Biopsy of soft tissues  $727.65  969
+27040  ST BX; HIP/PELVIS; SUPERFICIAL  $727.65  360
+27041 26 Biopsy of soft tissues  $2,463.30  969
+27041 26 Midlevel Biopsy of soft tissues  $2,093.80  969
+27041  ST BX; HIP/PELVIS; DEEP  $2,463.30  360
+27043  EXC HIP PELVIS LES SC 3 CM/>  $1,719.90  360
+27045  EXC HIP/PELV TUM DEEP 5 CM/>  $2,739.45  360
+27047 26 Midlevel Remove hip/pelvis lesion  $1,155.80  969
+27047 26 Remove hip/pelvis lesion  $1,359.75  969
+27047  EXC HIP/PELVIS LES SC < 3 CM  $1,359.75  360
+27048 26 Midlevel Remove hip/pelvis lesion  $1,860.85  969
+27048 26 Remove hip/pelvis lesion  $2,189.25  969
+27048  EXC HIP/PELV TUM DEEP < 5 CM  $2,189.25  360
+27049 26 Midlevel Remove tumor, hip/pelvis  $4,150.15  969
+27049 26 Remove tumor, hip/pelvis  $4,882.50  969
+27049  RESECT HIP/PELV TUM < 5 CM  $4,882.50  360
+27050 26 Midlevel Biopsy of sacroiliac joint  $1,201.30  969
+27050 26 Biopsy of sacroiliac joint  $1,413.30  969
+27050  ARTHROTOMY W BIOPSY; SIJ  $1,413.30  360
+27052 26 Biopsy of hip joint  $2,083.20  969
+27052 26 Midlevel Biopsy of hip joint  $1,770.70  969
+27052  ARTHROTOMY W BIOPSY; HIP JOINT  $2,083.20  360
+27054 26 Removal of hip joint lining  $2,481.15  969
+27054 26 Midlevel Removal of hip joint lining  $2,109.00  969
+27054  Removal of hip joint lining  $2,481.15  360
+27057  Buttock fasciotomy w/dbrdmt  $3,418.80  360
+27059  RESECT HIP/PELV TUM 5 CM/>  $6,573.00  360
+27060 26 Midlevel Removal of ischial bursa  $1,409.25  969
+27060 26 Removal of ischial bursa  $1,657.95  969
+27060  EXCISION; ISCHIAL BURSA  $1,657.95  360
+27062 26 Midlevel Remove femur lesion/bursa  $1,402.10  969
+27062 26 Remove femur lesion/bursa  $1,649.55  969
+27062  EXC TROCHANTERIC BURSA/CALCIFICAT  $1,649.55  360
+27065 26 Midlevel Removal of hip bone lesion  $1,569.00  969
+27065 26 Removal of hip bone lesion  $1,845.90  969
+27065  EXC BC/BTR; SUPERF  $1,845.90  360
+27066 26 Removal of hip bone lesion  $2,945.25  969
+27066 26 Midlevel Removal of hip bone lesion  $2,503.45  969
+27066  EXC BC/BT; DEEP  $2,945.25  360
+27067 26 Remove/graft hip bone lesion  $3,752.70  969
+27067 26 Midlevel Remove/graft hip bone lesion  $3,189.80  969
+27067  EXC BC/BT; W AUTOGFT  $3,752.70  360
+27070 26 Partial removal of hip bone  $3,095.40  969
+27070 26 Midlevel Partial removal of hip bone  $2,631.10  969
+27070  Partial removal of hip bone  $3,095.40  360
+27071 26 Partial removal of hip bone  $3,324.30  969
+27071 26 Midlevel Partial removal of hip bone  $2,825.65  969
+27071  Partial removal of hip bone  $3,324.30  360
+27075 26 Extensive hip surgery  $7,661.85  969
+27075 26 Midlevel Extensive hip surgery  $6,512.55  969
+27075  Extensive hip surgery  $7,661.85  360
+27076 26 Midlevel Extensive hip surgery  $7,651.40  969
+27076 26 Extensive hip surgery  $9,001.65  969
+27076  Extensive hip surgery  $9,001.65  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27077 26 Midlevel Extensive hip surgery  $8,726.85  969
+27077 26 Extensive hip surgery  $10,266.90  969
+27077  Extensive hip surgery  $10,266.90  360
+27078 26 Extensive hip surgery  $7,250.25  969
+27078 26 Midlevel Extensive hip surgery  $6,162.70  969
+27078  Extensive hip surgery  $7,250.25  360
+27080 26 Removal of tail bone  $1,836.45  969
+27080 26 Midlevel Removal of tail bone  $1,561.00  969
+27080  REMOVAL OF TAIL BONE  $1,836.45  360
+27086 26 Remove hip foreign body  $540.75  969
+27086 26 Midlevel Remove hip foreign body  $459.65  969
+27086  REM FB PELVIS OR HIP; SQ  $540.75  360
+27087 26 Remove hip foreign body  $2,294.25  969
+27087 26 Midlevel Remove hip foreign body  $1,950.10  969
+27087  REM FB PELVIS OR HIP; DEEP  $2,294.25  360
+27090 26 Removal of hip prosthesis  $3,015.60  969
+27090 26 Midlevel Removal of hip prosthesis  $2,563.25  969
+27090  Removal of hip prosthesis  $3,015.60  360
+27091 26 Removal of hip prosthesis  $5,821.20  969
+27091 26 Midlevel Removal of hip prosthesis  $4,948.00  969
+27091  Removal of hip prosthesis  $5,821.20  360
+27093 26 Injection for hip x-ray  $255.15  969
+27093 26 Midlevel Injection for hip x-ray  $216.90  969
+27093  HIP ARTHROGRAPHY INJ WO ANESTH  $255.15  360
+27095 26 Injection for hip x-ray  $297.15  969
+27095 26 Midlevel Injection for hip x-ray  $252.60  969
+27095  HIP ARTHROGRAPHY INJ W ANESTH  $297.15  360
+27096 26 Midlevel Inject sacroiliac joint  $253.45  969
+27096 26 Inject sacroiliac joint  $298.20  969
+27096  Inject sacroiliac joint  $298.20  360
+27097 26 Revision of hip tendon  $2,454.90  969
+27097 26 Midlevel Revision of hip tendon  $2,086.65  969
+27097  REVISION OF PROXIMAL HIP TENDON  $2,454.90  360
+27098 26 Midlevel Transfer tendon to pelvis  $2,093.80  969
+27098 26 Transfer tendon to pelvis  $2,463.30  969
+27098  ADDUCTOR TRANSFER TO ISCHIUM  $2,463.30  360
+27100 26 Midlevel Transfer of abdominal muscle  $2,540.05  969
+27100 26 Transfer of abdominal muscle  $2,988.30  969
+27100  TRANSF EXT OBLIZ TO GRTR TROCHANTER  $2,988.30  360
+27105 26 Midlevel Transfer of spinal muscle  $2,666.80  969
+27105 26 Transfer of spinal muscle  $3,137.40  969
+27105  TRANSFER PARASPINAL MUSCLE TO HIP  $3,137.40  360
+27110 26 Midlevel Transfer of iliopsoas muscle  $2,978.25  969
+27110 26 Transfer of iliopsoas muscle  $3,503.85  969
+27110  TRANF ILIOPS MSCL TO FEMUR  $3,503.85  360
+27111 26 Transfer of iliopsoas muscle  $3,000.90  969
+27111 26 Midlevel Transfer of iliopsoas muscle  $2,550.75  969
+27111  TRANSF  ILIOPSOAS; TO FEMORAL NECK  $3,000.90  360
+27120 26 Midlevel Reconstruction of hip socket  $3,992.15  969
+27120 26 Reconstruction of hip socket  $4,696.65  969
+27120  Reconstruction of hip socket  $4,696.65  360
+27122 26 Midlevel Reconstruction of hip socket  $3,407.55  969
+27122 26 Reconstruction of hip socket  $4,008.90  969
+27122  Reconstruction of hip socket  $4,008.90  360
+27125 26 Midlevel Partial hip replacement  $3,501.30  969
+27125 26 Partial hip replacement  $4,119.15  969
+27125  Partial hip replacement  $4,119.15  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27130 26 Midlevel Total hip arthroplasty  $4,466.95  969
+27130 26 Total hip arthroplasty  $5,255.25  969
+27130  Total hip arthroplasty  $5,255.25  360
+27132 26 Total hip arthroplasty  $6,120.45  969
+27132 26 Midlevel Total hip arthroplasty  $5,202.40  969
+27132  Total hip arthroplasty  $6,120.45  360
+27134 26 Midlevel Revise hip joint replacement  $5,964.60  969
+27134 26 Revise hip joint replacement  $7,017.15  969
+27134  Revise hip joint replacement  $7,017.15  360
+27137 26 Midlevel Revise hip joint replacement  $4,575.85  969
+27137 26 Revise hip joint replacement  $5,383.35  969
+27137  Revise hip joint replacement  $5,383.35  360
+27138 26 Revise hip joint replacement  $5,601.75  969
+27138 26 Midlevel Revise hip joint replacement  $4,761.50  969
+27138  Revise hip joint replacement  $5,601.75  360
+27140 26 Midlevel Transplant femur ridge  $2,765.85  969
+27140 26 Transplant femur ridge  $3,253.95  969
+27140  Transplant femur ridge  $3,253.95  360
+27146 26 Midlevel Incision of hip bone  $3,955.55  969
+27146 26 Incision of hip bone  $4,653.60  969
+27146  Incision of hip bone  $4,653.60  360
+27147 26 Revision of hip bone  $5,343.45  969
+27147 26 Midlevel Revision of hip bone  $4,541.95  969
+27147  Revision of hip bone  $5,343.45  360
+27151 26 Incision of hip bones  $5,727.75  969
+27151 26 Midlevel Incision of hip bones  $4,868.60  969
+27151  Incision of hip bones  $5,727.75  360
+27156 26 Revision of hip bones  $6,232.80  969
+27156 26 Midlevel Revision of hip bones  $5,297.90  969
+27156  Revision of hip bones  $6,232.80  360
+27158 26 Revision of pelvis  $5,076.75  969
+27158 26 Midlevel Revision of pelvis  $4,315.25  969
+27158  Revision of pelvis  $5,076.75  360
+27161 26 Incision of neck of femur  $4,423.65  969
+27161 26 Midlevel Incision of neck of femur  $3,760.10  969
+27161  Incision of neck of femur  $4,423.65  360
+27165 26 Midlevel Incision/fixation of femur  $4,247.40  969
+27165 26 Incision/fixation of femur  $4,996.95  969
+27165  Incision/fixation of femur  $4,996.95  360
+27170 26 Repair/graft femur head/neck  $4,285.05  969
+27170 26 Midlevel Repair/graft femur head/neck  $3,642.30  969
+27170  Repair/graft femur head/neck  $4,285.05  360
+27175 26 Midlevel Treat slipped epiphysis  $2,052.75  969
+27175 26 Treat slipped epiphysis  $2,415.00  969
+27175  Treat slipped epiphysis  $2,415.00  360
+27176 26 Midlevel Treat slipped epiphysis  $2,828.35  969
+27176 26 Treat slipped epiphysis  $3,327.45  969
+27176  Treat slipped epiphysis  $3,327.45  360
+27177 26 Midlevel Treat slipped epiphysis  $3,436.15  969
+27177 26 Treat slipped epiphysis  $4,042.50  969
+27177  Treat slipped epiphysis  $4,042.50  360
+27178 26 Midlevel Treat slipped epiphysis  $2,823.00  969
+27178 26 Treat slipped epiphysis  $3,321.15  969
+27178  Treat slipped epiphysis  $3,321.15  360
+27179 26 Midlevel Revise head/neck of femur  $3,007.70  969
+27179 26 Revise head/neck of femur  $3,538.50  969
+27179  Revise head/neck of femur  $3,538.50  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27181 26 Midlevel Treat slipped epiphysis  $3,460.20  969
+27181 26 Treat slipped epiphysis  $4,070.85  969
+27181  Treat slipped epiphysis  $4,070.85  360
+27185 26 Revision of femur epiphysis  $2,404.50  969
+27185 26 Midlevel Revision of femur epiphysis  $2,043.85  969
+27185  Revision of femur epiphysis  $2,404.50  360
+27187 26 Midlevel Reinforce hip bones  $3,065.75  969
+27187 26 Reinforce hip bones  $3,606.75  969
+27187  Reinforce hip bones  $3,606.75  360
+27200 26 Midlevel Treat tail bone fracture  $567.65  969
+27200 26 Treat tail bone fracture  $667.80  969
+27200  CL TX COCCYGEAL FRACTURE  $667.80  360
+27202 26 Treat tail bone fracture  $2,031.75  969
+27202 26 Midlevel Treat tail bone fracture  $1,727.00  969
+27202  OP TX TAIL BONE FRACTURE  $2,031.75  360
+27215 26 Treat pelvic fracture(s)  $2,228.10  960
+27215 26 Midlevel Treat pelvic fracture(s)  $1,893.90  960
+27215  Treat pelvic fracture(s)  $2,228.10  360
+27216 26 Treat pelvic ring fracture  $3,299.10  960
+27216 26 Midlevel Treat pelvic ring fracture  $2,804.25  960
+27216  Treat pelvic ring fracture  $3,299.10  360
+27217 26 Treat pelvic ring fracture  $3,105.90  960
+27217 26 Midlevel Treat pelvic ring fracture  $2,640.00  960
+27217  Treat pelvic ring fracture  $3,105.90  360
+27218 26 Treat pelvic ring fracture  $4,265.10  960
+27218 26 Midlevel Treat pelvic ring fracture  $3,625.35  960
+27218  Treat pelvic ring fracture  $4,265.10  360
+27220 26 Midlevel Treat hip socket fracture  $1,614.55  969
+27220 26 Treat hip socket fracture  $1,899.45  969
+27220  CL TX OF ACETABULUM  X(S); WO MAN  $1,899.45  360
+27222 26 Treat hip socket fracture  $3,553.20  969
+27222 26 Midlevel Treat hip socket fracture  $3,020.20  969
+27222  Treat hip socket fracture  $3,553.20  360
+27226 26 Treat hip wall fracture  $3,833.55  969
+27226 26 Midlevel Treat hip wall fracture  $3,258.50  969
+27226  Treat hip wall fracture  $3,833.55  360
+27227 26 Treat hip fracture(s)  $6,053.25  969
+27227 26 Midlevel Treat hip fracture(s)  $5,145.25  969
+27227  Treat hip fracture(s)  $6,053.25  360
+27228 26 Midlevel Treat hip fracture(s)  $5,874.45  969
+27228 26 Treat hip fracture(s)  $6,911.10  969
+27228  Treat hip fracture(s)  $6,911.10  360
+27230 26 Treat thigh fracture  $1,701.00  969
+27230 26 Midlevel Treat thigh fracture  $1,445.85  969
+27230  CL TX PROX FEM FX WO MANIP  $1,701.00  360
+27232 26 Treat thigh fracture  $2,779.35  969
+27232 26 Midlevel Treat thigh fracture  $2,362.45  969
+27232  Treat thigh fracture  $2,779.35  360
+27235 26 Treat thigh fracture  $3,306.45  969
+27235 26 Midlevel Treat thigh fracture  $2,810.50  969
+27235  Treat thigh fracture  $3,306.45  360
+27236 26 Treat thigh fracture  $4,353.30  969
+27236 26 Midlevel Treat thigh fracture  $3,700.30  969
+27236  Treat thigh fracture  $4,353.30  360
+27238 26 Midlevel Treat thigh fracture  $1,411.05  969
+27238 26 Treat thigh fracture  $1,660.05  969
+27238  CLTX INTER/PERI/SUBTROCHANTERIC FEM  $1,660.05  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+FX WO MNP
+27240 26 Treat thigh fracture  $3,483.90  969
+27240 26 Midlevel Treat thigh fracture  $2,961.30  969
+27240  Treat thigh fracture  $3,483.90  360
+27244 26 Midlevel Treat thigh fracture  $3,804.75  969
+27244 26 Treat thigh fracture  $4,476.15  969
+27244  Treat thigh fracture  $4,476.15  360
+27245 26 Treat thigh fracture  $4,501.35  969
+27245 26 Midlevel Treat thigh fracture  $3,826.15  969
+27245  Treat thigh fracture  $4,501.35  360
+27246 26 Treat thigh fracture  $1,396.50  969
+27246 26 Midlevel Treat thigh fracture  $1,187.05  969
+27246  CL TX GTR TROCHNTRC FX WO MANIP  $1,396.50  360
+27248 26 Midlevel Treat thigh fracture  $2,304.45  969
+27248 26 Treat thigh fracture  $2,711.10  969
+27248  Treat thigh fracture  $2,711.10  360
+27250 26 Midlevel Treat hip dislocation  $597.10  969
+27250 26 Treat hip dislocation  $702.45  969
+27250  CL TX TRAUMA HIP DICLOC WO ANESTH  $702.45  360
+27252 26 Midlevel Treat hip dislocation  $2,341.90  969
+27252 26 Treat hip dislocation  $2,755.20  969
+27252  Treat hip dislocation  $2,755.20  360
+27253 26 Treat hip dislocation  $3,425.10  969
+27253 26 Midlevel Treat hip dislocation  $2,911.35  969
+27253  Treat hip dislocation  $3,425.10  360
+27254 26 Treat hip dislocation  $4,624.20  969
+27254 26 Midlevel Treat hip dislocation  $3,930.55  969
+27254  Treat hip dislocation  $4,624.20  360
+27256 26 Treat hip dislocation  $858.90  969
+27256 26 Midlevel Treat hip dislocation  $730.05  969
+27256  TX SP HIP DISL ABD SPLNT/TRAC; WO  $858.90  360
+27257 26 Treat hip dislocation  $1,213.80  969
+27257 26 Midlevel Treat hip dislocation  $1,031.75  969
+27257  TX SPONTAN HIP DISLOC W ANESTH  $1,213.80  360
+27258 26 Treat hip dislocation  $4,029.90  969
+27258 26 Midlevel Treat hip dislocation  $3,425.40  969
+27258  Treat hip dislocation  $4,029.90  360
+27259 26 Treat hip dislocation  $5,640.60  969
+27259 26 Midlevel Treat hip dislocation  $4,794.50  969
+27259  Treat hip dislocation  $5,640.60  360
+27265 26 Treat hip dislocation  $1,444.80  969
+27265 26 Midlevel Treat hip dislocation  $1,228.10  969
+27265  CL TX POST HIP DISLOC WO ANESTH  $1,444.80  360
+27266 26 Midlevel Treat hip dislocation  $1,788.55  969
+27266 26 Treat hip dislocation  $2,104.20  969
+27266  CL TX POSTOP HIP DISLOC W ANESTH  $2,104.20  360
+27267  CLTX THIGH FX  $1,566.60  360
+27268  Cltx thigh fx w/mnpj  $1,926.75  360
+27269  Optx thigh fx  $4,492.95  360
+27275 26 Midlevel Manipulation of hip joint  $553.35  969
+27275 26 Manipulation of hip joint  $651.00  969
+27275  MANIPULATE HIP JNT W ANESTH  $651.00  360
+27280 26 Midlevel Fusion of sacroiliac joint  $3,193.35  969
+27280 26 Fusion of sacroiliac joint  $3,756.90  969
+27280  Fusion of sacroiliac joint  $3,756.90  360
+27282 26 Midlevel Fusion of pubic bones  $2,598.95  969
+27282 26 Fusion of pubic bones  $3,057.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27282  Fusion of pubic bones  $3,057.60  360
+27284 26 Fusion of hip joint  $5,825.40  969
+27284 26 Midlevel Fusion of hip joint  $4,951.60  969
+27284  Fusion of hip joint  $5,825.40  360
+27286 26 Fusion of hip joint  $6,022.80  969
+27286 26 Midlevel Fusion of hip joint  $5,119.40  969
+27286  Fusion of hip joint  $6,022.80  360
+27290 26 Midlevel Amputation of leg at hip  $4,986.40  969
+27290 26 Amputation of leg at hip  $5,866.35  969
+27290  Amputation of leg at hip  $5,866.35  360
+27295 26 Midlevel Amputation of leg at hip  $3,899.35  969
+27295 26 Amputation of leg at hip  $4,587.45  969
+27295  Amputation of leg at hip  $4,587.45  360
+27299  Pelvis/hip joint surgery  $429.80  360
+27301 26 Midlevel Drain thigh/knee lesion  $1,544.90  969
+27301 26 Drain thigh/knee lesion  $1,817.55  969
+27301  DEEP I&D THIGH/KNEE  $1,817.55  360
+27303 26 Midlevel Drainage of bone lesion  $1,969.75  969
+27303 26 Drainage of bone lesion  $2,317.35  969
+27303  Drainage of bone lesion  $2,317.35  360
+27305 26 Incise thigh tendon & fascia  $1,731.45  969
+27305 26 Midlevel Incise thigh tendon & fascia  $1,471.75  969
+27305  FASCIOTOMY ILIOTIBIAL OPEN  $1,731.45  360
+27306 26 Incision of thigh tendon  $1,292.55  969
+27306 26 Midlevel Incision of thigh tendon  $1,098.65  969
+27306  PERC INC ADDUCTOR/HAMSTRING TENDON  $1,292.55  360
+27307 26 Midlevel Incision of thigh tendons  $1,466.40  969
+27307 26 Incision of thigh tendons  $1,725.15  969
+27307  PERC INC ADDUCTOR/HAMSTRING TENDON
+MULTIPLE
+ $1,725.15  360
+27310 26 Midlevel Exploration of knee joint  $2,253.55  969
+27310 26 Exploration of knee joint  $2,651.25  969
+27310  EXPL KNEE W DRAIN/REM FB  $2,651.25  360
+27323 26 Midlevel Biopsy, thigh soft tissues  $553.35  969
+27323 26 Biopsy, thigh soft tissues  $651.00  969
+27323  SUPERF SFT TISS BX THIGH/KNEE  $651.00  360
+27324 26 Midlevel Biopsy, thigh soft tissues  $1,204.90  969
+27324 26 Biopsy, thigh soft tissues  $1,417.50  969
+27324  DEEP SFT TISS BX THIGH/KNEE  $1,417.50  360
+27325 26 Neurectomy, hamstring  $1,853.25  969
+27325 26 Midlevel Neurectomy, hamstring  $1,575.25  969
+27325  NEURECTOMY HAMSTRING  $1,853.25  360
+27326 26 Neurectomy, popliteal  $1,836.45  969
+27326 26 Midlevel Neurectomy, popliteal  $1,561.00  969
+27326  NEURECTOMY POPLITEAL  $1,836.45  360
+27327 26 Midlevel Removal of thigh lesion  $974.60  969
+27327 26 Removal of thigh lesion  $1,146.60  969
+27327  EXC THIGH/KNEE LES SC < 3 CM  $1,146.60  360
+27328 26 Removal of thigh lesion  $2,208.15  969
+27328 26 Midlevel Removal of thigh lesion  $1,876.95  969
+27328  EXC THIGH/KNEE TUM DEEP <5CM  $2,208.15  360
+27329 26 Midlevel Remove tumor, thigh/knee  $3,215.70  969
+27329 26 Remove tumor, thigh/knee  $3,783.15  969
+27329  RESECT THIGH/KNEE TUM < 5 CM  $3,783.15  360
+27330 26 Biopsy, knee joint lining  $1,482.60  969
+27330 26 Midlevel Biopsy, knee joint lining  $1,260.20  969
+27330  ARTHROTOMY KNEE; W SYNOVIAL BX  $1,482.60  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27331 26 Explore/treat knee joint  $1,722.00  969
+27331 26 Midlevel Explore/treat knee joint  $1,463.70  969
+27331  ARTHROT KNEE; W EXPL/BX/REM FB  $1,722.00  360
+27332 26 Midlevel Removal of knee cartilage  $1,971.55  969
+27332 26 Removal of knee cartilage  $2,319.45  969
+27332  ARTHROT KNEE W MENISC; MED OR LAT  $2,319.45  360
+27333 26 Midlevel Removal of knee cartilage  $1,799.30  969
+27333 26 Removal of knee cartilage  $2,116.80  969
+27333  ARTHROT KNEE W MENISC; MED & LAT  $2,116.80  360
+27334 26 Remove knee joint lining  $2,478.00  969
+27334 26 Midlevel Remove knee joint lining  $2,106.30  969
+27334  ARTHROT KNEE W SYNOV; ANT/POST  $2,478.00  360
+27335 26 Midlevel Remove knee joint lining  $2,358.90  969
+27335 26 Remove knee joint lining  $2,775.15  969
+27335  ARTHROT KNEE W SYNOV; ANT & POS  $2,775.15  360
+27337  EXC THIGH/KNEE LES SC 3 CM/>  $1,537.20  360
+27339  EXC THIGH/KNEE TUM DEP 5CM/>  $2,740.50  360
+27340 26 Removal of kneecap bursa  $1,339.80  969
+27340 26 Midlevel Removal of kneecap bursa  $1,138.85  969
+27340  EXCISION PREPATELLAR BURSA  $1,339.80  360
+27345 26 Removal of knee cyst  $1,747.20  969
+27345 26 Midlevel Removal of knee cyst  $1,485.10  969
+27345  EXC SYNOVIAL CYST POPLITEAL SPACE  $1,747.20  360
+27347 26 Remove knee cyst  $1,912.05  969
+27347 26 Midlevel Remove knee cyst  $1,625.25  969
+27347  EXC LESION MENISCUS/CAPSULE  $1,912.05  360
+27350 26 Removal of kneecap  $2,363.55  969
+27350 26 Midlevel Removal of kneecap  $2,009.00  969
+27350  REMOVAL OF KNEECAP  $2,363.55  360
+27355 26 Midlevel Remove femur lesion  $1,858.20  969
+27355 26 Remove femur lesion  $2,186.10  969
+27355  EXC FEMUR BONE CYST/TUMOR  $2,186.10  360
+27356 26 Remove femur lesion/graft  $2,673.30  969
+27356 26 Midlevel Remove femur lesion/graft  $2,272.30  969
+27356  EXC FEMUR BN CYST/TUMOR W ALLOGRFT  $2,673.30  360
+27357 26 Midlevel Remove femur lesion/graft  $2,507.95  969
+27357 26 Remove femur lesion/graft  $2,950.50  969
+27357  EXC FEMUR BN CYST/TUMOR W AUTOGRFT  $2,950.50  360
+27358 26 Midlevel Remove femur lesion/fixation  $867.50  969
+27358 26 Remove femur lesion/fixation  $1,020.60  969
+27358  EXC FEMUR BN CYST/TUMOR W INT FIX  $1,020.60  360
+27360 26 Partial removal, leg bone(s)  $3,098.55  969
+27360 26 Midlevel Partial removal, leg bone(s)  $2,633.75  969
+27360  PART EXC BONE FEMUR PROX TIBIA  $3,098.55  360
+27364  RESECT THIGH/KNEE TUM 5 CM/>  $5,701.50  360
+27365 26 Extensive leg surgery  $7,309.05  969
+27365 26 Midlevel Extensive leg surgery  $6,212.70  969
+27365  Extensive leg surgery  $7,309.05  360
+27370 26 Midlevel Injection for knee x-ray  $161.55  969
+27370 26 Injection for knee x-ray  $190.05  969
+27370  INJECTION FOR KNEE X-RAY  $190.05  360
+27372 26 Removal of foreign body  $1,465.80  969
+27372 26 Midlevel Removal of foreign body  $1,245.95  969
+27372  REM DEEP FB THIGH OR KNEE  $1,465.80  360
+27380 26 Midlevel Repair of kneecap tendon  $1,832.30  969
+27380 26 Repair of kneecap tendon  $2,155.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27380  REPAIR KNEECAP TENDON  $2,155.65  360
+27381 26 Midlevel Repair/graft kneecap tendon  $2,466.85  969
+27381 26 Repair/graft kneecap tendon  $2,902.20  969
+27381  RECONSTRUCT INFRAPATEELAR TENDON  $2,902.20  360
+27385 26 Midlevel Repair of thigh muscle  $1,782.30  969
+27385 26 Repair of thigh muscle  $2,096.85  969
+27385  SUTURE QUAD/HAMSTRING MSCL RUPT  $2,096.85  360
+27386 26 Repair/graft of thigh muscle  $3,017.70  969
+27386 26 Midlevel Repair/graft of thigh muscle  $2,565.05  969
+27386  RECONSTR QUAD/HAMSTRING MSCL RUPT  $3,017.70  360
+27390 26 Incision of thigh tendon  $1,615.95  969
+27390 26 Midlevel Incision of thigh tendon  $1,373.55  969
+27390  OP INC HAMSTRING KNEE TO HIP SGL  $1,615.95  360
+27391 26 Incision of thigh tendons  $2,083.20  969
+27391 26 Midlevel Incision of thigh tendons  $1,770.70  969
+27391  INCISION OF THIGH TENDONS 1 LEG  $2,083.20  360
+27392 26 Incision of thigh tendons  $2,569.35  969
+27392 26 Midlevel Incision of thigh tendons  $2,183.95  969
+27392  OP INC HAMSTRING MULTI BILAT  $2,569.35  360
+27393 26 Lengthening of thigh tendon  $1,843.80  969
+27393 26 Midlevel Lengthening of thigh tendon  $1,567.25  969
+27393  LENGTHEN HAMSTRING TENDON; SINGLE  $1,843.80  360
+27394 26 Midlevel Lengthening of thigh tendons  $2,006.35  969
+27394 26 Lengthening of thigh tendons  $2,360.40  969
+27394  LENGTHENING OF THIGH TENDONS 1 LEG  $2,360.40  360
+27395 26 Midlevel Lengthening of thigh tendons  $2,706.05  969
+27395 26 Lengthening of thigh tendons  $3,183.60  969
+27395  LENGTHEN HS TENDON; MULTI BILAT  $3,183.60  360
+27396 26 Midlevel Transplant of thigh tendon  $1,893.90  969
+27396 26 Transplant of thigh tendon  $2,228.10  969
+27396  TRANSPLANT OF THIGH TENDON  $2,228.10  360
+27397 26 Midlevel Transplants of thigh tendons  $2,816.75  969
+27397 26 Transplants of thigh tendons  $3,313.80  969
+27397  TRANSPLANTS OF THIGH TENDONS  $3,313.80  360
+27400 26 Midlevel Revise thigh muscles/tendons  $2,133.95  969
+27400 26 Revise thigh muscles/tendons  $2,510.55  969
+27400  TEND/MUSCLE TRANSF HS TO FEMUR  $2,510.55  360
+27403 26 Repair of knee cartilage  $2,324.70  969
+27403 26 Midlevel Repair of knee cartilage  $1,976.00  969
+27403  ARTHROTOMY W OP MENISCUS REPAIR  $2,324.70  360
+27405 26 Repair of knee ligament  $2,457.00  969
+27405 26 Midlevel Repair of knee ligament  $2,088.45  969
+27405  REPR TORN COLLATERAL KNEE LIGAM  $2,457.00  360
+27407 26 Repair of knee ligament  $2,851.80  969
+27407 26 Midlevel Repair of knee ligament  $2,424.05  969
+27407  REPR TORN CRUCIATE KNEE LIGAM  $2,851.80  360
+27409 26 Repair of knee ligaments  $3,500.70  969
+27409 26 Midlevel Repair of knee ligaments  $2,975.60  969
+27409  REPAIR TORN COLLAT & CRUCIATE KNEE
+LIGAM
+ $3,500.70  360
+27412 26 Autochondrocyte implant knee  $6,009.15  969
+27412 26 Midlevel Autochondrocyte implant knee  $5,107.80  969
+27412  Autochondrocyte implant knee  $6,009.15  360
+27415 26 Osteochondral knee allograft  $4,984.35  969
+27415 26 Midlevel Osteochondral knee allograft  $4,236.70  969
+27415  OPEN OSTEOCHONDRAL KNEE ALLOGRAFT  $4,984.35  360
+27416  OSTEOCHONDRAL KNEE AUTOGRAFT  $3,543.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27418 26 Repair degenerated kneecap  $3,026.10  969
+27418 26 Midlevel Repair degenerated kneecap  $2,572.20  969
+27418  ANTERIOR TIBIAL TUBERCLEPLASTY  $3,026.10  360
+27420 26 Midlevel Revision of unstable kneecap  $2,292.85  969
+27420 26 Revision of unstable kneecap  $2,697.45  969
+27420  RECONSTR DILOCATING PATELLA  $2,697.45  360
+27422 26 Midlevel Revision of unstable kneecap  $2,294.60  969
+27422 26 Revision of unstable kneecap  $2,699.55  969
+27422  RECONSTR DISLOC PATELLA W MSCL ADV  $2,699.55  360
+27424 26 Revision/removal of kneecap  $2,707.95  969
+27424 26 Midlevel Revision/removal of kneecap  $2,301.75  969
+27424  RECONST REC DISL PATELLA; W
+PATELLECTOMY
+ $2,707.95  360
+27425 26 Lat retinacular release open  $1,615.95  969
+27425 26 Midlevel Lat retinacular release open  $1,373.55  969
+27425  OPEN LAT RETINA RELEASE  $1,615.95  360
+27427 26 Midlevel Reconstruction, knee  $2,217.85  969
+27427 26 Reconstruction, knee  $2,609.25  969
+27427  LIGAMENT AUGM KNEE; EXTRA-ARTIC  $2,609.25  360
+27428 26 Reconstruction, knee  $4,045.65  969
+27428 26 Midlevel Reconstruction, knee  $3,438.80  969
+27428  LIGAMENT AUGM KNEE; INTRA-ARTICULAR  $4,045.65  360
+27429 26 Reconstruction, knee  $4,539.15  969
+27429 26 Midlevel Reconstruction, knee  $3,858.30  969
+27429  LIGAMENT AUGM KNEE; IA & EA  $4,539.15  360
+27430 26 Revision of thigh muscles  $2,686.95  969
+27430 26 Midlevel Revision of thigh muscles  $2,283.90  969
+27430  QUADRICEPSPLASTY  $2,686.95  360
+27435 26 Incision of knee joint  $2,931.60  969
+27435 26 Midlevel Incision of knee joint  $2,491.85  969
+27435  POST CAPSULAR RELEASE KNEE  $2,931.60  360
+27437 26 Revise kneecap  $2,395.05  969
+27437 26 Midlevel Revise kneecap  $2,035.80  969
+27437  ARTHROPLASTY PATELLA; WO PROSTH  $2,395.05  360
+27438 26 Revise kneecap with implant  $3,056.55  969
+27438 26 Midlevel Revise kneecap with implant  $2,598.05  969
+27438  ARTHROPLASTY PATELLA; W PROSTH  $3,056.55  360
+27440 26 Revision of knee joint  $2,865.45  969
+27440 26 Midlevel Revision of knee joint  $2,435.65  969
+27440  ARTHROPLASTY KNEE TIBIAL PLATEAU;  $2,865.45  360
+27441 26 Midlevel Revision of knee joint  $2,515.95  969
+27441 26 Revision of knee joint  $2,959.95  969
+27441  ARTHROPLASTY KNEE TP; W DEBRID  $2,959.95  360
+27442 26 Revision of knee joint  $3,157.35  969
+27442 26 Midlevel Revision of knee joint  $2,683.75  969
+27442  ARTHROPLASTY KNEE FC/TP  $3,157.35  360
+27443 26 Revision of knee joint  $2,961.00  969
+27443 26 Midlevel Revision of knee joint  $2,516.85  969
+27443  ARTHROPLASTY KNEE FC/TP; W DEBRID  $2,961.00  360
+27445 26 Midlevel Revision of knee joint  $3,877.00  969
+27445 26 Revision of knee joint  $4,561.20  969
+27445  Revision of knee joint  $4,561.20  360
+27446 26 Midlevel Revision of knee joint  $3,427.20  969
+27446 26 Revision of knee joint  $4,032.00  969
+27446  ARTHROPL KNEE C&P; MEDIAL LAT  $4,032.00  360
+27447 26 Midlevel Total knee arthroplasty  $4,771.30  969
+27447 26 Total knee arthroplasty  $5,613.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27447  Total knee arthroplasty  $5,613.30  360
+27448 26 Incision of thigh  $2,976.75  969
+27448 26 Midlevel Incision of thigh  $2,530.25  969
+27448  Incision of thigh  $2,976.75  360
+27450 26 Midlevel Incision of thigh  $3,143.40  969
+27450 26 Incision of thigh  $3,698.10  969
+27450  Incision of thigh  $3,698.10  360
+27454 26 Realignment of thigh bone  $4,708.20  969
+27454 26 Midlevel Realignment of thigh bone  $4,001.95  969
+27454  Realignment of thigh bone  $4,708.20  360
+27455 26 Midlevel Realignment of knee  $2,906.00  969
+27455 26 Realignment of knee  $3,418.80  969
+27455  Realignment of knee  $3,418.80  360
+27457 26 Midlevel Realignment of knee  $2,972.90  969
+27457 26 Realignment of knee  $3,497.55  969
+27457  Realignment of knee  $3,497.55  360
+27465 26 Shortening of thigh bone  $4,527.60  969
+27465 26 Midlevel Shortening of thigh bone  $3,848.45  969
+27465  Shortening of thigh bone  $4,527.60  360
+27466 26 Midlevel Lengthening of thigh bone  $3,653.00  969
+27466 26 Lengthening of thigh bone  $4,297.65  969
+27466  Lengthening of thigh bone  $4,297.65  360
+27468 26 Shorten/lengthen thighs  $4,872.00  969
+27468 26 Midlevel Shorten/lengthen thighs  $4,141.20  969
+27468  Shorten/lengthen thighs  $4,872.00  360
+27470 26 Repair of thigh  $4,292.40  969
+27470 26 Midlevel Repair of thigh  $3,648.55  969
+27470  Repair of thigh  $4,292.40  360
+27472 26 Repair/graft of thigh  $4,614.75  969
+27472 26 Midlevel Repair/graft of thigh  $3,922.55  969
+27472  Repair/graft of thigh  $4,614.75  360
+27475 26 Midlevel Surgery to stop leg growth  $2,035.80  969
+27475 26 Surgery to stop leg growth  $2,395.05  969
+27475  EPIPHYSEAL ARREST; DISTAL FEMUR  $2,395.05  360
+27477 26 Surgery to stop leg growth  $2,654.40  969
+27477 26 Midlevel Surgery to stop leg growth  $2,256.25  969
+27477  Surgery to stop leg growth  $2,654.40  360
+27479 26 Surgery to stop leg growth  $3,135.30  969
+27479 26 Midlevel Surgery to stop leg growth  $2,665.00  969
+27479  EPIPHYS ARRES; COMB D FEM & TIB-FIB  $3,135.30  360
+27485 26 Midlevel Surgery to stop leg growth  $2,065.25  969
+27485 26 Surgery to stop leg growth  $2,429.70  969
+27485  Surgery to stop leg growth  $2,429.70  360
+27486 26 Revise/replace knee joint  $5,133.45  969
+27486 26 Midlevel Revise/replace knee joint  $4,363.45  969
+27486  Revise/replace knee joint  $5,133.45  360
+27487 26 Revise/replace knee joint  $6,428.10  969
+27487 26 Midlevel Revise/replace knee joint  $5,463.90  969
+27487  Revise/replace knee joint  $6,428.10  360
+27488 26 Removal of knee prosthesis  $4,376.40  969
+27488 26 Midlevel Removal of knee prosthesis  $3,719.95  969
+27488  Removal of knee prosthesis  $4,376.40  360
+27495 26 Reinforce thigh  $4,108.65  969
+27495 26 Midlevel Reinforce thigh  $3,492.35  969
+27495  Reinforce thigh  $4,108.65  360
+27496 26 Decompression of thigh/knee  $1,936.20  969
+27496 26 Midlevel Decompression of thigh/knee  $1,645.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27496  DECOMP OF THIGH/KNEE 1 COMPART  $1,936.20  360
+27497 26 Decompression of thigh/knee  $2,077.95  969
+27497 26 Midlevel Decompression of thigh/knee  $1,766.25  969
+27497  DECOMP OF THIGH/KNEE W DEBRIDE 1
+COMPART
+ $2,077.95  360
+27498 26 Midlevel Decompression of thigh/knee  $1,970.65  969
+27498 26 Decompression of thigh/knee  $2,318.40  969
+27498  DECOMPRESS THIGH/KNEE MULTI
+COMPRTM
+ $2,318.40  360
+27499 26 Decompression of thigh/knee  $2,327.85  969
+27499 26 Midlevel Decompression of thigh/knee  $1,978.65  969
+27499  DECOMPRESS THIGH/KNEE MULTI CMPRTM
+W DEBR
+ $2,327.85  360
+27500 26 Midlevel Treatment of thigh fracture  $1,469.05  969
+27500 26 Treatment of thigh fracture  $1,728.30  969
+27500  CL TX FEMORAL SHAFT FX WO MANIP  $1,728.30  360
+27501 26 Treatment of thigh fracture  $1,804.95  969
+27501 26 Midlevel Treatment of thigh fracture  $1,534.20  969
+27501  CL TX SC/TC FEMUR FX WO MANIP  $1,804.95  360
+27502 26 Treatment of thigh fracture  $2,827.65  969
+27502 26 Midlevel Treatment of thigh fracture  $2,403.50  969
+27502  CL TX FEMORAL SHAFT FX W MANIP  $2,827.65  360
+27503 26 Treatment of thigh fracture  $2,907.45  969
+27503 26 Midlevel Treatment of thigh fracture  $2,471.35  969
+27503  CL TX SC/TC FEMUR FX W MANIP  $2,907.45  360
+27506 26 Treatment of thigh fracture  $4,872.00  969
+27506 26 Midlevel Treatment of thigh fracture  $4,141.20  969
+27506  Treatment of thigh fracture  $4,872.00  360
+27507 26 Treatment of thigh fracture  $3,551.10  969
+27507 26 Midlevel Treatment of thigh fracture  $3,018.45  969
+27507  Treatment of thigh fracture  $3,551.10  360
+27508 26 Midlevel Treatment of thigh fracture  $1,516.35  969
+27508 26 Treatment of thigh fracture  $1,783.95  969
+27508  CL TX D FEM FX WO MANIP  $1,783.95  360
+27509 26 Midlevel Treatment of thigh fracture  $1,986.70  969
+27509 26 Treatment of thigh fracture  $2,337.30  969
+27509  PERC SK FIX FEMORAL FX DISTAL END  $2,337.30  360
+27510 26 Midlevel Treatment of thigh fracture  $2,142.00  969
+27510 26 Treatment of thigh fracture  $2,520.00  969
+27510  CL TX FEMUR FX OR EPIPHYS SEP  $2,520.00  360
+27511 26 Midlevel Treatment of thigh fracture  $3,105.90  969
+27511 26 Treatment of thigh fracture  $3,654.00  969
+27511  Treatment of thigh fracture  $3,654.00  360
+27513 26 Midlevel Treatment of thigh fracture  $3,871.65  969
+27513 26 Treatment of thigh fracture  $4,554.90  969
+27513  Treatment of thigh fracture  $4,554.90  360
+27514 26 Midlevel Treatment of thigh fracture  $3,029.15  969
+27514 26 Treatment of thigh fracture  $3,563.70  969
+27514  Treatment of thigh fracture  $3,563.70  360
+27516 26 Treat thigh fx growth plate  $1,711.50  969
+27516 26 Midlevel Treat thigh fx growth plate  $1,454.80  969
+27516  CL TX DIST FEM EPIPHYS SEP; WO MAN  $1,711.50  360
+27517 26 Midlevel Treat thigh fx growth plate  $2,109.00  969
+27517 26 Treat thigh fx growth plate  $2,481.15  969
+27517  CL TX DIST FEM EPIPHYS SEP; W MAN  $2,481.15  360
+27519 26 Midlevel Treat thigh fx growth plate  $2,777.45  969
+27519 26 Treat thigh fx growth plate  $3,267.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27519  Treat thigh fx growth plate  $3,267.60  360
+27520 26 Midlevel Treat kneecap fracture  $900.55  969
+27520 26 Treat kneecap fracture  $1,059.45  969
+27520  CLOSED TX PATELLAR FX WO MANIP  $1,059.45  360
+27524 26 Midlevel Treat kneecap fracture  $2,324.95  969
+27524 26 Treat kneecap fracture  $2,735.25  969
+27524  OP TX PATEL FX W IF &/REP  $2,735.25  360
+27530 26 Midlevel Treat knee fracture  $878.20  969
+27530 26 Treat knee fracture  $1,033.20  969
+27530  CL TX PROX TIBIAL FX  WO MANIP  $1,033.20  360
+27532 26 Midlevel Treat knee fracture  $1,778.75  969
+27532 26 Treat knee fracture  $2,092.65  969
+27532  CL TX PROX TIBIAL FX  W SK TRACTION  $2,092.65  360
+27535 26 Treat knee fracture  $3,282.30  969
+27535 26 Midlevel Treat knee fracture  $2,789.95  969
+27535  Treat knee fracture  $3,282.30  360
+27536 26 Treat knee fracture  $4,334.40  969
+27536 26 Midlevel Treat knee fracture  $3,684.25  969
+27536  Treat knee fracture  $4,334.40  360
+27538 26 Midlevel Treat knee fracture(s)  $1,358.40  969
+27538 26 Treat knee fracture(s)  $1,598.10  969
+27538  CLOSED TX IC SP ORTUBEROSITY  $1,598.10  360
+27540 26 Midlevel Treat knee fracture  $2,521.30  969
+27540 26 Treat knee fracture  $2,966.25  969
+27540  Treat knee fracture  $2,966.25  360
+27550 26 Treat knee dislocation  $1,660.05  969
+27550 26 Midlevel Treat knee dislocation  $1,411.05  969
+27550  CL TX KNEE DISL; WO ANESTH  $1,660.05  360
+27552 26 Midlevel Treat knee dislocation  $1,927.80  969
+27552 26 Treat knee dislocation  $2,268.00  969
+27552  CL TX KNEE DISL; W ANESTHESIA  $2,268.00  360
+27556 26 Midlevel Treat knee dislocation  $2,731.95  969
+27556 26 Treat knee dislocation  $3,214.05  969
+27556  Treat knee dislocation  $3,214.05  360
+27557 26 Treat knee dislocation  $3,843.00  969
+27557 26 Midlevel Treat knee dislocation  $3,266.55  969
+27557  Treat knee dislocation  $3,843.00  360
+27558 26 Treat knee dislocation  $4,369.05  969
+27558 26 Midlevel Treat knee dislocation  $3,713.70  969
+27558  Treat knee dislocation  $4,369.05  360
+27560 26 Treat kneecap dislocation  $1,260.00  969
+27560 26 Midlevel Treat kneecap dislocation  $1,071.00  969
+27560  C TX PATELLAR DISLOCATION; WO ANESTH  $1,260.00  360
+27562 26 Midlevel Treat kneecap dislocation  $1,471.75  969
+27562 26 Treat kneecap dislocation  $1,731.45  969
+27562  CL TX PATELLAR DISLOCATION; W ANESTH  $1,731.45  360
+27566 26 Midlevel Treat kneecap dislocation  $2,754.25  969
+27566 26 Treat kneecap dislocation  $3,240.30  969
+27566  OPEN TX PATELLAR DISOCATION  $3,240.30  360
+27570 26 Midlevel Fixation of knee joint  $461.40  969
+27570 26 Fixation of knee joint  $542.85  969
+27570  MANIPULATE KNEE JNT UNDER ANESTH  $542.85  360
+27580 26 Fusion of knee  $5,242.65  969
+27580 26 Midlevel Fusion of knee  $4,456.25  969
+27580  Fusion of knee  $5,242.65  360
+27590 26 Midlevel Amputate leg at thigh  $2,565.95  969
+27590 26 Amputate leg at thigh  $3,018.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27590  Amputate leg at thigh  $3,018.75  360
+27591 26 Amputate leg at thigh  $3,210.90  969
+27591 26 Midlevel Amputate leg at thigh  $2,729.25  969
+27591  Amputate leg at thigh  $3,210.90  360
+27592 26 Amputate leg at thigh  $2,558.85  969
+27592 26 Midlevel Amputate leg at thigh  $2,175.00  969
+27592  Amputate leg at thigh  $2,558.85  360
+27594 26 Midlevel Amputation follow-up surgery  $1,611.85  969
+27594 26 Amputation follow-up surgery  $1,896.30  969
+27594  AMPUTATE THIGH-FEMUR; 2' CLOSURE  $1,896.30  360
+27596 26 Midlevel Amputation follow-up surgery  $2,282.10  969
+27596 26 Amputation follow-up surgery  $2,684.85  969
+27596  Amputation follow-up surgery  $2,684.85  360
+27598 26 Midlevel Amputate lower leg at knee  $2,320.50  969
+27598 26 Amputate lower leg at knee  $2,730.00  969
+27598  Amputate lower leg at knee  $2,730.00  360
+27599  Leg surgery procedure  $429.80  360
+27600 26 Decompression of lower leg  $1,538.25  969
+27600 26 Midlevel Decompression of lower leg  $1,307.50  969
+27600  LEG DECMPRSN ANT/LAT COMP  $1,538.25  360
+27601 26 Midlevel Decompression of lower leg  $1,363.75  969
+27601 26 Decompression of lower leg  $1,604.40  969
+27601  LEG DECOMPRESSION LWR COMPARTM  $1,604.40  360
+27602 26 Decompression of lower leg  $1,863.75  969
+27602 26 Midlevel Decompression of lower leg  $1,584.20  969
+27602  DF  LEG; ANT/LAT & P COMPARTM  $1,863.75  360
+27603 26 Drain lower leg lesion  $1,431.15  969
+27603 26 Midlevel Drain lower leg lesion  $1,216.50  969
+27603  I&D LEG/ANKLE DEEP ABSC/HEMATOMA  $1,431.15  360
+27604 26 Midlevel Drain lower leg bursa  $1,042.45  969
+27604 26 Drain lower leg bursa  $1,226.40  969
+27604  I&D LEG OR ANKLE; INFECTED BURSA  $1,226.40  360
+27605 26 Incision of achilles tendon  $681.45  969
+27605 26 Midlevel Incision of achilles tendon  $579.25  969
+27605  SQ INC ACHILLES TENDON W LCL ANESTH  $681.45  360
+27606 26 Midlevel Incision of achilles tendon  $889.80  969
+27606 26 Incision of achilles tendon  $1,046.85  969
+27606  INC ACHILLES TENDON W GEN ANESTH  $1,046.85  360
+27607 26 Midlevel Treat lower leg bone lesion  $1,899.25  969
+27607 26 Treat lower leg bone lesion  $2,234.40  969
+27607  DEEP INC LEG/ANKLE  $2,234.40  360
+27610 26 Midlevel Explore/treat ankle joint  $2,017.95  969
+27610 26 Explore/treat ankle joint  $2,374.05  969
+27610  INC ANKLEW EXPL - INFECTION /REM FB  $2,374.05  360
+27612 26 Midlevel Exploration of ankle joint  $1,727.00  969
+27612 26 Exploration of ankle joint  $2,031.75  969
+27612  INC ANKLE - POST CAPSL RELEASE  $2,031.75  360
+27613 26 Biopsy lower leg soft tissue  $602.70  969
+27613 26 Midlevel Biopsy lower leg soft tissue  $512.30  969
+27613  SUPERF SFT TISS BX LEG/ANKLE  $602.70  360
+27614 26 Midlevel Biopsy lower leg soft tissue  $1,266.45  969
+27614 26 Biopsy lower leg soft tissue  $1,489.95  969
+27614  DEEP SFT TISS BX LEG/ANKLE  $1,489.95  360
+27615 26 Remove tumor, lower leg  $3,729.60  969
+27615 26 Midlevel Remove tumor, lower leg  $3,170.15  969
+27615  RESECT LEG/ANKLE TUM < 5 CM  $3,729.60  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27616  RESECT LEG/ANKLE TUM 5 CM/>  $4,651.50  360
+27618 26 Remove lower leg lesion  $1,130.85  969
+27618 26 Midlevel Remove lower leg lesion  $961.20  969
+27618  EXC LEG/ANKLE TUM < 3 CM  $1,130.85  360
+27619 26 Midlevel Remove lower leg lesion  $1,508.35  969
+27619 26 Remove lower leg lesion  $1,774.50  969
+27619  EXC LEG/ANKLE TUM DEEP <5 CM  $1,774.50  360
+27620 26 Explore/treat ankle joint  $1,660.05  969
+27620 26 Midlevel Explore/treat ankle joint  $1,411.05  969
+27620  EXPLOR/TREAT ANKLE JOINT  $1,660.05  360
+27625 26 Midlevel Remove ankle joint lining  $1,775.20  969
+27625 26 Remove ankle joint lining  $2,088.45  969
+27625  ARTHROTOMY ANKLE W SYNOVECTOMY  $2,088.45  360
+27626 26 Midlevel Remove ankle joint lining  $1,962.60  969
+27626 26 Remove ankle joint lining  $2,308.95  969
+27626  ARTHROT ANKLE W SYNOVECT; W TENOSY  $2,308.95  360
+27630 26 Midlevel Removal of tendon lesion  $1,142.40  969
+27630 26 Removal of tendon lesion  $1,344.00  969
+27630  EXC TENDON SHTH LESION LEG/ANKLE  $1,344.00  360
+27632  EXC LEG/ANKLE LES SC 3 CM/>  $1,528.80  360
+27632 26 EXCISION TUMOR SOFT TISSUE LEG/ANKLE
+SUBQ 3 CM/>
+$1,261.47 960
+27634  EXC LEG/ANKLE TUM DEP 5 CM/>  $2,517.90  360
+27635 26 Remove lower leg bone lesion  $2,154.60  969
+27635 26 Midlevel Remove lower leg bone lesion  $1,831.40  969
+27635  EXC TIB/FIB BONE CYST/TUMOR  $2,154.60  360
+27637 26 Midlevel Remove/graft leg bone lesion  $2,347.30  969
+27637 26 Remove/graft leg bone lesion  $2,761.50  969
+27637  EXC TIB/FIG CYST/TUMOR W AUTOGRFT  $2,761.50  360
+27638 26 Remove/graft leg bone lesion  $2,816.10  969
+27638 26 Midlevel Remove/graft leg bone lesion  $2,393.70  969
+27638  EXC TIB/FIB CYST/TUMOR W ALLOGRFT  $2,816.10  360
+27640 26 Partial removal of tibia  $3,063.90  969
+27640 26 Midlevel Partial removal of tibia  $2,604.30  969
+27640  PARTIAL REMOVAL OF TIBIA  $3,063.90  360
+27641 26 Partial removal of fibula  $2,449.65  969
+27641 26 Midlevel Partial removal of fibula  $2,082.20  969
+27641  PARTIAL REMOVAL OF FIBULA  $2,449.65  360
+27645 26 Extensive lower leg surgery  $6,285.30  969
+27645 26 Midlevel Extensive lower leg surgery  $5,342.50  969
+27645  Extensive lower leg surgery  $6,285.30  360
+27646 26 Extensive lower leg surgery  $5,442.15  969
+27646 26 Midlevel Extensive lower leg surgery  $4,625.85  969
+27646  Extensive lower leg surgery  $5,442.15  360
+27647 26 Extensive ankle/heel surgery  $3,778.95  969
+27647 26 Midlevel Extensive ankle/heel surgery  $3,212.10  969
+27647  RESECT TALUS/CALCANEUS TUM  $3,778.95  360
+27648 26 Injection for ankle x-ray  $187.95  969
+27648 26 Midlevel Injection for ankle x-ray  $159.75  969
+27648  ANKLE ARTHROGRAPHY INJ  $187.95  360
+27650 26 Repair achilles tendon  $2,428.65  969
+27650 26 Midlevel Repair achilles tendon  $2,064.35  969
+27650  PRIMARY REPAIR RUPT ACHILLES TENDON  $2,428.65  360
+27652 26 Repair/graft achilles tendon  $2,541.00  969
+27652 26 Midlevel Repair/graft achilles tendon  $2,159.85  969
+27652  PRIMARY REPR RUPT ACHILLES TNDN W
+GRFT
+ $2,541.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27654 26 Repair of achilles tendon  $2,580.90  969
+27654 26 Midlevel Repair of achilles tendon  $2,193.75  969
+27654  SECONDRY REPR RUPT ACHILLES TENDON  $2,580.90  360
+27656 26 Repair leg fascia defect  $1,401.75  969
+27656 26 Midlevel Repair leg fascia defect  $1,191.50  969
+27656  REPAIR LEG FASCIA DEFECT  $1,401.75  360
+27658 26 Repair of leg tendon, each  $1,363.95  969
+27658 26 Midlevel Repair of leg tendon, each  $1,159.35  969
+27658  1' REPR/SUTR LEG FLEXOR TENDON  $1,363.95  360
+27659 26 Repair of leg tendon, each  $1,785.00  969
+27659 26 Midlevel Repair of leg tendon, each  $1,517.25  969
+27659  2' REPR/SUTR LEG FLEXOR TENDON  $1,785.00  360
+27664 26 Midlevel Repair of leg tendon, each  $1,124.55  969
+27664 26 Repair of leg tendon, each  $1,323.00  969
+27664  1' REPR/SUTR LEG EXTENSOR TENDON  $1,323.00  360
+27665 26 Midlevel Repair of leg tendon, each  $1,286.10  969
+27665 26 Repair of leg tendon, each  $1,513.05  969
+27665  2' REPR/SUTR LEG EXTENSOR TENDON  $1,513.05  360
+27675 26 Midlevel Repair lower leg tendons  $1,517.25  969
+27675 26 Repair lower leg tendons  $1,785.00  969
+27675  REPAIR DISLOCATED PERONEAL TENDONS  $1,785.00  360
+27676 26 Repair lower leg tendons  $2,253.30  969
+27676 26 Midlevel Repair lower leg tendons  $1,915.30  969
+27676  REPR DISL PERONEAL TENDON W FIB INC  $2,253.30  360
+27680 26 Midlevel Release of lower leg tendon  $1,336.95  969
+27680 26 Release of lower leg tendon  $1,572.90  969
+27680  RELEASE SGL TIB FIB ANKLE FLEXOR  $1,572.90  360
+27681 26 Midlevel Release of lower leg tendons  $1,666.30  969
+27681 26 Release of lower leg tendons  $1,960.35  969
+27681  RELEASE MULTIP TIB FIB ANKLE FLEXOR  $1,960.35  360
+27685 26 Revision of lower leg tendon  $1,691.55  969
+27685 26 Midlevel Revision of lower leg tendon  $1,437.80  969
+27685  LENGTH/SHORT TENDON LEG/ANKLE; SGL  $1,691.55  360
+27686 26 Revise lower leg tendons  $2,029.65  969
+27686 26 Midlevel Revise lower leg tendons  $1,725.20  969
+27686  LNGTHN.SHORTN MULTI LEG/ANKLE
+TENDONS EA
+ $2,029.65  360
+27687 26 Revision of calf tendon  $1,664.25  969
+27687 26 Midlevel Revision of calf tendon  $1,414.60  969
+27687  GASTROCNEMIUS RECESSION  $1,664.25  360
+27690 26 Revise lower leg tendon  $2,301.60  969
+27690 26 Midlevel Revise lower leg tendon  $1,956.35  969
+27690  SUPERF TRANF/TRASPL SGL TENDON  $2,301.60  360
+27691 26 Revise lower leg tendon  $2,735.25  969
+27691 26 Midlevel Revise lower leg tendon  $2,324.95  969
+27691  DEEP TRANSF/TRANSPL SGL LLEG TENDON  $2,735.25  360
+27692 26 Midlevel Revise additional leg tendon  $333.80  969
+27692 26 Revise additional leg tendon  $392.70  969
+27692  TRANSF/TRANSPL SGLE TENDON EA ADDTL  $392.70  360
+27695 26 Midlevel Repair of ankle ligament  $1,497.60  969
+27695 26 Repair of ankle ligament  $1,761.90  969
+27695  SUTURE LIGAMENT ANKLE; COLLATERAL  $1,761.90  360
+27696 26 Midlevel Repair of ankle ligaments  $1,743.95  969
+27696 26 Repair of ankle ligaments  $2,051.70  969
+27696  1' SUTR BOTH RUPTR ANKLE COLLATRL
+LIGAM
+ $2,051.70  360
+27698 26 Repair of ankle ligament  $2,345.70  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27698 26 Midlevel Repair of ankle ligament  $1,993.85  969
+27698  2' REPR TORN COLLAT ANKLE LIGAM  $2,345.70  360
+27700 26 Midlevel Revision of ankle joint  $1,837.65  969
+27700 26 Revision of ankle joint  $2,161.95  969
+27700  ARTHROPLASTY ANKLE;  $2,161.95  360
+27702 26 Reconstruct ankle joint  $3,552.15  969
+27702 26 Midlevel Reconstruct ankle joint  $3,019.35  969
+27702  Reconstruct ankle joint  $3,552.15  360
+27703 26 Midlevel Reconstruction, ankle joint  $3,524.50  969
+27703 26 Reconstruction, ankle joint  $4,146.45  969
+27703  Reconstruction, ankle joint  $4,146.45  360
+27704 26 Removal of ankle implant  $2,096.85  969
+27704 26 Midlevel Removal of ankle implant  $1,782.30  969
+27704  REMOVE ANKLE IMPLANT  $2,096.85  360
+27705 26 Incision of tibia  $2,777.25  969
+27705 26 Midlevel Incision of tibia  $2,360.65  969
+27705  INCISION OF TIBIA  $2,777.25  360
+27707 26 Incision of fibula  $1,463.70  969
+27707 26 Midlevel Incision of fibula  $1,244.15  969
+27707  INCISION OF FIBULA  $1,463.70  360
+27709 26 Midlevel Incision of tibia & fibula  $3,623.55  969
+27709 26 Incision of tibia & fibula  $4,263.00  969
+27709  INCISION OF TIBIA & FIBULA  $4,263.00  360
+27712 26 Midlevel Realignment of lower leg  $3,410.25  969
+27712 26 Realignment of lower leg  $4,012.05  969
+27712  Realignment of lower leg  $4,012.05  360
+27715 26 Midlevel Revision of lower leg  $3,287.95  969
+27715 26 Revision of lower leg  $3,868.20  969
+27715  Revision of lower leg  $3,868.20  360
+27720 26 Midlevel Repair of tibia  $2,714.10  969
+27720 26 Repair of tibia  $3,193.05  969
+27720  REP NU/MU TIBIA; WO GRAFT  $3,193.05  360
+27722 26 Midlevel Repair/graft of tibia  $2,737.30  969
+27722 26 Repair/graft of tibia  $3,220.35  969
+27722  Repair/graft of tibia  $3,220.35  360
+27724 26 Midlevel Repair/graft of tibia  $3,938.60  969
+27724 26 Repair/graft of tibia  $4,633.65  969
+27724  Repair/graft of tibia  $4,633.65  360
+27725 26 Repair of lower leg  $4,424.70  969
+27725 26 Midlevel Repair of lower leg  $3,761.00  969
+27725  Repair of lower leg  $4,424.70  360
+27726  REPAIR FIBULA NONUNION  $3,501.75  360
+27727 26 Midlevel Repair of lower leg  $3,153.20  969
+27727 26 Repair of lower leg  $3,709.65  969
+27727  Repair of lower leg  $3,709.65  360
+27730 26 Midlevel Repair of tibia epiphysis  $1,800.15  969
+27730 26 Repair of tibia epiphysis  $2,117.85  969
+27730  OPEN EPIPHYS AR DIST TIB  $2,117.85  360
+27732 26 Repair of fibula epiphysis  $1,394.40  969
+27732 26 Midlevel Repair of fibula epiphysis  $1,185.25  969
+27732  OPEN EPIPHYS AR DIST FIB  $1,394.40  360
+27734 26 Repair lower leg epiphyses  $2,192.40  969
+27734 26 Midlevel Repair lower leg epiphyses  $1,863.55  969
+27734  OP EPIPHYSEAL ARREST- DISTL TIB & FIB  $2,192.40  360
+27740 26 Midlevel Repair of leg epiphyses  $1,926.90  969
+27740 26 Repair of leg epiphyses  $2,266.95  969
+27740  TIB-FIB EPIPHYS ARRST BY STAPLING  $2,266.95  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27742 26 Repair of leg epiphyses  $2,751.00  969
+27742 26 Midlevel Repair of leg epiphyses  $2,338.35  969
+27742  TIB-FIB&FEM EPHIPHYS ARREST BY
+STAPLING
+ $2,751.00  360
+27745 26 Reinforce tibia  $2,752.05  969
+27745 26 Midlevel Reinforce tibia  $2,339.25  969
+27745  PIN PLATE/WIRE TIBIA  $2,752.05  360
+27750 26 Midlevel Treatment of tibia fracture  $971.05  969
+27750 26 Treatment of tibia fracture  $1,142.40  969
+27750  Treatment of tibia fracture  $1,142.40  360
+27752 26 Treatment of tibia fracture  $1,802.85  969
+27752 26 Midlevel Treatment of tibia fracture  $1,532.40  969
+27752  CL TX TIB SHFT FX W MANIP  $1,802.85  360
+27756 26 Midlevel Treatment of tibia fracture  $1,778.75  969
+27756 26 Treatment of tibia fracture  $2,092.65  969
+27756  PERC SKELETAL FIXATION TIBIAL SHAFT FX  $2,092.65  360
+27758 26 Treatment of tibia fracture  $3,239.25  969
+27758 26 Midlevel Treatment of tibia fracture  $2,753.35  969
+27758  TREATMENT OF TIBIA FRACTURE  $3,239.25  360
+27759 26 Treatment of tibia fracture  $3,640.35  969
+27759 26 Midlevel Treatment of tibia fracture  $3,094.30  969
+27759  OP/PERC TX TIB SHAFT FX BY IM IMPL  $3,640.35  360
+27760 26 Midlevel Treatment of ankle fracture  $932.65  969
+27760 26 Treatment of ankle fracture  $1,097.25  969
+27760  CLTX MEDIAL ANKLE FX  $1,097.25  360
+27762 26 Midlevel Treatment of ankle fracture  $1,355.70  969
+27762 26 Treatment of ankle fracture  $1,594.95  969
+27762  CLTX MED ANKLE FX W/MNPJ  $1,594.95  360
+27766 26 Midlevel Treatment of ankle fracture  $1,883.20  969
+27766 26 Treatment of ankle fracture  $2,215.50  969
+27766  OPTX MEDIAL ANKLE FX  $2,215.50  360
+27767  CLTX POST ANKLE FX  $1,014.30  360
+27768  CLTX POST ANKLE FX W/MNPJ  $1,566.60  360
+27769  OPTX POST ANKLE FX  $2,638.65  360
+27780 26 Treatment of fibula fracture  $998.55  969
+27780 26 Midlevel Treatment of fibula fracture  $848.75  969
+27780  CL TX PROX FIB/SHAFT FX WO MANIP  $998.55  360
+27781 26 Treatment of fibula fracture  $1,428.00  969
+27781 26 Midlevel Treatment of fibula fracture  $1,213.80  969
+27781  CL TX PROX FIB/SHAFT FX W MANIP  $1,428.00  360
+27784 26 Midlevel Treatment of fibula fracture  $2,208.95  969
+27784 26 Treatment of fibula fracture  $2,598.75  969
+27784  TREATMENT OF FIBULA FRACTURE  $2,598.75  360
+27786 26 Midlevel Treatment of ankle fracture  $874.65  969
+27786 26 Treatment of ankle fracture  $1,029.00  969
+27786  CL TX DSTL FIB FX WO MANIP  $1,029.00  360
+27788 26 Midlevel Treatment of ankle fracture  $1,191.50  969
+27788 26 Treatment of ankle fracture  $1,401.75  969
+27788  CL TX DISTL FIB FX W MANIP  $1,401.75  360
+27792 26 Treatment of ankle fracture  $2,386.65  969
+27792 26 Midlevel Treatment of ankle fracture  $2,028.65  969
+27792  OPEN TX DISTAL FIBULAR FRACT LAT
+MALLEOLUS
+ $2,386.65  360
+27808 26 Midlevel Treatment of ankle fracture  $918.40  969
+27808 26 Treatment of ankle fracture  $1,080.45  969
+27808  CLTX BIMALLEOLAR ANKLE FRACT WO MNP  $1,080.45  360
+27810 26 Midlevel Treatment of ankle fracture  $1,324.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27810 26 Treatment of ankle fracture  $1,558.20  969
+27810  Treatment of ankle fracture  $1,558.20  360
+27814 26 Treatment of ankle fracture  $2,815.05  969
+27814 26 Midlevel Treatment of ankle fracture  $2,392.80  969
+27814  OPEN TX BIMALLEOLAR ANKLE FRACTURE  $2,815.05  360
+27816 26 Midlevel Treatment of ankle fracture  $872.85  969
+27816 26 Treatment of ankle fracture  $1,026.90  969
+27816  CL TX TRIMALL ANKLE FX; WO MANIP  $1,026.90  360
+27818 26 Midlevel Treatment of ankle fracture  $1,345.90  969
+27818 26 Treatment of ankle fracture  $1,583.40  969
+27818  Treatment of ankle fracture  $1,583.40  360
+27822 26 Treatment of ankle fracture  $3,075.45  969
+27822 26 Midlevel Treatment of ankle fracture  $2,614.15  969
+27822  OPEN TX TRIMALLEOLAR ANKLE FX WO FIX
+PST LIP
+ $3,075.45  360
+27823 26 Midlevel Treatment of ankle fracture  $2,964.90  969
+27823 26 Treatment of ankle fracture  $3,488.10  969
+
+[Rows 5001-6000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+27823  OPEN TX TRIMALLEOLAR ANKLE FX W FIX
+PST LIP
+ $3,488.10  360
+27824 26 Midlevel Treat lower leg fracture  $929.10  969
+27824 26 Treat lower leg fracture  $1,093.05  969
+27824  CL TX WB DSTL TIB WO MANIP  $1,093.05  360
+27825 26 Midlevel Treat lower leg fracture  $1,530.65  969
+27825 26 Treat lower leg fracture  $1,800.75  969
+27825  CL TX WB DSTL TIB FX W MANIP  $1,800.75  360
+27826 26 Midlevel Treat lower leg fracture  $2,574.85  969
+27826 26 Treat lower leg fracture  $3,029.25  969
+27826  OPEN TX FRACTURE DISTAL TIBIA FIBULA  $3,029.25  360
+27827 26 Treat lower leg fracture  $3,953.25  969
+27827 26 Midlevel Treat lower leg fracture  $3,360.25  969
+27827  OPEN TX FRACTURE DISTAL TIBIA ONLY  $3,953.25  360
+27828 26 Treat lower leg fracture  $4,729.20  969
+27828 26 Midlevel Treat lower leg fracture  $4,019.80  969
+27828  Treat lower leg fracture  $4,729.20  360
+27829 26 Midlevel Treat lower leg joint  $2,112.55  969
+27829 26 Treat lower leg joint  $2,485.35  969
+27829  TREAT LOWER LEG JOINT  $2,485.35  360
+27830 26 Treat lower leg dislocation  $1,261.05  969
+27830 26 Midlevel Treat lower leg dislocation  $1,071.90  969
+27830  CL TX PROX TIB-FIB JNT DISL; WO ANESTH  $1,261.05  360
+27831 26 Midlevel Treat lower leg dislocation  $1,214.70  969
+27831 26 Treat lower leg dislocation  $1,429.05  969
+27831  CL TX PROX  TIB-FIB JNT DISL; W ANESTH  $1,429.05  360
+27832 26 Midlevel Treat lower leg dislocation  $2,305.35  969
+27832 26 Treat lower leg dislocation  $2,712.15  969
+27832  TREAT LOWER LEG DISLOCATION  $2,712.15  360
+27840 26 Treat ankle dislocation  $1,323.00  969
+27840 26 Midlevel Treat ankle dislocation  $1,124.55  969
+27840  CL TX ANKLE DISLOCATION; WO ANESTH  $1,323.00  360
+27842 26 Treat ankle dislocation  $1,789.20  969
+27842 26 Midlevel Treat ankle dislocation  $1,520.80  969
+27842  CL TX ANKLE DISLOC W ANESTH  $1,789.20  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+27846 26 Midlevel Treat ankle dislocation  $2,275.00  969
+27846 26 Treat ankle dislocation  $2,676.45  969
+27846  OP TX ANKLE DISLOCATION; WO REPAIR  $2,676.45  360
+27848 26 Treat ankle dislocation  $2,980.95  969
+27848 26 Midlevel Treat ankle dislocation  $2,533.80  969
+27848  OP TX ANKLE DISLOC W REPR/EXT FIX  $2,980.95  360
+27860 26 Fixation of ankle joint  $643.65  969
+27860 26 Midlevel Fixation of ankle joint  $547.10  969
+27860  MANIPULATE ANKLE UNDER GEN ANESTH  $643.65  360
+27870 26 Fusion of ankle joint, open  $3,789.45  969
+27870 26 Midlevel Fusion of ankle joint, open  $3,221.05  969
+27870  OPEN ANKLE JNT FUSION  $3,789.45  360
+27871 26 Fusion of tibiofibular joint  $2,525.25  969
+27871 26 Midlevel Fusion of tibiofibular joint  $2,146.45  969
+27871  ARTHROD TIB-FIB JNT PROX OR DISTAL  $2,525.25  360
+27880 26 Amputation of lower leg  $3,412.50  969
+27880 26 Midlevel Amputation of lower leg  $2,900.65  969
+27880  Amputation of lower leg  $3,412.50  360
+27881 26 Midlevel Amputation of lower leg  $2,753.35  969
+27881 26 Amputation of lower leg  $3,239.25  969
+27881  Amputation of lower leg  $3,239.25  360
+27882 26 Amputation of lower leg  $2,270.10  969
+27882 26 Midlevel Amputation of lower leg  $1,929.60  969
+27882  Amputation of lower leg  $2,270.10  360
+27884 26 Amputation follow-up surgery  $2,146.20  969
+27884 26 Midlevel Amputation follow-up surgery  $1,824.25  969
+27884  Amputation follow-up surgery  $2,146.20  360
+27886 26 Amputation follow-up surgery  $2,466.45  969
+27886 26 Midlevel Amputation follow-up surgery  $2,096.50  969
+27886  Amputation follow-up surgery  $2,466.45  360
+27888 26 Amputation of foot at ankle  $2,513.70  969
+27888 26 Midlevel Amputation of foot at ankle  $2,136.65  969
+27888  Amputation of foot at ankle  $2,513.70  360
+27889 26 Midlevel Amputation of foot at ankle  $2,100.95  969
+27889 26 Amputation of foot at ankle  $2,471.70  969
+27889  AMPUTATE FOOT AT ANKLE  $2,471.70  360
+27892 26 Midlevel Decompression of leg  $1,735.00  969
+27892 26 Decompression of leg  $2,041.20  969
+27892  DECOMPRESS ANT/LAT CMPRT LEG W DEBR  $2,041.20  360
+27893 26 Midlevel Decompression of leg  $1,855.50  969
+27893 26 Decompression of leg  $2,182.95  969
+27893  DECOMPRESS POST CMPRTM LEG W
+DEBRIDE
+ $2,182.95  360
+27894 26 Decompression of leg  $3,163.65  969
+27894 26 Midlevel Decompression of leg  $2,689.10  969
+27894  DECOMPRESS ANT/LAT CMPRTM LEG W
+DEBRIDEM
+ $3,163.65  360
+27899  Leg/ankle surgery procedure  $429.80  360
+28001 26 Drainage of bursa of foot  $616.35  969
+28001 26 Midlevel Drainage of bursa of foot  $523.90  969
+28001  I & D INFECTED BURSA; FOOT  $616.35  360
+28002 26 Midlevel Treatment of foot infection  $1,020.15  969
+28002 26 Treatment of foot infection  $1,200.15  969
+28002  DEEP DISSECT FOOT INF; SGL BURSA SP  $1,200.15  360
+28003 26 Midlevel Treatment of foot infection  $1,746.60  969
+28003 26 Treatment of foot infection  $2,054.85  969
+28003  DEEP DISSECT FOOT INF; MULTI AREAS  $2,054.85  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28005 26 Midlevel Treat foot bone lesion  $1,816.25  969
+28005 26 Treat foot bone lesion  $2,136.75  969
+28005  DEEP INC FOOT W OP BONE CORTEX  $2,136.75  360
+28008 26 Midlevel Incision of foot fascia  $910.35  969
+28008 26 Incision of foot fascia  $1,071.00  969
+28008  INCISE FOOT/TOE FASCIA  $1,071.00  360
+28010 26 Incision of toe tendon  $764.40  969
+28010 26 Midlevel Incision of toe tendon  $649.75  969
+28010  TENOTOMY SQ TOE; SINGLE  $764.40  360
+28011 26 Incision of toe tendons  $1,075.20  969
+28011 26 Midlevel Incision of toe tendons  $913.90  969
+28011  INC MULTI SQ TOE TENDONS  $1,075.20  360
+28020 26 Midlevel Exploration of foot joint  $1,101.35  969
+28020 26 Exploration of foot joint  $1,295.70  969
+28020  EXPL W DRAIN/REM FB - IT/MT FOOT JNT  $1,295.70  360
+28022 26 Midlevel Exploration of foot joint  $996.90  969
+28022 26 Exploration of foot joint  $1,172.85  969
+28022  EXPL W DR/REM FB - MTP FOOT JOINT  $1,172.85  360
+28024 26 Exploration of toe joint  $1,100.40  969
+28024 26 Midlevel Exploration of toe joint  $935.35  969
+28024  EXPL W DR/REM FB - IP FOOT JNT  $1,100.40  360
+28035 26 Decompression of tibia nerve  $1,298.85  969
+28035 26 Midlevel Decompression of tibia nerve  $1,104.00  969
+28035  TARSAL TUNNEL RELEASE TIBIAL NERVE  $1,298.85  360
+28039  EXC FOOT/TOE TUM SC >=1.5 CM  $1,308.30  360
+28039 26 EXCISION TUMOR SOFT TIS FOOT/TOE SUBQ
+1.5 CM/>
+$1,040.10 960
+28041  EXC FOOT/TOE TUM DEP >=1.5 CM  $1,720.95  360
+28043 26 Midlevel Excision of foot lesion  $819.30  969
+28043 26 Excision of foot lesion  $963.90  969
+28043  EXC FOOT/TOE TUM SC < 1.5 CM  $963.90  360
+28045 26 Midlevel Excision of foot lesion  $1,089.75  969
+28045 26 Excision of foot lesion  $1,282.05  969
+28045  EXC FOOT/TOE TUM DEEP <1.5 CM  $1,282.05  360
+28046 26 Resection of tumor, foot  $2,702.70  969
+28046 26 Midlevel Resection of tumor, foot  $2,297.30  969
+28046  RESECT FOOT/TOE TUMOR < 3 CM  $2,702.70  360
+28047  RESECT FOOT/TOE TUMOR >=3 CM  $3,762.15  360
+28050 26 Biopsy of foot joint lining  $1,105.65  969
+28050 26 Midlevel Biopsy of foot joint lining  $939.80  969
+28050  SYNOVIAL BX TARSAL JOINT  $1,105.65  360
+28052 26 Midlevel Biopsy of foot joint lining  $866.60  969
+28052 26 Biopsy of foot joint lining  $1,019.55  969
+28052  SYNOVIAL MTP JOINT BX  $1,019.55  360
+28054 26 Biopsy of toe joint lining  $869.40  969
+28054 26 Midlevel Biopsy of toe joint lining  $739.00  969
+28054  SYNOVIAL IP JNT BX  $869.40  360
+28055 26 Neurectomy, foot  $1,372.35  969
+28055 26 Midlevel Neurectomy, foot  $1,166.50  969
+28055  NEURECTOMY FOOT  $1,372.35  360
+28060 26 Partial removal, foot fascia  $1,288.35  969
+28060 26 Midlevel Partial removal, foot fascia  $1,095.10  969
+28060  PARTIAL REM FOOT PLANTAR FASCIA  $1,288.35  360
+28062 26 Removal of foot fascia  $1,482.60  969
+28062 26 Midlevel Removal of foot fascia  $1,260.20  969
+28062  RADICAL REMOV FOOT PLANTAR FASCIA  $1,482.60  360
+28070 26 Removal of foot joint lining  $1,287.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28070 26 Midlevel Removal of foot joint lining  $1,094.20  969
+28070  REM IT/MT FOOT JNT LINING EA  $1,287.30  360
+28072 26 Midlevel Removal of foot joint lining  $1,054.05  969
+28072 26 Removal of foot joint lining  $1,240.05  969
+28072  REMOVE MTP FOOT JNT LINING EA  $1,240.05  360
+28080 26 Removal of foot lesion  $1,318.80  969
+28080 26 Midlevel Removal of foot lesion  $1,121.00  969
+28080  EXC INTERDIG MORTON NEUROMA EA SGL  $1,318.80  360
+28086 26 Midlevel Excise foot tendon sheath  $1,112.05  969
+28086 26 Excise foot tendon sheath  $1,308.30  969
+28086  EXC FOOT FLEXOR TENDON SHTH  $1,308.30  360
+28088 26 Midlevel Excise foot tendon sheath  $921.95  969
+28088 26 Excise foot tendon sheath  $1,084.65  969
+28088  EXC FOOT EXTNSR TENDON SHTH  $1,084.65  360
+28090 26 Midlevel Removal of foot lesion  $953.20  969
+28090 26 Removal of foot lesion  $1,121.40  969
+28090  EXC FOOT CYST/GANGLION  $1,121.40  360
+28092 26 Midlevel Removal of toe lesions  $837.15  969
+28092 26 Removal of toe lesions  $984.90  969
+28092  Removal of toe lesions  $984.90  360
+28100 26 Removal of ankle/heel lesion  $1,477.35  969
+28100 26 Midlevel Removal of ankle/heel lesion  $1,255.75  969
+28100  EXC HEEL TALUS/CALCAN CYST/TUMOR  $1,477.35  360
+28102 26 Midlevel Remove/graft foot lesion  $1,463.70  969
+28102 26 Remove/graft foot lesion  $1,722.00  969
+28102  EXC TALUS/CALCANS CYST/TUMR W
+AUTOGRFT
+ $1,722.00  360
+28103 26 Midlevel Remove/graft foot lesion  $1,237.00  969
+28103 26 Remove/graft foot lesion  $1,455.30  969
+28103  EXC TALUS/CALCAN CYST/TUMR W
+ALLOGRAFT
+ $1,455.30  360
+28104 26 Removal of foot lesion  $1,261.05  969
+28104 26 Midlevel Removal of foot lesion  $1,071.90  969
+28104  EXC TARSAL/METATRAS  CYST/TUMOR  $1,261.05  360
+28106 26 Midlevel Remove/graft foot lesion  $1,342.30  969
+28106 26 Remove/graft foot lesion  $1,579.20  969
+28106  EXC TRSL/MTRSL CYST/TUMOR W
+AUTOGRAFT
+ $1,579.20  360
+28107 26 Remove/graft foot lesion  $1,288.35  969
+28107 26 Midlevel Remove/graft foot lesion  $1,095.10  969
+28107  EXC TRSL/MTRSL CYST/TUMOR W
+ALLOGRFT
+ $1,288.35  360
+28108 26 Removal of toe lesions  $1,039.50  969
+28108 26 Midlevel Removal of toe lesions  $883.60  969
+28108  EXC BC/BT FOOT PHALANGE  $1,039.50  360
+28110 26 Midlevel Part removal of metatarsal  $894.30  969
+28110 26 Part removal of metatarsal  $1,052.10  969
+28110  PRTL EXC 5TH METATRSL HEAD  $1,052.10  360
+28111 26 Midlevel Part removal of metatarsal  $1,031.75  969
+28111 26 Part removal of metatarsal  $1,213.80  969
+28111  COMPL EXC 1ST METATRSL HEAD  $1,213.80  360
+28112 26 Part removal of metatarsal  $1,146.60  969
+28112 26 Midlevel Part removal of metatarsal  $974.60  969
+28112  COMPL EXC OTHR METATRSL HEAD  $1,146.60  360
+28113 26 Part removal of metatarsal  $1,552.95  969
+28113 26 Midlevel Part removal of metatarsal  $1,320.00  969
+28113  COMPL EXC 5TH METATRSL HEAD  $1,552.95  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28114 26 Midlevel Removal of metatarsal heads  $2,591.80  969
+28114 26 Removal of metatarsal heads  $3,049.20  969
+28114  COMPL EXC ALL METATRSL HDS  $3,049.20  360
+28116 26 Revision of foot  $2,083.20  969
+28116 26 Midlevel Revision of foot  $1,770.70  969
+28116  EXC OF TARSAL COALITION  $2,083.20  360
+28118 26 Midlevel Removal of heel bone  $1,274.50  969
+28118 26 Removal of heel bone  $1,499.40  969
+28118  CALCANEUS REMOVAL  $1,499.40  360
+28119 26 Removal of heel spur  $1,313.55  969
+28119 26 Midlevel Removal of heel spur  $1,116.50  969
+28119  REMOVE HEEL SPUR  $1,313.55  360
+28120 26 Part removal of ankle/heel  $1,782.90  969
+28120 26 Midlevel Part removal of ankle/heel  $1,515.45  969
+28120  PARTL EXC ANKLE OR HEEL BONE  $1,782.90  360
+28122 26 Midlevel Partial removal of foot bone  $1,385.15  969
+28122 26 Partial removal of foot bone  $1,629.60  969
+28122  Partial removal of foot bone  $1,629.60  360
+28124 26 Partial removal of toe  $1,200.15  969
+28124 26 Midlevel Partial removal of toe  $1,020.15  969
+28124  PARTIAL EXC PHALANX TOE BONE  $1,200.15  360
+28126 26 Midlevel Partial removal of toe  $772.00  969
+28126 26 Partial removal of toe  $908.25  969
+28126  RESECT PHALANGL BS SGL TOE EA  $908.25  360
+28130 26 Midlevel Removal of ankle bone  $2,046.50  969
+28130 26 Removal of ankle bone  $2,407.65  969
+28130  REMOVE ANKLE BONE  $2,407.65  360
+28140 26 Midlevel Removal of metatarsal  $1,384.25  969
+28140 26 Removal of metatarsal  $1,628.55  969
+28140  REMOVE METATARSAL  $1,628.55  360
+28150 26 Midlevel Removal of toe  $879.10  969
+28150 26 Removal of toe  $1,034.25  969
+28150  REMOVE SGLE TOE PHALNGE EA  $1,034.25  360
+28153 26 Partial removal of toe  $964.95  969
+28153 26 Midlevel Partial removal of toe  $820.20  969
+28153  RESECT HD OF TOE PHALANX  $964.95  360
+28160 26 Midlevel Partial removal of toe  $841.65  969
+28160 26 Partial removal of toe  $990.15  969
+28160  INTERPHALANG TOE JNT EXC EA SGL  $990.15  360
+28171 26 Extensive foot surgery  $3,058.65  969
+28171 26 Midlevel Extensive foot surgery  $2,599.85  969
+28171  RESECT TARSAL TUMOR  $3,058.65  360
+28173 26 Extensive foot surgery  $2,780.40  969
+28173 26 Midlevel Extensive foot surgery  $2,363.35  969
+28173  RESECT METATARSAL TUMOR  $2,780.40  360
+28175 26 Extensive foot surgery  $1,756.65  969
+28175 26 Midlevel Extensive foot surgery  $1,493.15  969
+28175  RESECT PHALANX OF TOE TUMOR  $1,756.65  360
+28190 26 Midlevel Removal of foot foreign body  $414.10  969
+28190 26 Removal of foot foreign body  $487.20  969
+28190  REM FB FOOT; SQ  $487.20  360
+28192 26 Removal of foot foreign body  $1,151.85  969
+28192 26 Midlevel Removal of foot foreign body  $979.05  969
+28192  REM DEEP FB OF FOOT  $1,151.85  360
+28193 26 Removal of foot foreign body  $1,358.70  969
+28193 26 Midlevel Removal of foot foreign body  $1,154.90  969
+28193  COMPLIC REM FB FROM FOOT  $1,358.70  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28200 26 Midlevel Repair of foot tendon  $978.20  969
+28200 26 Repair of foot tendon  $1,150.80  969
+28200  REPR FOOT FLEXOR TENDON EA  $1,150.80  360
+28202 26 Repair/graft of foot tendon  $1,541.40  969
+28202 26 Midlevel Repair/graft of foot tendon  $1,310.20  969
+28202  2' REPR FOOT FLEXOR TEND W FREE GRFT  $1,541.40  360
+28208 26 Midlevel Repair of foot tendon  $950.50  969
+28208 26 Repair of foot tendon  $1,118.25  969
+28208  REPR FOOT EXTENSOR TENDON EA  $1,118.25  360
+28210 26 Repair/graft of foot tendon  $1,481.55  969
+28210 26 Midlevel Repair/graft of foot tendon  $1,259.30  969
+28210  2' REPR FOOT EXTNSR TENDON W FREE GRFT
+EA
+ $1,481.55  360
+28220 26 Release of foot tendon  $1,100.40  969
+28220 26 Midlevel Release of foot tendon  $935.35  969
+28220  TENOLYSIS FOOT FLEXOR; SINGLE  $1,100.40  360
+28222 26 Release of foot tendons  $1,282.05  969
+28222 26 Midlevel Release of foot tendons  $1,089.75  969
+28222  RELEASE FOOT FLEXORS MULTI  $1,282.05  360
+28225 26 Release of foot tendon  $940.80  969
+28225 26 Midlevel Release of foot tendon  $799.70  969
+28225  RELEASE FOOT EXTNSOR TENDON SGL  $940.80  360
+28226 26 Release of foot tendons  $1,130.85  969
+28226 26 Midlevel Release of foot tendons  $961.20  969
+28226  RELEASE FOOT EXTNSOR TENDON MULTI  $1,130.85  360
+28230 26 Midlevel Incision of foot tendon(s)  $877.35  969
+28230 26 Incision of foot tendon(s)  $1,032.15  969
+28230  TENOTOMY OP FLEXOR; FT SGL/MULTI  $1,032.15  360
+28232 26 Incision of toe tendon  $901.95  969
+28232 26 Midlevel Incision of toe tendon  $766.65  969
+28232  TENOTOMY OP FLEXOR; TOE SINGLE  $901.95  360
+28234 26 Midlevel Incision of foot tendon  $824.65  969
+28234 26 Incision of foot tendon  $970.20  969
+28234  OP INC FOOT/TOE EXTENSOR TENDON  $970.20  360
+28238 26 Revision of foot tendon  $1,797.60  969
+28238 26 Midlevel Revision of foot tendon  $1,527.95  969
+28238  ADV POST TIBIAL TENDON W EXC NAVICLR
+BONE
+ $1,797.60  360
+28240 26 Release of big toe  $1,061.55  969
+28240 26 Midlevel Release of big toe  $902.30  969
+28240  LENGTH/RELS ABD HALLUCIS MSCL  $1,061.55  360
+28250 26 Midlevel Revision of foot fascia  $1,237.00  969
+28250 26 Revision of foot fascia  $1,455.30  969
+28250  DIVIDE PLANTAR FASCIA & MSCL  $1,455.30  360
+28260 26 Release of midfoot joint  $1,893.15  969
+28260 26 Midlevel Release of midfoot joint  $1,609.20  969
+28260  CAPSULOTOMY MIDFOOT; MED RELEASE  $1,893.15  360
+28261 26 Midlevel Revision of foot tendon  $2,385.65  969
+28261 26 Revision of foot tendon  $2,806.65  969
+28261  CAPSULOTOMY MIDFOOT; TEND LENGTHEN  $2,806.65  360
+28262 26 Revision of foot and ankle  $4,225.20  969
+28262 26 Midlevel Revision of foot and ankle  $3,591.40  969
+28262  EXTENSIVE MIDFOOT CAPSULOTOMY  $4,225.20  360
+28264 26 Midlevel Release of midfoot joint  $2,207.15  969
+28264 26 Release of midfoot joint  $2,596.65  969
+28264  CAPSULOTOMY MIDTARSAL  $2,596.65  360
+28270 26 Release of foot contracture  $1,219.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28270 26 Midlevel Release of foot contracture  $1,036.20  969
+28270  MTP JNT CAPSULOTOMY EA SGL JNT  $1,219.05  360
+28272 26 Midlevel Release of toe joint, each  $786.30  969
+28272 26 Release of toe joint, each  $925.05  969
+28272  CAPSULOTOMY; IP JNT SGL EA JOINT  $925.05  360
+28280 26 Fusion of toes  $1,305.15  969
+28280 26 Midlevel Fusion of toes  $1,109.40  969
+28280  TOE WEBBING OP  $1,305.15  360
+28285 26 Midlevel Repair of hammertoe  $1,144.20  969
+28285 26 Repair of hammertoe  $1,346.10  969
+28285  HAMMERTOE OP ONE TOE  $1,346.10  360
+28286 26 Repair of hammertoe  $1,097.25  969
+28286 26 Midlevel Repair of hammertoe  $932.65  969
+28286  COCK-UP 5TH TOE W PLSTC CLOSE  $1,097.25  360
+28288 26 Partial removal of foot bone  $1,573.95  969
+28288 26 Midlevel Partial removal of foot bone  $1,337.85  969
+28288  PRTL REM FOOT BONE MTRSL HD 1-5 EA  $1,573.95  360
+28289 26 Repair hallux rigidus  $2,003.40  969
+28289 26 Midlevel Repair hallux rigidus  $1,702.90  969
+28289  CORRJ HALUX RIGDUS W/O IMPLT  $2,003.40  360
+28292 26 Midlevel Correction of bunion  $1,856.40  969
+28292 26 Correction of bunion  $2,184.00  969
+28292  CORRECTION HALLUX VALGUS  $2,184.00  360
+28296 26 Midlevel Correction of bunion  $1,616.30  969
+28296 26 Correction of bunion  $1,901.55  969
+28296  CORRECTION HALLUX VALGUS  $1,901.55  360
+28297 26 Midlevel Correction of bunion  $1,827.85  969
+28297 26 Correction of bunion  $2,150.40  969
+28297  CORRECTION HALLUX VALGUS  $2,150.40  360
+28298 26 Correction of bunion  $1,835.40  969
+28298 26 Midlevel Correction of bunion  $1,560.10  969
+28298  CORRECTION HALLUX VALGUS  $1,835.40  360
+28299 26 Correction of bunion  $2,461.20  969
+28299 26 Midlevel Correction of bunion  $2,092.00  969
+28299  CORRECTION HALLUX VALGUS  $2,461.20  360
+28300 26 Incision of heel bone  $2,402.40  969
+28300 26 Midlevel Incision of heel bone  $2,042.05  969
+28300  OSTEOTOMY; CALCANEUS  $2,402.40  360
+28302 26 Incision of ankle bone  $2,564.10  969
+28302 26 Midlevel Incision of ankle bone  $2,179.50  969
+28302  OSTEOTOMY; TALUS  $2,564.10  360
+28304 26 Midlevel Incision of midfoot bones  $1,843.00  969
+28304 26 Incision of midfoot bones  $2,168.25  969
+28304  OSTEOTOMY MIDT BONE  $2,168.25  360
+28305 26 Incise/graft midfoot bones  $2,346.75  969
+28305 26 Midlevel Incise/graft midfoot bones  $1,994.75  969
+28305  OSTEOTOMY MIDT BONES; W AUTOGRAFT  $2,346.75  360
+28306 26 Incision of metatarsal  $1,481.55  969
+28306 26 Midlevel Incision of metatarsal  $1,259.30  969
+28306  MT TO SHORTEN; 1ST MT  $1,481.55  360
+28307 26 Midlevel Incision of metatarsal  $1,436.90  969
+28307 26 Incision of metatarsal  $1,690.50  969
+28307  MT SHORTEN; 1ST MT W ALLOGR  $1,690.50  360
+28308 26 Midlevel Incision of metatarsal  $1,156.70  969
+28308 26 Incision of metatarsal  $1,360.80  969
+28308  MT SHORTEN NOT 1ST MT  $1,360.80  360
+28309 26 Midlevel Incision of metatarsals  $2,742.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28309 26 Incision of metatarsals  $3,226.65  969
+28309  MT MULTIPL FOR CAVUS FOOT  $3,226.65  360
+28310 26 Revision of big toe  $1,285.20  969
+28310 26 Midlevel Revision of big toe  $1,092.40  969
+28310  SHORTEN; PROX PHALYNX 1ST TOE  $1,285.20  360
+28312 26 Revision of toe  $1,163.40  969
+28312 26 Midlevel Revision of toe  $988.90  969
+28312  SHORTEN PHALANGE ANY TOE  $1,163.40  360
+28313 26 Midlevel Repair deformity of toe  $1,110.25  969
+28313 26 Repair deformity of toe  $1,306.20  969
+28313  RECONSTR  ANGLE TOE DEFORMITY ST  $1,306.20  360
+28315 26 Removal of sesamoid bone  $1,180.20  969
+28315 26 Midlevel Removal of sesamoid bone  $1,003.15  969
+28315  SESAMOIDECTOMY FIRST TOE  $1,180.20  360
+28320 26 Midlevel Repair of foot bones  $1,910.85  969
+28320 26 Repair of foot bones  $2,248.05  969
+28320  REP NU/MU; TARSAL BONES  $2,248.05  360
+28322 26 Repair of metatarsals  $2,106.30  969
+28322 26 Midlevel Repair of metatarsals  $1,790.35  969
+28322  REP NU/MU; METATARSAL  $2,106.30  360
+28340 26 Midlevel Resect enlarged toe tissue  $1,289.65  969
+28340 26 Resect enlarged toe tissue  $1,517.25  969
+28340  RECONST TOE MACRODACTYLY; ST  $1,517.25  360
+28341 26 Resect enlarged toe  $1,801.80  969
+28341 26 Midlevel Resect enlarged toe  $1,531.55  969
+28341  RECONSTR TOE MACRODACTYLY; W BR  $1,801.80  360
+28344 26 Midlevel Repair extra toe(s)  $971.95  969
+28344 26 Repair extra toe(s)  $1,143.45  969
+28344  RECONSTR TOE(S); POLYDACTYLY  $1,143.45  360
+28345 26 Repair webbed toe(s)  $1,353.45  969
+28345 26 Midlevel Repair webbed toe(s)  $1,150.45  969
+28345  RECONSTRUCT TOE(S); SYNDACTYLY  $1,353.45  360
+28360 26 Reconstruct cleft foot  $3,889.20  969
+28360 26 Midlevel Reconstruct cleft foot  $3,305.80  969
+28360  Reconstruct cleft foot  $3,889.20  360
+28400 26 Treatment of heel fracture  $821.10  969
+28400 26 Midlevel Treatment of heel fracture  $697.95  969
+28400  CL TX CALCANEAL FX; WO MANIP  $821.10  360
+28405 26 Midlevel Treatment of heel fracture  $1,079.05  969
+28405 26 Treatment of heel fracture  $1,269.45  969
+28405  CL  TX CALCANEAL FX; W MANIP  $1,269.45  360
+28406 26 Midlevel Treatment of heel fracture  $1,638.65  969
+28406 26 Treatment of heel fracture  $1,927.80  969
+28406  PERC SKELETAL FIXATION CALCANEAL FX  $1,927.80  360
+28415 26 Midlevel Treat heel fracture  $3,456.65  969
+28415 26 Treat heel fracture  $4,066.65  969
+28415  TREAT HEEL FRACTURE  $4,066.65  360
+28420 26 Treat/graft heel fracture  $4,521.30  969
+28420 26 Midlevel Treat/graft heel fracture  $3,843.10  969
+28420  TREAT/GRAFT HEEL FRACTURE  $4,521.30  360
+28430 26 Treatment of ankle fracture  $753.90  969
+28430 26 Midlevel Treatment of ankle fracture  $640.80  969
+28430  CL TX TALUS FX; WO MANIP  $753.90  360
+28435 26 Treatment of ankle fracture  $946.05  969
+28435 26 Midlevel Treatment of ankle fracture  $804.15  969
+28435  CL TX TALUS FX; W MANIP  $946.05  360
+28436 26 Treatment of ankle fracture  $1,615.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28436 26 Midlevel Treatment of ankle fracture  $1,373.55  969
+28436  PERC SKELETAL FIXATION OF TALUS FX  $1,615.95  360
+28445 26 Midlevel Treat ankle fracture  $3,315.65  969
+28445 26 Treat ankle fracture  $3,900.75  969
+28445  TREAT ANKLE FRACTURE  $3,900.75  360
+28446  OSTEOCHONDRAL TALUS AUTOGRFT  $4,425.75  360
+28450 26 Treat midfoot fracture, each  $696.15  969
+28450 26 Midlevel Treat midfoot fracture, each  $591.75  969
+28450  TX TARSAL BONE FX ; WO MANIPU  $696.15  360
+28455 26 Treat midfoot fracture, each  $948.15  969
+28455 26 Midlevel Treat midfoot fracture, each  $805.95  969
+28455  TX TARSAL BONE FX; W MANIP  $948.15  360
+28456 26 Treat midfoot fracture  $1,125.60  969
+28456 26 Midlevel Treat midfoot fracture  $956.75  969
+28456  PERC SK  FIX TARSAL BONE FX; W MANIP  $1,125.60  360
+28465 26 Midlevel Treat midfoot fracture, each  $1,912.65  969
+28465 26 Treat midfoot fracture, each  $2,250.15  969
+28465  TREAT MIDFOOT FRACTURE EACH  $2,250.15  360
+28470 26 Midlevel Treat metatarsal fracture  $588.15  969
+28470 26 Treat metatarsal fracture  $691.95  969
+28470  CL TX METATARSAL FX; WO MANIP  $691.95  360
+28475 26 Midlevel Treat metatarsal fracture  $712.20  969
+28475 26 Treat metatarsal fracture  $837.90  969
+28475  Treat metatarsal fracture  $837.90  360
+28476 26 Midlevel Treat metatarsal fracture  $1,073.70  969
+28476 26 Treat metatarsal fracture  $1,263.15  969
+28476  PERC SK FIX METATARSAL FX W MANIP  $1,263.15  360
+28485 26 Midlevel Treat metatarsal fracture  $1,632.40  969
+28485 26 Treat metatarsal fracture  $1,920.45  969
+28485  TREAT METATARSAL FRACTURE  $1,920.45  360
+28490 26 Treat big toe fracture  $449.40  969
+28490 26 Midlevel Treat big toe fracture  $382.00  969
+28490  CL TX FX GT PHALANX(S); WO MANIP  $449.40  360
+28495 26 Midlevel Treat big toe fracture  $465.00  969
+28495 26 Treat big toe fracture  $547.05  969
+28495  CL TX FX GT PHALANX(S); W MANIP  $547.05  360
+28496 26 Midlevel Treat big toe fracture  $707.75  969
+28496 26 Treat big toe fracture  $832.65  969
+28496  PERC SKEL FIX FX GT; W MANIP  $832.65  360
+28505 26 Midlevel Treat big toe fracture  $1,537.80  969
+28505 26 Treat big toe fracture  $1,809.15  969
+28505  TREAT BIG TOE FRACTURE  $1,809.15  360
+28510 26 Treatment of toe fracture  $429.45  969
+28510 26 Midlevel Treatment of toe fracture  $365.05  969
+28510  CL TX FX PHALNX/PHALANG WO MANIP  $429.45  360
+28515 26 Midlevel Treatment of toe fracture  $435.55  969
+28515 26 Treatment of toe fracture  $512.40  969
+28515  CL TX FX PHALANX/PHALANG; W MANIP  $512.40  360
+28525 26 Treat toe fracture  $1,456.35  969
+28525 26 Midlevel Treat toe fracture  $1,237.90  969
+28525  TREAT TOE FRACTURE  $1,456.35  360
+28530 26 Midlevel Treat sesamoid bone fracture  $312.40  969
+28530 26 Treat sesamoid bone fracture  $367.50  969
+28530  CL TX SESAMOID FRACTURE  $367.50  360
+28531 26 Midlevel Treat sesamoid bone fracture  $596.20  969
+28531 26 Treat sesamoid bone fracture  $701.40  969
+28531  OP TX SESAMOID FRACTURE  $701.40  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28540 26 Midlevel Treat foot dislocation  $565.85  969
+28540 26 Treat foot dislocation  $665.70  969
+28540  CL TX TARSAL BONE DISLO; WO ANESTH  $665.70  360
+28545 26 Midlevel Treat foot dislocation  $782.70  969
+28545 26 Treat foot dislocation  $920.85  969
+28545  CL TX TARSAL BONE DISLOC; W ANESTH  $920.85  360
+28546 26 Treat foot dislocation  $1,205.40  969
+28546 26 Midlevel Treat foot dislocation  $1,024.60  969
+28546  PERC SK FIX TARS BONE DISL; W MANIP  $1,205.40  360
+28555 26 Midlevel Repair foot dislocation  $2,083.10  969
+28555 26 Repair foot dislocation  $2,450.70  969
+28555  REPAIR TARSAL BONE DISLOCATION  $2,450.70  360
+28570 26 Midlevel Treat foot dislocation  $432.85  969
+28570 26 Treat foot dislocation  $509.25  969
+28570  CL TX TALOTARSAL JOINT DIS; WO ANEST  $509.25  360
+28575 26 Midlevel Treat foot dislocation  $1,001.40  969
+28575 26 Treat foot dislocation  $1,178.10  969
+28575  CL TX TALOTARSAL JOINT DISL; W ANESTH  $1,178.10  360
+28576 26 Treat foot dislocation  $1,403.85  969
+28576 26 Midlevel Treat foot dislocation  $1,193.25  969
+28576  PERC SK FIX TT JNT DISL W REDUC  $1,403.85  360
+28585 26 Repair foot dislocation  $2,553.60  969
+28585 26 Midlevel Repair foot dislocation  $2,170.55  969
+28585  REPAIR TALOTARSAL JOINT DISLOCATION  $2,553.60  360
+28600 26 Midlevel Treat foot dislocation  $576.55  969
+28600 26 Treat foot dislocation  $678.30  969
+28600  CL TX TMT JNT DISL; WO ANESTHESIA  $678.30  360
+28605 26 Treat foot dislocation  $1,033.20  969
+28605 26 Midlevel Treat foot dislocation  $878.20  969
+28605  CL TX TMT JNT DISL; W ANESTHESIA  $1,033.20  360
+28606 26 Midlevel Treat foot dislocation  $1,215.60  969
+28606 26 Treat foot dislocation  $1,430.10  969
+28606  PERC SK FIX TMT JNT DISL; W MANIP  $1,430.10  360
+28615 26 Repair foot dislocation  $2,887.50  969
+28615 26 Midlevel Repair foot dislocation  $2,454.40  969
+28615  REPAIR TARSOMETATARSAL JOINT
+DISLOCATION
+ $2,887.50  360
+28630 26 Midlevel Treat toe dislocation  $337.35  969
+28630 26 Treat toe dislocation  $396.90  969
+28630  CL TX MTP JNT DISLOC; WO ANESTH  $396.90  360
+28635 26 Treat toe dislocation  $493.50  969
+28635 26 Midlevel Treat toe dislocation  $419.50  969
+28635  CL TX MTP JNT DISLOC; W ANESTH  $493.50  360
+28636 26 Midlevel Treat toe dislocation  $608.70  969
+28636 26 Treat toe dislocation  $716.10  969
+28636  PERC SK FIX MTP JNT DISL; W MANIP  $716.10  360
+28645 26 Midlevel Repair toe dislocation  $1,485.10  969
+28645 26 Repair toe dislocation  $1,747.20  969
+28645  REPAIR TOE DISLOCATION  $1,747.20  360
+28660 26 Midlevel Treat toe dislocation  $272.20  969
+28660 26 Treat toe dislocation  $320.25  969
+28660  CL TX IP JOINT DISL; WO ANESTH  $320.25  360
+28665 26 Midlevel Treat toe dislocation  $408.75  969
+28665 26 Treat toe dislocation  $480.90  969
+28665  Treat toe dislocation  $480.90  360
+28666 26 Treat toe dislocation  $694.05  969
+28666 26 Midlevel Treat toe dislocation  $589.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+28666  PERC SK FIX IP JNT DISL; W MANIP  $694.05  360
+28675 26 Repair of toe dislocation  $1,494.15  969
+28675 26 Midlevel Repair of toe dislocation  $1,270.05  969
+28675  REPAIR OF TOE DISLOCATION  $1,494.15  360
+28705 26 Midlevel Fusion of foot bones  $3,985.90  969
+28705 26 Fusion of foot bones  $4,689.30  969
+28705  PANTALAR ARTHRODESIS  $4,689.30  360
+28715 26 Midlevel Fusion of foot bones  $2,904.20  969
+28715 26 Fusion of foot bones  $3,416.70  969
+28715  TRIPLE ARTHRODESIS  $3,416.70  360
+28725 26 Fusion of foot bones  $2,802.45  969
+28725 26 Midlevel Fusion of foot bones  $2,382.10  969
+28725  SUBTALAR ARTHRODESIS  $2,802.45  360
+28730 26 Midlevel Fusion of foot bones  $2,299.95  969
+28730 26 Fusion of foot bones  $2,705.85  969
+28730  ARTHROD MT OR TMT MULTI/TRANSV  $2,705.85  360
+28735 26 Midlevel Fusion of foot bones  $2,452.60  969
+28735 26 Fusion of foot bones  $2,885.40  969
+28735  ARTHROD MT/TMT; W OSTEOT FOR FF  $2,885.40  360
+28737 26 Revision of foot bones  $2,485.35  969
+28737 26 Midlevel Revision of foot bones  $2,112.55  969
+28737  MILLER TYP FOOT REVIS  $2,485.35  360
+28740 26 Fusion of foot bones  $2,290.05  969
+28740 26 Midlevel Fusion of foot bones  $1,946.55  969
+28740  ARTHRODESIS MT OR TME; SGL JOINT  $2,290.05  360
+28750 26 Fusion of big toe joint  $2,186.10  969
+28750 26 Midlevel Fusion of big toe joint  $1,858.20  969
+28750  ARTHRODESIS GREAT TOE; MTP JOINT  $2,186.10  360
+28755 26 Midlevel Fusion of big toe joint  $1,020.15  969
+28755 26 Fusion of big toe joint  $1,200.15  969
+28755  ARTHRODESIS GREAT TOE; IP JOINT  $1,200.15  360
+28760 26 Fusion of big toe joint  $2,100.00  969
+28760 26 Midlevel Fusion of big toe joint  $1,785.00  969
+28760  ARTHROD GT IP JNT W EHL TRANSFER  $2,100.00  360
+28800 26 Amputation of midfoot  $2,024.40  969
+28800 26 Midlevel Amputation of midfoot  $1,720.75  969
+28800  Amputation of midfoot  $2,024.40  360
+28805 26 Midlevel Amputation thru metatarsal  $2,340.15  969
+28805 26 Amputation thru metatarsal  $2,753.10  969
+28805  Amputation thru metatarsal  $2,753.10  360
+28810 26 Midlevel Amputation toe & metatarsal  $1,375.35  969
+28810 26 Amputation toe & metatarsal  $1,618.05  969
+28810  Amputation toe & metatarsal  $1,618.05  360
+28820 26 Midlevel Amputation of toe  $1,231.65  969
+28820 26 Amputation of toe  $1,449.00  969
+28820  Amputation of toe  $1,449.00  360
+28825 26 Partial amputation of toe  $1,375.50  969
+28825 26 Midlevel Partial amputation of toe  $1,169.15  969
+28825  Partial amputation of toe  $1,375.50  360
+28890 26 Midlevel High energy eswt, plantar f  $697.05  969
+28890 26 High energy eswt, plantar f  $820.05  969
+28890  HI ENRGY ESWT PLANTAR FASCIA  $820.05  360
+28899  Foot/toes surgery procedure  $429.80  360
+29000 26 Midlevel Application of body cast  $539.95  969
+29000 26 Application of body cast  $635.25  969
+29000  APPLY HALO TYPE BODY CAST  $635.25  360
+29010 26 Midlevel Application of body cast  $436.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29010 26 Application of body cast  $513.45  969
+29010  APPLY RISSER JACKET BODY; ONLY  $513.45  360
+29015 26 Midlevel Application of body cast  $541.75  969
+29015 26 Application of body cast  $637.35  969
+29015  APPLY RISSER JACKET BODY; W HEAD  $637.35  360
+29035 26 Application of body cast  $520.80  969
+29035 26 Midlevel Application of body cast  $442.70  969
+29035  APPLY BODY CAST SHOULDER TO HIPS  $520.80  360
+29040 26 Application of body cast  $543.90  969
+29040 26 Midlevel Application of body cast  $462.30  969
+29040  APPLY BODY CAST SHLDR- HIPS; W HD  $543.90  360
+29044 26 Midlevel Application of body cast  $514.95  969
+29044 26 Application of body cast  $605.85  969
+29044  APPLICATION OF BODY CAST 1 THIGH  $605.85  360
+29046 26 Application of body cast  $656.25  969
+29046 26 Midlevel Application of body cast  $557.80  969
+29046  APPLY B CAST SHLDR-HIPS; 2 THIGHS  $656.25  360
+29049 26 Application of figure eight  $247.80  969
+29049 26 Midlevel Application of figure eight  $210.65  969
+29049  APPLY FIGURE 8 CAST  $247.80  360
+29055 26 Application of shoulder cast  $499.80  969
+29055 26 Midlevel Application of shoulder cast  $424.85  969
+29055  APPLY SHOULDER SPICA  $499.80  360
+29058 26 Midlevel Application of shoulder cast  $243.65  969
+29058 26 Application of shoulder cast  $286.65  969
+29058  APPLY PLASTER VELPEAU  $286.65  360
+29065 26 Application of long arm cast  $248.85  983
+29065 26 Midlevel Application of long arm cast  $211.50  969
+29065  Application of long arm cast  $248.85  510
+29075 26 Application of forearm cast  $226.80  983
+29075 26 Midlevel Application of forearm cast  $192.80  969
+29075  Application of forearm cast  $226.80  510
+29085 26 Apply hand/wrist cast  $242.55  983
+29085 26 Midlevel Apply hand/wrist cast  $206.15  969
+29085  Apply hand/wrist cast  $242.55  510
+29086 26 Apply finger cast  $184.80  983
+29086 26 Midlevel Apply finger cast  $157.10  969
+29086  APPLY FINGER CAST  $184.80  510
+29105 26 Apply long arm splint  $215.25  983
+29105 26 Midlevel Apply long arm splint  $182.95  969
+29105  Apply long arm splint  $215.25  510
+29125 26 Apply forearm splint  $142.80  983
+29125 26 Midlevel Apply forearm splint  $121.40  969
+29125  Apply forearm splint  $142.80  510
+29126 26 Apply forearm splint  $177.45  969
+29126 26 Midlevel Apply forearm splint  $150.85  969
+29126  APPLY SHORT ARM SPLINT; DYNAMIC  $177.45  360
+29130 26 Application of finger splint  $113.40  969
+29130 26 Midlevel Application of finger splint  $96.40  969
+29130  APPLY FINGER SPLINT; STATIC  $113.40  450
+29131 26 Application of finger splint  $122.85  983
+29131 26 Midlevel Application of finger splint  $104.40  969
+29131  APPLY FINGER SPLINT; DYNAMIC  $122.85  510
+29200 26 Strapping of chest  $142.80  969
+29200 26 Midlevel Strapping of chest  $121.40  969
+29200  STRAPPING; THORAX  $142.80  360
+29240 26 Strapping of shoulder  $155.40  983
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29240 26 Midlevel Strapping of shoulder  $132.10  969
+29240  STRAPPING; SHOULDER  $155.40  510
+29260 26 Strapping of elbow or wrist  $134.40  983
+29260 26 Midlevel Strapping of elbow or wrist  $114.25  969
+29260  Strapping of elbow or wrist  $134.40  510
+29280 26 Strapping of hand or finger  $130.20  983
+29280 26 Midlevel Strapping of hand or finger  $110.65  969
+29280  STRAPPING; HAND OR FINGER  $130.20  510
+29305 26 Application of hip cast  $576.45  969
+29305 26 Midlevel Application of hip cast  $490.00  969
+29305  APPLICATION OF HIP CAST 1 LEG  $576.45  360
+29325 26 Application of hip casts  $647.85  969
+29325 26 Midlevel Application of hip casts  $550.65  969
+29325  APPLICATION OF HIP CASTS 1.5 SPICA/2 LEGS  $647.85  360
+29345 26 Application of long leg cast  $368.55  983
+29345 26 Midlevel Application of long leg cast  $313.25  969
+29345  APPLY LONG LEG CAST  $368.55  510
+29355 26 Application of long leg cast  $392.70  983
+29355 26 Midlevel Application of long leg cast  $333.80  969
+29355  APPLY WLKR LG LEG CAST  $392.70  510
+29358 26 Apply long leg cast brace  $376.95  983
+29358 26 Midlevel Apply long leg cast brace  $320.40  969
+29358  APPLY  LONG LEG CAST BRACE  $376.95  510
+29365 26 Application of long leg cast  $320.25  969
+29365 26 Midlevel Application of long leg cast  $272.20  969
+29365  APPLY CYLINDER CAST  $320.25  510
+29405 26 Apply short leg cast  $217.35  983
+29405 26 Midlevel Apply short leg cast  $184.75  969
+29405  Apply short leg cast  $217.35  510
+29425 26 Apply short leg cast  $262.50  983
+29425 26 Midlevel Apply short leg cast  $223.15  969
+29425  Apply short leg cast  $262.50  510
+29435 26 Midlevel Apply short leg cast  $265.05  969
+29435 26 Apply short leg cast  $311.85  969
+29435  APPY PATELLAR TENDON BEARING CAST  $311.85  360
+29440 26 Addition of walker to cast  $130.20  969
+29440 26 Midlevel Addition of walker to cast  $110.65  969
+29440  ADD WALKER TO OLD CAST  $130.20  360
+29445 26 Midlevel Apply rigid leg cast  $329.35  969
+29445 26 Apply rigid leg cast  $387.45  969
+29445  APPLY RIGID TOTAL CONTACT LEG CAST  $387.45  510
+29450 26 Midlevel Application of leg cast  $354.30  969
+29450 26 Application of leg cast  $416.85  969
+29450  Application of leg cast  $416.85  450
+29505 26 Application, long leg splint  $177.45  983
+29505 26 Midlevel Application, long leg splint  $150.85  969
+29505  Application long leg splint  $177.45  510
+29515 26 Midlevel Application lower leg splint  $152.60  969
+29515 26 Application lower leg splint  $179.55  969
+29515  Application lower leg splint  $179.55  450
+29520 26 Midlevel Strapping of hip  $110.65  969
+29520 26 Strapping of hip  $130.20  969
+29520  HIP STRAPPING  $130.20  360
+29530 26 Strapping of knee  $136.50  969
+29530 26 Midlevel Strapping of knee  $116.05  969
+29530  KNEE STRAPPING  $136.50  360
+29540 26 Midlevel Strapping of ankle and/or ft  $106.20  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29540 26 Strapping of ankle and/or ft  $124.95  969
+29540  STRAP ANKLE OR FOOT  $124.95  360
+29550 26 Midlevel Strapping of toes  $97.30  969
+29550 26 Strapping of toes  $114.45  969
+29550  STRAPPING OF TOES  $114.45  360
+29580 26 Application of paste boot  $130.20  983
+29580 26 Midlevel Application of paste boot  $110.65  969
+29580  UNNA BOOT STRAPPING  $130.20  420
+29581  APPLY MULTLAY COMPRS LWR LEG  $46.20  360
+29584  APPL MULTLAY COMPRS ARM/HAND  $55.65  360
+29700 26 Midlevel Removal/revision of cast  $106.20  969
+29700 26 Removal/revision of cast  $124.95  969
+29700  REM GAUNTLET BOOT OR BODY CAST  $124.95  360
+29705 26 Midlevel Removal/revision of cast  $145.50  969
+29705 26 Removal/revision of cast  $171.15  969
+29705  REMOVE FULL ARM OR LEG CAST  $171.15  360
+29710 26 Removal/revision of cast  $286.65  969
+29710 26 Midlevel Removal/revision of cast  $243.65  969
+29710  REM SHOULDER OR HIP SPICA  $286.65  360
+29720 26 Repair of body cast  $158.55  969
+29720 26 Midlevel Repair of body cast  $134.75  969
+29720  REP SPICA BODY CAST OR JACKET  $158.55  360
+29730 26 Midlevel Windowing of cast  $139.25  969
+29730 26 Windowing of cast  $163.80  969
+29730  WINDOWING OF CAST  $163.80  360
+29740 26 Midlevel Wedging of cast  $200.80  969
+29740 26 Wedging of cast  $236.25  969
+29740  WEDGING OF CAST NOT CLUBFOOT CAST  $236.25  360
+29750 26 Wedging of clubfoot cast  $280.35  969
+29750 26 Midlevel Wedging of clubfoot cast  $238.30  969
+29750  WEDGING OF CLUBFOOT CAST  $280.35  360
+29799  Casting/strapping procedure  $270.85  360
+29800 26 Midlevel Jaw arthroscopy/surgery  $1,594.00  969
+29800 26 Jaw arthroscopy/surgery  $1,875.30  969
+29800  TMJ DX ARTHROSCOPY  $1,875.30  360
+29804 26 Midlevel Jaw arthroscopy/surgery  $2,006.35  969
+29804 26 Jaw arthroscopy/surgery  $2,360.40  969
+29804  ARTHROSCOPY TMJ SURGICAL  $2,360.40  360
+29805 26 Shoulder arthroscopy, dx  $1,712.55  969
+29805 26 Midlevel Shoulder arthroscopy, dx  $1,455.65  969
+29805  SHOULDER ARTHROSCOPY DX  $1,712.55  360
+29806 26 Shoulder arthroscopy/surgery  $3,866.10  969
+29806 26 Midlevel Shoulder arthroscopy/surgery  $3,286.20  969
+29806  SHLDR CAPSULOR ARTHROSC  $3,866.10  360
+29807 26 Shoulder arthroscopy/surgery  $3,766.35  969
+29807 26 Midlevel Shoulder arthroscopy/surgery  $3,201.40  969
+29807  REP SHLDR SLAP LES  $3,766.35  360
+29819 26 Midlevel Shoulder arthroscopy/surgery  $1,811.80  969
+29819 26 Shoulder arthroscopy/surgery  $2,131.50  969
+29819  ARTHROSCOPY SHLDR; W REM FB/LB  $2,131.50  360
+29820 26 Midlevel Shoulder arthroscopy/surgery  $1,669.00  969
+29820 26 Shoulder arthroscopy/surgery  $1,963.50  969
+29820  ARTHROSCOPY SHLDRR; SYNOVEC PARTIAL  $1,963.50  360
+29821 26 Midlevel Shoulder arthroscopy/surgery  $1,829.65  969
+29821 26 Shoulder arthroscopy/surgery  $2,152.50  969
+29821  ARTHROSCOPY SHLDR; SYNOVEC COMPL  $2,152.50  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29822 26 Shoulder arthroscopy/surgery  $2,093.70  969
+29822 26 Midlevel Shoulder arthroscopy/surgery  $1,779.65  969
+29822  ARTHROSCOPY SHLDR; DEBRID LIMITED  $2,093.70  360
+29823 26 Midlevel Shoulder arthroscopy/surgery  $1,943.85  969
+29823 26 Shoulder arthroscopy/surgery  $2,286.90  969
+29823  ARTHROSCOPY SHLDR; DEBRID EXTENS  $2,286.90  360
+29824 26 Midlevel Shoulder arthroscopy/surgery  $2,093.80  969
+29824 26 Shoulder arthroscopy/surgery  $2,463.30  969
+29824  SHOULDER MUMFORD PROC  $2,463.30  360
+29825 26 Midlevel Shoulder arthroscopy/surgery  $1,810.90  969
+29825 26 Shoulder arthroscopy/surgery  $2,130.45  969
+29825  ARTHROSCOPY SHLDR; W LYSIS OF ADH  $2,130.45  360
+29826 26 Shoulder arthroscopy/surgery  $3,255.00  969
+29826 26 Midlevel Shoulder arthroscopy/surgery  $2,766.75  969
+29826  SHOULDER ARTHROSCOPY/SURGERY  $3,255.00  360
+29827 26 Arthroscop rotator cuff repr  $3,925.95  969
+29827 26 Midlevel Arthroscop rotator cuff repr  $3,337.05  969
+29827  ROTATOR CUFF REP ARTHROSCOPY  $3,925.95  360
+29828  ARTHROSCOPY BICEPS TENODESIS  $3,356.85  360
+29830 26 Elbow arthroscopy  $1,650.60  969
+29830 26 Midlevel Elbow arthroscopy  $1,403.00  969
+29830  ARTHROSCOPY ELBOW DIAGNOSTIC  $1,650.60  360
+29834 26 Midlevel Elbow arthroscopy/surgery  $1,522.60  969
+29834 26 Elbow arthroscopy/surgery  $1,791.30  969
+29834  ARTHROSCOPY ELBOW; REM LOOSE BODIES  $1,791.30  360
+29835 26 Elbow arthroscopy/surgery  $1,838.55  969
+29835 26 Midlevel Elbow arthroscopy/surgery  $1,562.75  969
+29835  ARTHROSCOPY ELB; P SYNOVECTOMY  $1,838.55  360
+29836 26 Midlevel Elbow arthroscopy/surgery  $1,802.85  969
+29836 26 Elbow arthroscopy/surgery  $2,121.00  969
+29836  ARTHROSCOPY ELB; C SYNOVECTOMY  $2,121.00  360
+29837 26 Elbow arthroscopy/surgery  $1,926.75  969
+29837 26 Midlevel Elbow arthroscopy/surgery  $1,637.75  969
+29837  ARTHROSCOPY ELBOW; LIM  DEBRID  $1,926.75  360
+29838 26 Elbow arthroscopy/surgery  $2,150.40  969
+29838 26 Midlevel Elbow arthroscopy/surgery  $1,827.85  969
+29838  ARTHROSCOPY ELBOW; EXT DEBRID  $2,150.40  360
+29840 26 Midlevel Wrist arthroscopy  $1,404.80  969
+29840 26 Wrist arthroscopy  $1,652.70  969
+29840  ARTHROSCOPY WRIST DIAGNOSTIC  $1,652.70  360
+29843 26 Wrist arthroscopy/surgery  $1,753.50  969
+29843 26 Midlevel Wrist arthroscopy/surgery  $1,490.50  969
+29843  ARTHROSCOPY WRIST; FOR INF/LAVAGE/DR  $1,753.50  360
+29844 26 Wrist arthroscopy/surgery  $1,816.50  969
+29844 26 Midlevel Wrist arthroscopy/surgery  $1,544.05  969
+29844  ARTHROSCOPY WRIST; P SYNOVECTOMY  $1,816.50  360
+29845 26 Wrist arthroscopy/surgery  $2,093.70  969
+29845 26 Midlevel Wrist arthroscopy/surgery  $1,779.65  969
+29845  ARTHROSCOPY WRIST; C SYNOVECTOMY  $2,093.70  360
+29846 26 Midlevel Wrist arthroscopy/surgery  $1,613.65  969
+29846 26 Wrist arthroscopy/surgery  $1,898.40  969
+29846  ARTHROSCOPY WRIST; EXC/REP CARTIL  $1,898.40  360
+29847 26 Wrist arthroscopy/surgery  $1,970.85  969
+29847 26 Midlevel Wrist arthroscopy/surgery  $1,675.20  969
+29847  ARTHROSCOPY WRIST; INT FIX - FX/INSTAB  $1,970.85  360
+29848 26 Wrist endoscopy/surgery  $1,852.20  969
+29848 26 Midlevel Wrist endoscopy/surgery  $1,574.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29848  ARTHROSCOPY WRIST; W RLS TRNSV CARP
+LIG
+ $1,852.20  360
+29850 26 Knee arthroscopy/surgery  $2,027.55  969
+29850 26 Midlevel Knee arthroscopy/surgery  $1,723.40  969
+29850  ARTHROSCOPE TX IC KNEE FX  $2,027.55  360
+29851 26 Knee arthroscopy/surgery  $3,387.30  969
+29851 26 Midlevel Knee arthroscopy/surgery  $2,879.20  969
+29851  ARTHROSCOPE TX IC KNEE FX ; W FIX  $3,387.30  360
+29855 26 Tibial arthroscopy/surgery  $2,859.15  969
+29855 26 Midlevel Tibial arthroscopy/surgery  $2,430.30  969
+29855  ARTHRS AID TIBIAL FX PROX
+UNICONDYLAR
+ $2,859.15  360
+29856 26 Tibial arthroscopy/surgery  $3,626.70  969
+29856 26 Midlevel Tibial arthroscopy/surgery  $3,082.70  969
+29856  ARTHRS AID TIBIAL FX PROX
+UNICONDYLAR BICONDYLAR
+ $3,626.70  360
+29860 26 Midlevel Hip arthroscopy, dx  $2,050.05  969
+29860 26 Hip arthroscopy, dx  $2,411.85  969
+29860  ARTHROSCOPY HIP DX W/WO SYN BX  $2,411.85  360
+29861 26 Hip arthroscopy/surgery  $2,638.65  969
+29861 26 Midlevel Hip arthroscopy/surgery  $2,242.85  969
+29861  ARTHROSCOPY HIP; REM LOOSE OR FB  $2,638.65  360
+29862 26 Midlevel Hip arthroscopy/surgery  $2,527.55  969
+29862 26 Hip arthroscopy/surgery  $2,973.60  969
+29862  ARTHROSC HIP; W REM FB W CHONDROPL  $2,973.60  360
+29863 26 Hip arthroscopy/surgery  $2,973.60  969
+29863 26 Midlevel Hip arthroscopy/surgery  $2,527.55  969
+29863  ARTHROSC HIP; W REM FB W SYNOVECT  $2,973.60  360
+29866 26 Autgrft implnt, knee w/scope  $3,812.55  969
+29866 26 Midlevel Autgrft implnt, knee w/scope  $3,240.65  969
+29866  AUTGRFT IMPLNT KNEE W/SCOPE  $3,812.55  360
+29867 26 Allgrft implnt, knee w/scope  $4,638.90  969
+29867 26 Midlevel Allgrft implnt, knee w/scope  $3,943.05  969
+29867  Allgrft implnt, knee w/scope  $4,638.90  360
+29868 26 Midlevel Meniscal trnspl, knee w/scpe  $5,175.60  969
+29868 26 Meniscal trnspl, knee w/scpe  $6,088.95  969
+29868  Meniscal trnspl, knee w/scpe  $6,088.95  360
+29870 26 Knee arthroscopy, dx  $1,496.25  969
+29870 26 Midlevel Knee arthroscopy, dx  $1,271.80  969
+29870  DX KNEE ARTHROSCOPY  $1,496.25  360
+29871 26 Knee arthroscopy/drainage  $1,865.85  969
+29871 26 Midlevel Knee arthroscopy/drainage  $1,585.95  969
+29871  ARTHROSC KNEE; FOR INF/LAVAGE/DR  $1,865.85  360
+29873 26 Knee arthroscopy/surgery  $1,898.40  969
+29873 26 Midlevel Knee arthroscopy/surgery  $1,613.65  969
+29873  KNEE ARTHROSCOPY W LAT RLS  $1,898.40  360
+29874 26 Knee arthroscopy/surgery  $1,956.15  969
+29874 26 Midlevel Knee arthroscopy/surgery  $1,662.75  969
+29874  ARTHROSCOPY KNEE; REM LOOSE OR FB  $1,956.15  360
+29875 26 Knee arthroscopy/surgery  $1,801.80  969
+29875 26 Midlevel Knee arthroscopy/surgery  $1,531.55  969
+29875  ARTHROSCOPY KNEE; LIM SYNOVECTOMY  $1,801.80  360
+29876 26 Knee arthroscopy/surgery  $2,384.55  969
+29876 26 Midlevel Knee arthroscopy/surgery  $2,026.85  969
+29876  KNEE ARTHROSCOPY/SURGERY 2+
+COMPART
+ $2,384.55  360
+29877 26 Knee arthroscopy/surgery  $2,262.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29877 26 Midlevel Knee arthroscopy/surgery  $1,923.35  969
+29877  ARTHROSCOPY KNEE; DEBRID/SHV AC  $2,262.75  360
+29879 26 Knee arthroscopy/surgery  $2,409.75  969
+29879 26 Midlevel Knee arthroscopy/surgery  $2,048.30  969
+29879  ARTHROSCOPY KNEE; ABRAS ARTHROPL  $2,409.75  360
+29880 26 Midlevel Knee arthroscopy/surgery  $1,772.50  969
+29880 26 Knee arthroscopy/surgery  $2,085.30  969
+29880  KNEE ARTHROSCOPY/SURGERY  $2,085.30  360
+29881 26 Knee arthroscopy/surgery  $1,999.20  969
+29881 26 Midlevel Knee arthroscopy/surgery  $1,699.30  969
+29881  KNEE ARTHROSCOPY/SURGERY  $1,999.20  360
+29882 26 Midlevel Knee arthroscopy/surgery  $2,158.95  969
+29882 26 Knee arthroscopy/surgery  $2,539.95  969
+29882  ARTHROSC KNEE; W MEN REP-MED&LAT  $2,539.95  360
+29883 26 Knee arthroscopy/surgery  $3,061.80  969
+29883 26 Midlevel Knee arthroscopy/surgery  $2,602.55  969
+29883  ARTHROSC KNEE; W MEN REPAIR-MED/LAT  $3,061.80  360
+29884 26 Midlevel Knee arthroscopy/surgery  $1,919.75  969
+29884 26 Knee arthroscopy/surgery  $2,258.55  969
+29884  ARTHROSC KNEE; W LYSIS OF ADHES  $2,258.55  360
+29885 26 Midlevel Knee arthroscopy/surgery  $2,318.70  969
+29885 26 Knee arthroscopy/surgery  $2,727.90  969
+29885  ARTHROSC KNEE; DRILL FOR
+OSTEOCHONDRITIS
+ $2,727.90  360
+29886 26 Knee arthroscopy/surgery  $2,304.75  969
+29886 26 Midlevel Knee arthroscopy/surgery  $1,959.05  969
+29886  ARTHROSC KNEE; DRILL FOR O.D. LESION  $2,304.75  360
+29887 26 Midlevel Knee arthroscopy/surgery  $2,308.90  969
+29887 26 Knee arthroscopy/surgery  $2,716.35  969
+29887  ARTHROSC KNEE; DRILL FOR OD LES W
+FIXAT
+ $2,716.35  360
+29888 26 Knee arthroscopy/surgery  $3,604.65  969
+29888 26 Midlevel Knee arthroscopy/surgery  $3,063.95  969
+29888  ARTHROSC; ANT CRUCIATE LIG REP/AUGM  $3,604.65  360
+29889 26 Knee arthroscopy/surgery  $4,408.95  969
+29889 26 Midlevel Knee arthroscopy/surgery  $3,747.60  969
+29889  ARTHROSC; P CRUCIATE LIG REP/AUG  $4,408.95  360
+29891 26 Midlevel Ankle arthroscopy/surgery  $2,127.70  969
+29891 26 Ankle arthroscopy/surgery  $2,503.20  969
+29891  ARTHROSC ANKLE; EXC OSCHON DEFECT  $2,503.20  360
+29892 26 Midlevel Ankle arthroscopy/surgery  $1,976.90  969
+29892 26 Ankle arthroscopy/surgery  $2,325.75  969
+29892  ARTHROSC REPAIR O.D. LESION OR FX  $2,325.75  360
+29893 26 Scope, plantar fasciotomy  $1,547.70  969
+29893 26 Midlevel Scope, plantar fasciotomy  $1,315.55  969
+29893  ENDOSCOPIC PLANTAR FASCIOTOMY  $1,547.70  360
+29894 26 Ankle arthroscopy/surgery  $1,870.05  969
+29894 26 Midlevel Ankle arthroscopy/surgery  $1,589.55  969
+29894  ARTHROSCOPY ANKLE; W REM FB  $1,870.05  360
+29895 26 Midlevel Ankle arthroscopy/surgery  $1,510.10  969
+29895 26 Ankle arthroscopy/surgery  $1,776.60  969
+29895  ARTHROSCOPY ANKLE; P SYNOVECTOMY  $1,776.60  360
+29897 26 Ankle arthroscopy/surgery  $1,881.60  969
+29897 26 Midlevel Ankle arthroscopy/surgery  $1,599.35  969
+29897  ARTHROSCOPY ANKLE; SMPL DEBRID  $1,881.60  360
+29898 26 Ankle arthroscopy/surgery  $2,080.05  969
+29898 26 Midlevel Ankle arthroscopy/surgery  $1,768.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+29898  ARTHROSCOPY ANKLE; EXT DEBRIDEM  $2,080.05  360
+29899 26 Midlevel Ankle arthroscopy/surgery  $3,226.40  969
+29899 26 Ankle arthroscopy/surgery  $3,795.75  969
+29899  ANKLE ARTHROSCOPY W FUSION  $3,795.75  360
+29900 26 Mcp joint arthroscopy, dx  $1,705.20  969
+29900 26 Midlevel Mcp joint arthroscopy, dx  $1,449.40  969
+29900  MCP JNT DX ARTHROSC  $1,705.20  360
+29901 26 Mcp joint arthroscopy, surg  $1,944.60  969
+29901 26 Midlevel Mcp joint arthroscopy, surg  $1,652.90  969
+29901  MCP JNT ARTHR W DEBRID  $1,944.60  360
+29902 26 Mcp joint arthroscopy, surg  $2,175.60  969
+29902 26 Midlevel Mcp joint arthroscopy, surg  $1,849.25  969
+29902  MCP JOINT ARTHROSCOPY SURG  $2,175.60  360
+29999  Arthroscopy of joint  $429.80  360
+30000 26 Drainage of nose lesion  $573.30  969
+30000 26 Midlevel Drainage of nose lesion  $486.95  969
+30000  DR ABSC/HEMATOMA NASAL INT  $441.00  360
+30020 26 Midlevel Drainage of nose lesion  $103.10  969
+30020 26 Drainage of nose lesion  $121.80  969
+30020  DR  ABSC/HEMATOMA NASAL SEPTUM  $441.00  360
+30100 26 Intranasal biopsy  $124.95  969
+30100 26 Midlevel Intranasal biopsy  $105.90  969
+30100  BIOPSY INTRANASAL  $255.15  360
+30110 26 Removal of nose polyp(s)  $74.55  969
+30110 26 Midlevel Removal of nose polyp(s)  $63.50  969
+30110  EXCISION NASAL POLYP(S) SIMPLE  $483.00  360
+30115 26 Removal of nose polyp(s)  $136.50  969
+30115 26 Midlevel Removal of nose polyp(s)  $116.40  969
+30115  EXC NASAL POLYP(S) EXTENSIVE  $1,594.95  360
+30117 26 Midlevel Removal of intranasal lesion  $377.40  969
+30117 26 Removal of intranasal lesion  $444.15  969
+30117  REM I-NASAL LES INT APPR  $1,249.50  360
+30118 26 Midlevel Removal of intranasal lesion  $292.30  969
+30118 26 Removal of intranasal lesion  $344.40  969
+30118  EXC/DESTRUCT INTRANASAL LESION; EXT  $2,830.80  360
+30120 26 Revision of nose  $808.50  969
+30120 26 Midlevel Revision of nose  $686.85  969
+30120  EXC/ PLANE NOSE FOR RHINOPHYMA  $1,623.30  360
+30124 26 Removal of nose lesion  $485.10  969
+30124 26 Midlevel Removal of nose lesion  $412.05  969
+30124  EXC DERMOID CYST NOSE; SIMPLE  $1,045.80  360
+30125 26 Midlevel Removal of nose lesion  $250.75  969
+30125 26 Removal of nose lesion  $295.05  969
+30125  EXC DERMOID CYST NOSE; COMPLEX  $2,253.30  360
+30130 26 Midlevel Excise inferior turbinate  $565.10  969
+30130 26 Excise inferior turbinate  $664.65  969
+30130  EXCISE INFERIOR TURBINATE  $1,407.00  360
+30140 26 Midlevel Resect inferior turbinate  $336.45  969
+30140 26 Resect inferior turbinate  $395.85  969
+30140  RESECT INFERIOR TURBINATE  $1,630.65  360
+30150 26 Midlevel Partial removal of nose  $370.15  969
+30150 26 Partial removal of nose  $435.75  969
+30150  RHINECTOMY; PARTIAL  $2,856.00  360
+30160 26 Removal of nose  $871.50  969
+30160 26 Midlevel Removal of nose  $740.90  969
+30160  RHINECTOMY; TOTAL  $2,869.65  360
+30200 26 Injection treatment of nose  $853.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+30200 26 Midlevel Injection treatment of nose  $725.70  969
+30200  INJ TURBINATE(S) THERAPEUTIC  $221.55  360
+30210 26 Nasal sinus therapy  $64.05  969
+30210 26 Midlevel Nasal sinus therapy  $54.75  969
+30210  DISPL THERAPY (PROETZ TYPE)  $368.55  360
+30220 26 Insert nasal septal button  $103.95  969
+30220 26 Midlevel Insert nasal septal button  $88.45  969
+30220  INS NASAL SEPTAL PROSTH (BUTTON)  $465.15  360
+30300 26 Remove nasal foreign body  $131.25  983
+30300 26 Midlevel Remove nasal foreign body  $111.85  969
+30300  Remove nasal foreign body  $466.20  510
+30310 26 Midlevel Remove nasal foreign body  $110.45  969
+30310 26 Remove nasal foreign body  $130.20  969
+30310  REM  FB NTRANASAL; W ANESTH  $1,242.15  360
+30320 26 Remove nasal foreign body  $220.50  969
+
+[Rows 6001-7000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+30320 26 Midlevel Remove nasal foreign body  $187.00  969
+30320  REM FB IN; BY LAT RHINECTOMY  $1,675.80  360
+30400 26 Reconstruction of nose  $499.80  969
+30400 26 Midlevel Reconstruction of nose  $425.25  969
+30400  RHINOPLASTY 1'; CARTIL & ELVATE NOSE
+TIP
+ $3,762.15  360
+30410 26 Reconstruction of nose  $1,135.05  969
+30410 26 Midlevel Reconstruction of nose  $964.55  969
+30410  RHINOPL 1'; COMPLETE EXT PARTS  $4,743.90  360
+30420 26 Midlevel Reconstruction of nose  $1,167.50  969
+30420 26 Reconstruction of nose  $1,373.40  969
+30420  RHINOPLASTY 1'; W MAJOR SEPTAL REPAIR  $5,064.15  360
+30430 26 Revision of nose  $1,474.20  969
+30430 26 Midlevel Revision of nose  $1,252.70  969
+30430  RHINOPLASTY 2'; MINOR REVISION  $3,454.50  360
+30435 26 Revision of nose  $1,034.25  969
+30435 26 Midlevel Revision of nose  $879.10  969
+30435  RHINOPLASTY 2'; INTERM REVISION  $4,189.50  360
+30450 26 Midlevel Revision of nose  $1,154.45  969
+30450 26 Revision of nose  $1,358.70  969
+30450  RHINOPLASTY 2'; MAJOR REVISION  $5,588.10  360
+30460 26 Revision of nose  $1,750.35  969
+30460 26 Midlevel Revision of nose  $1,487.90  969
+30460  RHINOPL 2'  TO CCL OR CCP; TIP ONLY  $2,793.00  360
+30462 26 Revision of nose  $851.55  969
+30462 26 Midlevel Revision of nose  $723.95  969
+30462  RHINOPL 2' TO CCL OR CCP; TIP & SEPTUM  $5,785.50  360
+30465 26 Midlevel Repair nasal stenosis  $1,460.95  969
+30465 26 Repair nasal stenosis  $1,718.85  969
+30465  REPAIR NASAL STENOSIS  $3,626.70  360
+30520 26 Repair of nasal septum  $1,034.25  969
+30520 26 Midlevel Repair of nasal septum  $878.90  969
+30520  SEPTOPLASTY OR SUBMUCOUS RESECT  $2,296.35  360
+30540 26 Repair nasal defect  $592.20  969
+30540 26 Midlevel Repair nasal defect  $503.50  969
+30540  REPAIR CHOANAL ATRESIA; INTRANASAL  $2,529.45  360
+30545 26 Repair nasal defect  $722.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+30545 26 Midlevel Repair nasal defect  $613.95  969
+30545  REP CHOANAL ATRESIA; TRANSPALATINE  $3,398.85  360
+30560 26 Midlevel Release of nasal adhesions  $869.85  969
+30560 26 Release of nasal adhesions  $1,023.75  969
+30560  LYSIS INTRANASAL SYNECHIA  $514.50  360
+30580 26 Midlevel Repair upper jaw fistula  $125.65  969
+30580 26 Repair upper jaw fistula  $148.05  969
+30580  REPAIR FISTULA; OROMAXILLARY  $1,823.85  360
+30600 26 Repair mouth/nose fistula  $541.80  969
+30600 26 Midlevel Repair mouth/nose fistula  $460.50  969
+30600  REPAIR FISTULA; ORONASAL  $1,586.55  360
+30620 26 Midlevel Intranasal reconstruction  $403.80  969
+30620 26 Intranasal reconstruction  $474.60  969
+30620  SEPTAL OR OTHER IN DERMATOPLASTY  $2,304.75  360
+30630 26 Midlevel Repair nasal septum defect  $552.05  969
+30630 26 Repair nasal septum defect  $649.95  969
+30630  REPAIR NASAL SEPTAL PERFORATIONS  $2,310.00  360
+30801 26 Midlevel Ablate inf turbinate, superf  $553.95  969
+30801 26 Ablate inf turbinate, superf  $652.05  969
+30801  ABLATE INF TURBINATE SUPERF  $506.10  360
+30802 26 Midlevel Cauterization, inner nose  $114.50  969
+30802 26 Cauterization, inner nose  $134.40  969
+30802  ABLATE INF TURBINATE SUBMUC  $703.50  360
+30901 26 Midlevel Control of nosebleed  $163.05  969
+30901 26 Control of nosebleed  $192.15  969
+30901  CONTL NASAL HEMORRH ANT SMPLE  $207.90  360
+30903 26 Control of nosebleed  $64.05  969
+30903 26 Midlevel Control of nosebleed  $54.25  969
+30903  CONTROL NASAL HEMORRH ANT COMPLEX  $294.00  360
+30905 26 Midlevel Control of nosebleed  $71.80  969
+30905 26 Control of nosebleed  $84.00  969
+30905  Control of nosebleed  $372.75  360
+30906 26 Repeat control of nosebleed  $112.35  969
+30906 26 Midlevel Repeat control of nosebleed  $95.20  969
+30906  Repeat control of nosebleed  $486.15  360
+30915 26 Midlevel Ligation, nasal sinus artery  $126.40  969
+30915 26 Ligation, nasal sinus artery  $149.10  969
+30915  LIGATION ARTERIES; ETHMOIDAL  $2,130.45  360
+30920 26 Ligation, upper jaw artery  $598.50  969
+30920 26 Midlevel Ligation, upper jaw artery  $509.05  969
+30920  LIGATE ARTERIES; INT MAXILL T-ANTRAL  $3,075.45  360
+30930 26 Ther fx, nasal inf turbinate  $851.55  969
+30930 26 Midlevel Ther fx, nasal inf turbinate  $723.85  969
+30930  THER FX NASAL INF TURBINATE  $457.80  360
+30999  Nasal surgery procedure  $357.00  360
+31000 26 Midlevel Irrigation, maxillary sinus  $107.65  969
+31000 26 Irrigation, maxillary sinus  $127.05  969
+31000  LAVAGE BY CANNULA ; MAXILL SINUS  $384.30  360
+31002 26 Midlevel Irrigation, sphenoid sinus  $93.75  969
+31002 26 Irrigation, sphenoid sinus  $110.25  969
+31002  CANNULA LAVAGE; SPHENOID SINUS  $741.30  360
+31020 26 Midlevel Exploration, maxillary sinus  $187.25  969
+31020 26 Exploration, maxillary sinus  $220.50  969
+31020  SINUSOTOMY MAXILLARY; INTRANASAL  $1,324.05  360
+31030 26 Exploration, maxillary sinus  $363.30  969
+31030 26 Midlevel Exploration, maxillary sinus  $308.90  969
+31030  CALDWELL-LUC WO REM ANTROCH POLYPS  $1,919.40  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31032 26 Midlevel Explore sinus, remove polyps  $465.05  969
+31032 26 Explore sinus, remove polyps  $547.05  969
+31032  CALDWELL-LUC W REM ANTROCH POLYPS  $2,108.40  360
+31040 26 Midlevel Exploration behind upper jaw  $507.95  969
+31040 26 Exploration behind upper jaw  $597.45  969
+31040  PTERYGOMAXILLARY FOSSA SURGERY  $2,798.25  360
+31050 26 Midlevel Exploration, sphenoid sinus  $697.75  969
+31050 26 Exploration, sphenoid sinus  $821.10  969
+31050  SINUSOTOMY SPHENOID; W/WO BX  $1,796.55  360
+31051 26 Sphenoid sinus surgery  $510.30  969
+31051 26 Midlevel Sphenoid sinus surgery  $433.70  969
+31051  SINUSOT SPHENOID; W POLYP REM  $2,383.50  360
+31070 26 Midlevel Exploration of frontal sinus  $568.15  969
+31070 26 Exploration of frontal sinus  $668.85  969
+31070  SINUSOTOMY FRONTAL; EXT SIMPLE  $1,624.35  360
+31075 26 Exploration of frontal sinus  $449.40  969
+31075 26 Midlevel Exploration of frontal sinus  $381.90  969
+31075  SINUSOTOMY FRONTAL; LYNCH TYPE  $2,887.50  360
+31080 26 Removal of frontal sinus  $819.00  969
+31080 26 Midlevel Removal of frontal sinus  $696.10  969
+31080  SINUSOTOMY FRONT; OBLIT WO BROW INC  $3,783.15  360
+31081 26 Midlevel Removal of frontal sinus  $941.75  969
+31081 26 Removal of frontal sinus  $1,107.75  969
+31081  SINUSOTOMY FRONT; OBLIT WO COR INC  $5,335.05  360
+31084 26 Removal of frontal sinus  $1,269.45  969
+31084 26 Midlevel Removal of frontal sinus  $1,079.35  969
+31084  SINUSOT FR ; OBLIT W FLAP; BROW INC  $4,278.75  360
+31085 26 Midlevel Removal of frontal sinus  $1,025.50  969
+31085 26 Removal of frontal sinus  $1,206.45  969
+31085  SINUSOT FRONT; OBLIT W FLAP; CORONAL
+IN
+ $4,880.40  360
+31086 26 Midlevel Removal of frontal sinus  $1,086.85  969
+31086 26 Removal of frontal sinus  $1,278.90  969
+31086  SINUSOT FR ; NONOBLIT  W FLAP; BROW INC  $4,133.85  360
+31087 26 Midlevel Removal of frontal sinus  $995.35  969
+31087 26 Removal of frontal sinus  $1,170.75  969
+31087  SINUSOT FR ; NONOBLI  W FLAP; CORONAL
+IN
+ $3,996.30  360
+31090 26 Exploration of sinuses  $1,153.95  969
+31090 26 Midlevel Exploration of sinuses  $980.80  969
+31090  EXPLORATION OF 3+ SINUSES  $3,764.25  360
+31200 26 Midlevel Removal of ethmoid sinus  $870.20  969
+31200 26 Removal of ethmoid sinus  $1,023.75  969
+31200  ETHMOIDECTOMY; INTRANASAL ANT  $2,046.45  360
+31201 26 Removal of ethmoid sinus  $606.90  969
+31201 26 Midlevel Removal of ethmoid sinus  $516.10  969
+31201  ETHMOIDECTOMY; INTRANASAL TOTAL  $2,724.75  360
+31205 26 Removal of ethmoid sinus  $764.40  969
+31205 26 Midlevel Removal of ethmoid sinus  $649.75  969
+31205  ETHMOIDECTOMY; EXTRANASAL TOTAL  $3,265.50  360
+31225 26 Midlevel Removal of upper jaw  $802.00  969
+31225 26 Removal of upper jaw  $943.95  969
+31225  Removal of upper jaw  $6,851.25  360
+31230 26 Midlevel Removal of upper jaw  $1,584.95  969
+31230 26 Removal of upper jaw  $1,864.80  969
+31230  Removal of upper jaw  $7,629.30  360
+31231 26 Nasal endoscopy, dx  $204.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31231 26 Midlevel Nasal endoscopy, dx  $185.45  969
+31231  DX NASAL ENDOSCOPY  $283.50  360
+31233 26 Midlevel Nasal/sinus endoscopy, dx  $71.05  969
+31233 26 Nasal/sinus endoscopy, dx  $84.00  969
+31233  NASAL ENDO DX W MAXIL SINUSOT  $508.20  360
+31235 26 Midlevel Nasal/sinus endoscopy, dx  $129.70  969
+31235 26 Nasal/sinus endoscopy, dx  $152.25  969
+31235  NASAL ENDO DX W SPHEN SINUTSOT  $597.45  360
+31237 26 Midlevel Nasal/sinus endoscopy, surg  $154.30  969
+31237 26 Nasal/sinus endoscopy, surg  $181.65  969
+31237  NASAL ENDO; W BX POLYPECT/DEBRIDE  $670.95  360
+31238 26 Midlevel Nasal/sinus endoscopy, surg  $171.45  969
+31238 26 Nasal/sinus endoscopy, surg  $201.60  969
+31238  NASAL ENDO W BLD CNTRL  $727.65  360
+31239 26 Nasal/sinus endoscopy, surg  $220.50  969
+31239 26 Midlevel Nasal/sinus endoscopy, surg  $187.25  969
+31239  NASAL ENDO; W  DACRYOCYSTORHINOST  $2,499.00  360
+31240 26 Midlevel Nasal/sinus endoscopy, surg  $613.60  969
+31240 26 Nasal/sinus endoscopy, surg  $722.40  969
+31240  NASAL ENDO; W CONCHA BULLA RESECT  $596.40  360
+31254 26 Midlevel Revision of ethmoid sinus  $153.45  969
+31254 26 Revision of ethmoid sinus  $180.60  969
+31254  NSL/SINS NDSC W/PRTL ETHMDCT  $1,012.20  360
+31255 26 Removal of ethmoid sinus  $309.75  969
+31255 26 Midlevel Removal of ethmoid sinus  $263.00  969
+31255  NSL/SINS NDSC W/TOT ETHMDCT  $1,482.60  360
+31256 26 Midlevel Exploration maxillary sinus  $389.35  969
+31256 26 Exploration maxillary sinus  $457.80  969
+31256  NASAL ENDO W MAXILL ANTROSTOMY  $732.90  360
+31267 26 Midlevel Endoscopy, maxillary sinus  $190.75  969
+31267 26 Endoscopy, maxillary sinus  $224.70  969
+31267  NASAL ENDO W MA; W REM TISS MS  $1,174.95  360
+31276 26 Sinus endoscopy, surgical  $361.20  969
+31276 26 Midlevel Sinus endoscopy, surgical  $307.25  969
+31276  NSL/SINS NDSC FRNT TISS RMVL  $1,871.10  360
+31287 26 Nasal/sinus endoscopy, surg  $577.50  969
+31287 26 Midlevel Nasal/sinus endoscopy, surg  $490.50  969
+31287  NASAL/SINUS ENDO W SPENOIDOTOMY;  $861.00  360
+31288 26 Nasal/sinus endoscopy, surg  $263.55  969
+31288 26 Midlevel Nasal/sinus endoscopy, surg  $224.30  969
+31288  NASAL ENDO; W REM T SPHEN SINUS  $998.55  360
+31290 26 Midlevel Nasal/sinus endoscopy, surg  $259.95  969
+31290 26 Nasal/sinus endoscopy, surg  $305.55  969
+31290  Nasal/sinus endoscopy, surg  $4,280.85  360
+31291 26 Midlevel Nasal/sinus endoscopy, surg  $1,071.40  969
+31291 26 Nasal/sinus endoscopy, surg  $1,260.00  969
+31291  Nasal/sinus endoscopy, surg  $4,549.65  360
+31292 26 Nasal/sinus endoscopy, surg  $1,327.20  969
+31292 26 Midlevel Nasal/sinus endoscopy, surg  $1,128.05  969
+31292  Nasal/sinus endoscopy, surg  $3,701.25  360
+31293 26 Nasal/sinus endoscopy, surg  $1,092.00  969
+31293 26 Midlevel Nasal/sinus endoscopy, surg  $928.00  969
+31293  Nasal/sinus endoscopy, surg  $4,015.20  360
+31294 26 Midlevel Nasal/sinus endoscopy, surg  $1,009.55  969
+31294 26 Nasal/sinus endoscopy, surg  $1,187.55  969
+31294  Nasal/sinus endoscopy, surg  $4,597.95  360
+31299  Sinus surgery procedure  $357.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31300 26 Removal of larynx lesion  $1,366.05  969
+31300 26 Midlevel Removal of larynx lesion  $1,160.90  969
+31300  REMOVAL OF LARYNX LESION  $4,666.20  360
+31360 26 Midlevel Removal of larynx  $1,115.35  969
+31360 26 Removal of larynx  $1,312.50  969
+31360  Removal of larynx  $7,636.65  360
+31365 26 Midlevel Removal of larynx  $1,664.70  969
+31365 26 Removal of larynx  $1,958.25  969
+31365  Removal of larynx  $9,438.45  360
+31367 26 Partial removal of larynx  $2,471.70  969
+31367 26 Midlevel Partial removal of larynx  $2,100.60  969
+31367  Partial removal of larynx  $8,119.65  360
+31368 26 Midlevel Partial removal of larynx  $1,871.95  969
+31368 26 Partial removal of larynx  $2,201.85  969
+31368  Partial removal of larynx  $9,003.75  360
+31370 26 Partial removal of larynx  $2,501.10  969
+31370 26 Midlevel Partial removal of larynx  $2,125.75  969
+31370  Partial removal of larynx  $7,636.65  360
+31375 26 Midlevel Partial removal of larynx  $1,784.35  969
+31375 26 Partial removal of larynx  $2,098.95  969
+31375  Partial removal of larynx  $7,246.05  360
+31380 26 Partial removal of larynx  $1,962.45  969
+31380 26 Midlevel Partial removal of larynx  $1,668.35  969
+31380  Partial removal of larynx  $7,140.00  360
+31382 26 Partial removal of larynx  $1,949.85  969
+31382 26 Midlevel Partial removal of larynx  $1,657.70  969
+31382  Partial removal of larynx  $7,831.95  360
+31390 26 Removal of larynx & pharynx  $2,115.75  969
+31390 26 Midlevel Removal of larynx & pharynx  $1,798.30  969
+31390  Removal of larynx & pharynx  $10,525.20  360
+31395 26 Midlevel Reconstruct larynx & pharynx  $2,373.00  969
+31395 26 Reconstruct larynx & pharynx  $2,791.95  969
+31395  Reconstruct larynx & pharynx  $11,057.55  360
+31400 26 Midlevel Revision of larynx  $2,560.50  969
+31400 26 Revision of larynx  $3,012.45  969
+31400  ARYTENOIDECT/ARYPEXY EXTERNAL  $3,706.50  360
+31420 26 Removal of epiglottis  $1,075.20  969
+31420 26 Midlevel Removal of epiglottis  $914.05  969
+31420  EPIGLOTTIDECTOMY  $3,088.05  360
+31500 26 Insert emergency airway  $879.90  969
+31500 26 Midlevel Insert emergency airway  $747.85  969
+31500  Insert emergency airway  $401.10  360
+31502 26 Change of windpipe airway  $117.60  969
+31502 26 Midlevel Change of windpipe airway  $100.25  969
+31502  Change of windpipe airway  $127.05  360
+31505 26 Midlevel Diagnostic laryngoscopy  $32.40  969
+31505 26 Diagnostic laryngoscopy  $37.80  969
+31505  LARYNGOSCOPY IND; DIAGNOSTIC  $181.65  360
+31510 26 Laryngoscopy with biopsy  $52.50  969
+31510 26 Midlevel Laryngoscopy with biopsy  $44.75  969
+31510  LARYNGOSCOPY IND; W BX  $1,167.60  360
+31511 26 Remove foreign body, larynx  $132.30  969
+31511 26 Midlevel Remove foreign body, larynx  $112.45  969
+31511  LARYNGOSCOPY IND; W REM OF FB  $478.80  360
+31512 26 Removal of larynx lesion  $135.45  969
+31512 26 Midlevel Removal of larynx lesion  $115.25  969
+31512  LARYNGOSCOPY IND; W REM OF LESION  $1,167.60  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31513 26 Midlevel Injection into vocal cord  $121.25  969
+31513 26 Injection into vocal cord  $142.80  969
+31513  LARYNGOSCOPY IND; W VC  INJ  $491.40  360
+31515 26 Laryngoscopy for aspiration  $147.00  969
+31515 26 Midlevel Laryngoscopy for aspiration  $125.20  969
+31515  LARYNGOSCOPY DIRECT; FOR ASP  $408.45  360
+31520 26 Midlevel Dx laryngoscopy, newborn  $101.65  969
+31520 26 Dx laryngoscopy, newborn  $119.70  969
+31520  DX LARYNGOSCOPY NEWBORN  $581.70  360
+31525 26 Midlevel Dx laryngoscopy excl nb  $145.00  969
+31525 26 Dx laryngoscopy excl nb  $170.10  969
+31525  DX LARYNGOSCOPY EXCL NB  $592.20  360
+31526 26 Midlevel Dx laryngoscopy w/oper scope  $150.95  969
+31526 26 Dx laryngoscopy w/oper scope  $177.45  969
+31526  DX LARYNGOSCOPY W/OPER SCOPE  $586.95  360
+31527 26 Midlevel Laryngoscopy for treatment  $150.40  969
+31527 26 Laryngoscopy for treatment  $177.45  969
+31527  LARYNGOSCOPY DIR; W INS OBTURATOR  $725.55  360
+31528 26 Midlevel Laryngoscopy and dilation  $180.60  969
+31528 26 Laryngoscopy and dilation  $212.10  969
+31528  INIT DIR LARYNG W DIL  $539.70  360
+31529 26 Midlevel Laryngoscopy and dilation  $134.30  969
+31529 26 Laryngoscopy and dilation  $157.50  969
+31529  DIR LARYNG W DIL SQ  $602.70  360
+31530 26 Midlevel Laryngoscopy w/fb removal  $153.85  969
+31530 26 Laryngoscopy w/fb removal  $180.60  969
+31530  LARYNGOSCOPY W/FB REMOVAL  $1,890.00  360
+31531 26 Midlevel Laryngoscopy w/fb & op scope  $187.35  969
+31531 26 Laryngoscopy w/fb & op scope  $220.50  969
+31531  LARYNGOSCOPY W/FB & OP SCOPE  $791.70  360
+31535 26 Midlevel Laryngoscopy w/biopsy  $204.45  969
+31535 26 Laryngoscopy w/biopsy  $240.45  969
+31535  LARYNGOSCOPY W/BIOPSY  $706.65  360
+31536 26 Midlevel Laryngoscopy w/bx & op scope  $180.55  969
+31536 26 Laryngoscopy w/bx & op scope  $212.10  969
+31536  Laryngoscopy w/bx & op scope  $786.45  360
+31540 26 Laryngoscopy w/exc of tumor  $238.35  969
+31540 26 Midlevel Laryngoscopy w/exc of tumor  $202.60  969
+31540  LARYNGOSCOPY W/EXC OF TUMOR  $903.00  360
+31541 26 Midlevel Larynscop w/tumr exc + scope  $232.55  969
+31541 26 Larynscop w/tumr exc + scope  $274.05  969
+31541  LARYNSCOP W/TUMR EXC + SCOPE  $987.00  360
+31545 26 Remove vc lesion w/scope  $299.25  969
+31545 26 Midlevel Remove vc lesion w/scope  $254.80  969
+31545  SCOPE REM VC LESION W FLAPS  $1,351.35  360
+31546 26 Remove vc lesion scope/graft  $397.95  969
+31546 26 Midlevel Remove vc lesion scope/graft  $338.05  969
+31546  SCOPE REM VC LESION W GRAFT(S)  $2,048.55  360
+31560 26 Midlevel Laryngoscop w/arytenoidectom  $518.70  969
+31560 26 Laryngoscop w/arytenoidectom  $610.05  969
+31560  LARYNGOSCOP W/ARYTENOIDECTOM  $1,169.70  360
+31561 26 Larynscop, remve cart + scop  $351.75  969
+31561 26 Midlevel Larynscop, remve cart + scop  $299.15  969
+31561  LARYNSCOP REMVE CART + SCOP  $1,276.80  360
+31570 26 Laryngoscope w/vc inj  $384.30  969
+31570 26 Midlevel Laryngoscope w/vc inj  $326.65  969
+31570  LARYNGOSCOPE W/VC INJ  $851.55  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31571 26 Laryngoscop w/vc inj + scope  $256.20  969
+31571 26 Midlevel Laryngoscop w/vc inj + scope  $217.90  969
+31571  LARYNGOSCOP W/VC INJ + SCOPE  $930.30  360
+31575 26 Midlevel Diagnostic laryngoscopy  $239.75  969
+31575 26 Diagnostic laryngoscopy  $282.45  969
+31575  DIAGNOSTIC LARYNGOSCOPY  $282.45  360
+31576 26 Midlevel Laryngoscopy with biopsy  $71.05  969
+31576 26 Laryngoscopy with biopsy  $84.00  969
+31576  LARYNGOSCOPY WITH BIOPSY  $457.80  360
+31577 26 Midlevel Remove foreign body, larynx  $114.90  969
+31577 26 Remove foreign body, larynx  $135.45  969
+31577  LARGSC W/RMVL FOREIGN BDY(S)  $550.20  360
+31578 26 Removal of larynx lesion  $166.95  969
+31578 26 Midlevel Removal of larynx lesion  $141.65  969
+31578  LARGSC W/REMOVAL LESION  $636.30  360
+31579 26 Diagnostic laryngoscopy  $181.65  969
+31579 26 Midlevel Diagnostic laryngoscopy  $154.35  969
+31579  LARYNGOSCOPY TELESCOPIC  $525.00  360
+31580 26 Revision of larynx  $155.40  969
+31580 26 Midlevel Revision of larynx  $131.65  969
+31580  LARYNGOPLASTY LARYNGEAL WEB  $4,517.10  360
+31584 26 Treat larynx fracture  $1,291.50  969
+31584 26 Midlevel Treat larynx fracture  $1,097.50  969
+31584  Treat larynx fracture  $5,583.90  360
+31587 26 Revision of larynx  $1,624.35  969
+31587 26 Midlevel Revision of larynx  $1,380.75  969
+31587  Revision of larynx  $3,689.70  360
+31590 26 Midlevel Reinnervate larynx  $866.70  969
+31590 26 Reinnervate larynx  $1,019.55  969
+31590  LARYNGEAL REINNERVATE NEUROMUSC
+PEDICLE
+ $3,327.45  360
+31595 26 Larynx nerve surgery  $997.50  969
+31595 26 Midlevel Larynx nerve surgery  $848.20  969
+31595  SECTION RECUR LARYNG NERVE THERAP
+UNIL
+ $2,839.20  360
+31599  Larynx surgery procedure  $357.00  360
+31600 26 Midlevel Incision of windpipe  $701.10  969
+31600 26 Incision of windpipe  $825.30  969
+31600  Incision of windpipe  $1,461.60  360
+31601 26 Incision of windpipe  $434.70  969
+31601 26 Midlevel Incision of windpipe  $369.20  969
+31601  INCISION OF WINDPIPE < 2 YRS  $962.85  360
+31603 26 Midlevel Incision of windpipe  $240.95  969
+31603 26 Incision of windpipe  $283.50  969
+31603  Incision of windpipe  $820.05  360
+31605 26 Midlevel Incision of windpipe  $207.15  969
+31605 26 Incision of windpipe  $243.60  969
+31605  TRACHEOSTOMY EMERG; CRICOTHYROID  $667.80  360
+31610 26 Incision of windpipe  $199.50  969
+31610 26 Midlevel Incision of windpipe  $169.25  969
+31610  Incision of windpipe  $2,637.60  360
+31611 26 Surgery/speech prosthesis  $748.65  969
+31611 26 Midlevel Surgery/speech prosthesis  $636.30  969
+31611  TE FISTULA W INS SPEECH PROSTH  $2,005.50  360
+31612 26 Puncture/clear windpipe  $560.70  969
+31612 26 Midlevel Puncture/clear windpipe  $476.25  969
+31612  TRACH PUNCT PERC W TT ASP OR INJECTION  $174.30  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31613 26 Midlevel Repair windpipe opening  $44.55  969
+31613 26 Repair windpipe opening  $52.50  969
+31613  TRACHEOSTOMA REV; SIMPLE WO FL
+ROTATE
+ $1,677.90  360
+31614 26 Midlevel Repair windpipe opening  $395.00  969
+31614 26 Repair windpipe opening  $465.15  969
+31614  TRACHEOSTOMA REV; COMPLEX W FL
+ROTATE
+ $2,790.90  360
+31615 26 Midlevel Visualization of windpipe  $634.45  969
+31615 26 Visualization of windpipe  $746.55  969
+31615  TRACHEOBRONCH THRU OLD INCISION  $473.55  360
+31622 26 Dx bronchoscope/wash  $137.55  969
+31622 26 Midlevel Dx bronchoscope/wash  $116.65  969
+31622  DX BRONCHOSCOPE/WASH  $536.55  360
+31623 26 Dx bronchoscope/brush  $158.55  969
+31623 26 Midlevel Dx bronchoscope/brush  $134.60  969
+31623  DX BRONCHOSCOPE/BRUSH  $535.50  360
+31624 26 Dx bronchoscope/lavage  $160.65  969
+31624 26 Midlevel Dx bronchoscope/lavage  $136.40  969
+31624  DX BRONCHOSCOPE/LAVAGE  $538.65  360
+31625 26 Midlevel Bronchoscopy w/biopsy(s)  $136.40  969
+31625 26 Bronchoscopy w/biopsy(s)  $160.65  969
+31625  BRONCHOSCOPY W/BIOPSY(S)  $623.70  360
+31626  BRONCHOSCOPY W/MARKERS  $751.80  360
+31627  NAVIGATIONAL BRONCHOSCOPY  $346.50  360
+31628 26 Bronchoscopy/lung bx, each  $186.90  969
+31628 26 Midlevel Bronchoscopy/lung bx, each  $159.10  969
+31628  BRONCHOSCOPY/LUNG BX EACH  $691.95  360
+31629 26 Bronchoscopy/needle bx, each  $207.90  969
+31629 26 Midlevel Bronchoscopy/needle bx, each  $176.90  969
+31629  BRONCHOSCOPY/NEEDLE BX EACH  $744.45  360
+31630 26 Bronchoscopy dilate/fx repr  $222.60  969
+31630 26 Midlevel Bronchoscopy dilate/fx repr  $189.20  969
+31630  BRONCHOSCOPY DILATE/FX REPR  $744.45  360
+31631 26 Midlevel Bronchoscopy, dilate w/stent  $195.00  969
+31631 26 Bronchoscopy, dilate w/stent  $228.90  969
+31631  BRONCHOSCOPY DILATE W/STENT  $845.25  360
+31632 26 Midlevel Bronchoscopy/lung bx, add'l  $215.40  969
+31632 26 Bronchoscopy/lung bx, add'l  $253.05  969
+31632  BRONCHOSCOPY/LUNG BX ADDL  $179.55  360
+31633 26 Midlevel Bronchoscopy/needle bx add'l  $50.05  969
+31633 26 Bronchoscopy/needle bx add'l  $58.80  969
+31633  BRONCHOSCOPY/NEEDLE BX ADDL  $229.95  360
+31634  BRONCH W/BALLOON OCCLUSION  $783.30  360
+31635 26 Bronchoscopy w/fb removal  $72.45  969
+31635 26 Midlevel Bronchoscopy w/fb removal  $61.95  969
+31635  BRONCHOSCOPY W/FB REMOVAL  $691.95  360
+31636 26 Bronchoscopy, bronch stents  $210.00  969
+31636 26 Midlevel Bronchoscopy, bronch stents  $178.25  969
+31636  BRONCHOSCOPY BRONCH STENTS  $823.20  360
+31637 26 Midlevel Bronchoscopy, stent add-on  $212.80  969
+31637 26 Bronchoscopy, stent add-on  $249.90  969
+31637  BRONCHOSCOPY STENT ADD-ON  $278.25  360
+31638 26 Bronchoscopy, revise stent  $88.20  969
+31638 26 Midlevel Bronchoscopy, revise stent  $75.25  969
+31638  BRONCHOSCOPY REVISE STENT  $946.05  360
+31640 26 Bronchoscopy w/tumor excise  $278.25  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31640 26 Midlevel Bronchoscopy w/tumor excise  $236.75  969
+31640  BRONCHOSCOPY W/TUMOR EXCISE  $949.20  360
+31641 26 Bronchoscopy, treat blockage  $290.85  969
+31641 26 Midlevel Bronchoscopy, treat blockage  $247.65  969
+31641  BRONCHOSCOPY TREAT BLOCKAGE  $948.15  360
+31643 26 Midlevel Diag bronchoscope/catheter  $241.50  969
+31643 26 Diag bronchoscope/catheter  $284.55  969
+31643  DIAG BRONCHOSCOPE/CATHETER  $644.70  360
+31645 26 Bronchoscopy, clear airways  $194.25  969
+31645 26 Midlevel Bronchoscopy, clear airways  $164.70  969
+31645  BRNCHSC W/THER ASPIR 1ST  $588.00  360
+31646 26 Bronchoscopy, reclear airway  $175.35  969
+31646 26 Midlevel Bronchoscopy, reclear airway  $148.95  969
+31646  BRNCHSC W/THER ASPIR SBSQ  $511.35  360
+31647  BRONCHIAL VALVE INIT INSERT  $721.15  360
+31648  BRONCHIAL VALVE REMOV INIT  $762.10  360
+31649  BRONCHIAL VALVE REMOV ADDL  $241.10  360
+31651  BRONCHIAL VALVE ADDL INSERT  $254.35  360
+31660  BRONCH THERMOPLSTY 1 LOBE  $727.10  360
+31661  BRONCH THERMOPLSTY 2/> LOBES  $766.30  360
+31717 26 Bronchial brush biopsy  $152.25  969
+31717 26 Midlevel Bronchial brush biopsy  $129.70  969
+31717  CATHE W BRONCHIAL BRUSH BX  $400.05  360
+31720 26 Midlevel Clearance of airways  $103.30  969
+31720 26 Clearance of airways  $121.80  969
+31720  CATHETER ASPIRATION  $186.90  360
+31725 26 Clearance of airways  $56.70  969
+31725 26 Midlevel Clearance of airways  $48.10  969
+31725  Clearance of airways  $344.40  360
+31730 26 Midlevel Intro, windpipe wire/tube  $88.45  969
+31730 26 Intro, windpipe wire/tube  $103.95  969
+31730  TT NDL WIRE/DILATOR/STENT FOR O2 TX  $538.65  360
+31750 26 Repair of windpipe  $158.55  969
+31750 26 Midlevel Repair of windpipe  $134.40  969
+31750  TRACHEOPLASTY; CERVICAL  $5,050.50  360
+31755 26 Midlevel Repair of windpipe  $1,197.60  969
+31755 26 Repair of windpipe  $1,409.10  969
+31755  TRACHEOPLASTY; TP FISTULIZ  $6,418.65  360
+31760 26 Midlevel Repair of windpipe  $1,535.35  969
+31760 26 Repair of windpipe  $1,806.00  969
+31760  Repair of windpipe  $5,118.75  360
+31766 26 Midlevel Reconstruction of windpipe  $1,246.20  969
+31766 26 Reconstruction of windpipe  $1,465.80  969
+31766  Reconstruction of windpipe  $6,884.85  360
+31770 26 Midlevel Repair/graft of bronchus  $1,658.10  969
+31770 26 Repair/graft of bronchus  $1,950.90  969
+31770  Repair/graft of bronchus  $4,962.30  360
+31775 26 Reconstruct bronchus  $1,439.55  969
+31775 26 Midlevel Reconstruct bronchus  $1,223.75  969
+31775  Reconstruct bronchus  $5,183.85  360
+31780 26 Reconstruct windpipe  $1,539.30  969
+31780 26 Midlevel Reconstruct windpipe  $1,308.65  969
+31780  Reconstruct windpipe  $4,397.40  360
+31781 26 Midlevel Reconstruct windpipe  $1,086.50  969
+31781 26 Reconstruct windpipe  $1,277.85  969
+31781  Reconstruct windpipe  $5,202.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+31785 26 Midlevel Remove windpipe lesion  $1,309.15  969
+31785 26 Remove windpipe lesion  $1,540.35  969
+31785  Remove windpipe lesion  $3,972.15  360
+31786 26 Midlevel Remove windpipe lesion  $988.90  969
+31786 26 Remove windpipe lesion  $1,163.40  969
+31786  Remove windpipe lesion  $5,411.70  360
+31800 26 Repair of windpipe injury  $1,635.90  969
+31800 26 Midlevel Repair of windpipe injury  $1,390.65  969
+31800  Repair of windpipe injury  $2,637.60  360
+31805 26 Midlevel Repair of windpipe injury  $638.40  969
+31805 26 Repair of windpipe injury  $750.75  969
+31805  Repair of windpipe injury  $3,043.95  360
+31820 26 Midlevel Closure of windpipe lesion  $755.75  969
+31820 26 Closure of windpipe lesion  $889.35  969
+31820  SURG CLOSE TRACHEOSTOMY/FISTULA; WO
+PREP
+ $1,220.10  360
+31825 26 Repair of windpipe defect  $347.55  969
+31825 26 Midlevel Repair of windpipe defect  $295.65  969
+31825  SURG CLOSE TRACHEOSTOMY/FISTULA; W P
+REP
+ $1,785.00  360
+31830 26 Revise windpipe scar  $515.55  969
+31830 26 Midlevel Revise windpipe scar  $438.55  969
+31830  REVISION OF TRACHEOSTOMY SCAR  $1,267.35  360
+31899  Airways surgical procedure  $314.15  360
+32035 26 Midlevel Exploration of chest  $309.30  969
+32035 26 Exploration of chest  $364.35  969
+32035  Exploration of chest  $2,673.30  360
+32036 26 Midlevel Exploration of chest  $628.25  969
+32036 26 Exploration of chest  $739.20  969
+32036  Exploration of chest  $2,894.85  360
+32096  Open wedge/bx lung infiltr  $3,000.90  360
+32097  Open wedge/bx lung nodule  $3,000.90  360
+32098  Open biopsy of lung pleura  $2,820.30  360
+32100 26 Exploration/biopsy of chest  $806.40  969
+32100 26 Midlevel Exploration/biopsy of chest  $685.65  969
+32100  Exploration/biopsy of chest  $3,088.05  360
+32110 26 Midlevel Explore/repair chest  $880.30  969
+32110 26 Explore/repair chest  $1,035.30  969
+32110  Explore/repair chest  $5,439.00  360
+32120 26 Re-exploration of chest  $1,546.65  969
+32120 26 Midlevel Re-exploration of chest  $1,314.40  969
+32120  Re-exploration of chest  $3,259.20  360
+32124 26 Explore chest free adhesions  $918.75  969
+32124 26 Midlevel Explore chest free adhesions  $780.95  969
+32124  Explore chest free adhesions  $3,467.10  360
+32140 26 Midlevel Removal of lung lesion(s)  $828.70  969
+32140 26 Removal of lung lesion(s)  $975.45  969
+32140  Removal of lung lesion(s)  $3,701.25  360
+32141 26 Remove/treat lung lesions  $1,043.70  969
+32141 26 Midlevel Remove/treat lung lesions  $887.35  969
+32141  Remove/treat lung lesions  $5,686.80  360
+32150 26 Midlevel Removal of lung lesion(s)  $1,252.10  969
+32150 26 Removal of lung lesion(s)  $1,473.15  969
+32150  Removal of lung lesion(s)  $3,738.00  360
+32151 26 Midlevel Remove lung foreign body  $891.90  969
+32151 26 Remove lung foreign body  $1,048.95  969
+32151  Remove lung foreign body  $3,762.15  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+32160 26 Open chest heart massage  $1,083.60  969
+32160 26 Midlevel Open chest heart massage  $920.80  969
+32160  Open chest heart massage  $2,902.20  360
+32200 26 Midlevel Drain, open, lung lesion  $668.40  969
+32200 26 Drain, open, lung lesion  $786.45  969
+32200  Drain, open, lung lesion  $4,232.55  360
+32215 26 Treat chest lining  $1,170.75  969
+32215 26 Midlevel Treat chest lining  $994.95  969
+32215  Treat chest lining  $2,975.70  360
+32220 26 Midlevel Release of lung  $729.95  969
+32220 26 Release of lung  $858.90  969
+32220  Release of lung  $5,930.40  360
+32225 26 Midlevel Partial release of lung  $1,450.65  969
+32225 26 Partial release of lung  $1,706.25  969
+32225  Partial release of lung  $3,715.95  360
+32310 26 Removal of chest lining  $1,051.05  969
+32310 26 Midlevel Removal of chest lining  $893.00  969
+32310  Removal of chest lining  $3,434.55  360
+32320 26 Midlevel Free/remove chest lining  $830.15  969
+32320 26 Free/remove chest lining  $976.50  969
+32320  Free/remove chest lining  $5,955.60  360
+32400 26 Needle biopsy chest lining  $1,695.75  969
+32400 26 Midlevel Needle biopsy chest lining  $1,441.15  969
+32400  NEEDLE BIOPSY CHEST LINING  $319.20  360
+32405 26 Midlevel Biopsy, lung or mediastinum  $80.15  969
+32405 26 Biopsy, lung or mediastinum  $94.50  969
+32405  PERCUT BX LUNG/MEDIASTINUM  $371.70  360
+32551  Insertion of chest tube  $1,965.95  360
+32554  ASPIRATE PLEURA W/O IMAGING  $446.25  360
+32555  ASPIRATE PLEURA W/ IMAGING  $359.65  360
+32556  INSERT CATH PLEURA W/O IMAGE  $394.45  360
+32557  INSERT CATH PLEURA W/ IMAGE  $518.70  360
+32560 26 INSTLI VIA CHEST TUBE/CATH AGENT FOR
+PLEURODESIS
+$691.51
+32561 26 INSTLI VIA CH TUBE/CATH AGENT
+FBRNLYSIS 1ST DAY
+$294.83
+32562 26 INSTLI CH TUBE/CATH AGENT FBRNLYSIS
+SBSQ DAY
+$252.84
+32608 26 THORASCOPY W/ DIAGNOSTIC BX OF LUNG
+NODULE(S) OR MASS(ES)
+$1,143.54
+32650 26 Midlevel Therapeutic pneumothorax  $89.30  969
+32650 26 Thoracoscopy, Surgical  $105.00  969
+32650  Thoracoscopy, Surgical  $2,490.60  360
+32960 26 Midlevel Therapeutic pneumothorax  $612.00  969
+32960 26 Therapeutic pneumothorax  $720.30  969
+32960  Therapeutic pneumothorax  $381.15  360
+32997 26 Total lung lavage  $101.85  969
+32997 26 Midlevel Total lung lavage  $86.30  969
+32997  Total lung lavage  $1,297.80  360
+32998 26 Midlevel Perq rf ablate tx, pul tumor  $325.00  969
+32998 26 Perq rf ablate tx, pul tumor  $382.20  969
+32998  ABLATE PULM TUMOR PERQ RF  $1,059.45  360
+32999  Chest surgery procedure  $1,225.15  360
+33010 26 Drainage of heart sac  $308.70  969
+33010 26 Midlevel Drainage of heart sac  $262.40  969
+33010  PERICARDIOCENTESIS; INITIAL  $444.15  360
+33011 26 Repeat drainage of heart sac  $128.10  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+33011 26 Midlevel Repeat drainage of heart sac  $109.25  969
+33011  PERICARDIOCENTESIS; SUBSEQUENT  $448.35  360
+33207  INSERT HEART PM VENTRICULAR  $1,550.25  360
+33210  Insert electrd/pm cath sngl  $534.35  360
+33215  REPOSITION PACING-DEFIB LEAD  $977.30  360
+33216 26 INSERT 1 ELECTRODE PM-DEFIB  $1,167.79  975
+33285 26 INSERTION SUBQ CARDIAC RHYTHM
+MONITOR INCLUDING PROGRAMNING
+$268.50
+33285 TC INSERTION SUBQ CARDIAC RHYTHM
+MONITOR INCLUDING PROGRAMNING
+$24,997.11
+33286 26 REMOVAL SUBQ CARDIAC RYTHYM
+MONITOR
+$265.35
+33286 TC REMOVAL SUBQ CARDIAC RYTHYM
+MONITOR
+$1,906.62
+33990  INSERT VAD ARTERY ACCESS  $1,376.65  360
+33991  INSERT VAD ART&VEIN ACCESS  $2,005.90  360
+33992  REMOVE VAD DIFFERENT SESSION  $651.55  360
+33993  REPOSITION VAD DIFF SESSION  $572.20  360
+34701  EVASC RPR A-AO NDGFT  $2,511.70  360
+34702  EVASC RPR A-AO NDGFT RPT  $3,749.25  360
+34703  EVASC RPR A-UNILAC NDGFT  $2,816.30  360
+34704  EVASC RPR A-UNILAC NDGFT RPT  $4,682.00  360
+34705  EVAC RPR A-BIILIAC NDGFT  $3,112.25  360
+34706  EVASC RPR A-BIILIAC RPT  $4,676.95  360
+34707  EVASC RPR ILIO-ILIAC NDGFT  $2,339.25  360
+34708  EVASC RPR ILIO-ILIAC RPT  $3,758.15  360
+34709  PLMT XTN PROSTH EVASC RPR  $652.85  360
+34710  DLYD PLMT XTN PROSTH 1ST VSL  $1,640.35  360
+34711  DLYD PLMT XTN PROSTH EA ADDL  $602.50  360
+35011  DIR RPR ANEURYSM AXIL -BRACHIAL ARM
+INCISION
+$5,139.76
+35184  RPR CONGENITAL AV FISTULA EXTREMITIES $3,763.57 360
+35190  REP ACQ/TRAUM AV FISTULA; EXTREMITIES  $2,870.55  360
+35206  Repair blood vessel lesion  $2,539.05  360
+35207  REP BLOOD VESSEL DIRECT; HAND FINGER  $2,539.35  360
+35221 26 RPR BLOOD VESSEL DIRECT INTRA -
+ABDOMINAL
+$5,144.37
+35236  REP BLD VESSEL W VEIN GRAFT; UPR
+EXTREM
+ $3,198.65  360
+35371  RECHANNELING OF ARTERY  $2,697.60  360
+35702 26 EXPLORATION N/FLWD SURG UPPER
+EXTREMITY ARTERY
+$1,222.65
+35703 26 EXPLORATION N/FLWD SURG LOWER
+EXTREMITY ARTERY
+$1,223.58
+35800 26 EXPL PO HEMRRG THROMBOSIS/INFCTJ NCK $2,588.70
+35840 26 EXPL POSTOP HEMOR/THROMB/INF;
+ABDOMEN
+ $3,696.35  975
+35860  Explore limb vessels  $2,712.71  360
+35901  EXCIS INFECT GRAFT; NECK  $1,670.40  360
+35903  EXCIS INFECT GRAFT; EXTREMITY  $1,903.25  360
+35905 26 Midlevel Excision, graft, thorax  $111.10  969
+35905 26 Excision, graft, thorax  $130.20  969
+35907 26 Midlevel Excision, graft, abdomen  $1,692.80  969
+35907 26 Excision, graft, abdomen  $1,991.85  969
+36000 26 Midlevel Place needle in vein  $1,860.90  960
+36000 26 Place needle in vein  $2,189.25  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36000  NONSELECTIVE CATH PLACEMENT IN VEIN  $35.70  360
+36002 26 Midlevel Pseudoaneurysm injection trt  $7.95  969
+36002 26 Pseudoaneurysm injection trt  $9.45  969
+36002  INJ PERC EXTR ANEURYSM  $397.95  360
+36005 26 Midlevel Injection ext venography  $103.95  969
+36005 26 Injection ext venography  $121.80  969
+36005  EXTREM VENOGRAM INJ  $179.55  360
+36010 26 Midlevel Place catheter in vein  $44.40  969
+36010 26 Place catheter in vein  $52.50  969
+36010  NONSELECTIVE CATH SUP/INF VENA CAVA  $451.50  360
+36011 26 Midlevel Place catheter in vein  $114.20  969
+36011 26 Place catheter in vein  $134.40  969
+36011  SELECTIVE CATH VEIN; 1ST ORDER FAMILY  $584.85  360
+36012 26 Midlevel Place catheter in vein  $148.90  969
+36012 26 Place catheter in vein  $175.35  969
+36012  SELECTIVE CATH VEIN; 2ND ORDER FAMILY  $659.40  360
+36013 26 Place catheter in artery  $194.25  969
+36013 26 Midlevel Place catheter in artery  $165.45  969
+36013  NONSELECT CATH RT HEART/MAIN PULMON
+ART
+ $484.05  360
+36014 26 Place catheter in artery  $138.60  969
+36014 26 Midlevel Place catheter in artery  $118.05  969
+36014  SELECTIVE CATH - LT/RT PULMONARY
+ARTERY
+ $555.45  360
+36015 26 Place catheter in artery  $166.95  969
+36015 26 Midlevel Place catheter in artery  $142.30  969
+36015  SELECTIVE CATH - SEGMENTAL ARTERY  $642.60  360
+36100 26 Midlevel Establish access to artery  $162.95  969
+36100 26 Establish access to artery  $192.15  969
+36100  NONSELECT CATH - CAROTID/VERTEBRAL
+ART
+ $602.70  360
+36140 26 Establish access to artery  $175.35  969
+36140 26 Midlevel Establish access to artery  $149.40  969
+36140  INTRO NDL ICATH UPR/LXTR ART  $386.40  360
+36160 26 Establish access to aorta  $111.30  969
+36160 26 Midlevel Establish access to aorta  $94.75  969
+36160  NONSELECT CATH - TRANSLUMBAR AORTA  $478.80  360
+36200 26 Midlevel Place catheter in aorta  $120.70  969
+36200 26 Place catheter in aorta  $141.75  969
+36200  NONSELECTIVE CATH - AORTA  $577.50  360
+36215 26 Place catheter in artery  $169.05  969
+36215 26 Midlevel Place catheter in artery  $143.30  969
+36215  SELECT CATH ART - BRACH-CEPH; 1ST
+ORDER
+ $907.20  360
+36216 26 Midlevel Place catheter in artery  $222.65  969
+36216 26 Place catheter in artery  $261.45  969
+36216  SELECT CATH ART - BRACH-CEPH; 2ND
+ORDER
+ $1,029.00  360
+36217 26 Place catheter in artery  $294.00  969
+36217 26 Midlevel Place catheter in artery  $249.80  969
+36217  SELECT CATH ART - BRACH-CEPH; 3RD
+ORDER
+ $1,225.35  360
+36218 26 Midlevel Place catheter in artery  $300.10  969
+36218 26 Place catheter in artery  $352.80  969
+36218  SELECT CATH ART - BRACH-CEPH; EA ADDTL  $195.30  360
+36221  PLACE CATH THORACIC AORTA  $681.40  360
+36222  PLACE CATH CAROTID/INOM ART  $930.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36223  PLACE CATH CAROTID/INOM ART  $1,005.00  360
+36224  PLACE CATH CAROTD ART  $1,097.45  360
+36225  PLACE CATH SUBCLAVIAN ART  $1,000.50  360
+36226  PLACE CATH VERTEBRAL ART  $1,099.95  360
+36227  PLACE CATH XTRNL CAROTID  $347.85  360
+36245 26 Midlevel Place catheter in artery  $47.85  969
+36245 26 Place catheter in artery  $56.70  969
+36245  INS CATH ABD/L-EXT ART 1ST  $916.65  360
+36246 26 Midlevel Place catheter in artery  $228.95  969
+36246 26 Place catheter in artery  $269.85  969
+36246  INS CATH ABD/L-EXT ART 2ND  $1,014.30  360
+36247 26 Midlevel Place catheter in artery  $252.55  969
+36247 26 Place catheter in artery  $297.15  969
+36247  INS CATH ABD/L-EXT ART 3RD  $1,208.55  360
+36248 26 Midlevel Place catheter in artery  $300.95  969
+36248 26 Place catheter in artery  $353.85  969
+36248  INS CATH ABD/L-EXT ART ADDL  $190.05  360
+36260 26 Insertion of infusion pump  $56.70  969
+36260 26 Midlevel Insertion of infusion pump  $48.30  969
+36260  INS IMPL INTRA-ART INFUSION PUMP  $2,332.05  360
+36261 26 Midlevel Revision of infusion pump  $543.70  969
+36261 26 Revision of infusion pump  $639.45  969
+36261  REVISE IMPL INTRA -ARTERIAL INFUSION
+PUMP
+ $1,459.50  360
+36262 26 Removal of infusion pump  $396.90  969
+36262 26 Midlevel Removal of infusion pump  $337.60  969
+36262  REM IMPL  INTRA-ART INFUSION PUMP  $1,110.90  360
+36400 26 Midlevel Bl draw < 3 yrs fem/jugular  $252.90  969
+36400 26 Bl draw < 3 yrs fem/jugular  $297.15  969
+36400  BL DRAW < 3 YRS FEM/JUGULAR  $70.35  360
+36405 26 Bl draw < 3 yrs scalp vein  $19.95  969
+36405 26 Midlevel Bl draw < 3 yrs scalp vein  $16.95  969
+36405  BL DRAW <3 YRS SCALP VEIN  $60.90  360
+36406 26 Midlevel Bl draw < 3 yrs other vein  $14.00  969
+36406 26 Bl draw < 3 yrs other vein  $16.80  969
+36406  Bl draw < 3 yrs other vein  $32.55  360
+36410 26 Non-routine bl draw > 3 yrs  $9.45  969
+36410 26 Midlevel Non-routine bl draw > 3 yrs  $8.35  969
+36410  NON-ROUTINE BL DRAW >=3 YRS  $34.65  360
+36415  Routine venipuncture  $15.75  300
+36416  Capillary blood draw  $9.45  300
+36420 26 Vein access cutdown < 1 yr  $9.45  969
+36420 26 Midlevel Vein access cutdown < 1 yr  $7.95  969
+36420  VEIN ACCESS CUTDOWN < 1 YR  $187.95  360
+36425 26 Vein access cutdown > 1 yr  $52.50  969
+36425 26 Midlevel Vein access cutdown > 1 yr  $44.70  969
+36425  VENIPUNCTURE CUTDOWN; AGE 1 OR OVER  $145.95  360
+36430  Blood transfusion service  $630.00  391
+36440 26 Midlevel Bl push transfuse, 2 yr or <  $34.65  969
+36440 26 Bl push transfuse, 2 yr or <  $40.95  969
+36440  BL PUSH TRANSFUSE 2 YR OR <  $577.50  391
+36450 26 Midlevel Bl exchange/transfuse, nb  $49.05  969
+36450 26 Bl exchange/transfuse, nb  $57.75  969
+36450  EXCHANGE TRANSFUSION BLOOD;
+NEWBORN
+ $577.50  391
+36455 26 Midlevel Bl exchange/transfuse non-nb  $106.45  969
+36455 26 Bl exchange/transfuse non-nb  $124.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36455  EXCHANGE TRANSFUSION BLOOD; NOT
+NEWBORN
+ $577.50  391
+36456  PRTL EXCHANGE TRANSFUSE NB  $342.28  391
+36460 26 Transfusion service, fetal  $140.70  969
+36460 26 Midlevel Transfusion service, fetal  $119.90  969
+36460  Transfusion service, fetal  $1,308.30  360
+36468  NJX SCLRSNT SPIDER VEINS  $283.50  360
+36470 26 Injection therapy of vein  $372.75  969
+36470 26 Midlevel Injection therapy of vein  $316.40  969
+36470  NJX SCLRSNT 1 INCMPTNT VEIN  $303.45  360
+36471 26 Injection therapy of veins  $77.70  969
+36471 26 Midlevel Injection therapy of veins  $66.40  969
+36471  NJX SCLRSNT MLT INCMPTNT VN  $374.85  360
+36475 26 Midlevel Endovenous rf, 1st vein  $93.10  969
+36475 26 Endovenous rf, 1st vein  $109.20  969
+36475  ENDOVENOUS RF 1ST VEIN  $1,323.00  360
+36476 26 Endovenous rf, vein add-on  $376.95  969
+36476 26 Midlevel Endovenous rf, vein add-on  $320.40  969
+36476  ENDOVENOUS RF VEIN ADD-ON  $649.95  360
+36478 26 Midlevel Endovenous laser, 1st vein  $156.25  969
+36478 26 Endovenous laser, 1st vein  $183.75  969
+36478  LASER ABLTN EXT VEIN 1ST VEIN  $1,317.75  360
+36479 26 Endovenous laser vein addon  $378.00  969
+36479 26 Midlevel Endovenous laser vein addon  $321.20  969
+36479  ENDOVENOUS LASER VEIN ADDON  $649.95  360
+36481 26 Midlevel Insertion of catheter, vein  $157.00  969
+36481 26 Insertion of catheter, vein  $184.80  969
+36481  PERC PORTAL VEIN CATHETERIZATION  $1,318.80  360
+36500 26 Insertion of catheter, vein  $395.85  969
+36500 26 Midlevel Insertion of catheter, vein  $336.75  969
+36500  VENOUS SELECTIVE ORGAN BLOOD
+SAMPLING
+ $666.75  360
+36510 26 Midlevel Insertion of catheter, vein  $170.55  969
+36510 26 Insertion of catheter, vein  $200.55  969
+36510  Insertion of catheter vein  $223.65  360
+36511 26 Apheresis wbc  $69.30  969
+36511 26 Midlevel Apheresis wbc  $59.10  969
+36511  APHERESIS WBC  $347.55  360
+36512 26 Apheresis rbc  $99.75  969
+36512 26 Midlevel Apheresis rbc  $85.20  969
+36512  APHERESIS RBC  $334.95  360
+36513 26 Midlevel Apheresis platelets  $86.00  969
+36513 26 Apheresis platelets  $100.80  969
+36513  APHERESIS PLATELETS  $366.45  360
+36514 26 Midlevel Apheresis plasma  $87.30  969
+36514 26 Apheresis plasma  $102.90  969
+36514  APHERESIS PLASMA  $340.20  360
+36516 26 Midlevel Apheresis, selective  $84.40  969
+36516 26 Apheresis, selective  $99.75  969
+36516  APHERESIS IMMUNOADS SLCTV  $257.25  360
+36522 26 Midlevel Photopheresis  $59.65  969
+36522 26 Photopheresis  $70.35  969
+36522  PHOTOPHERESIS EXTRACORPOREAL  $371.70  360
+36555 26 Midlevel Insert non-tunnel cv cath  $94.35  969
+36555 26 Insert non-tunnel cv cath  $111.30  969
+36555  INSERT NON-TUNNEL CV CATH <5 YRS  $731.85  360
+36556 26 Midlevel Insert non-tunnel cv cath  $119.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36556 26 Insert non-tunnel cv cath  $140.70  969
+36556  INS NON-TUNNEL CV CATH >=5 YRS  $721.35  360
+36557 26 Insert tunneled cv cath  $133.35  969
+36557 26 Midlevel Insert tunneled cv cath  $113.30  969
+36557  INS TUNNELED CV CATH WO SQ PORT <5 YRS  $1,198.05  360
+36558 26 Insert tunneled cv cath  $330.75  969
+36558 26 Midlevel Insert tunneled cv cath  $280.90  969
+36558  INS TUNNELED CV CATH AGE >=5 YRS  $1,033.20  360
+36560 26 Insert tunneled cv cath  $315.00  969
+36560 26 Midlevel Insert tunneled cv cath  $267.70  969
+36560  INS TUNNELED CV CATH W SQ PORT <5 YRS  $1,332.45  360
+36561 26 Insert tunneled cv cath  $389.55  969
+36561 26 Midlevel Insert tunneled cv cath  $331.50  969
+36561  INS TUNNELED CVAD W PORT >=5 YRS  $1,312.50  360
+36461 26 INSJ TUNNELED CTR VAD W/SUBQ PORT AGE
+5 YR/>
+$983.10 960
+36563 26 Insert tunneled cv cath  $378.00  969
+36563 26 Midlevel Insert tunneled cv cath  $321.70  969
+36563  INS TUNNEL CVAD W SQ PUMP  $1,395.45  360
+36565 26 Insert tunneled cv cath  $396.90  969
+36565 26 Midlevel Insert tunneled cv cath  $337.25  969
+36565  INSERT TUNNELED CV 2X CATH WO SQ PORT  $1,309.35  360
+36566 26 Insert tunneled cv cath  $378.00  969
+36566 26 Midlevel Insert tunneled cv cath  $320.90  969
+36566  INSERT TUNNELED CV 2X CATH W SQ PORT  $1,409.10  360
+36568 26 Insert picc cath  $404.25  969
+36568 26 Midlevel Insert picc cath  $343.30  969
+36568  INSERT PICC CATH <5 YRS  $657.30  360
+36569 26 Insert picc cath  $102.90  969
+36569 26 Midlevel Insert picc cath  $87.35  969
+36569  INS PICC AGE >=5 YRS  $651.00  360
+36570 26 Insert picvad cath  $101.85  969
+36570 26 Midlevel Insert picvad cath  $86.35  969
+36570  INSERT PICVAD CATH <5 YRS  $1,135.05  360
+36571 26 Insert picvad cath  $341.25  969
+36571 26 Midlevel Insert picvad cath  $290.05  969
+36571  INS PICC DEVICE W PORT 5 YRS/>  $1,187.55  360
+36575 26 Midlevel Repair tunneled cv cath  $290.10  969
+36575 26 Repair tunneled cv cath  $341.25  969
+36575  REPAIR CVA CATHETER  $131.25  360
+36576 26 Repair tunneled cv cath  $43.05  969
+36576 26 Midlevel Repair tunneled cv cath  $36.90  969
+36576  REPAIR CVA DEVICE W PORT/PUMP  $720.30  360
+36578 26 Replace tunneled cv cath  $208.95  969
+36578 26 Midlevel Replace tunneled cv cath  $178.05  969
+36578  REPLACE CATH ONLY OF VAD  $802.20  360
+36580 26 Midlevel Replace cvad cath  $204.25  969
+36580 26 Replace cvad cath  $240.45  969
+36580  REPLACE NON-TUNNELED CV CATH  $244.65  360
+36581 26 RPLCMT COMPL TUN CVC W/O SUBQ
+PORT/PMP
+ $535.71  960
+36581 26 Midlevel Replace tunneled cv cath  $63.65  969
+36581  Replace tunneled cv cath  $730.80  360
+36582 26 Midlevel Replace tunneled cv cath  $188.30  969
+36582 26 Replace tunneled cv cath  $221.55  969
+36582  Replace tunneled cv cath  $1,137.15  360
+36583 26 Midlevel Replace tunneled cv cath  $279.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36583 26 Replace tunneled cv cath  $328.65  969
+36583  REPL TNL CVAD W PUMP  $1,192.80  360
+36584 26 Midlevel Replace picc cath  $282.05  969
+36584 26 Replace picc cath  $331.80  969
+36584  REPLACE PICC CATH  $242.55  360
+36585 26 Replace picvad cath  $76.65  969
+36585 26 Midlevel Replace picvad cath  $65.20  969
+36585  REPL PERIPH VAD W PORT  $1,036.35  360
+36589 26 Removal tunneled cv cath  $308.70  969
+36589 26 Midlevel Removal tunneled cv cath  $262.25  969
+36589  Removal tunneled cv cath  $517.65  360
+36590 26 Removal tunneled cv cath  $155.40  969
+36590 26 Midlevel Removal tunneled cv cath  $132.50  969
+36590  Removal tunneled cv cath  $757.05  360
+36591  DRAW BLOOD OFF VENOUS DEVICE  $84.00  300
+36592  Collect blood from picc  $95.55  300
+36593  DECLOT VASCULAR DEVICE  $109.20  360
+36595 26 Mech remov tunneled cv cath  $218.40  969
+36595 26 Midlevel Mech remov tunneled cv cath  $185.45  969
+36595  SA MECH REM OBSTR CVAD  $684.60  360
+36596 26 Midlevel Mech remov tunneled cv cath  $176.10  969
+36596 26 Mech remov tunneled cv cath  $206.85  969
+36596  LMN MECH REM OBSTR CVAD  $166.95  360
+36597 26 Reposition venous catheter  $51.45  969
+36597 26 Midlevel Reposition venous catheter  $43.90  969
+36597  REPOSIT CVC W FLUORO  $223.65  360
+36598 26 Inj w/fluor, eval cv device  $68.25  972
+36598 26 Midlevel Inj w/fluor, eval cv device  $57.85  972
+36598  INJ W/FLUOR EVAL CV DEVICE  $155.40  360
+36600 26 Withdrawal of arterial blood  $124.95  969
+36600 26 Midlevel Withdrawal of arterial blood  $105.95  969
+36600  ARTERIAL PUNCTURE BLOOD FOR DX  $55.65  410
+36620 26 Midlevel Insertion catheter, artery  $14.45  969
+36620 26 Insertion catheter, artery  $16.80  969
+36620  Insertion catheter artery  $186.90  360
+36625 26 Midlevel Insertion catheter, artery  $47.40  969
+36625 26 Insertion catheter, artery  $55.65  969
+36625  Insertion catheter artery  $395.85  360
+36640 26 Insertion catheter, artery  $112.35  969
+36640 26 Midlevel Insertion catheter, artery  $95.65  969
+36640  ARTERIAL CATHE - PROLONGED INFUSION
+(CHEMO)
+ $476.70  360
+36660 26 Insertion catheter, artery  $133.35  969
+36660 26 Midlevel Insertion catheter, artery  $113.25  969
+36660  Insertion catheter artery  $279.30  360
+36680 26 Insert needle, bone cavity  $75.60  969
+36680 26 Midlevel Insert needle, bone cavity  $63.90  969
+36680  PLACE  NEEDLE  INTRAOSSEOUS INFUSION  $219.45  360
+36800 26 Midlevel Insertion of cannula  $59.40  969
+36800 26 Insertion of cannula  $70.35  969
+36800  INS CANNULA FOR HEMODIALYSIS; V TO V  $602.70  360
+36810 26 Midlevel Insertion of cannula  $153.95  969
+36810 26 Insertion of cannula  $180.60  969
+36810  Insertion of cannula  $792.75  360
+36815 26 Insertion of cannula  $238.35  969
+36815 26 Midlevel Insertion of cannula  $202.90  969
+36815  Insertion of cannula  $562.80  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36818 26 Av fuse, uppr arm, cephalic  $163.80  969
+36818 26 Midlevel Av fuse, uppr arm, cephalic  $139.10  969
+36818  Av fuse uppr arm cephalic  $2,545.20  360
+36819 26 Av fuse, uppr arm, basilic  $774.90  969
+36819 26 Midlevel Av fuse, uppr arm, basilic  $658.65  969
+36819  AV FUSE UPPR ARM BASILIC  $2,814.00  360
+36820 26 Midlevel Av fusion/forearm vein  $757.00  969
+36820 26 Av fusion/forearm vein  $890.40  969
+36820  Av fusion/forearm vein  $3,054.45  360
+36821 26 Midlevel Av fusion direct any site  $757.90  969
+36821 26 Av fusion direct any site  $891.45  969
+36821  Av fusion direct any site  $2,621.85  360
+36823 26 Insertion of cannula(s)  $594.30  969
+36823 26 Midlevel Insertion of cannula(s)  $505.60  969
+36823  Insertion of cannula(s)  $4,925.55  360
+36825 26 Midlevel Artery-vein autograft  $1,178.00  969
+36825 26 Artery-vein autograft  $1,386.00  969
+36825  Artery-vein autograft  $2,971.50  360
+36830 26 Artery-vein nonautograft  $1,893.24  960
+36830 26 Midlevel Artery-vein nonautograft  $551.10  969
+36830  CREATE AV FISTULA; NOT AUTOGENOUS
+GRAFT
+ $2,497.95  360
+36831 26 Midlevel Open thrombect av fistula  $628.35  969
+36831 26 Open thrombect av fistula  $739.20  969
+36831  Open thrombect av fistula  $1,736.70  360
+36832 26 Av fistula revision, open  $513.45  969
+36832 26 Midlevel Av fistula revision, open  $436.45  969
+36832  Av fistula revision open  $2,203.95  360
+36833 26 Midlevel Av fistula revision  $555.05  969
+36833 26 REVJ OPN ARVEN FSTL W/THRMBC DIAL GRF  $2,293.38  960
+36833  Av fistula revision  $2,490.60  360
+36835 26 Artery to vein shunt  $736.05  969
+36835 26 Midlevel Artery to vein shunt  $625.85  969
+36835  INSERT THOMAS SHUNT  $1,857.45  360
+36838 26 Midlevel Dist revas ligation, hemo  $432.25  969
+36838 26 Dist revas ligation, hemo  $508.20  969
+36838  Dist revas ligation, hemo  $4,396.35  360
+36860 26 External cannula declotting  $1,324.05  969
+36860 26 Midlevel External cannula declotting  $1,125.80  969
+36860  CANNULA DECLOTTING ; WO BALLOON
+CATH
+ $401.10  360
+36861 26 Cannula declotting  $110.25  969
+36861 26 Midlevel Cannula declotting  $94.15  969
+36861  CANNULA DECLOTTING; WITH BALLOON
+CATH
+ $574.35  360
+36901 26 INTRO CATH DIALYSIS CIRCUIT  $524.94  960
+36901  INTRO CATH DIALYSIS CIRCUIT  $-    360
+36901  INTRO CATH DIALYSIS CIRCUIT  $1,423.94  329
+36901 TC INTRO CATH DIALYSIS CIRCUIT  $899.00  320
+36901 26 INTRO CATH DIALYSIS CIRCUIT $2,523.69
+36902  INTRO CATH DIALYSIS CIRCUIT BALLOON  $-    360
+36902 26 INTRO CATH DIALYSIS CIRCUIT W/TRLUML
+BALO ANGIOP
+$4,561.92
+36903  INTRO CATH DIALYSIS CIRCUIT STENT  $-    360
+36903 26 INTRO CATH DIALYSIS CIRCUIT W/TCAT
+PLMT IV STENT
+$17,530.11
+36904  THRMBC/NFS DIALYSIS CIRCUIT  $-    360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+36904 26 PERQ TH RM BC/NFS DIALYSIS CIRCUIT IMG
+DX ANGRPH
+$6,695.01
+36905  THRMBC/NFS DIALYSIS CIRCUIT W
+BALLOON
+ $-    360
+36905 26 PERQ TH RM BC/NFS DIAL CI RCUIT TRLUML
+BALO ANG IOP
+$8,573.73
+36906  THRMBC/NFS DIALYSIS CIRCUIT W STENT  $-    360
+36906 26 PF PERQ TH RM BC/NFS DIAL CIRCUIT TCAT
+PLMT IV STENT
+$21,922.02
+36907  BALO ANGIOP CTR DIALYSIS SEG  $305.35  329
+36907 26 PF PTA DIAL CENTRAL SEG THRU CIRCUIT
+ALL INCL
+$2,302.62
+36908 26 PF STENT PLMT CTR DIALYSIS SEG $6,417.15
+36909 26 PF DIALYSIS CI RCUIT EMBOU $7,302.45
+37140 26 Revision of circulation  $170.10  969
+37140 26 Midlevel Revision of circulation  $144.70  969
+37140  Revision of circulation  $8,212.05  360
+37145 26 Midlevel Revision of circulation  $1,260.80  969
+37145 26 Revision of circulation  $1,483.65  969
+37145  Revision of circulation  $7,698.60  360
+37160 26 Midlevel Revision of circulation  $1,341.40  969
+37160 26 Revision of circulation  $1,578.15  969
+37160  Revision of circulation  $7,812.00  360
+37180 26 Midlevel Revision of circulation  $1,175.80  969
+37180 26 Revision of circulation  $1,382.85  969
+37180  Revision of circulation  $7,549.50  360
+37191 26 INS ENDOVAS VENA CAVA FILTR  $699.70  975
+37197  REMOVE INTRVAS FOREIGN BODY  $984.45  360
+37211  THROMBOLYTIC ART THERAPY  $1,278.80  360
+37212  THROMBOLYTIC VENOUS THERAPY  $1,128.90  360
+37213  THROMBLYTIC ART/VEN THERAPY  $787.00  360
+37214  CESSJ THERAPY CATH REMOVAL  $467.15  360
+37215 26 Transcath stent, cca w/eps  $1,560.30  969
+37215 26 Midlevel Transcath stent, cca w/eps  $1,326.10  969
+37215  Transcath stent, cca w/eps  $4,106.55  360
+37216  Transcath stent, cca w/o eps  $3,708.60  360
+37224 26 REVSC OPN/PRG FEM/POP W/ANGIOPLASTY
+UNI
+$10,061.29
+37224 TC REVSC OPN/PRG FEM/POP W/ANGIOPLASTY
+UNI
+$9,118.37
+37236  OPEN/PERQ PLACE STENT 1ST  $21,020.90  360
+37237  OPEN/PERQ PLACE STENT EA ADD  $435.15  360
+37238  OPEN/PERQ PLACE STENT SAME  $21,020.90  360
+37239  OPEN/PERQ PLACE STENT EA ADD  $311.55  360
+37246  TRLUML BALO ANGIOP 1ST ART  $10,170.00  360
+37247  TRLUML BALO ANGIOP ADDL ART  $344.40  360
+37248  TRLUML BALO ANGIOP 1ST VEIN  $10,170.00  360
+37249  TRLUML BALO ANGIOP ADDL VEIN  $301.50  360
+37252  INTRVASC US NONCORONARY 1ST  $103.95  360
+37253  INTRVASC US NONCORONARY ADDL  $177.45  360
+37500 26 Midlevel Endoscopy ligate perf veins  $1,028.20  969
+37500 26 Endoscopy ligate perf veins  $1,209.60  969
+37500  ENDOSCOPY LIGATE PERF VEINS  $2,623.95  360
+37501  Vascular endoscopy procedure  $1,225.15  360
+37607  Ligation of a-v fistula  $1,259.20  360
+37607  LIG/BANDING ANGIOACCESS $1,114.02 960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+ARTERIOVENOUS FISTULA
+37609  Temporal artery procedure  $688.88  360
+37660  LIGATION OF COMMON ILIAC VEIN, $3,937.71 960
+37718 26 Ligate/strip short leg vein  $788.55  969
+37718 26 Midlevel Ligate/strip short leg vein  $670.05  969
+37718  LIGATE/STRIP SHORT LEG VEIN  $1,657.95  360
+37722 26 Ligate/strip long leg vein  $453.60  969
+37722 26 Midlevel Ligate/strip long leg vein  $385.15  969
+37722  LIGATE/STRIP LONG LEG VEIN  $1,837.50  360
+37735 26 Midlevel Removal of leg veins/lesion  $451.50  969
+37735 26 Removal of leg veins/lesion  $531.30  969
+37735  LIG & STRIP SAPH V W RAD EXC ULCR/GRFT  $2,385.60  360
+37760 26 Ligation, leg veins, open  $702.45  969
+37760 26 Midlevel Ligation, leg veins, open  $597.40  969
+37760  LIGATE LEG VEINS RADICAL 1 LEG  $2,373.00  360
+37761  LIGATE LEG VEINS OPEN 1 LEG  $2,088.45  360
+37765 26 Midlevel Phleb veins - extrem - to 20  $586.45  969
+
+[Rows 7001-8000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+37765 26 Phleb veins - extrem - to 20  $689.85  969
+37765  STAB PHLEB VEINS XTR 10-20  $1,717.80  360
+37766 26 Midlevel Phleb veins - extrem 20+  $430.60  969
+37766 26 Phleb veins - extrem 20+  $506.10  969
+37766  PHLEB VEINS - EXTREM 20+  $2,096.85  360
+37780 26 Revision of leg vein  $611.10  969
+37780 26 Midlevel Revision of leg vein  $519.10  969
+37780  LIG & DIV SH SAPHEN VEIN AT SAPH-POP JCN  $978.60  360
+38120 26 Laparoscopy, splenectomy  $291.90  969
+38120 26 Midlevel Laparoscopy, splenectomy  $248.15  969
+38120  Laparoscopy, splenectomy  $3,805.20  360
+38129  Laparoscope proc, spleen  $8,977.35  360
+38200 26 Injection for spleen x-ray  $1,053.15  969
+38200 26 Midlevel Injection for spleen x-ray  $894.90  969
+38200  Injection for spleen x-ray  $531.30  360
+38220 26 Midlevel Bone marrow aspiration  $448.00  969
+38220 26 Bone marrow aspiration  $528.00  969
+38220  DX BONE MARROW ASPIRATIONS  $1,308.00  360
+38221 26 Midlevel Bone marrow biopsy  $403.75  969
+38221 26 Bone marrow biopsy  $475.20  969
+38221  DX BONE MARROW BIOPSIES  $1,208.80  360
+38222 26 Bone marrow bx & asp  $1,003.20  969
+38222 26 Midlevel Bone marrow bx & asp  $852.72  969
+38222  DX BONE MARROW BX & ASPIR  $2,512.80  360
+38243  TRANSPLJ HEMATOPOIETIC BOOST  $382.15  490
+38500 26 Midlevel Biopsy/removal, lymph nodes  $70.75  969
+38500 26 Biopsy/removal, lymph nodes  $82.95  969
+38500  OPEN BX OR EXC LN; SUPERFICIAL  $917.70  360
+38505 26 Midlevel Needle biopsy, lymph nodes  $216.15  969
+38505 26 Needle biopsy, lymph nodes  $254.10  969
+38505  Needle biopsy lymph nodes  $261.45  360
+38510 26 Midlevel Biopsy/removal, lymph nodes  $68.95  969
+38510 26 Biopsy/removal, lymph nodes  $80.85  969
+38510  Biopsy/removal lymph nodes  $1,537.20  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+38520 26 Midlevel Biopsy/removal, lymph nodes  $367.80  969
+38520 26 Biopsy/removal, lymph nodes  $432.60  969
+38520  OPEN BX/EXC LN; CERV W SFP EXC  $1,696.80  360
+38525 26 Biopsy/removal, lymph nodes  $474.60  969
+38525 26 Midlevel Biopsy/removal, lymph nodes  $403.10  969
+38525  OPEN BX/EXC LN; AXILLARY NODE(S)  $1,568.70  360
+38530 26 Biopsy/removal, lymph nodes  $421.05  969
+38530 26 Midlevel Biopsy/removal, lymph nodes  $357.80  969
+38530  OPEN BX/EXC LN; INT MAMM NODE(S)  $1,996.05  360
+38542 26 Midlevel Explore deep node(s), neck  $467.25  969
+38542 26 Explore deep node(s), neck  $550.20  969
+38542  EXCISE SENTINEL NODE  $1,901.55  360
+38550 26 Midlevel Removal, neck/armpit lesion  $381.95  969
+38550 26 Removal, neck/armpit lesion  $449.40  969
+38550  EXC CYST HYGROMA; WO D NEUROVASC
+DISECT
+ $1,825.95  360
+38555 26 Removal, neck/armpit lesion  $478.80  969
+38555 26 Midlevel Removal, neck/armpit lesion  $406.80  969
+38555  EXC CYS HYGROMA; W D NEUROVASC
+DISECT
+ $3,635.10  360
+38562 26 Midlevel Removal, pelvic lymph nodes  $869.15  969
+38562 26 Removal, pelvic lymph nodes  $1,022.70  969
+38562  Removal, pelvic lymph nodes  $2,543.10  360
+38564 26 Midlevel Removal, abdomen lymph nodes  $612.10  969
+38564 26 Removal, abdomen lymph nodes  $720.30  969
+38564  Removal, abdomen lymph nodes  $2,546.25  360
+38570 26 Laparoscopy, lymph node biop  $712.95  969
+38570 26 Midlevel Laparoscopy, lymph node biop  $606.30  969
+38570  LAP; W RETROP LN BX SINGLE/MULTIPLE  $1,942.50  360
+38571 26 Laparoscopy, lymphadenectomy  $573.30  969
+38571 26 Midlevel Laparoscopy, lymphadenectomy  $486.95  969
+38571  LAP; W BIL TOT PELVIC
+LYMPHADECECTOMY
+ $2,893.80  360
+38572 26 Laparoscopy, lymphadenectomy  $870.45  969
+38572 26 Midlevel Laparoscopy, lymphadenectomy  $740.00  969
+38572  LAP; W BTPL & LN BX SGLE/MULTI  $3,449.25  360
+38589  Laparoscope proc, lymphatic  $8,977.35  360
+38700 26 Removal of lymph nodes, neck  $1,018.50  969
+38700 26 Midlevel Removal of lymph nodes, neck  $865.65  969
+38700  SUPRAHYOID LYMPHADENECTOMY  $2,963.10  360
+38720 26 Removal of lymph nodes, neck  $789.60  969
+38720 26 Midlevel Removal of lymph nodes, neck  $671.30  969
+38720  Removal of lymph nodes, neck  $4,949.70  360
+38724 26 Removal of lymph nodes, neck  $1,294.65  969
+38724 26 Midlevel Removal of lymph nodes, neck  $1,100.60  969
+38724  Removal of lymph nodes, neck  $5,347.65  360
+38740 26 Remove armpit lymph nodes  $1,396.50  969
+38740 26 Midlevel Remove armpit lymph nodes  $1,187.25  969
+38740  AXILLARY LYMPHADENECTOMY;
+SUPERFICIAL
+ $2,488.50  360
+38745 26 Midlevel Remove armpit lymph nodes  $572.40  969
+38745 26 Remove armpit lymph nodes  $673.05  969
+38745  AXILLARY LYMPHADENECTOMY;
+COMPLETE
+ $3,153.15  360
+38746 26 Midlevel Remove thoracic lymph nodes  $728.65  969
+38746 26 Remove thoracic lymph nodes  $856.80  969
+38746  Remove thoracic lymph nodes  $817.95  360
+38747 26 Remove abdominal lymph nodes  $281.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+38747 26 Midlevel Remove abdominal lymph nodes  $238.90  969
+38747  Remove abdominal lymph nodes  $963.90  360
+38760 26 Midlevel Remove groin lymph nodes  $236.65  969
+38760 26 Remove groin lymph nodes  $278.25  969
+38760  REMOVE GROIN LYMPH NODES  $3,050.25  360
+38765 26 Midlevel Remove groin lymph nodes  $721.75  969
+38765 26 Remove groin lymph nodes  $849.45  969
+38765  Remove groin lymph nodes  $4,659.90  360
+38770 26 Midlevel Remove pelvis lymph nodes  $1,115.20  969
+38770 26 Remove pelvis lymph nodes  $1,312.50  969
+38770  Remove pelvis lymph nodes  $2,919.00  360
+38780 26 Remove abdomen lymph nodes  $855.75  969
+38780 26 Midlevel Remove abdomen lymph nodes  $726.95  969
+38780  Remove abdomen lymph nodes  $3,745.35  360
+38790 26 Inject for lymphatic x-ray  $1,104.60  969
+38790 26 Midlevel Inject for lymphatic x-ray  $938.95  969
+38790  INJECTION FOR LYMPHANGIOGRAPHY  $305.55  360
+38792 26 Identify sentinel node  $88.20  969
+38792 26 Midlevel Identify sentinel node  $74.70  969
+38792  RA TRACER ID OF SENTINL NODE  $148.05  360
+38794 26 Midlevel Access thoracic lymph duct  $36.25  969
+38794 26 Access thoracic lymph duct  $43.05  969
+38794  CANNULATION THORACIC DUCT  $1,071.00  360
+38900  IO MAP OF SENT LYMPH NODE  $491.40  360
+38900 26 INTRAOP SENTINEL LYMPH NODE ID W/DYE
+INJECTION
+$397.44 960
+38999  Blood/lymph system procedure  $750.15  360
+39000 26 Midlevel Exploration of chest  $284.30  969
+39000 26 Exploration of chest  $334.95  969
+39000  Exploration of chest  $1,854.30  360
+39010 26 Exploration of chest  $525.00  969
+39010 26 Midlevel Exploration of chest  $446.10  969
+39010  Exploration of chest  $2,966.25  360
+39200 26 Removal chest lesion  $887.25  969
+39200 26 Midlevel Removal chest lesion  $754.20  969
+39200  Removal chest lesion  $3,286.50  360
+39220 26 Removal chest lesion  $970.20  969
+39220 26 Midlevel Removal chest lesion  $824.65  969
+39220  Removal chest lesion  $4,239.90  360
+39499  Chest procedure  $-    360
+39501 26 Repair diaphragm laceration  $1,236.90  969
+39501 26 Midlevel Repair diaphragm laceration  $1,051.05  969
+39501  Repair diaphragm laceration  $3,101.70  360
+39503 26 Midlevel Repair of diaphragm hernia  $745.35  969
+39503 26 Repair of diaphragm hernia  $876.75  969
+39503  Repair of diaphragm hernia  $22,143.45  360
+39540 26 Midlevel Repair of diaphragm hernia  $5,089.20  969
+39540 26 Repair of diaphragm hernia  $5,987.10  969
+39540  Repair of diaphragm hernia  $3,165.75  360
+39541 26 Repair of diaphragm hernia  $889.35  969
+39541 26 Midlevel Repair of diaphragm hernia  $756.05  969
+39541  Repair of diaphragm hernia  $3,440.85  360
+39545 26 Revision of diaphragm  $956.55  969
+39545 26 Midlevel Revision of diaphragm  $813.00  969
+39545  Revision of diaphragm  $3,335.85  360
+39560 26 Midlevel Resect diaphragm, simple  $814.25  969
+39560 26 Resect diaphragm, simple  $957.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+39560  Resect diaphragm, simple  $2,887.50  360
+39561 26 Midlevel Resect diaphragm, complex  $702.10  969
+39561 26 Resect diaphragm, complex  $826.35  969
+39561  Resect diaphragm, complex  $4,558.05  360
+39599  Diaphragm surgery procedure  $-    360
+40490 26 Biopsy of lip  $1,261.05  969
+40490 26 Midlevel Biopsy of lip  $1,071.55  969
+40490  Biopsy of lip  $271.95  360
+40500 26 Partial excision of lip  $76.65  969
+40500 26 Midlevel Partial excision of lip  $64.75  969
+40500  Partial excision of lip  $1,351.35  360
+40510 26 Partial excision of lip  $378.00  969
+40510 26 Midlevel Partial excision of lip  $320.95  969
+40510  Partial excision of lip  $1,317.75  360
+40520 26 Partial excision of lip  $375.90  969
+40520 26 Midlevel Partial excision of lip  $319.50  969
+40520  Partial excision of lip  $1,333.50  360
+40525 26 Midlevel Reconstruct lip with flap  $325.15  969
+40525 26 Reconstruct lip with flap  $382.20  969
+40525  Reconstruct lip with flap  $2,068.50  360
+40527 26 Midlevel Reconstruct lip with flap  $507.45  969
+40527 26 Reconstruct lip with flap  $597.45  969
+40527  Reconstruct lip with flap  $2,325.75  360
+40530 26 Partial removal of lip  $705.60  969
+40530 26 Midlevel Partial removal of lip  $599.35  969
+40530  Partial removal of lip  $1,504.65  360
+40650 26 Repair lip  $431.55  969
+40650 26 Midlevel Repair lip  $366.95  969
+40650  Repair lip  $1,090.95  360
+40652 26 Midlevel Repair lip  $257.95  969
+40652 26 Repair lip  $303.45  969
+40652  Repair lip  $1,317.75  360
+40654 26 Repair lip  $375.90  969
+40654 26 Midlevel Repair lip  $319.80  969
+40654  Repair lip  $1,581.30  360
+40700 26 Midlevel Repair cleft lip/nasal  $382.05  969
+40700 26 Repair cleft lip/nasal  $449.40  969
+40700  Repair cleft lip/nasal  $3,512.25  360
+40701 26 Repair cleft lip/nasal  $982.80  969
+40701 26 Midlevel Repair cleft lip/nasal  $835.75  969
+40701  Repair cleft lip/nasal 1 stage  $4,309.20  360
+40702 26 Midlevel Repair cleft lip/nasal  $1,041.95  969
+40702 26 Repair cleft lip/nasal  $1,225.35  969
+40702  Repair cleft lip/nasal 2 stages  $2,998.80  360
+40720 26 Midlevel Repair cleft lip/nasal  $803.60  969
+40720 26 Repair cleft lip/nasal  $945.00  969
+40720  Repair cleft lip/nasal  $3,828.30  360
+40761 26 Midlevel Repair cleft lip/nasal  $901.35  969
+40761 26 Repair cleft lip/nasal  $1,060.50  969
+40761  Repair cleft lip/nasal  $3,814.65  360
+40799  Lip surgery procedure  $357.00  360
+40800 26 Drainage of mouth lesion  $1,120.35  969
+40800 26 Midlevel Drainage of mouth lesion  $951.95  969
+40800  Drainage of mouth lesion  $484.05  360
+40801 26 Drainage of mouth lesion  $133.35  969
+40801 26 Midlevel Drainage of mouth lesion  $112.95  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+40801  Drainage of mouth lesion  $813.75  360
+40804 26 Removal, foreign body, mouth  $233.10  969
+40804 26 Midlevel Removal, foreign body, mouth  $197.85  969
+40804  Removal, foreign body, mouth  $494.55  360
+40805 26 Midlevel Removal, foreign body, mouth  $115.75  969
+40805 26 Removal, foreign body, mouth  $136.50  969
+40805  Removal, foreign body, mouth  $830.55  360
+40806 26 Midlevel Incision of lip fold  $205.85  969
+40806 26 Incision of lip fold  $242.55  969
+40806  Incision of lip fold  $139.65  360
+40808 26 Midlevel Biopsy of mouth lesion  $30.90  969
+40808 26 Biopsy of mouth lesion  $36.75  969
+40808  Biopsy of mouth lesion  $401.10  360
+40810 26 Midlevel Excision of mouth lesion  $93.90  969
+40810 26 Excision of mouth lesion  $110.25  969
+40810  Excision of mouth lesion  $474.60  360
+40812 26 Excise/repair mouth lesion  $132.30  969
+40812 26 Midlevel Excise/repair mouth lesion  $112.10  969
+40812  Excise/repair mouth lesion  $723.45  360
+40814 26 Midlevel Excise/repair mouth lesion  $176.45  969
+40814 26 Excise/repair mouth lesion  $207.90  969
+40814  Excise/repair mouth lesion  $1,123.50  360
+40816 26 Excision of mouth lesion  $321.30  969
+40816 26 Midlevel Excision of mouth lesion  $273.50  969
+40816  Excision of mouth lesion  $1,174.95  360
+40818 26 Midlevel Excise oral mucosa for graft  $285.40  969
+40818 26 Excise oral mucosa for graft  $336.00  969
+40818  Excise oral mucosa for graft  $1,000.65  360
+40819 26 Excise lip or cheek fold  $291.90  969
+40819 26 Midlevel Excise lip or cheek fold  $247.85  969
+40819  Excise lip or cheek fold  $867.30  360
+40820 26 Treatment of mouth lesion  $245.70  969
+40820 26 Midlevel Treatment of mouth lesion  $208.75  969
+40820  Treatment of mouth lesion  $644.70  360
+40830 26 Midlevel Repair mouth laceration  $145.25  969
+40830 26 Repair mouth laceration  $171.15  969
+40830  CL LACERATION MOUTH VESTIB; 2.5CM/ <  $612.15  360
+40831 26 Repair mouth laceration  $170.10  969
+40831 26 Midlevel Repair mouth laceration  $144.25  969
+40831  CL LACERATION MOUTH VESTIB; > 2.5 CM  $832.65  360
+40840 26 Reconstruction of mouth  $242.55  969
+40840 26 Midlevel Reconstruction of mouth  $206.50  969
+40842 26 Midlevel Reconstruction of mouth  $582.50  969
+40842 26 Reconstruction of mouth  $685.65  969
+40843 26 Midlevel Reconstruction of mouth  $574.55  969
+40843 26 Reconstruction of mouth  $676.20  969
+40844 26 Reconstruction of mouth  $866.25  969
+40844 26 Midlevel Reconstruction of mouth  $736.05  969
+40845 26 Midlevel Reconstruction of mouth  $1,018.15  969
+40845 26 Reconstruction of mouth  $1,198.05  969
+41000 26 Midlevel Drainage of mouth lesion  $1,158.60  969
+41000 26 Drainage of mouth lesion  $1,362.90  969
+41005 26 Midlevel Drainage of mouth lesion  $100.75  969
+41005 26 Drainage of mouth lesion  $118.65  969
+41005  Drainage of mouth lesion  $471.45  360
+41006 26 Drainage of mouth lesion  $132.30  969
+41006 26 Midlevel Drainage of mouth lesion  $112.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+41007 26 Midlevel Drainage of mouth lesion  $236.40  969
+41007 26 Drainage of mouth lesion  $278.25  969
+41008 26 Drainage of mouth lesion  $265.65  969
+41008 26 Midlevel Drainage of mouth lesion  $225.90  969
+41009 26 Drainage of mouth lesion  $286.65  969
+41009 26 Midlevel Drainage of mouth lesion  $243.90  969
+41009  Drainage of mouth lesion  $1,073.10  360
+41010 26 Midlevel Incision of tongue fold  $266.65  969
+41010 26 Incision of tongue fold  $313.95  969
+41010  Incision of tongue fold  $411.60  360
+41015 26 Midlevel Drainage of mouth lesion  $97.45  969
+41015 26 Drainage of mouth lesion  $114.45  969
+41015  Drainage of mouth lesion  $1,250.55  360
+41016 26 Midlevel Drainage of mouth lesion  $303.00  969
+41016 26 Drainage of mouth lesion  $355.95  969
+41016  Drainage of mouth lesion  $1,285.20  360
+41017 26 Drainage of mouth lesion  $367.50  969
+41017 26 Midlevel Drainage of mouth lesion  $312.10  969
+41017  Drainage of mouth lesion  $1,289.40  360
+41018 26 Midlevel Drainage of mouth lesion  $314.85  969
+41018 26 Drainage of mouth lesion  $370.65  969
+41018  Drainage of mouth lesion  $1,509.90  360
+41019  Place needles h&n for rt  $1,665.30  360
+41100 26 Biopsy of tongue  $426.30  969
+41100 26 Midlevel Biopsy of tongue  $362.60  969
+41100  Biopsy of tongue  $403.20  360
+41105 26 Midlevel Biopsy of tongue  $102.20  969
+41105 26 Biopsy of tongue  $120.75  969
+41105  Biopsy of tongue  $414.75  360
+41108 26 Midlevel Biopsy of floor of mouth  $100.65  969
+41108 26 Biopsy of floor of mouth  $118.65  969
+41108  Biopsy of floor of mouth  $337.05  360
+41110 26 Excision of tongue lesion  $95.55  969
+41110 26 Midlevel Excision of tongue lesion  $80.95  969
+41110  Excision of tongue lesion  $494.55  360
+41112 26 Midlevel Excision of tongue lesion  $116.95  969
+41112 26 Excision of tongue lesion  $137.55  969
+41112  Excision of tongue lesion  $937.65  360
+41113 26 Excision of tongue lesion  $263.55  969
+41113 26 Midlevel Excision of tongue lesion  $223.60  969
+41113  Excision of tongue lesion  $1,034.25  360
+41114 26 Midlevel Excision of tongue lesion  $249.35  969
+41114 26 Excision of tongue lesion  $292.95  969
+41114  Excision of tongue lesion  $2,350.95  360
+41115 26 Excision of tongue fold  $677.25  969
+41115 26 Midlevel Excision of tongue fold  $575.40  969
+41115  Excision of tongue fold  $549.15  360
+41116  Excision of mouth lesion  $820.05  360
+41120  GLOSSECTOMY; < 1/2 OF  TONGUE  $3,569.33  969
+41250 26 Midlevel Repair tongue laceration  $133.75  969
+41250 26 Repair tongue laceration  $157.50  969
+41250  REP LACERAT 2.5 CM/<; FLR-MOUTH/ANT 2/3  $557.55  360
+41251 26 Midlevel Repair tongue laceration  $117.75  969
+41251 26 Repair tongue laceration  $138.60  969
+41251  REP LACERAT 2.5 CM/<; POST 1/3 TONGUE  $647.85  360
+41252 26 Repair tongue laceration  $166.95  969
+41252 26 Midlevel Repair tongue laceration  $142.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+41252  REP LACERAT -TONGUE FLR -MOUTH >
+2.6/CPLX
+ $786.45  360
+41500 26 Fixation of tongue  $223.65  969
+41500 26 Midlevel Fixation of tongue  $190.30  969
+41500  Fixation of tongue  $1,720.95  360
+41510 26 Tongue to lip surgery  $487.20  969
+41510 26 Midlevel Tongue to lip surgery  $413.70  969
+41510  Tongue to lip surgery  $1,547.70  360
+41800 26 Midlevel Drainage of gum lesion  $421.00  969
+41800 26 Drainage of gum lesion  $495.60  969
+41800  Drainage of gum lesion  $532.35  360
+41805 26 Removal foreign body, gum  $118.65  969
+41805 26 Midlevel Removal foreign body, gum  $101.15  969
+41805  Removal foreign body, gum  $624.75  360
+41806 26 Removal foreign body,jawbone  $161.70  969
+41806 26 Midlevel Removal foreign body,jawbone  $137.55  969
+41806  Removal foreign body,jawbone  $972.30  360
+41820  Excision, gum, each quadrant  $631.05  360
+41821  Excision of gum flap  $152.25  360
+41822 26 Excision of gum lesion  $261.45  969
+41822 26 Midlevel Excision of gum lesion  $221.85  969
+41822  Excision of gum lesion  $661.50  360
+41823 26 Midlevel Excision of gum lesion  $157.10  969
+41823 26 Excision of gum lesion  $184.80  969
+41823  Excision of gum lesion  $1,181.25  360
+41825 26 Midlevel Excision of gum lesion  $285.65  969
+41825 26 Excision of gum lesion  $336.00  969
+41825  Excision of gum lesion  $456.75  360
+41826 26 Midlevel Excision of gum lesion  $128.00  969
+41826 26 Excision of gum lesion  $150.15  969
+41826  Excision of gum lesion  $771.75  360
+41827 26 Excision of gum lesion  $202.65  969
+41827 26 Midlevel Excision of gum lesion  $171.85  969
+41827  Excision of gum lesion  $1,130.85  360
+41828 26 Midlevel Excision of gum lesion  $271.25  969
+41828 26 Excision of gum lesion  $319.20  969
+41828  Excision of gum lesion  $777.00  360
+41830 26 Removal of gum tissue  $255.15  969
+41830 26 Midlevel Removal of gum tissue  $216.60  969
+41830  Removal of gum tissue  $1,033.20  360
+41850  Treatment of gum lesion  $307.65  360
+41870  Gum graft  $693.00  360
+41872 26 Repair gum  $305.55  969
+41872 26 Midlevel Repair gum  $259.55  969
+41872  Repair gum  $1,076.25  360
+41874 26 Repair tooth socket  $278.25  969
+41874 26 Midlevel Repair tooth socket  $236.70  969
+41874  Repair tooth socket  $929.25  360
+41899  Dental surgery procedure  $357.00  360
+42000 26 Midlevel Drainage mouth roof lesion  $235.00  969
+42000 26 Drainage mouth roof lesion  $276.15  969
+42000  Drainage mouth roof lesion  $387.45  360
+42100 26 Midlevel Biopsy roof of mouth  $91.95  969
+42100 26 Biopsy roof of mouth  $108.15  969
+42100  Biopsy roof of mouth  $407.40  360
+42104 26 Excision lesion, mouth roof  $116.55  969
+42104 26 Midlevel Excision lesion, mouth roof  $99.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+42104  Excision lesion, mouth roof  $518.70  360
+42106 26 Excision lesion, mouth roof  $140.70  969
+42106 26 Midlevel Excision lesion, mouth roof  $119.30  969
+42106  Excision lesion, mouth roof  $659.40  360
+42107 26 Excision lesion, mouth roof  $197.40  969
+42107 26 Midlevel Excision lesion, mouth roof  $168.05  969
+42107  Excision lesion, mouth roof  $1,284.15  360
+42120 26 Remove palate/lesion  $363.30  969
+42120 26 Midlevel Remove palate/lesion  $308.70  969
+42120  Remove palate/lesion  $3,710.70  360
+42140 26 Excision of uvula  $1,003.80  969
+42140 26 Midlevel Excision of uvula  $852.90  969
+42140  Excision of uvula  $586.95  360
+42145 26 Repair palate, pharynx/uvula  $162.75  969
+42145 26 Midlevel Repair palate, pharynx/uvula  $137.90  969
+42145  Repair palate, pharynx/uvula  $2,631.30  360
+42160 26 Midlevel Treatment mouth roof lesion  $617.00  969
+42160 26 Treatment mouth roof lesion  $725.55  969
+42160  Treatment mouth roof lesion  $554.40  360
+42180 26 Repair palate  $173.25  969
+42180 26 Midlevel Repair palate  $147.10  969
+42180  REPAIR PALATE LACERATION; UP TO 2 CM  $687.75  360
+42182 26 Midlevel Repair palate  $166.75  969
+42182 26 Repair palate  $196.35  969
+42182  REPAIR PALATE LACERATION; OVER 2 CM  $962.85  360
+42200 26 Midlevel Reconstruct cleft palate  $248.15  969
+42200 26 Reconstruct cleft palate  $291.90  969
+42200  Reconstruct cleft palate  $3,197.25  360
+42205 26 Midlevel Reconstruct cleft palate  $818.05  969
+42205 26 Reconstruct cleft palate  $962.85  969
+42205  Reconstruct cleft palate  $3,232.95  360
+42210 26 Midlevel Reconstruct cleft palate  $853.15  969
+42210 26 Reconstruct cleft palate  $1,003.80  969
+42210  Reconstruct cleft palate  $4,112.85  360
+42215 26 Reconstruct cleft palate  $1,148.70  969
+42215 26 Midlevel Reconstruct cleft palate  $976.45  969
+42215  Reconstruct cleft palate  $2,524.20  360
+42220 26 Midlevel Reconstruct cleft palate  $663.30  969
+42220 26 Reconstruct cleft palate  $780.15  969
+42220  Reconstruct cleft palate  $1,944.60  360
+42225 26 Midlevel Reconstruct cleft palate  $515.80  969
+42225 26 Reconstruct cleft palate  $606.90  969
+42225  Reconstruct cleft palate  $3,357.90  360
+42226 26 Lengthening of palate  $1,129.80  969
+42226 26 Midlevel Lengthening of palate  $959.95  969
+42226  Lengthening of palate  $3,387.30  360
+42227 26 Midlevel Lengthening of palate  $906.00  969
+42227 26 Lengthening of palate  $1,065.75  969
+42227  Lengthening of palate  $3,204.60  360
+42235 26 Repair palate  $1,058.40  969
+42235 26 Midlevel Repair palate  $899.55  969
+42235  Repair palate  $2,768.85  360
+42260 26 Midlevel Repair nose to lip fistula  $728.05  969
+42260 26 Repair nose to lip fistula  $856.80  969
+42260  Repair nose to lip fistula  $2,466.45  360
+42280 26 Midlevel Preparation, palate mold  $627.30  969
+42280 26 Preparation, palate mold  $738.15  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+42280  Preparation, palate mold  $409.50  360
+42281 26 Insertion, palate prosthesis  $114.45  969
+42281 26 Midlevel Insertion, palate prosthesis  $97.60  969
+42281  Insertion, palate prosthesis  $569.10  360
+42299  Palate/uvula surgery  $357.00  360
+42300 26 Midlevel Drainage of salivary gland  $138.35  969
+42300 26 Drainage of salivary gland  $162.75  969
+42300  Drainage of salivary gland  $573.30  360
+42305 26 Drainage of salivary gland  $160.65  969
+42305 26 Midlevel Drainage of salivary gland  $136.50  969
+42305  Drainage of salivary gland  $1,597.05  360
+42310 26 Midlevel Drainage of salivary gland  $390.80  969
+42310 26 Drainage of salivary gland  $459.90  969
+42310  Drainage of salivary gland  $469.35  360
+42320 26 Midlevel Drainage of salivary gland  $113.20  969
+42320 26 Drainage of salivary gland  $133.35  969
+42320  Drainage of salivary gland  $659.40  360
+42330 26 Midlevel Removal of salivary stone  $161.35  969
+42330 26 Removal of salivary stone  $190.05  969
+42330  Removal of salivary stone  $616.35  360
+42335 26 Midlevel Removal of salivary stone  $147.80  969
+42335 26 Removal of salivary stone  $174.30  969
+42335  Removal of salivary stone  $962.85  360
+42340 26 Midlevel Removal of salivary stone  $235.30  969
+42340 26 Removal of salivary stone  $277.20  969
+42340  Removal of salivary stone  $1,261.05  360
+42400 26 Biopsy of salivary gland  $363.30  969
+42400 26 Midlevel Biopsy of salivary gland  $309.20  969
+42400  Biopsy of salivary gland  $206.85  360
+42405 26 Midlevel Biopsy of salivary gland  $53.95  969
+42405 26 Biopsy of salivary gland  $63.00  969
+42405  Biopsy of salivary gland  $838.95  360
+42408 26 Midlevel Excision of salivary cyst  $206.70  969
+42408 26 Excision of salivary cyst  $243.60  969
+42408  Excision of salivary cyst  $1,221.15  360
+42409 26 Drainage of salivary cyst  $349.65  969
+42409 26 Midlevel Drainage of salivary cyst  $297.20  969
+42409  Drainage of salivary cyst  $834.75  360
+42410 26 Excise parotid gland/lesion  $240.45  969
+42410 26 Midlevel Excise parotid gland/lesion  $204.45  969
+42410  Excise parotid gland/lesion  $2,312.10  360
+42415 26 Excise parotid gland/lesion  $662.55  969
+42415 26 Midlevel Excise parotid gland/lesion  $562.80  969
+42415  Excise parotid gland/lesion  $3,944.85  360
+42420 26 Excise parotid gland/lesion  $1,197.00  969
+42420 26 Midlevel Excise parotid gland/lesion  $1,017.10  969
+42420  Excise parotid gland/lesion  $4,438.35  360
+42425 26 Excise parotid gland/lesion  $1,375.50  969
+42425 26 Midlevel Excise parotid gland/lesion  $1,169.05  969
+42425  Excise parotid gland/lesion  $3,115.35  360
+42426 26 Midlevel Excise parotid gland/lesion  $772.80  969
+42426 26 Excise parotid gland/lesion  $909.30  969
+42426  Excise parotid gland/lesion  $5,027.40  360
+42440 26 Midlevel Excise submaxillary gland  $1,248.40  969
+42440 26 Excise submaxillary gland  $1,468.95  969
+42440  Excise submaxillary gland  $1,548.75  360
+42450 26 Excise sublingual gland  $493.50  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+42450 26 Midlevel Excise sublingual gland  $419.85  969
+42450  Excise sublingual gland  $1,340.85  360
+42500 26 Repair salivary duct  $381.15  969
+42500 26 Midlevel Repair salivary duct  $323.75  969
+42500  Repair salivary duct  $1,277.85  360
+42505 26 Repair salivary duct  $365.40  969
+42505 26 Midlevel Repair salivary duct  $310.75  969
+42505  Repair salivary duct  $1,687.35  360
+42507 26 Midlevel Parotid duct diversion  $417.65  969
+42507 26 Parotid duct diversion  $491.40  969
+42507  Parotid duct diversion  $1,929.90  360
+42509 26 Midlevel Parotid duct diversion  $464.00  969
+42509 26 Parotid duct diversion  $546.00  969
+42509  Parotid duct diversion  $3,250.80  360
+42510 26 Parotid duct diversion  $928.20  969
+42510 26 Midlevel Parotid duct diversion  $788.60  969
+42510  Parotid duct diversion  $2,358.30  360
+42550 26 Midlevel Injection for salivary x-ray  $578.15  969
+42550 26 Injection for salivary x-ray  $680.40  969
+42550  Injection for salivary x-ray  $227.85  360
+42600 26 Closure of salivary fistula  $68.25  969
+42600 26 Midlevel Closure of salivary fistula  $57.75  969
+42600  Closure of salivary fistula  $1,309.35  360
+42650 26 Dilation of salivary duct  $381.15  969
+42650 26 Midlevel Dilation of salivary duct  $323.75  969
+42650  Dilation of salivary duct  $219.45  360
+42660 26 Dilation of salivary duct  $63.00  969
+42660 26 Midlevel Dilation of salivary duct  $53.85  969
+42660  Dilation of salivary duct  $286.65  360
+42665 26 Midlevel Ligation of salivary duct  $71.35  969
+42665 26 Ligation of salivary duct  $84.00  969
+42665  Ligation of salivary duct  $778.05  360
+42699  Salivary surgery procedure  $357.00  360
+42700 26 Drainage of tonsil abscess  $220.50  969
+42700 26 Midlevel Drainage of tonsil abscess  $187.70  969
+42700  Drainage of tonsil abscess  $512.40  360
+42720 26 Midlevel Drainage of throat abscess  $122.05  969
+42720 26 Drainage of throat abscess  $143.85  969
+42720  Drainage of throat abscess  $1,461.60  360
+42725 26 Midlevel Drainage of throat abscess  $356.15  969
+42725 26 Drainage of throat abscess  $418.95  969
+42725  Drainage of throat abscess  $3,010.35  360
+42800 26 Midlevel Biopsy of throat  $729.40  969
+42800 26 Biopsy of throat  $857.85  969
+42800  Biopsy of throat  $422.10  360
+42804 26 Midlevel Biopsy of upper nose/throat  $101.75  969
+42804 26 Biopsy of upper nose/throat  $119.70  969
+42804  Biopsy of upper nose/throat  $429.45  360
+42806 26 Biopsy of upper nose/throat  $127.05  969
+42806 26 Midlevel Biopsy of upper nose/throat  $107.95  969
+42806  Biopsy of upper nose/throat  $500.85  360
+42808 26 Excise pharynx lesion  $149.10  969
+42808 26 Midlevel Excise pharynx lesion  $126.95  969
+42808  Excise pharynx lesion  $607.95  360
+42809 26 Midlevel Remove pharynx foreign body  $151.85  969
+42809 26 Remove pharynx foreign body  $178.50  969
+42809  Remove pharynx foreign body  $490.35  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+42810 26 Excision of neck cyst  $135.45  969
+42810 26 Midlevel Excision of neck cyst  $115.15  969
+42810  Excision of neck cyst  $1,086.75  360
+42815 26 Excision of neck cyst  $297.15  969
+42815 26 Midlevel Excision of neck cyst  $252.85  969
+42815  Excision of neck cyst  $2,088.45  360
+42820 26 Remove tonsils and adenoids  $583.80  969
+42820 26 Midlevel Remove tonsils and adenoids  $496.10  969
+42820  REMOVE TONSILS AND ADENOIDS <12 YRS  $1,084.65  360
+42821 26 Midlevel Remove tonsils and adenoids  $265.45  969
+42821 26 Remove tonsils and adenoids  $311.85  969
+42821  T & A; AGE 12 OR MORE  $1,127.70  360
+42825 26 Midlevel Removal of tonsils  $279.10  969
+42825 26 Removal of tonsils  $328.65  969
+42825  REMOVAL OF TONSILS <12 YRS  $907.20  360
+42826 26 Midlevel Removal of tonsils  $235.80  969
+42826 26 Removal of tonsils  $277.20  969
+42826  TONSILLECTOMY; AGE 12 OR MORE  $942.90  360
+42830 26 Midlevel Removal of adenoids  $231.00  969
+42830 26 Removal of adenoids  $271.95  969
+42830  REMOVAL OF ADENOIDS <12 YRS  $779.10  360
+42831 26 Removal of adenoids  $220.50  969
+42831 26 Midlevel Removal of adenoids  $187.15  969
+42831  ADENOIDECTOMY; AGE 12 OR MORE  $838.95  360
+42835 26 Midlevel Removal of adenoids  $202.60  969
+42835 26 Removal of adenoids  $238.35  969
+42835  REMOVAL OF ADENOIDS SECONDARY  <12
+YRS
+ $717.15  360
+42836 26 Midlevel Removal of adenoids  $171.35  969
+42836 26 Removal of adenoids  $201.60  969
+42836  ADENOIDECTOMY 2NDARY; AGE 12 OR
+MORE
+ $903.00  360
+42842 26 Extensive surgery of throat  $261.45  969
+42842 26 Midlevel Extensive surgery of throat  $222.30  969
+42842  Extensive surgery of throat  $3,708.60  360
+42844 26 Midlevel Extensive surgery of throat  $840.90  969
+42844 26 Extensive surgery of throat  $989.10  969
+42844  Extensive surgery of throat  $5,109.30  360
+42845 26 Midlevel Extensive surgery of throat  $1,217.75  969
+42845 26 Extensive surgery of throat  $1,432.20  969
+42845  Extensive surgery of throat  $8,260.35  360
+42860 26 Midlevel Excision of tonsil tags  $1,972.20  969
+42860 26 Excision of tonsil tags  $2,320.50  969
+42860  Excision of tonsil tags  $708.75  360
+42870 26 Excision of lingual tonsil  $199.50  969
+42870 26 Midlevel Excision of lingual tonsil  $169.25  969
+42870  Excision of lingual tonsil  $2,180.85  360
+42890 26 Partial removal of pharynx  $612.15  969
+42890 26 Midlevel Partial removal of pharynx  $520.05  969
+42890  Partial removal of pharynx  $5,262.60  360
+42892 26 Revision of pharyngeal walls  $1,404.90  969
+42892 26 Midlevel Revision of pharyngeal walls  $1,194.55  969
+42892  Revision of pharyngeal walls  $6,980.40  360
+42894 26 Midlevel Revision of pharyngeal walls  $1,546.15  969
+42894 26 Revision of pharyngeal walls  $1,818.60  969
+42894  Revision of pharyngeal walls  $8,793.75  360
+42900 26 Midlevel Repair throat wound  $1,995.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+42900 26 Repair throat wound  $2,347.80  969
+42900  Repair throat wound  $1,267.35  360
+42950 26 Midlevel Reconstruction of throat  $318.40  969
+42950 26 Reconstruction of throat  $374.85  969
+42950  Reconstruction of throat  $2,983.05  360
+42953 26 Repair throat, esophagus  $866.25  969
+42953 26 Midlevel Repair throat, esophagus  $735.90  969
+42953  Repair throat, esophagus  $3,615.15  360
+42955 26 Surgical opening of throat  $1,136.10  969
+42955 26 Midlevel Surgical opening of throat  $966.00  969
+42955  Surgical opening of throat  $2,823.45  360
+42960 26 Control throat bleeding  $806.40  969
+42960 26 Midlevel Control throat bleeding  $685.20  969
+42960  Control throat bleeding  $631.05  360
+42961 26 Midlevel Control throat bleeding  $154.55  969
+42961 26 Control throat bleeding  $181.65  969
+42961  Control throat bleeding  $1,572.90  360
+42962 26 Control throat bleeding  $451.50  969
+42962 26 Midlevel Control throat bleeding  $383.45  969
+42962  Control throat bleeding  $1,939.35  360
+42970 26 Control nose/throat bleeding  $556.50  969
+42970 26 Midlevel Control nose/throat bleeding  $473.25  969
+42970  Control nose/throat bleeding  $1,497.30  360
+42971 26 Control nose/throat bleeding  $416.85  969
+42971 26 Midlevel Control nose/throat bleeding  $354.70  969
+42971  Control nose/throat bleeding  $1,710.45  360
+42972 26 Control nose/throat bleeding  $490.35  969
+42972 26 Midlevel Control nose/throat bleeding  $417.00  969
+42972  Control nose/throat bleeding  $1,913.10  360
+42999  Throat surgery procedure  $357.00  360
+43020 26 Incision of esophagus  $555.45  969
+43020 26 Midlevel Incision of esophagus  $472.40  969
+43020  Incision of esophagus  $1,996.05  360
+43030 26 Throat muscle surgery  $575.40  969
+43030 26 Midlevel Throat muscle surgery  $489.15  969
+43030  Throat muscle surgery  $1,930.95  360
+43045 26 Incision of esophagus  $561.75  969
+43045 26 Midlevel Incision of esophagus  $477.70  969
+43045  Incision of esophagus  $4,851.00  360
+43100 26 Excision of esophagus lesion  $1,395.45  969
+43100 26 Midlevel Excision of esophagus lesion  $1,185.70  969
+43100  Excision of esophagus lesion  $2,329.95  360
+43101 26 Excision of esophagus lesion  $667.80  969
+43101 26 Midlevel Excision of esophagus lesion  $567.40  969
+43101  Excision of esophagus lesion  $3,751.65  360
+43107 26 Removal of esophagus  $1,077.30  969
+43107 26 Midlevel Removal of esophagus  $915.40  969
+43107  Removal of esophagus  $9,363.90  360
+43108 26 Removal of esophagus  $2,662.80  969
+43108 26 Midlevel Removal of esophagus  $2,263.25  969
+43108  Removal of esophagus  $16,244.55  360
+43112 26 Midlevel Removal of esophagus  $3,442.95  969
+43112 26 Removal of esophagus  $4,050.90  969
+43112  Removal of esophagus  $9,959.25  360
+43113 26 Removal of esophagus  $2,849.70  969
+43113 26 Midlevel Removal of esophagus  $2,422.40  969
+43113  Removal of esophagus  $16,598.40  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43116 26 Midlevel Partial removal of esophagus  $3,410.20  969
+43116 26 Partial removal of esophagus  $4,012.05  969
+43116  Partial removal of esophagus  $19,095.30  360
+43117 26 Midlevel Partial removal of esophagus  $3,844.70  969
+43117 26 Partial removal of esophagus  $4,523.40  969
+43117  Partial removal of esophagus  $9,101.40  360
+43118 26 Midlevel Partial removal of esophagus  $2,205.35  969
+43118 26 Partial removal of esophagus  $2,594.55  969
+43118  Partial removal of esophagus  $13,790.70  360
+43121 26 Partial removal of esophagus  $3,389.40  969
+43121 26 Midlevel Partial removal of esophagus  $2,880.85  969
+43121  Partial removal of esophagus  $10,603.95  360
+43122 26 Midlevel Partial removal of esophagus  $2,339.45  969
+43122 26 Partial removal of esophagus  $2,752.05  969
+43122  Partial removal of esophagus  $9,350.25  360
+43123 26 Midlevel Partial removal of esophagus  $2,234.30  969
+43123 26 Partial removal of esophagus  $2,628.15  969
+43123  Partial removal of esophagus  $17,088.75  360
+43124 26 Midlevel Removal of esophagus  $3,451.80  969
+43124 26 Removal of esophagus  $4,061.40  969
+43124  Removal of esophagus  $14,115.15  360
+43130 26 Removal of esophagus pouch  $3,457.65  969
+43130 26 Midlevel Removal of esophagus pouch  $2,938.80  969
+43130  Removal of esophagus pouch  $2,925.30  360
+43135 26 Removal of esophagus pouch  $840.00  969
+43135 26 Midlevel Removal of esophagus pouch  $714.15  969
+43135  Removal of esophagus pouch  $5,487.30  360
+43200 26 Esophagus endoscopy  $1,460.55  969
+43200 26 Midlevel Esophagus endoscopy  $1,241.85  969
+43200  Esophagus endoscopy  $388.50  360
+43201 26 Midlevel Esoph scope w/submucous inj  $95.80  969
+43201 26 Esoph scope w/submucous inj  $112.35  969
+43201  Esoph scope w/submucous inj  $474.60  360
+43202 26 Esophagus endoscopy, biopsy  $135.45  969
+43202 26 Midlevel Esophagus endoscopy, biopsy  $115.55  969
+43202  Esophagus endoscopy, biopsy  $428.40  360
+43204 26 Midlevel Esoph scope w/sclerosis inj  $102.40  969
+43204 26 Esoph scope w/sclerosis inj  $120.75  969
+43204  Esoph scope w/sclerosis inj  $812.70  360
+43205 26 Esophagus endoscopy/ligation  $227.85  969
+43205 26 Midlevel Esophagus endoscopy/ligation  $193.45  969
+43205  Esophagus endoscopy/ligation  $830.55  360
+43215 26 Midlevel Esophagus endoscopy  $194.80  969
+43215 26 Esophagus endoscopy  $228.90  969
+43215  Esophagus endoscopy  $573.30  360
+43216 26 Midlevel Esophagus endoscopy/lesion  $137.90  969
+43216 26 Esophagus endoscopy/lesion  $162.75  969
+43216  Esophagus endoscopy/lesion  $534.45  360
+43217 26 Esophagus endoscopy  $148.05  969
+43217 26 Midlevel Esophagus endoscopy  $126.15  969
+43217  Esophagus endoscopy  $632.10  360
+43220 26 Midlevel Esoph endoscopy, dilation  $149.85  969
+43220 26 Esoph endoscopy, dilation  $176.40  969
+43220  ESOPHAGOSCOPY BALLOON <30MM  $470.40  360
+43226 26 Esoph endoscopy, dilation  $132.30  969
+43226 26 Midlevel Esoph endoscopy, dilation  $112.15  969
+43226  Esoph endoscopy, dilation  $522.90  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43227 26 Midlevel Esoph endoscopy, repair  $123.75  969
+43227 26 Esoph endoscopy, repair  $145.95  969
+43227  Esoph endoscopy, repair  $781.20  360
+43231 26 Esoph endoscopy w/us exam  $217.35  969
+43231 26 Midlevel Esoph endoscopy w/us exam  $184.40  969
+43231  Esoph endoscopy w/us exam  $705.60  360
+43232 26 Midlevel Esoph endoscopy w/us fn bx  $165.00  969
+43232 26 Esoph endoscopy w/us fn bx  $194.25  969
+43232  Esoph endoscopy w/us fn bx  $963.90  360
+43235 26 Midlevel Uppr gi endoscopy, diagnosis  $230.45  969
+43235 26 Uppr gi endoscopy, diagnosis  $270.90  969
+43235  Uppr gi endoscopy diagnosis  $538.65  360
+43236 26 Midlevel Uppr gi scope w/submuc inj  $125.95  969
+43236 26 Uppr gi scope w/submuc inj  $148.05  969
+43236  Uppr gi scope w/submuc inj  $647.85  360
+43237 26 Midlevel Endoscopic us exam, esoph  $152.30  969
+43237 26 Endoscopic us exam, esoph  $179.55  969
+43237  Endoscopic us exam, esoph  $866.25  360
+43238 26 Uppr gi endoscopy w/us fn bx  $245.70  969
+43238 26 Midlevel Uppr gi endoscopy w/us fn bx  $208.60  969
+43238  Uppr gi endoscopy w/us fn bx  $1,081.50  360
+43239 26 Midlevel Upper GI endoscopy, biopsy  $256.40  969
+43239 26 Upper GI endoscopy, biopsy  $301.35  969
+43239  Upper gi endoscopy biopsy  $635.25  360
+43240 26 Esoph endoscope w/drain cyst  $175.35  969
+43240 26 Midlevel Esoph endoscope w/drain cyst  $149.25  969
+43240  Esoph endoscope w/drain cyst  $1,464.75  360
+43241 26 Midlevel Upper GI endoscopy with tube  $347.00  969
+43241 26 Upper GI endoscopy with tube  $408.45  969
+43241  Upper GI endoscopy with tube  $576.45  360
+43242 26 Midlevel Uppr gi endoscopy w/us fn bx  $135.70  969
+43242 26 Uppr gi endoscopy w/us fn bx  $159.60  969
+43242  Uppr gi endoscopy w/us fn bx  $1,562.40  360
+43243 26 Midlevel Upper gi endoscopy & inject  $367.10  969
+43243 26 Upper gi endoscopy & inject  $431.55  969
+43243  Upper gi endoscopy & inject  $987.00  360
+43244 26 Midlevel Upper GI endoscopy/ligation  $232.25  969
+43244 26 Upper GI endoscopy/ligation  $273.00  969
+43244  Upper GI endoscopy/ligation  $1,089.90  360
+43245 26 Midlevel Uppr gi scope dilate strictr  $256.60  969
+43245 26 Uppr gi scope dilate strictr  $302.40  969
+43245  Uppr gi scope dilate strictr  $695.10  360
+43246 26 Place gastrostomy tube  $193.20  969
+43246 26 Midlevel Place gastrostomy tube  $164.30  969
+43246  Place gastrostomy tube  $930.30  360
+43247 26 Midlevel Operative upper GI endoscopy  $219.50  969
+43247 26 Operative upper GI endoscopy  $258.30  969
+43247  Operative upper GI endoscopy  $741.30  360
+43248 26 Midlevel Uppr gi endoscopy/guide wire  $174.55  969
+43248 26 Uppr gi endoscopy/guide wire  $205.80  969
+43248  Uppr gi endoscopy/guide wire  $696.15  360
+43249 26 Midlevel Esoph endoscopy, dilation  $163.95  969
+43249 26 Esoph endoscopy, dilation  $193.20  969
+43249  ESOPH EGD DILATION <30 MM  $642.60  360
+43250 26 Upper GI endoscopy/tumor  $178.50  969
+43250 26 Midlevel Upper GI endoscopy/tumor  $151.50  969
+43250  Upper GI endoscopy/tumor  $699.30  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43251 26 Midlevel Operative upper GI endoscopy  $165.40  969
+43251 26 Operative upper GI endoscopy  $194.25  969
+43251  Operative upper GI endoscopy  $806.40  360
+43252  EGD OPTICAL ENDOMICROSCOPY  $717.30  360
+43255 26 Midlevel Operative upper GI endoscopy  $189.85  969
+43255 26 Operative upper GI endoscopy  $223.65  969
+43255  Operative upper GI endoscopy  $1,042.65  360
+43257 26 Uppr gi scope w/thrml txmnt  $288.75  969
+43257 26 Midlevel Uppr gi scope w/thrml txmnt  $245.35  969
+43257  Uppr gi scope w/thrml txmnt  $1,185.45  360
+43259 26 Midlevel Endoscopic ultrasound exam  $272.15  969
+43259 26 Endoscopic ultrasound exam  $320.25  969
+43259  Endoscopic ultrasound exam  $1,121.40  360
+43260 26 Endo cholangiopancreatograph  $308.70  969
+43260 26 Midlevel Endo cholangiopancreatograph  $262.25  969
+43260  Endo cholangiopancreatograph  $1,278.90  360
+43261 26 Endo cholangiopancreatograph  $354.90  969
+43261 26 Midlevel Endo cholangiopancreatograph  $301.40  969
+43261  Endo cholangiopancreatograph  $1,344.00  360
+43262 26 Endo cholangiopancreatograph  $372.75  969
+43262 26 Midlevel Endo cholangiopancreatograph  $316.95  969
+43262  Endo cholangiopancreatograph  $1,579.20  360
+43263 26 Endo cholangiopancreatograph  $437.85  969
+43263 26 Midlevel Endo cholangiopancreatograph  $371.85  969
+43263  Endo cholangiopancreatograph  $1,559.25  360
+43264 26 Endo cholangiopancreatograph  $433.65  969
+43264 26 Midlevel Endo cholangiopancreatograph  $368.25  969
+43264  Endo cholangiopancreatograph  $1,894.20  360
+43265 26 Endo cholangiopancreatograph  $525.00  969
+43265 26 Midlevel Endo cholangiopancreatograph  $446.40  969
+43265  Endo cholangiopancreatograph  $2,124.15  360
+43270  Egd lesion ablation  $760.99  750
+43273  Endoscopic pancreatoscopy  $469.35  360
+43279  Lap myotomy heller  $4,690.35  360
+43280 26 Laparoscopy, fundoplasty  $589.05  969
+43280 26 Midlevel Laparoscopy, fundoplasty  $500.60  969
+43280  Laparoscopy, fundoplasty  $3,919.65  360
+43281  Lap paraesophag hern repair  $5,652.15  360
+43282  Lap paraesoph her rpr w/mesh  $6,354.60  360
+43283  Lap esoph lengthening  $586.95  360
+43289  Laparoscope proc, esoph  $8,977.35  360
+43300 26 Midlevel Repair of esophagus  $923.40  969
+43300 26 Repair of esophagus  $1,086.75  969
+43300  Repair of esophagus  $2,291.10  360
+43305 26 Midlevel Repair esophagus and fistula  $567.15  969
+43305 26 Repair esophagus and fistula  $666.75  969
+43305  Repair esophagus and fistula  $4,063.50  360
+43310 26 Midlevel Repair of esophagus  $1,012.70  969
+43310 26 Repair of esophagus  $1,191.75  969
+43310  Repair of esophagus  $5,541.90  360
+43312 26 Midlevel Repair esophagus and fistula  $1,369.15  969
+43312 26 Repair esophagus and fistula  $1,610.70  969
+43312  Repair esophagus and fistula  $5,999.70  360
+43313 26 Midlevel Esophagoplasty congenital  $1,501.45  969
+43313 26 Esophagoplasty congenital  $1,766.10  969
+43313  Esophagoplasty congenital  $10,522.05  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43314 26 Midlevel Tracheo-esophagoplasty cong  $2,427.55  969
+43314 26 Tracheo-esophagoplasty cong  $2,856.00  969
+43314  Tracheo-esophagoplasty cong  $10,654.35  360
+43320 26 Fuse esophagus & stomach  $3,108.00  969
+43320 26 Midlevel Fuse esophagus & stomach  $2,642.20  969
+43320  Fuse esophagus & stomach  $5,040.00  360
+43325 26 Midlevel Revise esophagus & stomach  $1,180.85  969
+43325 26 Revise esophagus & stomach  $1,389.15  969
+43325  Revise esophagus & stomach  $4,902.45  360
+43330 26 Repair of esophagus  $1,337.70  969
+43330 26 Midlevel Repair of esophagus  $1,137.10  969
+43330  Repair of esophagus  $4,753.35  360
+43331 26 Midlevel Repair of esophagus  $1,116.05  969
+43331 26 Repair of esophagus  $1,312.50  969
+43331  Repair of esophagus  $5,006.40  360
+43340 26 Fuse esophagus & intestine  $1,414.35  969
+43340 26 Midlevel Fuse esophagus & intestine  $1,202.35  969
+43340  Fuse esophagus & intestine  $4,986.45  360
+43341 26 Fuse esophagus & intestine  $1,361.85  969
+43341 26 Midlevel Fuse esophagus & intestine  $1,157.95  969
+43341  Fuse esophagus & intestine  $5,250.00  360
+43351 26 Midlevel Surgical opening, esophagus  $1,251.90  969
+43351 26 Surgical opening, esophagus  $1,473.15  969
+43351  Surgical opening, esophagus  $4,898.25  360
+43352 26 Midlevel Surgical opening, esophagus  $1,156.10  969
+43352 26 Surgical opening, esophagus  $1,359.75  969
+43352  Surgical opening, esophagus  $3,977.40  360
+43360 26 Gastrointestinal repair  $1,122.45  969
+43360 26 Midlevel Gastrointestinal repair  $954.35  969
+43360  Gastrointestinal repair  $8,740.20  360
+43361 26 Midlevel Gastrointestinal repair  $2,023.10  969
+43361 26 Gastrointestinal repair  $2,380.35  969
+43361  Gastrointestinal repair  $9,751.35  360
+43400 26 Ligate esophagus veins  $2,651.25  969
+43400 26 Midlevel Ligate esophagus veins  $2,253.55  969
+43400  Ligate esophagus veins  $5,444.25  360
+43401 26 Midlevel Esophagus surgery for veins  $1,287.95  969
+43401 26 Esophagus surgery for veins  $1,515.15  969
+43401  Esophagus surgery for veins  $5,595.45  360
+43405 26 Midlevel Ligate/staple esophagus  $1,305.85  969
+43405 26 Ligate/staple esophagus  $1,536.15  969
+43405  Ligate/staple esophagus  $5,348.70  360
+43410 26 Midlevel Repair esophagus wound  $1,254.05  969
+43410 26 Repair esophagus wound  $1,475.25  969
+43410  Repair esophagus wound  $4,006.80  360
+43415 26 Repair esophagus wound  $1,024.80  969
+43415 26 Midlevel Repair esophagus wound  $871.40  969
+43415  Repair esophagus wound  $9,308.25  360
+43420 26 Midlevel Repair esophagus opening  $1,485.90  969
+43420 26 Repair esophagus opening  $1,748.25  969
+43420  Repair esophagus opening  $3,761.10  360
+43425 26 Midlevel Repair esophagus opening  $862.80  969
+43425 26 Repair esophagus opening  $1,015.35  969
+43425  Repair esophagus opening  $5,340.30  360
+43450 26 Midlevel Dilate esophagus  $1,282.25  969
+43450 26 Dilate esophagus  $1,508.85  969
+43450  Dilate esophagus  $330.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43453 26 Dilate esophagus  $90.30  969
+43453 26 Midlevel Dilate esophagus  $77.00  969
+43453  Dilate esophagus  $355.95  360
+43460 26 Pressure treatment esophagus  $97.65  969
+43460 26 Midlevel Pressure treatment esophagus  $83.25  969
+43460  Pressure treatment esophagus  $823.20  360
+43496  Free jejunum flap, microvasc  $-    360
+43499  Esophagus surgery procedure  $1,487.00  360
+43500 26 Surgical opening of stomach  $225.75  969
+43500 26 Midlevel Surgical opening of stomach  $191.65  969
+43500  Surgical opening of stomach  $2,838.15  360
+43501 26 Surgical repair of stomach  $762.30  969
+43501 26 Midlevel Surgical repair of stomach  $647.70  969
+43501  Surgical repair of stomach  $4,866.75  360
+43502 26 Midlevel Surgical repair of stomach  $1,121.90  969
+43502 26 Surgical repair of stomach  $1,319.85  969
+43502  Surgical repair of stomach  $5,498.85  360
+43510 26 Surgical opening of stomach  $1,501.50  969
+43510 26 Midlevel Surgical opening of stomach  $1,276.40  969
+43510  Surgical opening of stomach  $3,477.60  360
+43520 26 Midlevel Incision of pyloric muscle  $786.05  969
+43520 26 Incision of pyloric muscle  $925.05  969
+43520  Incision of pyloric muscle  $2,512.65  360
+43605 26 Midlevel Biopsy of stomach  $601.35  969
+43605 26 Biopsy of stomach  $707.70  969
+43605  Biopsy of stomach  $3,018.75  360
+43610  EXCISION OF STOMACH LESION  $3,147.45  360
+43632  GASTRECTOMY P DIST; W
+GASTROJEJUNOSTOMY
+ $6,456.40  360
+43659  UNLISTED LAPAROSCOPY STOMACH  $4,488.68  360
+43752 26 Nasal/orogastric w/stent  $814.80  969
+43752 26 Midlevel Nasal/orogastric w/stent  $692.40  969
+43752  Nasal/orogastric w/stent  $147.00  360
+43753  Tx gastro intub w/asp  $74.55  360
+43754  Dx gastr intub w/asp spec  $116.55  360
+43755  Dx gastr intub w/asp specs  $210.00  360
+43756  Dx duod intub w/asp spec  $189.00  360
+43757  Dx duod intub w/asp specs  $286.65  360
+43760 26 Midlevel Change gastrostomy tube  $36.50  969
+43760 26 Change gastrostomy tube  $43.05  969
+43760  Change gastrostomy tube  $179.55  360
+43761 26 Midlevel Reposition gastrostomy tube  $55.25  969
+43761 26 Reposition gastrostomy tube  $65.10  969
+43761  Reposition gastrostomy tube  $376.95  360
+43830 26 Place gastrostomy tube  $110.25  969
+43830 26 Midlevel Place gastrostomy tube  $93.55  969
+43830  Place gastrostomy tube  $2,523.15  360
+43831 26 Place gastrostomy tube  $676.20  969
+43831 26 Midlevel Place gastrostomy tube  $574.95  969
+43831  Place gastrostomy tube  $2,146.20  360
+43832 26 Place gastrostomy tube  $568.05  969
+43832 26 Midlevel Place gastrostomy tube  $482.50  969
+43832  Place gastrostomy tube  $3,807.30  360
+43840 26 Midlevel Repair of stomach lesion  $882.80  969
+43840 26 Repair of stomach lesion  $1,038.45  969
+43840  Repair of stomach lesion  $4,889.85  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+43842  V-band gastroplasty  $4,156.95  360
+43843 26 Midlevel Gastroplasty w/o v-band  $1,068.25  969
+43843 26 Gastroplasty w/o v-band  $1,256.85  969
+43843  Gastroplasty w/o v-band  $4,611.60  360
+43845 26 Midlevel Gastroplasty duodenal switch  $1,052.60  969
+43845 26 Gastroplasty duodenal switch  $1,237.95  969
+43845  Gastroplasty duodenal switch  $7,057.05  360
+43846 26 Midlevel Gastric bypass for obesity  $1,619.10  969
+43846 26 Gastric bypass for obesity  $1,904.70  969
+43846  GASTRIC BP FOR OBESITY 150 CM/<  $5,876.85  360
+43847 26 Gastric bypass incl small i  $1,600.20  969
+43847 26 Midlevel Gastric bypass incl small i  $1,359.75  969
+43847  GASTRIC BP FOR OBESITY > 150 CM  $6,487.95  360
+43848  Revision gastroplasty  $6,963.60  360
+43850  Revise stomach-bowel fusion  $5,867.40  360
+43855  Revise stomach-bowel fusion  $6,095.25  360
+43860  Revise stomach-bowel fusion  $5,893.65  360
+43865  Revise stomach-bowel fusion  $6,165.60  360
+43870 26 Midlevel Repair stomach opening  $1,494.15  969
+43870 26 Repair stomach opening  $1,757.70  969
+43870  Repair stomach opening  $2,569.35  360
+43880  Repair stomach-bowel fistula  $5,759.25  360
+43886 26 Midlevel Revise gastric port, open  $583.65  969
+43886 26 Revise gastric port, open  $686.70  969
+43886  Revise gastric port, open  $1,302.00  360
+43887 26 Midlevel Remove gastric port, open  $278.70  969
+43887 26 Remove gastric port, open  $327.60  969
+43887  Remove gastric port, open  $1,179.15  360
+43888 26 Midlevel Change gastric port, open  $261.30  969
+43888 26 Change gastric port, open  $307.65  969
+43888  Change gastric port, open  $1,653.75  360
+43999  Stomach surgery procedure  $1,487.00  360
+44005 26 Freeing of bowel adhesion  $438.90  969
+44005 26 Midlevel Freeing of bowel adhesion  $372.80  969
+44005  Freeing of bowel adhesion  $3,951.15  360
+44010 26 Incision of small bowel  $1,076.25  969
+44010 26 Midlevel Incision of small bowel  $914.55  969
+44010  Incision of small bowel  $3,127.95  360
+44015  Insert needle cath bowel  $517.65  360
+44020 26 Explore small intestine  $844.20  969
+44020 26 Midlevel Explore small intestine  $717.15  969
+44020  Explore small intestine  $3,515.40  360
+44021 26 Decompress small bowel  $948.15  969
+44021 26 Midlevel Decompress small bowel  $805.80  969
+44021  Decompress small bowel  $3,544.80  360
+44025 26 Incision of large bowel  $955.50  969
+44025 26 Midlevel Incision of large bowel  $812.50  969
+44025  Incision of large bowel  $3,571.05  360
+44050 26 Reduce bowel obstruction  $964.95  969
+44050 26 Midlevel Reduce bowel obstruction  $820.20  969
+44050  Reduce bowel obstruction  $3,376.80  360
+44055 26 Correct malrotation of bowel  $919.80  969
+44055 26 Midlevel Correct malrotation of bowel  $782.15  969
+44055  Correct malrotation of bowel  $5,405.40  360
+44100 26 Midlevel Biopsy of bowel  $1,243.95  969
+44100 26 Biopsy of bowel  $1,463.70  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+44100  Biopsy of bowel  $417.90  360
+44110 26 Midlevel Excise intestine lesion(s)  $99.40  969
+44110 26 Excise intestine lesion(s)  $116.55  969
+44110  Excise intestine lesion(s)  $3,067.05  360
+44111 26 Excision of bowel lesion(s)  $825.30  969
+44111 26 Midlevel Excision of bowel lesion(s)  $701.50  969
+44111  Excision of bowel lesion(s)  $3,552.15  360
+44120 26 Midlevel Removal of small intestine  $822.05  969
+44120 26 Removal of small intestine  $967.05  969
+44120  Removal of small intestine  $4,413.15  360
+44121 26 Removal of small intestine  $1,187.55  969
+
+[Rows 8001-9000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+44121 26 Midlevel Removal of small intestine  $1,009.60  969
+44121  Removal of small intestine  $876.75  360
+44125  Removal of small intestine  $4,266.15  360
+44126 26 Enterectomy w/o taper, cong  $253.05  969
+44126 26 Midlevel Enterectomy w/o taper, cong  $215.15  969
+44126  Enterectomy w/o taper, cong  $8,886.15  360
+44140 26 Partial removal of colon  $2,280.60  969
+44140 26 Midlevel Partial removal of colon  $1,938.70  969
+44140  Partial removal of colon  $4,847.85  360
+44141 26 Partial removal of colon  $1,333.50  969
+44141 26 Midlevel Partial removal of colon  $1,133.50  969
+44141  Partial removal of colon  $6,580.35  360
+44143 26 Midlevel Partial removal of colon  $1,441.30  969
+44143 26 Partial removal of colon  $1,695.75  969
+44143  Partial removal of colon  $6,019.65  360
+44144 26 Midlevel Partial removal of colon  $1,391.20  969
+44144 26 Partial removal of colon  $1,636.95  969
+44144  Partial removal of colon  $6,389.25  360
+44145 26 Partial removal of colon  $1,676.85  969
+44145 26 Midlevel Partial removal of colon  $1,425.60  969
+44145  Partial removal of colon  $6,006.00  360
+44146 26 Partial removal of colon  $1,670.55  969
+44146 26 Midlevel Partial removal of colon  $1,420.35  969
+44146  Partial removal of colon  $7,653.45  360
+44147 26 Partial removal of colon  $2,043.30  969
+44147 26 Midlevel Partial removal of colon  $1,736.65  969
+44147  Partial removal of colon  $6,984.60  360
+44150 26 Removal of colon  $1,782.90  969
+44150 26 Midlevel Removal of colon  $1,515.15  969
+44150  Removal of colon  $6,763.05  360
+44151 26 Removal of colon/ileostomy  $1,799.70  969
+44151 26 Midlevel Removal of colon/ileostomy  $1,529.45  969
+44151  Removal of colon/ileostomy  $7,731.15  360
+44155 26 Midlevel Removal of colon/ileostomy  $1,748.95  969
+44155 26 Removal of colon/ileostomy  $2,058.00  969
+44155  Removal of colon/ileostomy  $7,534.80  360
+44156 26 Removal of colon/ileostomy  $2,022.30  969
+44156 26 Midlevel Removal of colon/ileostomy  $1,719.10  969
+44156  Removal of colon/ileostomy  $8,342.25  360
+44157 26 Midlevel Colectomy w/ileoanal anast  $1,897.10  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+44157 26 Colectomy w/ileoanal anast  $2,232.30  969
+44157  Colectomy w/ileoanal anast  $7,866.60  360
+44158 26 Colectomy w/neo-rectum pouch  $2,198.70  969
+44158 26 Midlevel Colectomy w/neo-rectum pouch  $1,868.55  969
+44158  Colectomy w/neo-rectum pouch  $8,067.15  360
+44160 26 Removal of colon  $2,254.35  969
+44160 26 Midlevel Removal of colon  $1,916.15  969
+44160  Removal of colon  $4,487.70  360
+44180 26 Midlevel Lap, enterolysis  $1,037.70  969
+44180 26 Lap, enterolysis  $1,221.15  969
+44180  Lap, enterolysis  $3,327.45  360
+44186 26 Midlevel Lap, jejunostomy  $780.25  969
+44186 26 Lap, jejunostomy  $917.70  969
+44186  Lap, jejunostomy  $2,362.50  360
+44187 26 Lap, ileo/jejuno-stomy  $648.90  969
+44187 26 Midlevel Lap, ileo/jejuno-stomy  $551.80  969
+44187  Lap, ileo/jejuno-stomy  $4,007.85  360
+44188 26 Midlevel Lap, colostomy  $935.20  969
+44188 26 Lap, colostomy  $1,100.40  969
+44188  Lap, colostomy  $4,437.30  360
+44202 26 Midlevel Lap, enterectomy  $1,027.65  969
+44202 26 Lap, enterectomy  $1,208.55  969
+44202  Lap enterectomy  $5,015.85  360
+44203 26 Lap resect s/intestine, addl  $1,380.75  969
+44203 26 Midlevel Lap resect s/intestine, addl  $1,173.40  969
+44203  Lap resect s/intestine, addl  $878.85  360
+44204 26 Laparo partial colectomy  $252.00  969
+44204 26 Midlevel Laparo partial colectomy  $214.05  969
+44204  Laparo partial colectomy  $5,575.50  360
+44205 26 Lap colectomy part w/ileum  $1,546.65  969
+44205 26 Midlevel Lap colectomy part w/ileum  $1,314.85  969
+44205  Lap colectomy part w/ileum  $4,849.95  360
+44206 26 Lap part colectomy w/stoma  $1,353.45  969
+44206 26 Midlevel Lap part colectomy w/stoma  $1,150.65  969
+44206  Lap part colectomy w/stoma  $6,360.90  360
+44207 26 L colectomy/coloproctostomy  $1,748.25  969
+44207 26 Midlevel L colectomy/coloproctostomy  $1,485.90  969
+44207  L colectomy/coloproctostomy  $6,623.40  360
+44208 26 Midlevel L colectomy/coloproctostomy  $1,564.55  969
+44208 26 L colectomy/coloproctostomy  $1,840.65  969
+44208  L colectomy/coloproctostomy  $7,207.20  360
+44210 26 Midlevel Laparo total proctocolectomy  $1,704.80  969
+44210 26 Laparo total proctocolectomy  $2,005.50  969
+44210  Laparo total proctocolectomy  $6,506.85  360
+44211 26 Lap colectomy w/proctectomy  $1,786.05  969
+44211 26 Midlevel Lap colectomy w/proctectomy  $1,517.90  969
+44211  Lap colectomy w/proctectomy  $8,135.40  360
+44212 26 Midlevel Laparo total proctocolectomy  $1,872.10  969
+44212 26 Laparo total proctocolectomy  $2,202.90  969
+44212  Laparo total proctocolectomy  $7,482.30  360
+44213 26 Midlevel Lap, mobil splenic fl add-on  $1,745.70  969
+44213 26 Lap, mobil splenic fl add-on  $2,053.80  969
+44213  Lap, mobil splenic fl add-on  $685.65  360
+44227 26 Midlevel Lap, close enterostomy  $169.80  969
+44227 26 Lap, close enterostomy  $199.50  969
+44227  Lap, close enterostomy  $6,046.95  360
+44238  Laparoscope proc, intestine  $8,977.35  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+44300 26 Open bowel to skin  $1,668.45  969
+44300 26 Midlevel Open bowel to skin  $1,418.40  969
+44300  Open bowel to skin  $3,046.05  360
+44310 26 Midlevel Ileostomy/jejunostomy  $700.80  969
+44310 26 Ileostomy/jejunostomy  $824.25  969
+44310  Ileostomy/jejunostomy  $3,775.80  360
+44312 26 Revision of ileostomy  $1,034.25  969
+44312 26 Midlevel Revision of ileostomy  $879.15  969
+44312  Revision of ileostomy  $2,144.10  360
+44314 26 Revision of ileostomy  $576.45  969
+44314 26 Midlevel Revision of ileostomy  $489.60  969
+44314  Revision of ileostomy  $3,649.80  360
+44316 26 Devise bowel pouch  $993.30  969
+44316 26 Midlevel Devise bowel pouch  $844.20  969
+44316  Devise bowel pouch  $5,097.75  360
+44320 26 Midlevel Colostomy  $1,165.10  969
+44320 26 Colostomy  $1,370.25  969
+44320  Colostomy  $4,347.00  360
+44322 26 Midlevel Colostomy with biopsies  $999.45  969
+44322 26 Colostomy with biopsies  $1,176.00  969
+44322  Colostomy with biopsies  $3,610.95  360
+44340 26 Midlevel Revision of colostomy  $812.35  969
+44340 26 Revision of colostomy  $955.50  969
+44340  Revision of colostomy  $2,248.05  360
+44345 26 Revision of colostomy  $583.80  969
+44345 26 Midlevel Revision of colostomy  $495.85  969
+44345  Revision of colostomy  $3,807.30  360
+44346 26 Revision of colostomy  $1,030.05  969
+44346 26 Midlevel Revision of colostomy  $875.30  969
+44346  Revision of colostomy  $4,274.55  360
+44360 26 Midlevel Small bowel endoscopy  $978.20  969
+44360 26 Small bowel endoscopy  $1,150.80  969
+44360  Small bowel endoscopy  $581.70  360
+44361 26 Midlevel Small bowel endoscopy/biopsy  $136.30  969
+44361 26 Small bowel endoscopy/biopsy  $160.65  969
+44361  Small bowel endoscopy/biopsy  $639.45  360
+44363 26 Small bowel endoscopy  $176.40  969
+44363 26 Midlevel Small bowel endoscopy  $150.15  969
+44363  Small bowel endoscopy  $764.40  360
+44364 26 Small bowel endoscopy  $212.10  969
+44364 26 Midlevel Small bowel endoscopy  $180.10  969
+44364  Small bowel endoscopy  $816.90  360
+44365 26 Small bowel endoscopy  $225.75  969
+44365 26 Midlevel Small bowel endoscopy  $191.55  969
+44365  Small bowel endoscopy  $730.80  360
+44366 26 Small bowel endoscopy  $201.60  969
+44366 26 Midlevel Small bowel endoscopy  $171.15  969
+44366  Small bowel endoscopy  $958.65  360
+44369 26 Small bowel endoscopy  $265.65  969
+44369 26 Midlevel Small bowel endoscopy  $225.40  969
+44369  Small bowel endoscopy  $980.70  360
+44370 26 Midlevel Small bowel endoscopy/stent  $229.65  969
+44370 26 Small bowel endoscopy/stent  $269.85  969
+44370  Small bowel endoscopy/stent  $1,058.40  360
+44372 26 Small bowel endoscopy  $291.90  969
+44372 26 Midlevel Small bowel endoscopy  $247.95  969
+44372  Small bowel endoscopy  $945.00  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+44373 26 Small bowel endoscopy  $263.55  969
+44373 26 Midlevel Small bowel endoscopy  $223.85  969
+44373  Small bowel endoscopy  $761.25  360
+44376 26 Midlevel Small bowel endoscopy  $178.90  969
+44376 26 Small bowel endoscopy  $210.00  969
+44376  Small bowel endoscopy  $1,122.45  360
+44377 26 Small bowel endoscopy/biopsy  $311.85  969
+44377 26 Midlevel Small bowel endoscopy/biopsy  $264.80  969
+44377  Small bowel endoscopy/biopsy  $1,186.50  360
+44378 26 Small bowel endoscopy  $328.65  969
+44378 26 Midlevel Small bowel endoscopy  $279.50  969
+44378  Small bowel endoscopy  $1,521.45  360
+44379 26 S bowel endoscope w/stent  $422.10  969
+44379 26 Midlevel S bowel endoscope w/stent  $358.40  969
+44379  S bowel endoscope w/stent  $1,618.05  360
+44380 26 Small bowel endoscopy  $443.10  969
+44380 26 Midlevel Small bowel endoscopy  $376.20  969
+44380  Small bowel endoscopy  $252.00  360
+44382 26 Midlevel Small bowel endoscopy  $59.50  969
+44382 26 Small bowel endoscopy  $70.35  969
+44382  Small bowel endoscopy  $304.50  360
+44385 26 Midlevel Endoscopy of bowel pouch  $70.55  969
+44385 26 Endoscopy of bowel pouch  $82.95  969
+44385  Endoscopy of bowel pouch  $390.60  360
+44386 26 Endoscopy, bowel pouch/biop  $110.25  969
+44386 26 Midlevel Endoscopy, bowel pouch/biop  $93.95  969
+44386  Endoscopy, bowel pouch/biop  $467.25  360
+44388 26 Midlevel Colonoscopy  $110.50  969
+44388 26 Colonoscopy  $130.20  969
+44388  Colonoscopy  $613.20  360
+44389 26 Colonoscopy with biopsy  $171.15  969
+44389 26 Midlevel Colonoscopy with biopsy  $145.75  969
+44389  Colonoscopy with biopsy  $684.60  360
+44390 26 Midlevel Colonoscopy for foreign body  $161.55  969
+44390 26 Colonoscopy for foreign body  $190.05  969
+44390  Colonoscopy for foreign body  $805.35  360
+44391 26 Colonoscopy for bleeding  $227.85  969
+44391 26 Midlevel Colonoscopy for bleeding  $193.80  969
+44391  Colonoscopy for bleeding  $927.15  360
+44392 26 Midlevel Colonoscopy & polypectomy  $220.35  969
+44392 26 Colonoscopy & polypectomy  $259.35  969
+44392  Colonoscopy & polypectomy  $810.60  360
+44394 26 Midlevel Colonoscopy w/snare  $193.20  969
+44394 26 Colonoscopy w/snare  $226.80  969
+44394  Colonoscopy w/snare  $945.00  360
+44500 26 Midlevel Intro, gastrointestinal tube  $224.25  969
+44500 26 Intro, gastrointestinal tube  $263.55  969
+44500  Intro, gastrointestinal tube  $89.25  360
+44602 26 Suture, small intestine  $27.30  969
+44602 26 Midlevel Suture, small intestine  $22.85  969
+44602  Suture, small intestine  $5,074.65  360
+44603 26 Midlevel Suture, small intestine  $1,115.80  969
+44603 26 Suture, small intestine  $1,312.50  969
+44603  Suture, small intestine  $5,828.55  360
+44604 26 Midlevel Suture, large intestine  $1,272.60  969
+44604 26 Suture, large intestine  $1,497.30  969
+44604  Suture, large intestine  $3,819.90  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+44605 26 Repair of bowel lesion  $1,047.90  969
+44605 26 Midlevel Repair of bowel lesion  $890.70  969
+44605  Repair of bowel lesion  $4,737.60  360
+44615 26 Midlevel Intestinal stricturoplasty  $1,104.10  969
+44615 26 Intestinal stricturoplasty  $1,298.85  969
+44615  Intestinal stricturoplasty  $3,891.30  360
+44620 26 Repair bowel opening  $1,060.50  969
+44620 26 Midlevel Repair bowel opening  $901.45  969
+44620  Repair bowel opening  $3,135.30  360
+44625 26 Repair bowel opening  $842.10  969
+44625 26 Midlevel Repair bowel opening  $715.65  969
+44625  Repair bowel opening  $3,691.80  360
+44626 26 Midlevel Repair bowel opening  $852.40  969
+44626 26 Repair bowel opening  $1,002.75  969
+44626  Repair bowel opening  $5,809.65  360
+44640 26 Midlevel Repair bowel-skin fistula  $1,364.30  969
+44640 26 Repair bowel-skin fistula  $1,605.45  969
+44640  Repair bowel-skin fistula  $5,076.75  360
+44650 26 Midlevel Repair bowel fistula  $1,186.25  969
+44650 26 Repair bowel fistula  $1,395.45  969
+44650  Repair bowel fistula  $5,251.05  360
+44660 26 Midlevel Repair bowel-bladder fistula  $1,231.95  969
+44660 26 Repair bowel-bladder fistula  $1,449.00  969
+44660  Repair bowel-bladder fistula  $4,855.20  360
+44661 26 Repair bowel-bladder fistula  $1,374.45  969
+44661 26 Midlevel Repair bowel-bladder fistula  $1,168.60  969
+44661  Repair bowel-bladder fistula  $5,628.00  360
+44850  SUTURE OF MESENTERY  $2,440.25  360
+44950 26 Appendectomy  $1,565.55  969
+44950 26 Midlevel Appendectomy  $1,330.75  969
+44950  Appendectomy  $2,319.45  360
+44955 26 Midlevel Appendectomy add-on  $542.25  969
+44955 26 Appendectomy add-on  $638.40  969
+44955  Appendectomy add-on  $304.50  360
+44960 26 Appendectomy  $88.20  969
+44960 26 Midlevel Appendectomy  $75.00  969
+44960  Appendectomy  $3,155.25  360
+44970 26 Midlevel Laparoscopy, appendectomy  $719.30  969
+44970 26 Laparoscopy, appendectomy  $846.30  969
+44970  Laparoscopy appendectomy  $2,163.00  360
+44979  Laparoscope proc, app  $8,977.35  360
+45000 26 Midlevel Drainage of pelvic abscess  $494.50  969
+45000 26 Drainage of pelvic abscess  $581.70  969
+45000  Drainage of pelvic abscess  $1,526.70  360
+45005 26 Midlevel Drainage of rectal abscess  $336.25  969
+45005 26 Drainage of rectal abscess  $395.85  969
+45005  Drainage of rectal abscess  $574.35  360
+45020 26 Midlevel Drainage of rectal abscess  $133.70  969
+45020 26 Drainage of rectal abscess  $157.50  969
+45020  Drainage of rectal abscess  $2,051.70  360
+45100 26 Midlevel Biopsy of rectum  $427.45  969
+45100 26 Biopsy of rectum  $502.95  969
+45100  Biopsy of rectum  $1,079.40  360
+45108 26 Midlevel Removal of anorectal lesion  $237.40  969
+45108 26 Removal of anorectal lesion  $279.30  969
+45108  Removal of anorectal lesion  $1,326.15  360
+45110 26 Midlevel Removal of rectum  $290.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+45110 26 Removal of rectum  $341.25  969
+45110  Removal of rectum  $6,706.35  360
+45123 26 Midlevel Partial proctectomy  $1,560.90  969
+45123 26 Partial proctectomy  $1,836.45  969
+45123  Partial proctectomy  $4,036.20  360
+45126 26 Midlevel Pelvic exenteration  $925.85  969
+45126 26 Pelvic exenteration  $1,088.85  969
+45126  Pelvic exenteration  $10,399.20  360
+45130 26 Midlevel Excision of rectal prolapse  $2,431.55  969
+45130 26 Excision of rectal prolapse  $2,860.20  969
+45130  Excision of rectal prolapse  $3,945.90  360
+45135 26 Midlevel Excision of rectal prolapse  $907.55  969
+45135 26 Excision of rectal prolapse  $1,067.85  969
+45135  Excision of rectal prolapse  $4,922.40  360
+45136 26 Midlevel Excise ileoanal reservior  $1,118.85  969
+45136 26 Excise ileoanal reservior  $1,316.70  969
+45136  Excise ileoanal reservior  $6,574.05  360
+45150 26 Excision of rectal stricture  $1,824.90  969
+45150 26 Midlevel Excision of rectal stricture  $1,551.10  969
+45150  Excision of rectal stricture  $1,422.75  360
+45160 26 Excision of rectal lesion  $381.15  969
+45160 26 Midlevel Excision of rectal lesion  $324.05  969
+45160  Excision of rectal lesion  $3,662.40  360
+45172  EXC RECT TUM TRANSANAL FULL  $2,705.25  360
+45190 26 Destruction, rectal tumor  $974.40  969
+45190 26 Midlevel Destruction, rectal tumor  $828.00  969
+45190  Destruction, rectal tumor  $2,490.60  360
+45300 26 Midlevel Proctosigmoidoscopy dx  $554.25  969
+45300 26 Proctosigmoidoscopy dx  $652.05  969
+45300  Proctosigmoidoscopy dx  $194.25  360
+45303 26 Proctosigmoidoscopy dilate  $29.40  969
+45303 26 Midlevel Proctosigmoidoscopy dilate  $25.10  969
+45303  Proctosigmoidoscopy dilate  $331.80  360
+45305 26 Midlevel Proctosigmoidoscopy w/bx  $29.10  969
+45305 26 Proctosigmoidoscopy w/bx  $34.65  969
+45305  Proctosigmoidoscopy w/bx  $288.75  360
+45307 26 Midlevel Proctosigmoidoscopy fb  $55.70  969
+45307 26 Proctosigmoidoscopy fb  $65.10  969
+45307  Proctosigmoidoscopy fb  $375.90  360
+45308 26 Proctosigmoidoscopy removal  $61.95  969
+45308 26 Midlevel Proctosigmoidoscopy removal  $52.80  969
+45308  Proctosigmoidoscopy removal  $317.10  360
+45309 26 Midlevel Proctosigmoidoscopy removal  $47.05  969
+45309 26 Proctosigmoidoscopy removal  $55.65  969
+45309  Proctosigmoidoscopy removal  $339.15  360
+45315 26 Midlevel Proctosigmoidoscopy removal  $103.95  969
+45315 26 Proctosigmoidoscopy removal  $121.80  969
+45315  Proctosigmoidoscopy removal  $401.10  360
+45317 26 Proctosigmoidoscopy bleed  $87.15  969
+45317 26 Midlevel Proctosigmoidoscopy bleed  $74.45  969
+45317  Proctosigmoidoscopy bleed  $429.45  360
+45320 26 Midlevel Proctosigmoidoscopy ablate  $78.45  969
+45320 26 Proctosigmoidoscopy ablate  $92.40  969
+45320  Proctosigmoidoscopy ablate  $393.75  360
+45321 26 Midlevel Proctosigmoidoscopy volvul  $83.60  969
+45321 26 Proctosigmoidoscopy volvul  $98.70  969
+45321  Proctosigmoidoscopy volvul  $393.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+45327 26 Proctosigmoidoscopy w/stent  $75.60  969
+45327 26 Midlevel Proctosigmoidoscopy w/stent  $64.05  969
+45327  Proctosigmoidoscopy w/stent  $447.30  360
+45330 26 Diagnostic sigmoidoscopy  $100.80  969
+45330 26 Midlevel Diagnostic sigmoidoscopy  $85.75  969
+45330  Diagnostic sigmoidoscopy  $234.15  360
+45331 26 SIGMOIDOSCOPY FLX W/BIOPSY
+SINGLE/MULTIPLE
+ $220.92  960
+45331 26 Midlevel Sigmoidoscopy and biopsy  $53.90  969
+45331  Sigmoidoscopy and biopsy  $280.35  360
+45332 26 Midlevel Sigmoidoscopy w/fb removal  $64.60  969
+45332 26 Sigmoidoscopy w/fb removal  $75.60  969
+45332  Sigmoidoscopy w/fb removal  $410.55  360
+45333 26 Sigmoidoscopy & polypectomy  $113.40  969
+45333 26 Midlevel Sigmoidoscopy & polypectomy  $95.95  969
+45333  Sigmoidoscopy & polypectomy  $407.40  360
+45334 26 Sigmoidoscopy for bleeding  $112.35  969
+45334 26 Midlevel Sigmoidoscopy for bleeding  $95.25  969
+45334  Sigmoidoscopy for bleeding  $604.80  360
+45335 26 Sigmoidoscopy w/submuc inj  $168.00  969
+45335 26 Midlevel Sigmoidoscopy w/submuc inj  $142.40  969
+45335  Sigmoidoscopy w/submuc inj  $341.25  360
+45337 26 Midlevel Sigmoidoscopy & decompress  $79.45  969
+45337 26 Sigmoidoscopy & decompress  $93.45  969
+45337  Sigmoidoscopy & decompress  $525.00  360
+45338 26 Midlevel Sigmoidoscopy w/tumr remove  $123.45  969
+45338 26 Sigmoidoscopy w/tumr remove  $144.90  969
+45338  Sigmoidoscopy w/tumr remove  $521.85  360
+45340 26 Midlevel Sig w/balloon dilation  $122.55  969
+45340 26 Sig w/balloon dilation  $143.85  969
+45340  Sig w/balloon dilation  $429.45  360
+45341 26 Midlevel Sigmoidoscopy w/ultrasound  $100.05  969
+45341 26 Sigmoidoscopy w/ultrasound  $117.60  969
+45341  Sigmoidoscopy w/ultrasound  $578.55  360
+45342 26 Sigmoidoscopy w/us guide bx  $158.55  969
+45342 26 Midlevel Sigmoidoscopy w/us guide bx  $135.10  969
+45342  Sigmoidoscopy w/us guide bx  $885.15  360
+45378 53 Diagnostic colonoscopy  $234.15  969
+45378 26 Diagnostic colonoscopy  $242.55  969
+45378 26 Midlevel Diagnostic colonoscopy  $205.90  969
+45378  Diagnostic colonoscopy  $802.20  360
+45379 26 Midlevel Colonoscopy w/fb removal  $415.00  969
+45379 26 Colonoscopy w/fb removal  $488.25  969
+45379  Colonoscopy w/fb removal  $1,001.70  360
+45380 26 Colonoscopy and biopsy  $279.30  969
+45380 26 Midlevel Colonoscopy and biopsy  $237.05  969
+45380  Colonoscopy and biopsy  $958.65  360
+45381 26 Midlevel Colonoscopy, submucous inj  $225.75  969
+45381 26 Colonoscopy, submucous inj  $265.65  969
+45381  Colonoscopy, submucous inj  $909.30  360
+45382 26 Midlevel Colonoscopy/control bleeding  $213.70  969
+45382 26 Colonoscopy/control bleeding  $250.95  969
+45382  Colonoscopy/control bleeding  $1,221.15  360
+45384 26 Lesion remove colonoscopy  $338.10  969
+45384 26 Midlevel Lesion remove colonoscopy  $287.55  969
+45384  Lesion remove colonoscopy  $999.60  360
+45385 26 Midlevel Lesion removal colonoscopy  $237.55  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+45385 26 Lesion removal colonoscopy  $279.30  969
+45385  Lesion removal colonoscopy  $1,137.15  360
+45386 26 Colonoscopy dilate stricture  $315.00  969
+45386 26 Midlevel Colonoscopy dilate stricture  $268.15  969
+45386  Colonoscopy dilate stricture  $982.80  360
+45391 26 Midlevel Colonoscopy w/endoscope us  $232.30  969
+45391 26 Colonoscopy w/endoscope us  $273.00  969
+45391  Colonoscopy w/endoscope us  $1,089.90  360
+45392 26 Colonoscopy w/endoscopic fnb  $305.55  969
+45392 26 Midlevel Colonoscopy w/endoscopic fnb  $259.40  969
+45392  Colonoscopy w/endoscopic fnb  $1,402.80  360
+45395 26 Midlevel Lap, removal of rectum  $326.35  969
+45395 26 Lap, removal of rectum  $384.30  969
+45395  Lap, removal of rectum  $7,207.20  360
+45397 26 Midlevel Lap, remove rectum w/pouch  $1,688.05  969
+45397 26 Lap, remove rectum w/pouch  $1,985.55  969
+45397  Lap, remove rectum w/pouch  $7,777.35  360
+45400 26 Midlevel Laparoscopic proc  $1,825.30  969
+45400 26 Laparoscopic proc  $2,147.25  969
+45400  Laparoscopic proc  $4,177.95  360
+45402 26 Lap proctopexy w/sig resect  $1,152.90  969
+45402 26 Midlevel Lap proctopexy w/sig resect  $980.30  969
+45402  Lap proctopexy w/sig resect  $5,541.90  360
+45499  Laparoscope proc, rectum  $8,977.35  360
+45500 26 Midlevel Repair of rectum  $1,309.60  969
+45500 26 Repair of rectum  $1,540.35  969
+45500  Repair of rectum  $1,893.15  360
+45505 26 Repair of rectum  $487.20  969
+45505 26 Midlevel Repair of rectum  $414.40  969
+45505  Repair of rectum  $2,123.10  360
+45520 26 Midlevel Treatment of rectal prolapse  $452.30  969
+45520 26 Treatment of rectal prolapse  $532.35  969
+45520  Treatment of rectal prolapse  $144.90  360
+45540 26 Midlevel Correct rectal prolapse  $33.90  969
+45540 26 Correct rectal prolapse  $39.90  969
+45540  Correct rectal prolapse  $3,831.45  360
+45541 26 Midlevel Correct rectal prolapse  $889.20  969
+45541 26 Correct rectal prolapse  $1,045.80  969
+45541  Correct rectal prolapse  $3,350.55  360
+45550 26 Midlevel Repair rectum/remove sigmoid  $757.40  969
+45550 26 Repair rectum/remove sigmoid  $891.45  969
+45550  Repair rectum/remove sigmoid  $5,299.35  360
+45560 26 Repair of rectocele  $1,444.80  969
+45560 26 Midlevel Repair of rectocele  $1,227.70  969
+45560  Repair of rectocele  $2,544.15  360
+45562 26 Exploration/repair of rectum  $709.80  969
+45562 26 Midlevel Exploration/repair of rectum  $602.90  969
+45562  Exploration/repair of rectum  $4,015.20  360
+45563 26 Midlevel Exploration/repair of rectum  $911.35  969
+45563 26 Exploration/repair of rectum  $1,072.05  969
+45563  Exploration/repair of rectum  $5,928.30  360
+45800 26 Repair rect/bladder fistula  $1,586.55  969
+45800 26 Midlevel Repair rect/bladder fistula  $1,348.35  969
+45800  Repair rect/bladder fistula  $4,347.00  360
+45805 26 Midlevel Repair fistula w/colostomy  $1,011.70  969
+45805 26 Repair fistula w/colostomy  $1,190.70  969
+45805  Repair fistula w/colostomy  $5,260.50  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+45820 26 Repair rectourethral fistula  $1,381.80  969
+45820 26 Midlevel Repair rectourethral fistula  $1,174.40  969
+45820  Repair rectourethral fistula  $4,243.05  360
+45825 26 Midlevel Repair fistula w/colostomy  $1,012.35  969
+45825 26 Repair fistula w/colostomy  $1,190.70  969
+45825  Repair fistula w/colostomy  $5,298.30  360
+45900 26 Reduction of rectal prolapse  $1,453.20  969
+45900 26 Midlevel Reduction of rectal prolapse  $1,235.45  969
+45900  Reduction of rectal prolapse  $729.75  360
+45905 26 Midlevel Dilation of anal sphincter  $164.60  969
+45905 26 Dilation of anal sphincter  $193.20  969
+45905  DILATE ANAL SPHINCTER UNDER ANESTH  $611.10  360
+45910 26 Midlevel Dilation of rectal narrowing  $141.05  969
+45910 26 Dilation of rectal narrowing  $165.90  969
+45910  Dilation of rectal narrowing  $709.80  360
+45915 26 Midlevel Remove rectal obstruction  $166.25  969
+45915 26 Remove rectal obstruction  $195.30  969
+45915  Remove rectal obstruction  $813.75  360
+45990 26 Midlevel Surg dx exam, anorectal  $191.95  969
+45990 26 Surg dx exam, anorectal  $225.75  969
+45990  Surg dx exam anorectal  $388.50  360
+45999  Rectum surgery procedure  $1,419.95  360
+46020 26 Midlevel Placement of seton  $93.80  969
+46020 26 Placement of seton  $110.25  969
+46020  Placement of seton  $841.05  360
+46030 26 Midlevel Removal of rectal marker  $181.15  969
+46030 26 Removal of rectal marker  $213.15  969
+46030  Removal of rectal marker  $326.55  360
+46040 26 Midlevel Incision of rectal abscess  $73.15  969
+46040 26 Incision of rectal abscess  $86.10  969
+46040 26 I&D ISCHIORECTAL&/PERIRECTAL ABSCESS
+SPX
+$1,331.58 960
+46040  Incision of rectal abscess  $1,485.75  360
+46045 26 Midlevel Incision of rectal abscess  $331.60  969
+46045 26 Incision of rectal abscess  $390.60  969
+46045  Incision of rectal abscess  $1,547.70  360
+46050 26 Midlevel Incision of anal abscess  $325.55  969
+46050 26 Incision of anal abscess  $383.25  969
+46050  Incision of anal abscess  $352.80  360
+46060 26 Incision of rectal abscess  $91.35  969
+46060 26 Midlevel Incision of rectal abscess  $77.60  969
+46060  Incision of rectal abscess  $1,705.20  360
+46070 26 Midlevel Incision of anal septum  $358.90  969
+46070 26 Incision of anal septum  $422.10  969
+46070  Incision of anal septum  $859.95  360
+46080 26 Midlevel Incision of anal sphincter  $175.35  969
+46080 26 Incision of anal sphincter  $205.80  969
+46080  Incision of anal sphincter  $576.45  360
+46083 26 Incise external hemorrhoid  $156.45  969
+46083 26 Midlevel Incise external hemorrhoid  $133.35  969
+46083  Incise external hemorrhoid  $387.45  360
+46200 26 Midlevel Removal of anal fissure  $86.65  969
+46200 26 Removal of anal fissure  $101.85  969
+46200  Removal of anal fissure  $1,162.35  360
+46220 26 Removal of anal tag  $287.70  969
+46220 26 Midlevel Removal of anal tag  $244.35  969
+46220  Removal of anal tag  $429.45  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+46221 26 Ligation of hemorrhoid(s)  $111.30  969
+46221 26 Midlevel Ligation of hemorrhoid(s)  $94.55  969
+46221  Ligation of hemorrhoid(s)  $688.80  360
+46230 26 Midlevel Removal of anal tags  $152.20  969
+46230 26 Removal of anal tags  $179.55  969
+46230  Removal of anal tags  $624.75  360
+46250 26 Hemorrhoidectomy  $168.00  969
+46250 26 Midlevel Hemorrhoidectomy  $142.95  969
+46250  Hemorrhoidectomy  $1,128.75  360
+46255 26 Hemorrhoidectomy  $297.15  969
+46255 26 Midlevel Hemorrhoidectomy  $252.80  969
+46255  Remove int/ext hem 1 group  $1,271.55  360
+46257 26 Midlevel Remove hemorrhoids & fissure  $287.55  969
+46257 26 Remove hemorrhoids & fissure  $338.10  969
+46257  Remove hemorrhoids & fissure  $1,512.00  360
+46258 26 Midlevel Remove hemorrhoids & fistula  $323.20  969
+46258 26 Remove hemorrhoids & fistula  $380.10  969
+46258  Remove hemorrhoids & fistula  $1,671.60  360
+46260 26 Midlevel Hemorrhoidectomy  $357.45  969
+46260 26 Hemorrhoidectomy  $421.05  969
+46260  Hemorrhoidectomy  $1,702.05  360
+46261 26 Remove hemorrhoids & fissure  $434.70  969
+46261 26 Midlevel Remove hemorrhoids & fissure  $369.05  969
+46261  Remove hemorrhoids & fissure  $1,886.85  360
+46262 26 Midlevel Remove hemorrhoids & fistula  $416.75  969
+46262 26 Remove hemorrhoids & fistula  $490.35  969
+46262  Remove hemorrhoids & fistula  $1,988.70  360
+46270 26 Midlevel Removal of anal fistula  $430.70  969
+46270 26 Removal of anal fistula  $507.15  969
+46270  Remove anal fist subq  $1,400.70  360
+46275 26 Midlevel Removal of anal fistula  $289.55  969
+46275 26 Removal of anal fistula  $340.20  969
+46275  Removal of anal fistula  $1,482.60  360
+46280 26 Midlevel Removal of anal fistula  $312.40  969
+46280 26 Removal of anal fistula  $367.50  969
+46280  Remove anal fist complex  $1,681.05  360
+46285 26 Midlevel Removal of anal fistula  $358.85  969
+46285 26 Removal of anal fistula  $422.10  969
+46285  Removal of anal fistula  $1,473.15  360
+46288 26 Midlevel Repair anal fistula  $303.45  969
+46288 26 Repair anal fistula  $357.00  969
+46288  Repair anal fistula  $1,963.50  360
+46320 26 Midlevel Removal of hemorrhoid clot  $424.05  969
+46320 26 Removal of hemorrhoid clot  $498.75  969
+46320  Removal of hemorrhoid clot  $401.10  360
+46500 26 Injection into hemorrhoid(s)  $107.10  969
+46500 26 Midlevel Injection into hemorrhoid(s)  $91.15  969
+46500  Injection into hemorrhoid(s)  $466.20  360
+46505  Chemodenervation anal musc  $866.25  360
+46600 26 Diagnostic anoscopy  $121.80  983
+46600 26 Midlevel Diagnostic anoscopy  $103.95  969
+46600  Diagnostic anoscopy  $145.95  510
+46604 26 Midlevel Anoscopy and dilation  $31.30  969
+46604 26 Anoscopy and dilation  $36.75  969
+46604  Anoscopy and dilation  $240.45  360
+46606 26 Anoscopy and biopsy  $81.90  969
+46606 26 Midlevel Anoscopy and biopsy  $69.60  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+46606  Anoscopy and biopsy  $278.25  360
+46608 26 Midlevel Anoscopy, remove for body  $45.95  969
+46608 26 Anoscopy, remove for body  $53.55  969
+46608  Anoscopy, remove for body  $291.90  360
+46610 26 Anoscopy, remove lesion  $92.40  969
+46610 26 Midlevel Anoscopy, remove lesion  $78.30  969
+46610  Anoscopy, remove lesion  $294.00  360
+46611 26 Anoscopy  $84.00  969
+46611 26 Midlevel Anoscopy  $71.55  969
+46611  Anoscopy  $299.25  360
+46612 26 Midlevel Anoscopy, remove lesions  $93.90  969
+46612 26 Anoscopy, remove lesions  $110.25  969
+46612  Anoscopy, remove lesions  $344.40  360
+46614 26 Midlevel Anoscopy, control bleeding  $121.50  969
+46614 26 Anoscopy, control bleeding  $142.80  969
+46614  Anoscopy, control bleeding  $236.25  360
+46615 26 Midlevel Anoscopy  $103.40  969
+46615 26 Anoscopy  $121.80  969
+46615  Anoscopy  $342.30  360
+46700 26 Repair of anal stricture  $160.65  969
+46700 26 Midlevel Repair of anal stricture  $136.75  969
+46700  Repair of anal stricture  $2,346.75  360
+46705 26 Repair of anal stricture  $603.75  969
+46705 26 Midlevel Repair of anal stricture  $513.05  969
+46705  Repair of anal stricture  $1,839.60  360
+46706 26 Midlevel Repr of anal fistula w/glue  $409.30  969
+46706 26 Repr of anal fistula w/glue  $481.95  969
+46706  Repr of anal fistula w/glue  $601.65  360
+46754 26 Removal of suture from anus  $160.65  969
+46754 26 Midlevel Removal of suture from anus  $136.65  969
+46754  Removal of suture from anus  $832.65  360
+46900 26 Midlevel Destruction, anal lesion(s)  $169.70  969
+46900 26 Destruction, anal lesion(s)  $199.50  969
+46900  Destruction, anal lesion(s)  $500.85  360
+46910 26 Destruction, anal lesion(s)  $137.55  969
+46910 26 Midlevel Destruction, anal lesion(s)  $116.75  969
+46910  Destruction anal lesion(s)  $488.25  360
+46916 26 Cryosurgery, anal lesion(s)  $128.10  969
+46916 26 Midlevel Cryosurgery, anal lesion(s)  $109.10  969
+46916  Cryosurgery, anal lesion(s)  $528.15  360
+46917 26 Laser surgery, anal lesions  $141.75  969
+46917 26 Midlevel Laser surgery, anal lesions  $120.70  969
+46917  Laser surgery, anal lesions  $485.10  360
+46922 26 Excision of anal lesion(s)  $131.25  969
+46922 26 Midlevel Excision of anal lesion(s)  $111.25  969
+46922  Excision of anal lesion(s)  $488.25  360
+46924 26 Midlevel Destruction, anal lesion(s)  $109.95  969
+46924 26 Destruction, anal lesion(s)  $129.15  969
+46924  Destruction, anal lesion(s)  $669.90  360
+46930  Destroy internal hemorrhoids  $543.90  360
+46940 26 Midlevel Treatment of anal fissure  $151.85  969
+46940 26 Treatment of anal fissure  $178.50  969
+46940  Treatment of anal fissure  $531.30  360
+46942 26 Treatment of anal fissure  $145.95  969
+46942 26 Midlevel Treatment of anal fissure  $124.10  969
+46942  Treatment of anal fissure  $474.60  360
+46945 26 Midlevel Ligation of hemorrhoids  $110.90  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+46945 26 Ligation of hemorrhoids  $130.20  969
+46945  Ligation of hemorrhoids  $812.70  360
+46945 26 INT HRHC BY LIGATION SINGLE HROID W/ O
+IMG GDN
+$1,088.22 960
+46946 26 Midlevel Ligation of hemorrhoids  $176.60  969
+46946 26 Ligation of hemorrhoids  $207.90  969
+46946  Ligation of hemorrhoids  $813.75  360
+46947 26 Hemorrhoidopexy by stapling  $221.55  969
+46947 26 Midlevel Hemorrhoidopexy by stapling  $188.30  969
+46947  Hemorrhoidopexy by stapling  $1,377.60  360
+46999  Anus surgery procedure  $1,419.95  360
+47000 26 Midlevel Needle biopsy of liver  $308.35  969
+47000 26 Needle biopsy of liver  $362.25  969
+47000  Needle biopsy of liver  $372.75  360
+47001 26 Midlevel Needle biopsy, liver add-on  $88.90  969
+47001 26 Needle biopsy, liver add-on  $105.00  969
+47001  Needle biopsy, liver add-on  $373.80  360
+47010 26 Midlevel Open drainage, liver lesion  $92.15  969
+47010 26 Open drainage, liver lesion  $108.15  969
+47010  Open drainage, liver lesion  $4,322.85  360
+47015 26 Midlevel Inject/aspirate liver cyst  $998.40  969
+47015 26 Inject/aspirate liver cyst  $1,174.95  969
+47015  Inject/aspirate liver cyst  $4,185.30  360
+47100 26 Midlevel Wedge biopsy of liver  $939.90  969
+47100 26 Wedge biopsy of liver  $1,105.65  969
+47100  Wedge biopsy of liver  $3,039.75  360
+47120 26 Midlevel Partial removal of liver  $694.40  969
+47120 26 Partial removal of liver  $816.90  969
+47120  Partial removal of liver  $8,372.70  360
+47490 26 Incision of gallbladder  $2,311.05  969
+47490 26 Midlevel Incision of gallbladder  $1,964.45  969
+47490  Incision of gallbladder  $1,257.90  360
+47531  INJECTION FOR CHOLANGIOGRAM EXISTING
+ACC
+ $81.90  360
+47532  INJECTION FOR CHOLANGIOGRAM NEW
+ACCESS
+ $289.80  360
+47533  PLMT BILIARY DRAINAGE CATH  $5,822.30  360
+47534  PLMT BILIARY DRAINAGE CATH  $5,822.30  360
+47534 26 PRQ PLMT BILIARY DRG CATH W/IMG GID
+RS&I INT-EXT
+$1,068.30 960
+47535  CONVERSION EXT BIL DRG CATH  $5,822.30  360
+47536  EXCHANGE BILIARY DRG CATH  $5,822.30  360
+47536 26 EXCHANGE BILIARY DRG CATH $384.78 960
+47537  REMOVAL BILIARY DRG CATH  $1,487.00  360
+47538  PERQ PLMT BILE DUCT STENT  $8,977.35  360
+47539  PERQ PLMT BILE DUCT STENT  $8,977.35  360
+47540  PERQ PLMT BILE DUCT STENT  $8,977.35  360
+47542 26 BALLOON DILAT BILIARY DUCT/AMPULLA
+PRO EACH DUCT
+$559.58
+47544  REMOVAL DUCT GLBLDR CALCULI  $381.15  360
+47544 26 REMOVAL BI LIARY DUCT &/GLBLDR
+CALCULI PERO RS&I
+$642.99
+47550 26 Midlevel Bile duct endoscopy add-on  $480.70  969
+47550 26 Bile duct endoscopy add-on  $565.95  969
+47550  Bile duct endoscopy add-on  $598.50  360
+47552 26 Biliary endoscopy thru skin  $172.20  969
+47552 26 Midlevel Biliary endoscopy thru skin  $146.20  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+47552  Biliary endoscopy thru skin  $1,153.95  360
+47553 26 Biliary endoscopy thru skin  $348.60  969
+47553 26 Midlevel Biliary endoscopy thru skin  $296.10  969
+47553  Biliary endoscopy thru skin  $1,153.95  360
+47554 26 Biliary endoscopy thru skin  $345.45  969
+47554 26 Midlevel Biliary endoscopy thru skin  $293.25  969
+47554  Biliary endoscopy thru skin  $1,789.20  360
+47555 26 Biliary endoscopy thru skin  $523.95  969
+47555 26 Midlevel Biliary endoscopy thru skin  $445.45  969
+47555  Biliary endoscopy thru skin  $1,367.10  360
+47556 26 Midlevel Biliary endoscopy thru skin  $349.80  969
+47556 26 Biliary endoscopy thru skin  $411.60  969
+47556  Biliary endoscopy thru skin  $1,548.75  360
+47562 26 Laparoscopic cholecystectomy  $465.15  969
+47562 26 Midlevel Laparoscopic cholecystectomy  $395.15  969
+47562  Laparoscopic cholecystectomy  $2,703.75  360
+47563 26 Midlevel Laparo cholecystectomy/graph  $614.15  969
+47563 26 Laparo cholecystectomy/graph  $722.40  969
+47563  Laparo cholecystectomy/graph  $2,589.30  360
+47564 26 Midlevel Laparo cholecystectomy/explr  $637.50  969
+47564 26 Laparo cholecystectomy/explr  $749.70  969
+47564  Laparo cholecystectomy/explr  $3,946.95  360
+47570 26 Midlevel Laparo cholecystoenterostomy  $739.00  969
+47570 26 Laparo cholecystoenterostomy  $869.40  969
+47570  Laparo cholecystoenterostomy  $2,796.15  360
+47579  Laparoscope proc, biliary  $8,977.35  360
+47600 26 Removal of gallbladder  $773.85  969
+47600 26 Midlevel Removal of gallbladder  $658.15  969
+47600  Removal of gallbladder  $3,902.85  360
+47605 26 Removal of gallbladder  $1,012.20  969
+47605 26 Midlevel Removal of gallbladder  $860.10  969
+47605  Removal of gallbladder  $3,543.75  360
+47610 26 Midlevel Removal of gallbladder  $820.65  969
+47610 26 Removal of gallbladder  $964.95  969
+47610  Removal of gallbladder  $4,526.55  360
+47612 26 Midlevel Removal of gallbladder  $1,049.55  969
+47612 26 Removal of gallbladder  $1,234.80  969
+47612  Removal of gallbladder  $4,572.75  360
+47620 26 Removal of gallbladder  $1,244.25  969
+47620 26 Midlevel Removal of gallbladder  $1,057.35  969
+47620  Removal of gallbladder  $4,944.45  360
+47700 26 Midlevel Exploration of bile ducts  $1,148.30  969
+47700 26 Exploration of bile ducts  $1,351.35  969
+47700  Exploration of bile ducts  $3,798.90  360
+47701 26 Bile duct revision  $1,030.05  969
+47701 26 Midlevel Bile duct revision  $875.30  969
+47701  Bile duct revision  $6,309.45  360
+47711 26 Midlevel Excision of bile duct tumor  $1,461.55  969
+47711 26 Excision of bile duct tumor  $1,719.90  969
+47711  Excision of bile duct tumor  $5,613.30  360
+47712 26 Midlevel Excision of bile duct tumor  $1,301.15  969
+47712 26 Excision of bile duct tumor  $1,530.90  969
+47712  Excision of bile duct tumor  $7,211.40  360
+47715 26 Midlevel Excision of bile duct cyst  $1,670.35  969
+47715 26 Excision of bile duct cyst  $1,965.60  969
+47715  Excision of bile duct cyst  $4,791.15  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+47760  ANAST XTRHEPATC BILIARY DUCTS & GI
+TRACT
+$6,762.66 960
+48102 26 Midlevel Needle biopsy, pancreas  $754.15  969
+48102 26 Needle biopsy, pancreas  $887.25  969
+48102  Needle biopsy, pancreas  $887.25  360
+48120 26 Removal of pancreas lesion  $3,975.30  969
+48120 26 Midlevel Removal of pancreas lesion  $3,379.00  969
+48120  Removal of pancreas lesion  $3,975.30  360
+48510 26 Midlevel Drain pancreatic pseudocyst  $3,314.75  969
+48510 26 Drain pancreatic pseudocyst  $3,899.70  969
+48510  Drain pancreatic pseudocyst  $3,899.70  360
+49000 26 Midlevel Exploration of abdomen  $2,367.80  969
+49000 26 Exploration of abdomen  $2,785.65  969
+49000  Exploration of abdomen  $2,785.65  360
+49002 26 Midlevel Reopening of abdomen  $3,200.50  969
+49002 26 Reopening of abdomen  $3,765.30  969
+49002  Reopening of abdomen  $3,765.30  360
+49010 26 Exploration behind abdomen  $3,413.55  969
+49010 26 Midlevel Exploration behind abdomen  $2,901.50  969
+49010  Exploration behind abdomen  $3,413.55  360
+49020 26 Midlevel Drain abdominal abscess  $4,879.30  969
+49020 26 Drain abdominal abscess  $5,740.35  969
+49020  Drain abdominal abscess  $5,740.35  360
+49040 26 Midlevel Drain, open, abdom abscess  $3,078.25  969
+49040 26 Drain, open, abdom abscess  $3,621.45  969
+49040  Drain, open, abdom abscess  $3,621.45  360
+49060 26 Midlevel Drain, open, retrop abscess  $3,389.70  969
+49060 26 Drain, open, retrop abscess  $3,987.90  969
+49060  Drain, open, retrop abscess  $3,987.90  360
+49062 26 Midlevel Drain to peritoneal cavity  $2,289.25  969
+49062 26 Drain to peritoneal cavity  $2,693.25  969
+49062  Drain to peritoneal cavity  $2,693.25  360
+49082  Abd paracentesis  $263.55  360
+49083  Abd paracentesis w/imaging  $365.65  360
+49083 26 ABDOM PARACENTESIS DX/THER
+W/IMAGING GUIDANCE
+$316.50 960
+49180 26 Biopsy, abdominal mass  $313.95  969
+49180 26 Midlevel Biopsy, abdominal mass  $266.85  969
+49180  Biopsy, abdominal mass  $313.95  360
+49203  EXC ABD TUM 5 CM OR LESS  $4,354.05  360
+49205 26 EXC/DESTRUCTION OPEN ABDOMINAL
+TUMORS >10.0 CM
+$5,417.13
+49250 26 Midlevel Excision of umbilicus  $80.20  969
+49250 26 Excision of umbilicus  $94.50  969
+49250  Excision of umbilicus  $5,822.30  360
+49255 26 Midlevel Removal of omentum  $2,430.30  969
+49255 26 Removal of omentum  $2,859.15  969
+49255  Removal of omentum  $2,859.15  360
+49320 26 Diag laparo separate proc  $1,186.50  969
+49320 26 Midlevel Diag laparo separate proc  $1,008.55  969
+49320  Diag laparo separate proc  $1,186.50  360
+49321 26 Laparoscopy, biopsy  $1,255.80  969
+49321 26 Midlevel Laparoscopy, biopsy  $1,067.45  969
+49321  Laparoscopy, biopsy  $1,255.80  360
+49322 26 Laparoscopy, aspiration  $1,347.15  969
+49322 26 Midlevel Laparoscopy, aspiration  $1,145.10  969
+49322  Laparoscopy, aspiration  $1,347.15  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+49323  Laparo drain lymphocele  $2,339.40  360
+49324  Lap insert tunnel ip cath  $1,429.05  360
+49325  Lap revision perm ip cath  $1,525.65  360
+49326  Lap w/omentopexy add-on  $684.60  360
+49327  Lap ins device for rt  $473.55  360
+49329  UNLISTED LAPAROSCOPY ABD PERIT
+OMENT
+ $8,977.35  360
+49400  Air injection into abdomen  $348.60  360
+49402  Remove foreign body adbomen  $3,084.90  360
+49405  IMAGE CATH FLUID COLXN VISC  $2,696.05  360
+49406  IMAGE CATH FLUID PERI/RETRO  $625.88  360
+49407 26 IMAGE FLUID COLLXN ORAINAG CATH
+TRANSRECNAGINAL
+$5,632.19
+49407 TC IMAGE FLUID COLLXN DRAINAG CATH
+TRANSRECNAGINAL
+$4,310.97
+49411  Ins mark abd/pel for rt perq  $705.60  360
+49412  Ins device for rt guide open  $294.00  360
+49418  Insert tun ip cath perc  $837.90  360
+49419  Insert tun ip cath w/port  $1,603.35  360
+49421  Ins tun ip cath for dial opn  $908.25  360
+49422  Remove tunneled ip cath  $1,389.15  360
+49422  REMOVAL TUNNELED INTRAPERITONEAL
+CATHETER
+$656.10 960
+49423  Exchange drainage catheter  $267.75  360
+49424  Assess cyst contrast inject  $142.80  360
+49425  Insert abdomen-venous drain  $2,737.35  360
+49426  Revise abdomen-venous shunt  $2,300.55  360
+49427  Injection abdominal shunt  $164.85  360
+49428  Ligation of shunt  $1,746.15  360
+49429  Removal of shunt  $1,617.00  360
+49435  Insert subq exten to ip cath  $436.80  360
+49436  Embedded ip cath exit-site  $673.05  360
+49440  Place gastrostomy tube perc  $825.30  360
+49441  Place duod/jej tube perc  $938.70  360
+49442  Place cecostomy tube perc  $788.55  360
+49446  Change g-tube to g-j perc  $601.65  360
+49450  Replace g/c tube perc  $244.65  360
+49451  Replace duod/jej tube perc  $338.10  360
+49452  Replace g-j tube perc  $519.75  360
+49460  Fix g/colon tube w/device  $177.45  360
+49465  Fluoro exam of g/colon tube  $111.30  360
+49491  Rpr hern preemie reduc  $2,779.35  360
+49492  Rpr ing hern premie blocked  $3,446.10  360
+49495  Rpr ing hernia baby reduc  $1,470.00  360
+49496  Rpr ing hernia baby blocked  $2,164.05  360
+49500 26 Rpr ing hernia, init, reduce  $1,476.30  969
+49500 26 Midlevel Rpr ing hernia, init, reduce  $1,254.85  969
+49500  RPR ING HERNIA INIT REDUCE 0.5-5 YRS  $1,476.30  360
+49501 26 Rpr ing hernia, init blocked  $2,178.75  969
+49501 26 Midlevel Rpr ing hernia, init blocked  $1,851.95  969
+49501  RPR ING HERNIA INIT BLOCKED 0.5-5 YRS  $2,178.75  360
+49505 26 Prp i/hern init reduc >5 yr  $1,874.25  969
+49505 26 Midlevel Prp i/hern init reduc >5 yr  $1,593.10  969
+49505  Prp i/hern init reduc >=5 yr  $1,874.25  360
+49507 26 Midlevel Prp i/hern init block >5 yr  $1,802.85  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+49507 26 Prp i/hern init block >5 yr  $2,121.00  969
+49507  Prp i/hern init block >=5 yr  $2,121.00  360
+49520 26 Rerepair ing hernia, reduce  $2,277.45  969
+49520 26 Midlevel Rerepair ing hernia, reduce  $1,935.85  969
+49520  Rerepair ing hernia, reduce  $2,277.45  360
+49521 26 Midlevel Rerepair ing hernia, blocked  $2,200.00  969
+49521 26 Rerepair ing hernia, blocked  $2,588.25  969
+49521  Rerepair ing hernia, blocked  $2,588.25  360
+49525 26 Repair ing hernia, sliding  $2,066.40  969
+49525 26 Midlevel Repair ing hernia, sliding  $1,756.45  969
+49525  Repair ing hernia, sliding  $2,066.40  360
+49540 26 Repair lumbar hernia  $2,423.40  969
+49540 26 Midlevel Repair lumbar hernia  $2,059.90  969
+49540  Repair lumbar hernia  $2,423.40  360
+49550 26 Midlevel Rpr rem hernia, init, reduce  $1,764.45  969
+49550 26 Rpr rem hernia, init, reduce  $2,075.85  969
+49550  Rpr rem hernia, init, reduce  $2,075.85  360
+49553 26 Rpr fem hernia, init blocked  $2,276.40  969
+49553 26 Midlevel Rpr fem hernia, init blocked  $1,934.95  969
+49553  Rpr fem hernia, init blocked  $2,276.40  360
+49555 26 Midlevel Rerepair fem hernia, reduce  $1,835.85  969
+49555 26 Rerepair fem hernia, reduce  $2,159.85  969
+49555  Rerepair fem hernia, reduce  $2,159.85  360
+49557 26 Midlevel Rerepair fem hernia, blocked  $2,216.95  969
+49557 26 Rerepair fem hernia, blocked  $2,608.20  969
+49557  Rerepair fem hernia, blocked  $2,608.20  360
+49560 26 Midlevel Rpr ventral hern init, reduc  $2,259.80  969
+49560 26 Rpr ventral hern init, reduc  $2,658.60  969
+49560  Rpr ventral hern init, reduc  $2,658.60  360
+49561 26 Midlevel Rpr ventral hern init, block  $2,851.55  969
+49561 26 Rpr ventral hern init, block  $3,354.75  969
+49561  Rpr ventral hern init block  $3,354.75  360
+49565 26 Midlevel Rerepair ventrl hern, reduce  $2,356.20  969
+49565 26 Rerepair ventrl hern, reduce  $2,772.00  969
+49565  Rerepair ventrl hern, reduce  $2,772.00  360
+49566 26 Midlevel Rerepair ventrl hern, block  $2,883.65  969
+49566 26 Rerepair ventrl hern, block  $3,392.55  969
+49566  Rerepair ventrl hern, block  $3,392.55  360
+49568 26 Hernia repair w/mesh  $969.15  969
+49568 26 Midlevel Hernia repair w/mesh  $823.80  969
+49568  Hernia repair w/mesh  $969.15  360
+49570 26 Midlevel Rpr epigastric hern, reduce  $1,275.40  969
+49570 26 Rpr epigastric hern, reduce  $1,500.45  969
+49570  Rpr epigastric hern, reduce  $1,500.45  360
+49572 26 Midlevel Rpr epigastric hern, blocked  $1,576.15  969
+49572 26 Rpr epigastric hern, blocked  $1,854.30  969
+49572  Rpr epigastric hern, blocked  $1,854.30  360
+49580 26 Rpr umbil hern, reduc < 5 yr  $1,194.90  969
+49580 26 Midlevel Rpr umbil hern, reduc < 5 yr  $1,015.65  969
+49580  Rpr umbil hern, reduc < 5 yr  $1,194.90  360
+49582 26 Midlevel Rpr umbil hern, block < 5 yr  $1,475.30  969
+49582 26 Rpr umbil hern, block < 5 yr  $1,735.65  969
+49582  Rpr umbil hern, block < 5 yr  $1,735.65  360
+49585 26 Midlevel Rpr umbil hern, reduc > 5 yr  $1,361.05  969
+49585 26 Rpr umbil hern, reduc > 5 yr  $1,601.25  969
+49585  Rpr umbil hern reduc >= 5 yr  $1,601.25  360
+49587 26 Midlevel Rpr umbil hern, block > 5 yr  $1,461.90  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+49587 26 Rpr umbil hern, block > 5 yr  $1,719.90  969
+49587  Rpr umbil hern block >=5 yrs  $1,719.90  360
+49590 26 Midlevel Repair spigelian hernia  $1,752.00  969
+49590 26 Repair spigelian hernia  $2,061.15  969
+49590  Repair spigelian hernia  $2,061.15  360
+49591 26 RPR AA HERNIA 1ST < 3 CM REDUCIBLE $999.93 960
+49593 26 RPR AA HERNIA 1ST 3-10 CM REDUCIBLE $1,637.67 960
+49600 26 Midlevel Repair umbilical lesion  $2,244.65  969
+49600 26 Repair umbilical lesion  $2,640.75  969
+49600  Repair umbilical lesion  $2,640.75  360
+49605 26 Midlevel Repair umbilical lesion  $15,204.65  969
+49605 26 Repair umbilical lesion  $17,887.80  969
+49605  Repair umbilical lesion  $17,887.80  360
+49606 26 Repair umbilical lesion  $4,087.65  969
+49606 26 Midlevel Repair umbilical lesion  $3,474.50  969
+49606  Repair umbilical lesion  $4,087.65  360
+49610 26 Midlevel Repair umbilical lesion  $2,109.00  969
+49610 26 Repair umbilical lesion  $2,481.15  969
+49610  Repair umbilical lesion  $2,481.15  360
+49611 26 Midlevel Repair umbilical lesion  $1,676.10  969
+49611 26 Repair umbilical lesion  $1,971.90  969
+49611  Repair umbilical lesion  $1,971.90  360
+49650 26 Laparo hernia repair initial  $1,541.40  969
+49650 26 Midlevel Laparo hernia repair initial  $1,310.20  969
+49650  Laparo hernia repair initial  $1,541.40  360
+49651 26 Midlevel Laparo hernia repair recur  $1,705.55  969
+49651 26 Laparo hernia repair recur  $2,006.55  969
+49651  Laparo hernia repair recur  $2,006.55  360
+49652  Lap vent/abd hernia repair  $2,485.35  360
+49653  Lap vent/abd hern proc comp  $3,104.85  360
+49654  Lap inc hernia repair  $2,823.45  360
+49655  Lap inc hern repair comp  $3,447.15  360
+49656  Lap inc hernia repair recur  $3,052.35  360
+49657  Lap inc hern recur comp  $4,383.75  360
+49659  Laparo proc, hernia repair  $8,977.35  360
+49900 26 Repair of abdominal wall  $2,943.15  969
+49900 26 Midlevel Repair of abdominal wall  $2,501.70  969
+49900  Repair of abdominal wall  $2,943.15  360
+49904 26 Omental flap, extra-abdom  $5,318.25  969
+49904 26 Midlevel Omental flap, extra-abdom  $4,520.50  969
+49904  Omental flap, extra-abdom  $5,318.25  360
+49905 26 Midlevel Omental flap, Intra-abdom  $1,086.15  969
+49905 26 Omental flap, Intra-abdom  $1,277.85  969
+49905  Omental flap, Intra-abdom  $1,277.85  360
+50020 26 RENAL ABSCESS OPEN DRAIN  $3,231.86  975
+50075 26 Midlevel Removal of kidney stone  $4,541.05  969
+50075 26 Removal of kidney stone  $5,342.40  969
+50075  Removal of kidney stone  $5,342.40  360
+50080 26 Removal of kidney stone  $3,189.90  969
+50080 26 Midlevel Removal of kidney stone  $2,711.40  969
+50080  Removal of kidney stone <=2 cm  $3,189.90  360
+50081 26 Midlevel Removal of kidney stone  $3,979.65  969
+50081 26 Removal of kidney stone  $4,681.95  969
+50081  Removal of kidney stone >2 cm  $4,681.95  360
+50200  RENAL BIOPSY PERQ  $463.65  360
+50382 26 Change ureter stent, percut  $1,003.80  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+50382 26 Midlevel Change ureter stent, percut  $853.25  969
+50382  Change ureter stent, percut  $1,003.80  360
+50384 26 Midlevel Remove ureter stent, percut  $776.50  969
+50384 26 Remove ureter stent, percut  $913.50  969
+50384  Remove ureter stent, percut  $913.50  360
+50385  Change stent via transureth  $855.75  360
+50386  Remove stent via transureth  $646.80  360
+50387 26 Midlevel Change ext/int ureter stent  $308.80  969
+50387 26 Change ext/int ureter stent  $363.30  969
+50387  Change ext/int ureter stent  $363.30  360
+50389 26 Midlevel Remove renal tube w/fluoro  $169.60  969
+50389 26 Remove renal tube w/fluoro  $199.50  969
+50389  Remove renal tube w/fluoro  $199.50  360
+50390  Drainage of kidney lesion  $354.90  360
+50391  Instll rx agnt into rnal tub  $362.25  360
+50395 26 Create passage to kidney  $660.45  969
+50395 26 Midlevel Create passage to kidney  $561.40  969
+50395  Create passage to kidney  $660.45  360
+50396 26 Midlevel Measure kidney pressure  $363.25  969
+50396 26 Measure kidney pressure  $427.35  969
+50396  Measure kidney pressure  $427.35  360
+50432  PLMT NEPHROSTOMY CATHETER  $692.15  360
+50432 26 PLMT NEPHROSTOMY CATH PRQ NEW
+ACCESS RS&I
+$600.84
+50433  PLMT NEPHROURETERAL CATHETER  $3,391.35  360
+50434  CONVERT NEPHROSTOMY CATHETER  $3,391.35  360
+50435  EXCHANGE NEPHROSTOMY CATH  $3,391.35  360
+50541 26 Midlevel Laparo ablate renal cyst  $2,864.95  969
+50541 26 Laparo ablate renal cyst  $3,370.50  969
+50541  Laparo ablate renal cyst  $3,370.50  360
+50542 26 Midlevel Laparo ablate renal mass  $3,633.35  969
+50542 26 Laparo ablate renal mass  $4,274.55  969
+50542  Laparo ablate renal mass  $4,274.55  360
+50590 26 LITHOTRIPSY XTRCORP SHOCK WAVE $1,751.40 960
+50590 TC LITHOTRIPSY XTRCORP SHOCK WAVE $6,643.16 360
+50606  ENDOLUMINAL BX URTR RNL PLVS  $323.90  360
+50610 26 Midlevel Removal of ureter stone  $2,941.70  969
+50610 26 Removal of ureter stone  $3,460.80  969
+50610  Removal of ureter stone  $3,460.80  360
+50620 26 Midlevel Removal of ureter stone  $2,814.05  969
+50620 26 Removal of ureter stone  $3,310.65  969
+50620  Removal of ureter stone  $3,310.65  360
+50630 26 Removal of ureter stone  $3,258.15  969
+50630 26 Midlevel Removal of ureter stone  $2,769.45  969
+50630  Removal of ureter stone  $3,258.15  360
+50650 26 Removal of ureter  $3,793.65  969
+50650 26 Midlevel Removal of ureter  $3,224.60  969
+50650  Removal of ureter  $3,793.65  360
+50660 26 Midlevel Removal of ureter  $3,553.95  969
+50660 26 Removal of ureter  $4,181.10  969
+50660  Removal of ureter  $4,181.10  360
+50684 26 Midlevel Injection for ureter x-ray  $155.30  969
+50684 26 Injection for ureter x-ray  $182.70  969
+50684  Injection for ureter x-ray  $182.70  360
+50686  Measure ureter pressure  $334.95  360
+50688 26 Change of ureter tube/stent  $291.90  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+50688 26 Midlevel Change of ureter tube/stent  $248.10  969
+50688  Change of ureter tube/stent  $291.90  360
+50693  PLMT URETERAL STENT PRQ  $5,393.50  360
+50694  PLMT URETERAL STENT PRQ  $5,393.50  360
+50695  PLMT URETERAL STENT PRQ  $5,393.50  360
+50947 26 Midlevel Laparo new ureter/bladder  $4,297.40  969
+50947 26 Laparo new ureter/bladder  $5,055.75  969
+50947  Laparo new ureter/bladder  $5,055.75  360
+50948 26 Midlevel Laparo new ureter/bladder  $3,974.30  969
+50948 26 Laparo new ureter/bladder  $4,675.65  969
+50948  Laparo new ureter/bladder  $4,675.65  360
+50949  Laparoscope proc, ureter  $8,977.35  360
+50951 26 Midlevel Endoscopy of ureter  $958.55  969
+50951 26 Endoscopy of ureter  $1,127.70  969
+50951  Endoscopy of ureter  $1,127.70  360
+50953 26 Endoscopy of ureter  $1,247.40  969
+50953 26 Midlevel Endoscopy of ureter  $1,060.30  969
+50953  Endoscopy of ureter  $1,247.40  360
+50955 26 Ureter endoscopy & biopsy  $1,342.95  969
+50955 26 Midlevel Ureter endoscopy & biopsy  $1,141.50  969
+50955  Ureter endoscopy & biopsy  $1,342.95  360
+50957 26 Midlevel Ureter endoscopy & treatment  $1,104.90  969
+50957 26 Ureter endoscopy & treatment  $1,299.90  969
+50957  Ureter endoscopy & treatment  $1,299.90  360
+50961 26 Midlevel Ureter endoscopy & treatment  $991.55  969
+50961 26 Ureter endoscopy & treatment  $1,166.55  969
+50961  Ureter endoscopy & treatment  $1,166.55  360
+50970 26 Midlevel Ureter endoscopy  $1,156.70  969
+50970 26 Ureter endoscopy  $1,360.80  969
+
+[Rows 9001-10000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+50970  Ureter endoscopy  $1,360.80  360
+50972 26 Ureter endoscopy & catheter  $1,315.65  969
+50972 26 Midlevel Ureter endoscopy & catheter  $1,118.30  969
+50972  Ureter endoscopy & catheter  $1,315.65  360
+50974 26 Ureter endoscopy & biopsy  $1,736.70  969
+50974 26 Midlevel Ureter endoscopy & biopsy  $1,476.20  969
+50974  Ureter endoscopy & biopsy  $1,736.70  360
+50976 26 Ureter endoscopy & treatment  $1,711.50  969
+50976 26 Midlevel Ureter endoscopy & treatment  $1,454.80  969
+50976  Ureter endoscopy & treatment  $1,711.50  360
+50980 26 Midlevel Ureter endoscopy & treatment  $1,112.05  969
+50980 26 Ureter endoscopy & treatment  $1,308.30  969
+50980  Ureter endoscopy & treatment  $1,308.30  360
+51020 26 Incise & treat bladder  $1,722.00  969
+51020 26 Midlevel Incise & treat bladder  $1,463.70  969
+51020  Incise & treat bladder  $1,722.00  360
+51030 26 Midlevel Incise & treat bladder  $1,445.85  969
+51030 26 Incise & treat bladder  $1,701.00  969
+51030  Incise & treat bladder  $1,701.00  360
+51040 26 Incise & drain bladder  $1,063.65  969
+51040 26 Midlevel Incise & drain bladder  $904.10  969
+51040  Incise & drain bladder  $1,063.65  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+51045 26 Incise bladder/drain ureter  $1,794.45  969
+51045 26 Midlevel Incise bladder/drain ureter  $1,525.30  969
+51045  Incise bladder/drain ureter  $1,794.45  360
+51050 26 Midlevel Removal of bladder stone  $1,472.65  969
+51050 26 Removal of bladder stone  $1,732.50  969
+51050  Removal of bladder stone  $1,732.50  360
+51060 26 Removal of ureter stone  $2,131.50  969
+51060 26 Midlevel Removal of ureter stone  $1,811.80  969
+51060  Removal of ureter stone  $2,131.50  360
+51065 26 Midlevel Remove ureter calculus  $1,801.95  969
+51065 26 Remove ureter calculus  $2,119.95  969
+51065  Remove ureter calculus  $2,119.95  360
+51080 26 Drainage of bladder abscess  $1,494.15  969
+51080 26 Midlevel Drainage of bladder abscess  $1,270.05  969
+51080  Drainage of bladder abscess  $1,494.15  360
+51100  Drain bladder by needle  $142.80  360
+51101  Drain bladder by trocar/cath  $193.20  360
+51102  Drain bl w/cath insertion  $536.55  360
+51500 26 Removal of bladder cyst  $2,454.90  969
+51500 26 Midlevel Removal of bladder cyst  $2,086.65  969
+51500  Removal of bladder cyst  $2,454.90  360
+51520 26 Removal of bladder lesion  $2,166.15  969
+51520 26 Midlevel Removal of bladder lesion  $1,841.25  969
+51520  Removal of bladder lesion  $2,166.15  360
+51600  INJ FOR CYSTOGRAM  $93.80  360
+51700 26 Irrigation of bladder  $161.70  969
+51700 26 Midlevel Irrigation of bladder  $137.45  969
+51700  Irrigation of bladder  $161.70  360
+51701 26 Insert bladder catheter  $99.75  983
+51701 26 Midlevel Insert bladder catheter  $84.80  969
+51701  Insert bladder catheter  $99.75  510
+51702 26 Insert temp bladder cath  $110.25  983
+51702 26 Midlevel Insert temp bladder cath  $93.70  969
+51702  Insert temp bladder cath  $110.25  510
+51703 26 Insert bladder cath, complex  $298.20  969
+51703 26 Midlevel Insert bladder cath, complex  $253.45  969
+51703  Insert bladder cath, complex  $298.20  360
+51705 26 Midlevel Change of bladder tube  $158.85  969
+51705 26 Change of bladder tube  $186.90  969
+51705  Change of bladder tube  $186.90  360
+51710 26 Midlevel Change of bladder tube  $242.75  969
+51710 26 Change of bladder tube  $285.60  969
+51710  Change of bladder tube  $285.60  360
+51715 26 Endoscopic injection/implant  $733.95  969
+51715 26 Midlevel Endoscopic injection/implant  $623.85  969
+51715  Endoscopic injection/implant  $733.95  360
+51720  Treatment of bladder lesion  $254.25  360
+51860  Repair of bladder wound  $2,484.45  360
+52000 26 Cystoscopy  $463.05  969
+52000 26 Midlevel Cystoscopy  $393.60  969
+52000  Cystoscopy  $463.05  360
+52001 26 Midlevel Cystoscopy, removal of clots  $896.05  969
+52001 26 Cystoscopy, removal of clots  $1,054.20  969
+52001  Cystoscopy, removal of clots  $1,054.20  360
+52005 26 Cystoscopy & ureter catheter  $488.25  969
+52005 26 Midlevel Cystoscopy & ureter catheter  $415.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+52005  Cystoscopy & ureter catheter  $488.25  360
+52007 26 Cystoscopy and biopsy  $609.00  969
+52007 26 Midlevel Cystoscopy and biopsy  $517.65  969
+52007  Cystoscopy and biopsy  $609.00  360
+52010 26 Cystoscopy & duct catheter  $603.75  969
+52010 26 Midlevel Cystoscopy & duct catheter  $513.20  969
+52010  Cystoscopy & duct catheter  $603.75  360
+52204 26 Midlevel Cystoscopy w/biopsy(s)  $441.80  969
+52204 26 Cystoscopy w/biopsy(s)  $519.75  969
+52204  Cystoscopy w/biopsy(s)  $519.75  360
+52214 26 Midlevel Cystoscopy and treatment  $631.90  969
+52214 26 Cystoscopy and treatment  $743.40  969
+52214  Cystoscopy and treatment  $743.40  360
+52224 26 Midlevel Cystoscopy and treatment  $528.35  969
+52224 26 Cystoscopy and treatment  $621.60  969
+52224  Cystoscopy and treatment < 0.5 cm  $621.60  360
+52234 26 Cystoscopy and treatment  $903.00  969
+52234 26 Midlevel Cystoscopy and treatment  $767.55  969
+52234  Cystoscopy and treatment 0.5-2 cm  $903.00  360
+52235 26 Midlevel Cystoscopy and treatment  $900.55  969
+52235 26 Cystoscopy and treatment  $1,059.45  969
+52235  CYSTO W FULG BLADDR TUMOR(S); 2.0 -
+5.0CM
+ $1,059.45  360
+52240 26 Cystoscopy and treatment  $1,850.10  969
+52240 26 Midlevel Cystoscopy and treatment  $1,572.60  969
+52240  Cystoscopy and treatment  $1,850.10  360
+52250 26 Midlevel Cystoscopy and radiotracer  $756.85  969
+52250 26 Cystoscopy and radiotracer  $890.40  969
+52250  Cystoscopy and radiotracer  $890.40  360
+52260 26 Cystoscopy and treatment  $771.75  969
+52260 26 Midlevel Cystoscopy and treatment  $656.00  969
+52260  Cystoscopy and treatment  $771.75  360
+52265 26 Cystoscopy and treatment  $601.65  969
+52265 26 Midlevel Cystoscopy and treatment  $511.40  969
+52265  Cystoscopy and treatment  $601.65  360
+52270 26 Cystoscopy & revise urethra  $667.80  969
+52270 26 Midlevel Cystoscopy & revise urethra  $567.65  969
+52270  Cystoscopy & revise urethra  $667.80  360
+52275 26 Midlevel Cystoscopy & revise urethra  $774.70  969
+52275 26 Cystoscopy & revise urethra  $911.40  969
+52275  Cystoscopy & revise urethra  $911.40  360
+52276 26 Midlevel Cystoscopy and treatment  $830.05  969
+52276 26 Cystoscopy and treatment  $976.50  969
+52276  Cystoscopy and treatment  $976.50  360
+52277 26 Cystoscopy and treatment  $1,195.95  969
+52277 26 Midlevel Cystoscopy and treatment  $1,016.55  969
+52277  Cystoscopy and treatment  $1,195.95  360
+52281 26 Cystoscopy and treatment  $561.75  969
+52281 26 Midlevel Cystoscopy and treatment  $477.50  969
+52281  Cystoscopy and treatment  $561.75  360
+52282 26 Cystoscopy, implant stent  $1,241.10  969
+52282 26 Midlevel Cystoscopy, implant stent  $1,054.95  969
+52282  Cystoscopy, implant stent  $1,241.10  360
+52283 26 Midlevel Cystoscopy and treatment  $627.45  969
+52283 26 Cystoscopy and treatment  $738.15  969
+52283  Cystoscopy and treatment  $738.15  360
+52285 26 Midlevel Cystoscopy and treatment  $612.25  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+52285 26 Cystoscopy and treatment  $720.30  969
+52285  Cystoscopy and treatment  $720.30  360
+52287  CYSTOSCOPY CHEMODENERVATION  $534.90  360
+52290 26 Midlevel Cystoscopy and treatment  $762.20  969
+52290 26 Cystoscopy and treatment  $896.70  969
+52290  Cystoscopy and treatment  $896.70  360
+52300 26 Cystoscopy and treatment  $1,045.80  969
+52300 26 Midlevel Cystoscopy and treatment  $888.95  969
+52300  Cystoscopy and treatment  $1,045.80  360
+52301 26 Midlevel Cystoscopy and treatment  $913.90  969
+52301 26 Cystoscopy and treatment  $1,075.20  969
+52301  Cystoscopy and treatment  $1,075.20  360
+52305 26 Midlevel Cystoscopy and treatment  $871.10  969
+52305 26 Cystoscopy and treatment  $1,024.80  969
+52305  Cystoscopy and treatment  $1,024.80  360
+52310 26 Midlevel Cystoscopy and treatment  $473.90  969
+52310 26 Cystoscopy and treatment  $557.55  969
+52310  Cystoscopy and treatment  $557.55  360
+52315 26 Midlevel Cystoscopy and treatment  $855.90  969
+52315 26 Cystoscopy and treatment  $1,006.95  969
+52315  Cystoscopy and treatment  $1,006.95  360
+52317 26 Midlevel Remove bladder stone  $1,084.40  969
+52317 26 Remove bladder stone  $1,275.75  969
+52317  Remove bladder stone <2.5 cm  $1,275.75  360
+52318 26 Midlevel Remove bladder stone  $1,478.00  969
+52318 26 Remove bladder stone  $1,738.80  969
+52318  Remove bladder stone >2.5 cm  $1,738.80  360
+52320 26 Cystoscopy and treatment  $904.05  969
+52320 26 Midlevel Cystoscopy and treatment  $768.45  969
+52320  Cystoscopy and treatment  $904.05  360
+52325 26 Cystoscopy, stone removal  $1,179.15  969
+52325 26 Midlevel Cystoscopy, stone removal  $1,002.30  969
+52325  Cystoscopy, stone removal  $1,179.15  360
+52327 26 Midlevel Cystoscopy, inject material  $820.20  969
+52327 26 Cystoscopy, inject material  $964.95  969
+52327  Cystoscopy, inject material  $964.95  360
+52330 26 Midlevel Cystoscopy and treatment  $823.80  969
+52330 26 Cystoscopy and treatment  $969.15  969
+52330  Cystoscopy and treatment  $969.15  360
+52332 26 Midlevel Cystoscopy and treatment  $485.50  969
+52332 26 Cystoscopy and treatment  $571.20  969
+52332  Cystoscopy and treatment  $571.20  360
+52334 26 Midlevel Create passage to kidney  $801.45  969
+52334 26 Create passage to kidney  $942.90  969
+52334  Create passage to kidney  $942.90  360
+52341 26 Cysto w/ureter stricture tx  $1,062.60  969
+52341 26 Midlevel Cysto w/ureter stricture tx  $903.20  969
+52341  Cysto w/ureter stricture tx  $1,062.60  360
+52342 26 Midlevel Cysto w/up stricture tx  $980.85  969
+52342 26 Cysto w/up stricture tx  $1,153.95  969
+52342  Cysto w/up stricture tx  $1,153.95  360
+52343 26 Midlevel Cysto w/renal stricture tx  $1,092.40  969
+52343 26 Cysto w/renal stricture tx  $1,285.20  969
+52343  Cysto w/renal stricture tx  $1,285.20  360
+52344 26 Cysto/uretero, stricture tx  $1,396.50  969
+52344 26 Midlevel Cysto/uretero, stricture tx  $1,187.05  969
+52344  Cysto/uretero, stricture tx  $1,396.50  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+52345 26 Cysto/uretero w/up stricture  $1,488.90  969
+52345 26 Midlevel Cysto/uretero w/up stricture  $1,265.55  969
+52345  Cysto/uretero w/up stricture  $1,488.90  360
+52346 26 Midlevel Cystouretero w/renal strict  $1,430.70  969
+52346 26 Cystouretero w/renal strict  $1,683.15  969
+52346  Cystouretero w/renal strict  $1,683.15  360
+52351 26 Midlevel Cystouretero & or pyeloscope  $979.95  969
+52351 26 Cystouretero & or pyeloscope  $1,152.90  969
+52351  Cystouretero & or pyeloscope  $1,152.90  360
+52352 26 Cystouretero w/stone remove  $1,354.50  969
+52352 26 Midlevel Cystouretero w/stone remove  $1,151.35  969
+52352  Cystouretero w/stone remove  $1,354.50  360
+52353 26 Midlevel Cystouretero w/lithotripsy  $1,320.90  969
+52353 26 Cystouretero w/lithotripsy  $1,554.00  969
+52353  Cystouretero w/lithotripsy  $1,554.00  360
+52354 26 Midlevel Cystouretero w/biopsy  $1,222.75  969
+52354 26 Cystouretero w/biopsy  $1,438.50  969
+52354  Cystouretero w/biopsy  $1,438.50  360
+52355 26 Midlevel Cystouretero w/excise tumor  $1,456.55  969
+52355 26 Cystouretero w/excise tumor  $1,713.60  969
+52355  Cystouretero w/excise tumor  $1,713.60  360
+52400 26 Cystouretero w/congen repr  $1,756.65  969
+52400 26 Midlevel Cystouretero w/congen repr  $1,493.15  969
+52400  Cystouretero w/congen repr  $1,756.65  360
+52402 26 Cystourethro cut ejacul duct  $978.60  969
+52402 26 Midlevel Cystourethro cut ejacul duct  $831.80  969
+52402  Cystourethro cut ejacul duct  $978.60  360
+52450 26 Midlevel Incision of prostate  $1,463.70  969
+52450 26 Incision of prostate  $1,722.00  969
+52450  Incision of prostate  $1,722.00  360
+52500 26 Midlevel Revision of bladder neck  $1,521.70  969
+52500 26 Revision of bladder neck  $1,790.25  969
+52500  Revision of bladder neck  $1,790.25  360
+52601 26 Midlevel Prostatectomy (TURP)  $2,618.60  969
+52601 26 Prostatectomy (TURP)  $3,080.70  969
+52601  Prostatectomy (TURP)  $3,080.70  360
+52630 26 Midlevel Remove prostate regrowth  $1,248.60  969
+52630 26 Remove prostate regrowth  $1,468.95  969
+52630  Remove prostate regrowth  $1,468.95  360
+52640 26 Relieve bladder contracture  $1,140.30  969
+52640 26 Midlevel Relieve bladder contracture  $969.25  969
+52640  Relieve bladder contracture  $1,140.30  360
+52647 26 Midlevel Laser surgery of prostate  $2,015.25  969
+52647 26 Laser surgery of prostate  $2,370.90  969
+52647  Laser surgery of prostate  $2,370.90  360
+52648 26 Midlevel Laser surgery of prostate  $2,150.95  969
+52648 26 Laser surgery of prostate  $2,530.50  969
+52648  Laser surgery of prostate  $2,530.50  360
+52649  Prostate laser enucleation  $3,056.55  360
+52700 26 Midlevel Drainage of prostate abscess  $1,379.80  969
+52700 26 Drainage of prostate abscess  $1,623.30  969
+52700  Drainage of prostate abscess  $1,623.30  360
+53000 26 Midlevel Incision of urethra  $464.10  969
+53000 26 Incision of urethra  $546.00  969
+53000  Incision of urethra  $546.00  360
+53010 26 Midlevel Incision of urethra  $918.40  969
+53010 26 Incision of urethra  $1,080.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+53010  Incision of urethra  $1,080.45  360
+53020 26 Midlevel Incision of urethra  $302.55  969
+53020 26 Incision of urethra  $355.95  969
+53020  Incision of urethra  $355.95  360
+53025 26 Incision of urethra  $248.85  969
+53025 26 Midlevel Incision of urethra  $211.50  969
+53025  Incision of urethra  $248.85  360
+53040 26 Drainage of urethra abscess  $1,437.45  969
+53040 26 Midlevel Drainage of urethra abscess  $1,221.85  969
+53040  Drainage of urethra abscess  $1,437.45  360
+53060 26 Drainage of urethra abscess  $617.40  969
+53060 26 Midlevel Drainage of urethra abscess  $524.80  969
+53060  Drainage of urethra abscess  $617.40  360
+53080 26 Drainage of urinary leakage  $1,555.05  969
+53080 26 Midlevel Drainage of urinary leakage  $1,321.80  969
+53080  Drainage of urinary leakage  $1,555.05  360
+53085 26 Midlevel Drainage of urinary leakage  $2,026.85  969
+53085 26 Drainage of urinary leakage  $2,384.55  969
+53085  Drainage of urinary leakage  $2,384.55  360
+53200 26 Biopsy of urethra  $519.75  969
+53200 26 Midlevel Biopsy of urethra  $441.80  969
+53200  Biopsy of urethra  $519.75  360
+53210 26 Removal of urethra  $2,836.05  969
+53210 26 Midlevel Removal of urethra  $2,410.65  969
+53210  Removal of urethra  $2,836.05  360
+53215 26 Removal of urethra  $3,400.95  969
+53215 26 Midlevel Removal of urethra  $2,890.80  969
+53215  Removal of urethra  $3,400.95  360
+53220 26 Midlevel Treatment of urethra lesion  $1,419.10  969
+53220 26 Treatment of urethra lesion  $1,669.50  969
+53220  Treatment of urethra lesion  $1,669.50  360
+53230 26 Removal of urethra lesion  $2,237.55  969
+53230 26 Midlevel Removal of urethra lesion  $1,901.90  969
+53230  Removal of urethra lesion  $2,237.55  360
+53235 26 Removal of urethra lesion  $2,322.60  969
+53235 26 Midlevel Removal of urethra lesion  $1,974.20  969
+53235  Removal of urethra lesion  $2,322.60  360
+53240 26 Surgery for urethra pouch  $1,560.30  969
+53240 26 Midlevel Surgery for urethra pouch  $1,326.25  969
+53240  Surgery for urethra pouch  $1,560.30  360
+53250 26 Midlevel Removal of urethra gland  $1,318.20  969
+53250 26 Removal of urethra gland  $1,550.85  969
+53250  Removal of urethra gland  $1,550.85  360
+53260 26 Midlevel Treatment of urethra lesion  $564.05  969
+53260 26 Treatment of urethra lesion  $663.60  969
+53260  Treatment of urethra lesion  $663.60  360
+53265 26 Midlevel Treatment of urethra lesion  $580.15  969
+53265 26 Treatment of urethra lesion  $682.50  969
+53265  Treatment of urethra lesion  $682.50  360
+53270 26 Removal of urethra gland  $694.05  969
+53270 26 Midlevel Removal of urethra gland  $589.95  969
+53270  Removal of urethra gland  $694.05  360
+53275 26 Midlevel Repair of urethra defect  $820.20  969
+53275 26 Repair of urethra defect  $964.95  969
+53275  Repair of urethra defect  $964.95  360
+53400 26 Revise urethra, stage 1  $2,946.30  969
+53400 26 Midlevel Revise urethra, stage 1  $2,504.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+53400  Revise urethra, stage 1  $2,946.30  360
+53405 26 Revise urethra, stage 2  $3,204.60  969
+53405 26 Midlevel Revise urethra, stage 2  $2,723.90  969
+53405  Revise urethra, stage 2  $3,204.60  360
+53410 26 Midlevel Reconstruction of urethra  $3,046.10  969
+53410 26 Reconstruction of urethra  $3,583.65  969
+53410  Reconstruction of urethra  $3,583.65  360
+53415 26 Midlevel Reconstruction of urethra  $3,523.60  969
+53415 26 Reconstruction of urethra  $4,145.40  969
+53415  Reconstruction of urethra  $4,145.40  360
+53420 26 Midlevel Reconstruct urethra, stage 1  $2,586.45  969
+53420 26 Reconstruct urethra, stage 1  $3,042.90  969
+53420  Reconstruct urethra, stage 1  $3,042.90  360
+53425 26 Reconstruct urethra, stage 2  $3,437.70  969
+53425 26 Midlevel Reconstruct urethra, stage 2  $2,922.05  969
+53425  Reconstruct urethra, stage 2  $3,437.70  360
+53430 26 Midlevel Reconstruction of urethra  $3,012.20  969
+53430 26 Reconstruction of urethra  $3,543.75  969
+53430  Reconstruction of urethra  $3,543.75  360
+53431 26 Reconstruct urethra/bladder  $4,224.15  969
+53431 26 Midlevel Reconstruct urethra/bladder  $3,590.55  969
+53431  Reconstruct urethra/bladder  $4,224.15  360
+53440 26 Midlevel Male sling procedure  $2,387.45  969
+53440 26 Male sling procedure  $2,808.75  969
+53440  Male sling procedure  $2,808.75  360
+53442 26 Midlevel Remove/revise male sling  $2,432.95  969
+53442 26 Remove/revise male sling  $2,862.30  969
+53442  Remove/revise male sling  $2,862.30  360
+53444 26 Insert tandem cuff  $2,907.45  969
+53444 26 Midlevel Insert tandem cuff  $2,471.35  969
+53444  Insert tandem cuff  $2,907.45  360
+53445 26 Midlevel Insert uro/ves nck sphincter  $2,383.85  969
+53445 26 Insert uro/ves nck sphincter  $2,804.55  969
+53445  Insert uro/ves nck sphincter  $2,804.55  360
+53446 26 Remove uro sphincter  $2,358.30  969
+53446 26 Midlevel Remove uro sphincter  $2,004.55  969
+53446  Remove uro sphincter  $2,358.30  360
+53447 26 Remove/replace ur sphincter  $2,968.35  969
+53447 26 Midlevel Remove/replace ur sphincter  $2,523.10  969
+53447  Remove/replace ur sphincter  $2,968.35  360
+53448 26 Midlevel Remov/replc ur sphinctr comp  $3,986.80  969
+53448 26 Remov/replc ur sphinctr comp  $4,690.35  969
+53448  Remov/replc ur sphinctr comp  $4,690.35  360
+53449 26 Repair uro sphincter  $2,245.95  969
+53449 26 Midlevel Repair uro sphincter  $1,909.05  969
+53449  Repair uro sphincter  $2,245.95  360
+53450 26 Midlevel Revision of urethra  $1,274.50  969
+53450 26 Revision of urethra  $1,499.40  969
+53450  Revision of urethra  $1,499.40  360
+53460 26 Revision of urethra  $1,676.85  969
+53460 26 Midlevel Revision of urethra  $1,425.30  969
+53460  Revision of urethra  $1,676.85  360
+53500 26 Urethrlys, transvag w/ scope  $2,759.40  969
+53500 26 Midlevel Urethrlys, transvag w/ scope  $2,345.50  969
+53500  Urethrlys, transvag w/ scope  $2,759.40  360
+53502 26 Midlevel Repair of urethra injury  $1,512.80  969
+53502 26 Repair of urethra injury  $1,779.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+53502  Repair of urethra injury  $1,779.75  360
+53505 26 Midlevel Repair of urethra injury  $1,515.45  969
+53505 26 Repair of urethra injury  $1,782.90  969
+53505  Repair of urethra injury  $1,782.90  360
+53510 26 Midlevel Repair of urethra injury  $1,967.05  969
+53510 26 Repair of urethra injury  $2,314.20  969
+53510  Repair of urethra injury  $2,314.20  360
+53515 26 Midlevel Repair of urethra injury  $2,474.00  969
+53515 26 Repair of urethra injury  $2,910.60  969
+53515  Repair of urethra injury  $2,910.60  360
+53520 26 Repair of urethra defect  $2,039.10  969
+53520 26 Midlevel Repair of urethra defect  $1,733.25  969
+53520  Repair of urethra defect  $2,039.10  360
+53600 26 Midlevel Dilate urethra stricture  $199.05  969
+53600 26 Dilate urethra stricture  $234.15  969
+53600  Dilate urethra stricture  $234.15  360
+53601 26 Dilate urethra stricture  $194.25  969
+53601 26 Midlevel Dilate urethra stricture  $165.10  969
+53601  Dilate urethra stricture  $194.25  360
+53605 26 Dilate urethra stricture  $235.20  969
+53605 26 Midlevel Dilate urethra stricture  $199.90  969
+53605  Dilate urethra stricture  $235.20  360
+53620 26 Dilate urethra stricture  $320.25  969
+53620 26 Midlevel Dilate urethra stricture  $272.20  969
+53620  Dilate urethra stricture  $320.25  360
+53621 26 Midlevel Dilate urethra stricture  $224.00  969
+53621 26 Dilate urethra stricture  $263.55  969
+53621  Dilate urethra stricture  $263.55  360
+53660 26 Midlevel Dilation of urethra  $129.40  969
+53660 26 Dilation of urethra  $152.25  969
+53660  Dilation of urethra  $152.25  360
+53661 26 Midlevel Dilation of urethra  $125.85  969
+53661 26 Dilation of urethra  $148.05  969
+53661  Dilation of urethra  $148.05  360
+53665 26 Midlevel Dilation of urethra  $119.60  969
+53665 26 Dilation of urethra  $140.70  969
+53665  Dilation of urethra  $140.70  360
+53850 26 Prostatic microwave thermotx  $2,083.20  969
+53850 26 Midlevel Prostatic microwave thermotx  $1,770.70  969
+53850  Prostatic microwave thermotx  $2,083.20  360
+53852 26 Prostatic rf thermotx  $2,280.60  969
+53852 26 Midlevel Prostatic rf thermotx  $1,938.50  969
+53852  Prostatic rf thermotx  $2,280.60  360
+53855  Insert prost urethral stent  $296.10  360
+53860  Transurethral rf treatment  $851.55  360
+53899  Urology surgery procedure  $459.05  360
+54000 26 Slitting of prepuce  $394.80  969
+54000 26 Midlevel Slitting of prepuce  $335.60  969
+54000  Slitting of prepuce  $394.80  360
+54001 26 Slitting of prepuce  $509.25  969
+54001 26 Midlevel Slitting of prepuce  $432.85  969
+54001  Slitting of prepuce  $509.25  360
+54015 26 Midlevel Drain penis lesion  $959.45  969
+54015 26 Drain penis lesion  $1,128.75  969
+54015  Drain penis lesion  $1,128.75  360
+54050 26 Midlevel Destruction, penis lesion(s)  $324.00  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+54050 26 Destruction, penis lesion(s)  $381.15  969
+54050  Destruction, penis lesion(s)  $381.15  360
+54055 26 Midlevel Destruction, penis lesion(s)  $286.50  969
+54055 26 Destruction, penis lesion(s)  $337.05  969
+54055  Destruction, penis lesion(s)  $337.05  360
+54056 26 Midlevel Cryosurgery, penis lesion(s)  $345.40  969
+54056 26 Cryosurgery, penis lesion(s)  $406.35  969
+54056  Cryosurgery, penis lesion(s)  $406.35  360
+54057 26 Midlevel Laser surg, penis lesion(s)  $292.75  969
+54057 26 Laser surg, penis lesion(s)  $344.40  969
+54057  Laser surg, penis lesion(s)  $344.40  360
+54060 26 Excision of penis lesion(s)  $478.80  969
+54060 26 Midlevel Excision of penis lesion(s)  $407.00  969
+54060  Excision of penis lesion(s)  $478.80  360
+54065 26 Midlevel Destruction, penis lesion(s)  $535.50  969
+54065 26 Destruction, penis lesion(s)  $630.00  969
+54065  Destruction, penis lesion(s)  $630.00  360
+54100 26 Midlevel Biopsy of penis  $393.60  969
+54100 26 Biopsy of penis  $463.05  969
+54100  Biopsy of penis  $463.05  360
+54105 26 Midlevel Biopsy of penis  $664.00  969
+54105 26 Biopsy of penis  $781.20  969
+54105  Biopsy of penis  $781.20  360
+54110 26 Midlevel Treatment of penis lesion  $1,943.85  969
+54110 26 Treatment of penis lesion  $2,286.90  969
+54110  Treatment of penis lesion  $2,286.90  360
+54150 26 Circumcision w/regionl block  $361.20  969
+54150 26 Midlevel Circumcision w/regionl block  $307.00  969
+54150  Circumcision w/regionl block  $361.20  723
+54160 26 Midlevel Circumcision, neonate  $448.05  969
+54160 26 Circumcision, neonate  $527.10  969
+54160  Circumcision, neonate <=28 days  $527.10  360
+54161 26 Midlevel Circum 28 days or older  $614.95  969
+54161 26 Circum 28 days or older  $723.45  969
+54161  Circum older than 28 days  $723.45  360
+54162 26 Lysis penil circumic lesion  $728.70  969
+54162 26 Midlevel Lysis penil circumic lesion  $619.40  969
+54162  Lysis penil circumic lesion  $728.70  360
+54163 26 Repair of circumcision  $804.30  969
+54163 26 Midlevel Repair of circumcision  $683.65  969
+54163  Repair of circumcision  $804.30  360
+54300  REVISION OF PENIS  $-    360
+54308 26 Reconstruction of urethra  $2,700.60  969
+54308 26 Midlevel Reconstruction of urethra  $2,295.50  969
+54308  Reconstruction of urethra <3 cm  $2,700.60  360
+54312 26 Midlevel Reconstruction of urethra  $2,557.90  969
+54312 26 Reconstruction of urethra  $3,009.30  969
+54312  Reconstruction of urethra >3 cm  $3,009.30  360
+54316 26 Midlevel Reconstruction of urethra  $3,199.60  969
+54316 26 Reconstruction of urethra  $3,764.25  969
+54316  Reconstruction of urethra  $3,764.25  360
+54318 26 Reconstruction of urethra  $2,571.45  969
+54318 26 Midlevel Reconstruction of urethra  $2,185.75  969
+54318  Reconstruction of urethra  $2,571.45  360
+54322 26 Reconstruction of urethra  $2,871.75  969
+54322 26 Midlevel Reconstruction of urethra  $2,441.00  969
+54322  Reconstruction of urethra  $2,871.75  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+54324 26 Midlevel Reconstruction of urethra  $3,026.45  969
+54324 26 Reconstruction of urethra  $3,560.55  969
+54324  Reconstruction of urethra  $3,560.55  360
+54326 26 Midlevel Reconstruction of urethra  $2,924.70  969
+54326 26 Reconstruction of urethra  $3,440.85  969
+54326  Reconstruction of urethra  $3,440.85  360
+54450 26 Preputial stretching  $210.00  969
+54450 26 Midlevel Preputial stretching  $178.50  969
+54450  Preputial stretching  $210.00  360
+54500 26 Biopsy of testis  $273.00  969
+54500 26 Midlevel Biopsy of testis  $232.05  969
+54500  Biopsy of testis  $273.00  360
+54505 26 Biopsy of testis  $771.75  969
+54505 26 Midlevel Biopsy of testis  $656.00  969
+54505  Biopsy of testis  $771.75  360
+54512 26 Excise lesion testis  $1,978.20  969
+54512 26 Midlevel Excise lesion testis  $1,681.45  969
+54512  Excise lesion testis  $1,978.20  360
+54520 26 Removal of testis  $1,201.20  969
+54520 26 Midlevel Removal of testis  $1,021.00  969
+54520  Removal of testis  $1,201.20  360
+54522 26 Orchiectomy, partial  $2,149.35  969
+54522 26 Midlevel Orchiectomy, partial  $1,826.95  969
+54522  Orchiectomy, partial  $2,149.35  360
+54530 26 Midlevel Removal of testis  $1,578.85  969
+54530 26 Removal of testis  $1,857.45  969
+54530  Removal of testis  $1,857.45  360
+54535 26 Midlevel Extensive testis surgery  $2,307.10  969
+54535 26 Extensive testis surgery  $2,714.25  969
+54535  Extensive testis surgery  $2,714.25  360
+54550 26 Midlevel Exploration for testis  $1,530.65  969
+54550 26 Exploration for testis  $1,800.75  969
+54550  Exploration for testis  $1,800.75  360
+54560 26 Exploration for testis  $2,638.65  969
+54560 26 Midlevel Exploration for testis  $2,242.85  969
+54560  Exploration for testis  $2,638.65  360
+54600 26 Reduce testis torsion  $1,659.00  969
+54600 26 Midlevel Reduce testis torsion  $1,410.15  969
+54600  Reduce testis torsion  $1,659.00  360
+54620 26 Suspension of testis  $1,101.45  969
+54620 26 Midlevel Suspension of testis  $936.25  969
+54620  Suspension of testis  $1,101.45  360
+54640 26 Midlevel Suspension of testis  $1,490.50  969
+54640 26 Suspension of testis  $1,753.50  969
+54640  Suspension of testis  $1,753.50  360
+54650 26 Midlevel Orchiopexy (Fowler-Stephens)  $2,209.85  969
+54650 26 Orchiopexy (Fowler-Stephens)  $2,599.80  969
+54650  Orchiopexy (Fowler-Stephens)  $2,599.80  360
+54660 26 Revision of testis  $1,306.20  969
+54660 26 Midlevel Revision of testis  $1,110.25  969
+54660  Revision of testis  $1,306.20  360
+54670 26 Repair testis injury  $1,484.70  969
+54670 26 Midlevel Repair testis injury  $1,262.00  969
+54670  Repair testis injury  $1,484.70  360
+54680 26 Midlevel Relocation of testis(es)  $2,441.90  969
+54680 26 Relocation of testis(es)  $2,872.80  969
+54680  Relocation of testis(es)  $2,872.80  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+54690 26 Laparoscopy, orchiectomy  $2,676.45  969
+54690 26 Midlevel Laparoscopy, orchiectomy  $2,275.00  969
+54690  Laparoscopy, orchiectomy  $2,676.45  360
+54692 26 Midlevel Laparoscopy, orchiopexy  $2,365.15  969
+54692 26 Laparoscopy, orchiopexy  $2,782.50  969
+54692  Laparoscopy, orchiopexy  $2,782.50  360
+54699  Laparoscope proc, testis  $8,977.35  360
+54700 26 Midlevel Drainage of scrotum  $666.70  969
+54700 26 Drainage of scrotum  $784.35  969
+54700  Drainage of scrotum  $784.35  360
+54800 26 Biopsy of epididymis  $478.80  969
+54800 26 Midlevel Biopsy of epididymis  $407.00  969
+54800  Biopsy of epididymis  $478.80  360
+54830 26 Remove epididymis lesion  $1,368.15  969
+54830 26 Midlevel Remove epididymis lesion  $1,162.95  969
+54830  Remove epididymis lesion  $1,368.15  360
+54840 26 Remove epididymis lesion  $1,180.20  969
+54840 26 Midlevel Remove epididymis lesion  $1,003.15  969
+54840  Remove epididymis lesion  $1,180.20  360
+54860 26 Removal of epididymis  $1,535.10  969
+54860 26 Midlevel Removal of epididymis  $1,304.85  969
+54860  Removal of epididymis  $1,535.10  360
+54861 26 Midlevel Removal of epididymis  $1,761.80  969
+54861 26 Removal of epididymis  $2,072.70  969
+54861  Removal of epididymis  $2,072.70  360
+54865 26 Midlevel Explore epididymis  $1,116.50  969
+54865 26 Explore epididymis  $1,313.55  969
+54865  Explore epididymis  $1,313.55  360
+54900 26 Fusion of spermatic ducts  $2,839.20  969
+54900 26 Midlevel Fusion of spermatic ducts  $2,413.30  969
+54900  Fusion of spermatic ducts  $2,839.20  360
+54901 26 Fusion of spermatic ducts  $3,812.55  969
+54901 26 Midlevel Fusion of spermatic ducts  $3,240.65  969
+54901  Fusion of spermatic ducts  $3,812.55  360
+55000 26 Drainage of hydrocele  $310.80  969
+55000 26 Midlevel Drainage of hydrocele  $264.20  969
+55000  Drainage of hydrocele  $310.80  360
+55040 26 Removal of hydrocele  $1,244.25  969
+55040 26 Midlevel Removal of hydrocele  $1,057.60  969
+55040  Removal of hydrocele  $1,244.25  360
+55041 26 Midlevel Removal of hydroceles  $1,591.35  969
+55041 26 Removal of hydroceles  $1,872.15  969
+55041  Removal of hydroceles  $1,872.15  360
+55060 26 Midlevel Repair of hydrocele  $1,187.05  969
+55060 26 Repair of hydrocele  $1,396.50  969
+55060  Repair of hydrocele  $1,396.50  360
+55100 26 Drainage of scrotum abscess  $611.10  969
+55100 26 Midlevel Drainage of scrotum abscess  $519.45  969
+55100  Drainage of scrotum abscess  $611.10  360
+55110 26 Midlevel Explore scrotum  $1,211.10  969
+55110 26 Explore scrotum  $1,424.85  969
+55110  Explore scrotum  $1,424.85  360
+55120 26 Removal of scrotum lesion  $1,318.80  969
+55120 26 Midlevel Removal of scrotum lesion  $1,121.00  969
+55120  Removal of scrotum lesion  $1,318.80  360
+55150 26 Removal of scrotum  $1,802.85  969
+55150 26 Midlevel Removal of scrotum  $1,532.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+55150  Removal of scrotum  $1,802.85  360
+55175 26 Revision of scrotum  $1,333.50  969
+55175 26 Midlevel Revision of scrotum  $1,133.50  969
+55175  Revision of scrotum  $1,333.50  360
+55180 26 Revision of scrotum  $2,546.25  969
+55180 26 Midlevel Revision of scrotum  $2,164.30  969
+55180  Revision of scrotum  $2,546.25  360
+55200 26 Midlevel Incision of sperm duct  $864.85  969
+55200 26 Incision of sperm duct  $1,017.45  969
+55200  Incision of sperm duct  $1,017.45  360
+55250 26 Midlevel Removal of sperm duct(s)  $708.65  969
+55250 26 Removal of sperm duct(s)  $833.70  969
+55250  Removal of sperm duct(s)  $833.70  360
+55300 26 Prepare, sperm duct x-ray  $678.30  969
+55300 26 Midlevel Prepare, sperm duct x-ray  $576.55  969
+55300  Prepare, sperm duct x-ray  $678.30  360
+55400 26 Repair of sperm duct  $1,830.15  969
+55400 26 Midlevel Repair of sperm duct  $1,555.65  969
+55400  Repair of sperm duct  $1,830.15  360
+55500 26 Midlevel Removal of hydrocele  $1,233.45  969
+55500 26 Removal of hydrocele  $1,451.10  969
+55500  Removal of hydrocele  $1,451.10  360
+55520 26 Removal of sperm cord lesion  $1,634.85  969
+55520 26 Midlevel Removal of sperm cord lesion  $1,389.60  969
+55520  Removal of sperm cord lesion  $1,634.85  360
+55530 26 Midlevel Revise spermatic cord veins  $1,104.90  969
+55530 26 Revise spermatic cord veins  $1,299.90  969
+55530  Revise spermatic cord veins  $1,299.90  360
+55535 26 Midlevel Revise spermatic cord veins  $1,337.85  969
+55535 26 Revise spermatic cord veins  $1,573.95  969
+55535  Revise spermatic cord veins  $1,573.95  360
+55540 26 Midlevel Revise hernia & sperm veins  $1,655.60  969
+55540 26 Revise hernia & sperm veins  $1,947.75  969
+55540  Revise hernia & sperm veins  $1,947.75  360
+55550 26 Laparo ligate spermatic vein  $1,561.35  969
+55550 26 Midlevel Laparo ligate spermatic vein  $1,327.15  969
+55550  Laparo ligate spermatic vein  $1,561.35  360
+55559  Laparo proc, spermatic cord  $8,977.35  360
+55700 26 Midlevel Biopsy of prostate  $432.85  969
+55700 26 Biopsy of prostate  $509.25  969
+55700  Biopsy of prostate  $509.25  360
+55705 26 Biopsy of prostate  $978.60  969
+55705 26 Midlevel Biopsy of prostate  $831.80  969
+55705  Biopsy of prostate  $978.60  360
+55720 26 Midlevel Drainage of prostate abscess  $1,405.70  969
+55720 26 Drainage of prostate abscess  $1,653.75  969
+55720  Drainage of prostate abscess  $1,653.75  360
+55725 26 Midlevel Drainage of prostate abscess  $1,844.80  969
+55725 26 Drainage of prostate abscess  $2,170.35  969
+55725  Drainage of prostate abscess  $2,170.35  360
+55801 26 Midlevel Removal of prostate  $3,397.75  969
+55801 26 Removal of prostate  $3,997.35  969
+55801  Removal of prostate  $3,997.35  360
+55810 26 Extensive prostate surgery  $4,825.80  969
+55810 26 Midlevel Extensive prostate surgery  $4,101.95  969
+55810  Extensive prostate surgery  $4,825.80  360
+55812 26 Extensive prostate surgery  $5,894.70  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+55812 26 Midlevel Extensive prostate surgery  $5,010.50  969
+55812  Extensive prostate surgery  $5,894.70  360
+55815 26 Extensive prostate surgery  $6,461.70  969
+55815 26 Midlevel Extensive prostate surgery  $5,492.45  969
+55815  Extensive prostate surgery  $6,461.70  360
+55821 26 Removal of prostate  $3,204.60  969
+55821 26 Midlevel Removal of prostate  $2,723.90  969
+55821  Removal of prostate 1-2 stages  $3,204.60  360
+55831 26 Midlevel Removal of prostate  $2,944.35  969
+55831 26 Removal of prostate  $3,463.95  969
+55831  Removal of prostate  $3,463.95  360
+55840 26 Extensive prostate surgery  $4,902.45  969
+55840 26 Midlevel Extensive prostate surgery  $4,167.10  969
+55840  Extensive prostate surgery  $4,902.45  360
+55842 26 Extensive prostate surgery  $5,252.10  969
+55842 26 Midlevel Extensive prostate surgery  $4,464.30  969
+55842  Extensive prostate surgery  $5,252.10  360
+55845 26 Midlevel Extensive prostate surgery  $5,095.30  969
+55845 26 Extensive prostate surgery  $5,994.45  969
+55845  Extensive prostate surgery  $5,994.45  360
+55860 26 Surgical exposure, prostate  $3,203.55  969
+55860 26 Midlevel Surgical exposure, prostate  $2,723.00  969
+55860  Surgical exposure, prostate  $3,203.55  360
+55862 26 Midlevel Extensive prostate surgery  $3,419.15  969
+55862 26 Extensive prostate surgery  $4,022.55  969
+55862  Extensive prostate surgery  $4,022.55  360
+55865 26 Midlevel Extensive prostate surgery  $4,158.15  969
+55865 26 Extensive prostate surgery  $4,891.95  969
+55865  Extensive prostate surgery  $4,891.95  360
+55866 26 Laparo radical prostatectomy  $6,355.65  969
+55866 26 Midlevel Laparo radical prostatectomy  $5,402.30  969
+55866  Laparo radical prostatectomy  $6,355.65  360
+55870 26 Midlevel Electroejaculation  $446.25  969
+55870 26 Electroejaculation  $525.00  969
+55870  Electroejaculation  $525.00  360
+55873 26 Cryoablate prostate  $2,941.05  969
+55873 26 Midlevel Cryoablate prostate  $2,499.90  969
+55873  Cryoablate prostate  $2,941.05  360
+55875 26 Midlevel Transperi needle place, pros  $2,372.25  969
+55875 26 Transperi needle place, pros  $2,790.90  969
+55875  Transperi needle place, pros  $2,790.90  360
+55876 26 Midlevel Place rt device/marker, pros  $704.30  969
+55876 26 Place rt device/marker, pros  $828.45  969
+55876  Place rt device/marker, pros  $2,373.35  360
+55920  Place needles pelvic for rt  $1,585.50  360
+56405 26 I & D of vulva/perineum  $400.05  969
+56405 26 Midlevel I & D of vulva/perineum  $340.05  969
+56405  I & D of vulva/perineum  $400.05  360
+56420 26 Drainage of gland abscess  $338.10  969
+56420 26 Midlevel Drainage of gland abscess  $287.40  969
+56420  Drainage of gland abscess  $338.10  360
+56440 26 Midlevel Surgery for vulva lesion  $573.90  969
+56440 26 Surgery for vulva lesion  $675.15  969
+56440  Surgery for vulva lesion  $675.15  360
+56441 26 Midlevel Lysis of labial lesion(s)  $432.85  969
+56441 26 Lysis of labial lesion(s)  $509.25  969
+56441  Lysis of labial lesion(s)  $509.25  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+56442 26 Midlevel Hymenotomy  $151.70  969
+56442 26 Hymenotomy  $178.50  969
+56442  Hymenotomy  $178.50  360
+56501 26 Midlevel Destroy, vulva lesions, sim  $359.70  969
+56501 26 Destroy, vulva lesions, sim  $423.15  969
+56501  Destroy, vulva lesions, sim  $423.15  360
+56515 26 Midlevel Destroy vulva lesion/s compl  $623.85  969
+56515 26 Destroy vulva lesion/s compl  $733.95  969
+56515  Destroy vulva lesion/s compl  $733.95  360
+56605 26 Biopsy of vulva/perineum  $222.60  969
+56605 26 Midlevel Biopsy of vulva/perineum  $189.20  969
+56605  BIOPSY OF VULVA/PERINEUM 1 LESION  $222.60  360
+56606 26 Biopsy of vulva/perineum  $108.15  969
+56606 26 Midlevel Biopsy of vulva/perineum  $91.95  969
+56606  Biopsy of vulva/perineum  $108.15  360
+56620 26 Midlevel Partial removal of vulva  $1,581.50  969
+56620 26 Partial removal of vulva  $1,860.60  969
+56620  Partial removal of vulva  $1,860.60  360
+56625 26 Complete removal of vulva  $2,226.00  969
+56625 26 Midlevel Complete removal of vulva  $1,892.10  969
+56625  Complete removal of vulva  $2,226.00  360
+56630  Extensive vulva surgery  $3,278.10  360
+56631  Extensive vulva surgery  $4,155.90  360
+56632  Extensive vulva surgery  $4,830.00  360
+56633  Extensive vulva surgery  $4,258.80  360
+56634  Extensive vulva surgery  $4,517.10  360
+56637  Extensive vulva surgery  $5,293.05  360
+56640  Extensive vulva surgery  $5,278.35  360
+56700  Partial removal of hymen  $693.00  360
+56740 26 Midlevel Remove vagina gland lesion  $933.55  969
+56740 26 Remove vagina gland lesion  $1,098.30  969
+56740  Remove vagina gland lesion  $1,098.30  360
+56800 26 Midlevel Repair of vagina  $755.05  969
+56800 26 Repair of vagina  $888.30  969
+56800  Repair of vagina  $888.30  360
+56805 26 Repair clitoris  $4,240.95  969
+56805 26 Midlevel Repair clitoris  $3,604.80  969
+56805  Repair clitoris  $4,240.95  360
+56810 26 Repair of perineum  $957.60  969
+56810 26 Midlevel Repair of perineum  $813.95  969
+56810  Repair of perineum  $957.60  360
+56820 26 Midlevel Exam of vulva w/scope  $267.75  969
+56820 26 Exam of vulva w/scope  $315.00  969
+56820  Exam of vulva w/scope  $315.00  360
+56821 26 Exam/biopsy of vulva w/scope  $423.15  969
+56821 26 Midlevel Exam/biopsy of vulva w/scope  $359.70  969
+56821  Exam/biopsy of vulva w/scope  $423.15  360
+57000 26 Exploration of vagina  $681.45  969
+57000 26 Midlevel Exploration of vagina  $579.25  969
+57000  Exploration of vagina  $681.45  360
+57010 26 Midlevel Drainage of pelvic abscess  $1,363.75  969
+57010 26 Drainage of pelvic abscess  $1,604.40  969
+57010  Drainage of pelvic abscess  $1,604.40  360
+57020 26 Midlevel Drainage of pelvic fluid  $257.05  969
+57020 26 Drainage of pelvic fluid  $302.40  969
+57020  Drainage of pelvic fluid  $302.40  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+57022 26 Midlevel I & d vaginal hematoma, pp  $526.60  969
+57022 26 I & d vaginal hematoma, pp  $619.50  969
+57022  I & D VAGINAL HEMATOMA PP  $619.50  360
+57023 26 Midlevel I & d vag hematoma, non-ob  $977.30  969
+57023 26 I & d vag hematoma, non-ob  $1,149.75  969
+57023  I & d vag hematoma, non-ob  $1,149.75  360
+57061 26 Midlevel Destroy vag lesions, simple  $307.90  969
+57061 26 Destroy vag lesions, simple  $362.25  969
+57061  Destroy vag lesions, simple  $362.25  360
+57065 26 Midlevel Destroy vag lesions, complex  $537.30  969
+57065 26 Destroy vag lesions, complex  $632.10  969
+57065  Destroy vag lesions, complex  $632.10  360
+57100 26 Biopsy of vagina  $242.55  969
+57100 26 Midlevel Biopsy of vagina  $206.15  969
+57100  Biopsy of vagina  $242.55  360
+57105 26 Biopsy of vagina  $462.00  969
+57105 26 Midlevel Biopsy of vagina  $392.70  969
+57105  Biopsy of vagina  $462.00  360
+57106 26 Midlevel Remove vagina wall, partial  $1,511.00  969
+57106 26 Remove vagina wall, partial  $1,777.65  969
+57106  Remove vagina wall, partial  $1,777.65  360
+57107 26 Remove vagina tissue, part  $5,180.70  969
+57107 26 Midlevel Remove vagina tissue, part  $4,403.60  969
+57107  Remove vagina tissue, part  $5,180.70  360
+57109 26 Vaginectomy partial w/nodes  $5,924.10  969
+57109 26 Midlevel Vaginectomy partial w/nodes  $5,035.50  969
+57109  Vaginectomy partial w/nodes  $5,924.10  360
+57130 26 Remove vagina lesion  $590.10  969
+57130 26 Midlevel Remove vagina lesion  $501.60  969
+57130  Remove vagina lesion  $590.10  360
+57135 26 Midlevel Remove vagina lesion  $540.85  969
+57135 26 Remove vagina lesion  $636.30  969
+57135  Remove vagina lesion  $636.30  360
+57150 26 Treat vagina infection  $108.15  969
+57150 26 Midlevel Treat vagina infection  $91.95  969
+57150  Treat vagina infection  $108.15  360
+57155 26 Midlevel Insert uteri tandems/ovoids  $862.15  969
+57155 26 Insert uteri tandems/ovoids  $1,014.30  969
+57155  Insert uteri tandems/ovoids  $1,014.30  360
+57156  Ins vag brachytx device  $514.50  360
+57160 26 Midlevel Insert pessary/other device  $148.15  969
+57160 26 Insert pessary/other device  $174.30  969
+57160  Insert pessary/other device  $174.30  360
+57170 26 Fitting of diaphragm/cap  $178.50  969
+57170 26 Midlevel Fitting of diaphragm/cap  $151.70  969
+57170  Diaphragm, cap fitting  $178.50  510
+57170  Fitting of diaphragm/cap  $178.50  360
+57180 26 Treat vaginal bleeding  $390.60  969
+57180 26 Midlevel Treat vaginal bleeding  $332.00  969
+57180  Treat vaginal bleeding  $390.60  360
+57200 26 Midlevel Repair of vagina  $933.55  969
+57200 26 Repair of vagina  $1,098.30  969
+57200  Repair of vagina  $1,098.30  360
+57210 26 Repair vagina/perineum  $1,350.30  969
+57210 26 Midlevel Repair vagina/perineum  $1,147.75  969
+57210  Repair vagina/perineum  $1,350.30  360
+57220 26 Midlevel Revision of urethra  $1,002.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+57220 26 Revision of urethra  $1,179.15  969
+57220  Revision of urethra  $1,179.15  360
+57230 26 Midlevel Repair of urethral lesion  $1,249.50  969
+57230 26 Repair of urethral lesion  $1,470.00  969
+57230  Repair of urethral lesion  $1,470.00  360
+57240 26 Midlevel Repair bladder & vagina  $2,082.20  969
+57240 26 Repair bladder & vagina  $2,449.65  969
+57240  Repair bladder & vagina  $2,449.65  360
+57250 26 Repair rectum & vagina  $2,481.15  969
+57250 26 Midlevel Repair rectum & vagina  $2,109.00  969
+57250  Repair rectum & vagina  $2,481.15  360
+57260 26 Repair of vagina  $3,058.65  969
+57260 26 Midlevel Repair of vagina  $2,599.85  969
+57260  Repair of vagina  $3,058.65  360
+57265 26 Midlevel Extensive repair of vagina  $2,855.10  969
+57265 26 Extensive repair of vagina  $3,358.95  969
+57265  Extensive repair of vagina  $3,358.95  360
+57267 26 Insert mesh/pelvic flr addon  $949.20  969
+57267 26 Midlevel Insert mesh/pelvic flr addon  $806.80  969
+57267  Insert mesh/pelvic flr addon  $949.20  360
+57268 26 Repair of bowel bulge  $1,779.75  969
+57268 26 Midlevel Repair of bowel bulge  $1,512.80  969
+57268  Repair of bowel bulge  $1,779.75  360
+57270 26 Midlevel Repair of bowel pouch  $2,503.45  969
+57270 26 Repair of bowel pouch  $2,945.25  969
+57270  Repair of bowel pouch  $2,945.25  360
+57280 26 Suspension of vagina  $3,517.50  969
+57280 26 Midlevel Suspension of vagina  $2,989.90  969
+57280  Suspension of vagina  $3,517.50  360
+57282 26 Colpopexy, extraperitoneal  $1,846.95  969
+57282 26 Midlevel Colpopexy, extraperitoneal  $1,569.90  969
+57282  Colpopexy, extraperitoneal  $1,846.95  360
+57283 26 Midlevel Colpopexy, intraperitoneal  $2,165.20  969
+57283 26 Colpopexy, intraperitoneal  $2,547.30  969
+57283  Colpopexy, intraperitoneal  $2,547.30  360
+57284 26 Repair paravaginal defect  $3,012.45  969
+57284 26 Midlevel Repair paravaginal defect  $2,560.60  969
+57284  Repair paravaginal defect  $3,012.45  360
+57285  Repair paravag defect vag  $2,484.30  360
+57287 26 Midlevel Revise/remove sling repair  $2,127.70  969
+57287 26 Revise/remove sling repair  $2,503.20  969
+57287  Revise/remove sling repair  $2,503.20  360
+57288 26 Repair bladder defect  $2,617.65  969
+57288 26 Midlevel Repair bladder defect  $2,225.00  969
+57288  Repair bladder defect  $2,617.65  360
+57289 26 Repair bladder & vagina  $2,642.85  969
+57289 26 Midlevel Repair bladder & vagina  $2,246.40  969
+57289  Repair bladder & vagina  $2,642.85  360
+57291 26 Construction of vagina  $2,263.80  969
+57291 26 Midlevel Construction of vagina  $1,924.25  969
+57291  Construction of vagina  $2,263.80  360
+57292 26 Midlevel Construct vagina with graft  $2,575.75  969
+57292 26 Construct vagina with graft  $3,030.30  969
+57292  Construct vagina with graft  $3,030.30  360
+57307  Fistula repair & colostomy  $3,854.55  360
+57308  Fistula repair transperine  $2,363.55  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+57310 26 Repair urethrovaginal lesion  $1,678.95  969
+57310 26 Midlevel Repair urethrovaginal lesion  $1,427.10  969
+57310  Repair urethrovaginal lesion  $1,678.95  360
+57311 26 Repair urethrovaginal lesion  $1,909.95  969
+57311 26 Midlevel Repair urethrovaginal lesion  $1,623.45  969
+57311  Repair urethrovaginal lesion  $1,909.95  360
+57320 26 Midlevel Repair bladder-vagina lesion  $1,659.15  969
+57320 26 Repair bladder-vagina lesion  $1,951.95  969
+57320  Repair bladder-vagina lesion  $1,951.95  360
+57330 26 Repair bladder-vagina lesion  $2,690.10  969
+57330 26 Midlevel Repair bladder-vagina lesion  $2,286.60  969
+57330  Repair bladder-vagina lesion  $2,690.10  360
+57335 26 Repair vagina  $4,153.80  969
+57335 26 Midlevel Repair vagina  $3,530.75  969
+57335  Repair vagina  $4,153.80  360
+57400 26 Dilation of vagina  $492.45  969
+57400 26 Midlevel Dilation of vagina  $418.60  969
+57400  Dilation of vagina  $492.45  360
+57410 26 Pelvic examination  $394.80  969
+57410 26 Midlevel Pelvic examination  $335.60  969
+57410  Pelvic examination  $394.80  360
+57415 26 Midlevel Remove vaginal foreign body  $499.80  969
+57415 26 Remove vaginal foreign body  $588.00  969
+57415  Remove vaginal foreign body  $588.00  360
+57420 26 Exam of vagina w/scope  $331.80  969
+57420 26 Midlevel Exam of vagina w/scope  $282.05  969
+57420  Exam of vagina w/scope  $331.80  360
+57421 26 Exam/biopsy of vag w/scope  $452.55  969
+57421 26 Midlevel Exam/biopsy of vag w/scope  $384.65  969
+57421  Exam/biopsy of vag w/scope  $452.55  360
+57423  Repair paravag defect lap  $3,397.80  360
+57425 26 Laparoscopy, surg, colpopexy  $3,577.35  969
+57425 26 Midlevel Laparoscopy, surg, colpopexy  $3,040.75  969
+57425  Laparoscopy, surg, colpopexy  $3,577.35  360
+57426  Revise prosth vag graft lap  $3,147.90  360
+57452 26 Exam of cervix w/scope  $338.10  969
+57452 26 Midlevel Exam of cervix w/scope  $287.40  969
+57452  Exam of cervix w/scope  $338.10  360
+57454 26 Midlevel Bx/curett of cervix w/scope  $426.60  969
+57454 26 Bx/curett of cervix w/scope  $501.90  969
+57454  Bx/curett of cervix w/scope  $501.90  360
+57455 26 Midlevel Biopsy of cervix w/scope  $348.05  969
+57455 26 Biopsy of cervix w/scope  $409.50  969
+57455  Biopsy of cervix w/scope  $409.50  360
+57456 26 Endocerv curettage w/scope  $382.20  969
+57456 26 Midlevel Endocerv curettage w/scope  $324.85  969
+57456  Endocerv curettage w/scope  $382.20  360
+57460 26 Bx of cervix w/scope, leep  $603.75  969
+57460 26 Midlevel Bx of cervix w/scope, leep  $513.20  969
+57460  Bx of cervix w/scope, leep  $603.75  360
+57461 26 Conz of cervix w/scope, leep  $696.15  969
+57461 26 Midlevel Conz of cervix w/scope, leep  $591.75  969
+57461  Conz of cervix w/scope, leep  $696.15  360
+57500 26 Midlevel Biopsy of cervix  $237.40  969
+57500 26 Biopsy of cervix  $279.30  969
+57500  Biopsy of cervix  $279.30  360
+57505 26 Midlevel Endocervical curettage  $288.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+57505 26 Endocervical curettage  $339.15  969
+57505  Endocervical curettage  $339.15  360
+57510 26 Cauterization of cervix  $425.25  969
+57510 26 Midlevel Cauterization of cervix  $361.45  969
+57510  Cauterization of cervix  $425.25  360
+57511 26 Cryocautery of cervix  $488.25  969
+57511 26 Midlevel Cryocautery of cervix  $415.00  969
+57511  Cryocautery of cervix  $488.25  360
+57513 26 Midlevel Laser surgery of cervix  $417.70  969
+57513 26 Laser surgery of cervix  $491.40  969
+57513  Laser surgery of cervix  $491.40  360
+57520 26 Midlevel Conization of cervix  $855.00  969
+57520 26 Conization of cervix  $1,005.90  969
+57520  Conization of cervix  $1,005.90  360
+57522 26 Midlevel Conization of cervix  $764.85  969
+57522 26 Conization of cervix  $899.85  969
+57522  Conization of cervix  $899.85  360
+57530 26 Removal of cervix  $1,271.55  969
+57530 26 Midlevel Removal of cervix  $1,080.80  969
+57530  Removal of cervix  $1,271.55  360
+57531 26 Removal of cervix, radical  $6,380.85  969
+57531 26 Midlevel Removal of cervix, radical  $5,423.70  969
+57531  Removal of cervix, radical  $6,380.85  360
+57540 26 Removal of residual cervix  $2,878.05  969
+57540 26 Midlevel Removal of residual cervix  $2,446.35  969
+57540  Removal of residual cervix  $2,878.05  360
+57545 26 Midlevel Remove cervix/repair pelvis  $2,581.10  969
+57545 26 Remove cervix/repair pelvis  $3,036.60  969
+57545  Remove cervix/repair pelvis  $3,036.60  360
+57550 26 Removal of residual cervix  $1,509.90  969
+57550 26 Midlevel Removal of residual cervix  $1,283.40  969
+57550  Removal of residual cervix  $1,509.90  360
+57555 26 Midlevel Remove cervix/repair vagina  $1,886.75  969
+57555 26 Remove cervix/repair vagina  $2,219.70  969
+57555  Remove cervix/repair vagina  $2,219.70  360
+57556 26 Midlevel Remove cervix, repair bowel  $1,773.40  969
+57556 26 Remove cervix, repair bowel  $2,086.35  969
+57556  Remove cervix, repair bowel  $2,086.35  360
+57558 26 D&c of cervical stump  $421.05  969
+57558 26 Midlevel D&c of cervical stump  $357.90  969
+57558  D&c of cervical stump  $421.05  360
+57700 26 Midlevel Revision of cervix  $977.30  969
+57700 26 Revision of cervix  $1,149.75  969
+57700  Revision of cervix  $1,149.75  360
+57720 26 Midlevel Revision of cervix  $965.70  969
+57720 26 Revision of cervix  $1,136.10  969
+57720  Revision of cervix  $1,136.10  360
+57800 26 Dilation of cervical canal  $178.50  969
+57800 26 Midlevel Dilation of cervical canal  $151.70  969
+57800  Dilation of cervical canal  $178.50  360
+58100 26 Biopsy of uterus lining  $324.45  969
+58100 26 Midlevel Biopsy of uterus lining  $275.80  969
+58100  Biopsy of uterus lining  $324.45  360
+58110 26 Midlevel Bx done w/colposcopy add-on  $128.50  969
+58110 26 Bx done w/colposcopy add-on  $151.20  969
+58110  Bx done w/colposcopy add-on  $151.20  360
+58120 26 Dilation and curettage  $804.30  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+58120 26 Midlevel Dilation and curettage  $683.65  969
+58120  Dilation and curettage  $804.30  360
+58140 26 Midlevel Myomectomy abdom method  $2,883.65  969
+58140 26 Myomectomy abdom method  $3,392.55  969
+58140  MYOMECTOMY ABDOM METHOD 1 -4
+MYOMAS
+ $3,392.55  360
+58145 26 Myomectomy vag method  $2,009.70  969
+58145 26 Midlevel Myomectomy vag method  $1,708.25  969
+58145  MYOMECTOMY VAG METHOD 1-4 MYOMAS  $2,009.70  360
+58146 26 Myomectomy abdom complex  $4,268.25  969
+58146 26 Midlevel Myomectomy abdom complex  $3,628.00  969
+58146  MYOMECTOMY ABDOM COMPLEX 5+
+MYOMAS
+ $4,268.25  360
+58150 26 Total hysterectomy  $3,678.15  969
+58150 26 Midlevel Total hysterectomy  $3,126.45  969
+58150  Total hysterectomy  $3,678.15  360
+
+[Rows 10001-11000:]
+[See second part.]
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+SUBCHAPTER 140-10.8
+SCHEDULE OF MEDICAL AND OTHER RELATED FEES
+[continued]
+
+§ 140-10.8-101 CHCC Chargemaster [second part]
+
+[Rows 10001-11000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+58152 26 Midlevel Total hysterectomy  $3,915.40  969
+58152 26 Total hysterectomy  $4,606.35  969
+58152  Total hysterectomy  $4,606.35  360
+58180 26 Partial hysterectomy  $3,532.20  969
+58180 26 Midlevel Partial hysterectomy  $3,002.35  969
+58180  Partial hysterectomy  $3,532.20  360
+58200 26 Midlevel Extensive hysterectomy  $4,126.05  969
+58200 26 Extensive hysterectomy  $4,854.15  969
+58200  Extensive hysterectomy  $4,854.15  360
+58210 26 Extensive hysterectomy  $6,501.60  969
+58210 26 Midlevel Extensive hysterectomy  $5,526.35  969
+58210  Extensive hysterectomy  $6,501.60  360
+58240 26 Removal of pelvis contents  $10,315.20  969
+58240 26 Midlevel Removal of pelvis contents  $8,767.90  969
+58240  Removal of pelvis contents  $10,315.20  360
+58260 26 Midlevel Vaginal hysterectomy  $2,596.30  969
+58260 26 Vaginal hysterectomy  $3,054.45  969
+58260  VAGINAL HYSTERECTOMY =<250 GM  $3,054.45  360
+58262 26 Midlevel Vag hyst including t/o  $2,896.15  969
+58262 26 Vag hyst including t/o  $3,407.25  969
+58262  Vag hyst including t/o <=250 grams  $3,407.25  360
+58263 26 Midlevel Vag hyst w/t/o & vag repair  $3,113.95  969
+58263 26 Vag hyst w/t/o & vag repair  $3,663.45  969
+58263  Vag hyst w/t/o & vag repair <=250 grams  $3,663.45  360
+58267 26 Vag hyst w/urinary repair  $3,903.90  969
+58267 26 Midlevel Vag hyst w/urinary repair  $3,318.30  969
+58267  Vag hyst w/urinary repair <=250 grams  $3,903.90  360
+58270 26 Midlevel Vag hyst w/enterocele repair  $2,768.55  969
+58270 26 Vag hyst w/enterocele repair  $3,257.10  969
+58270  Vag hyst w/enterocele repair <=250 grams  $3,257.10  360
+58275 26 Hysterectomy/revise vagina  $3,637.20  969
+58275 26 Midlevel Hysterectomy/revise vagina  $3,091.60  969
+58275  Hysterectomy/revise vagina  $3,637.20  360
+58280 26 Midlevel Hysterectomy/revise vagina  $3,307.60  969
+58280 26 Hysterectomy/revise vagina  $3,891.30  969
+58280  Hysterectomy/revise vagina  $3,891.30  360
+58285 26 Extensive hysterectomy  $4,846.80  969
+58285 26 Midlevel Extensive hysterectomy  $4,119.80  969
+58285  Extensive hysterectomy  $4,846.80  360
+58290 26 Midlevel Vag hyst complex  $3,613.75  969
+58290 26 Vag hyst complex  $4,251.45  969
+58290  Vag hyst complex >250 grams  $4,251.45  360
+58291 26 Midlevel Vag hyst incl t/o, complex  $3,915.40  969
+58291 26 Vag hyst incl t/o, complex  $4,606.35  969
+58291  Vag hyst incl t/o, complex >250 grams  $4,606.35  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+58292 26 Midlevel Vag hyst t/o & repair, compl  $4,132.30  969
+58292 26 Vag hyst t/o & repair, compl  $4,861.50  969
+58292  Vag hyst t/o & repair, compl >205 grams  $4,861.50  360
+58293 26 Midlevel Vag hyst w/uro repair, compl  $4,296.50  969
+58293 26 Vag hyst w/uro repair, compl  $5,054.70  969
+58293  Vag hyst w/uro repair, compl >250 grams  $5,054.70  360
+58294 26 Midlevel Vag hyst w/enterocele, compl  $3,830.60  969
+58294 26 Vag hyst w/enterocele, compl  $4,506.60  969
+58294  Vag hyst w/enterocele, compl >250 grams  $4,506.60  360
+58300 26 Midlevel Insert intrauterine device  $157.95  960
+58300 26 Insert intrauterine device  $185.85  960
+58300  Insert intrauterine device  $185.85  510
+58301 26 Midlevel Remove intrauterine device  $213.30  969
+58301 26 Remove intrauterine device  $250.95  969
+58301  Remove intrauterine device  $250.95  510
+58340 26 Midlevel Catheter for hysterography  $181.20  969
+58340 26 Catheter for hysterography  $213.15  969
+58340  Catheter for hysterography  $213.15  360
+58345 26 Reopen fallopian tube  $1,033.20  969
+58345 26 Midlevel Reopen fallopian tube  $878.20  969
+58345  Reopen fallopian tube  $1,033.20  360
+58346 26 Insert heyman uteri capsule  $1,634.85  969
+58346 26 Midlevel Insert heyman uteri capsule  $1,389.60  969
+58346  Insert heyman uteri capsule  $1,634.85  360
+58350 26 Midlevel Reopen fallopian tube  $248.10  969
+58350 26 Reopen fallopian tube  $291.90  969
+58350  Reopen fallopian tube  $291.90  360
+58353 26 Endometr ablate, thermal  $811.65  969
+58353 26 Midlevel Endometr ablate, thermal  $689.90  969
+58353  Endometr ablate, thermal  $811.65  360
+58356 26 Endometrial cryoablation  $1,282.05  969
+58356 26 Midlevel Endometrial cryoablation  $1,089.75  969
+58356  Endometrial cryoablation  $1,282.05  360
+58400 26 Midlevel Suspension of uterus  $1,377.15  969
+58400 26 Suspension of uterus  $1,620.15  969
+58400  Suspension of uterus  $1,620.15  360
+58410 26 Suspension of uterus  $2,969.40  969
+58410 26 Midlevel Suspension of uterus  $2,524.00  969
+58410  Suspension of uterus  $2,969.40  360
+58520 26 Midlevel Repair of ruptured uterus  $2,535.60  969
+58520 26 Repair of ruptured uterus  $2,983.05  969
+58520  Repair of ruptured uterus  $2,983.05  360
+58540 26 Midlevel Revision of uterus  $2,853.30  969
+58540 26 Revision of uterus  $3,356.85  969
+58540  Revision of uterus  $3,356.85  360
+58541 26 Midlevel Lsh, uterus 250 g or less  $2,706.95  969
+58541 26 Lsh, uterus 250 g or less  $3,184.65  969
+58541  Lsh, uterus 250 g or less  $3,184.65  360
+58542 26 Lsh w/t/o ut 250 g or less  $3,557.40  969
+58542 26 Midlevel Lsh w/t/o ut 250 g or less  $3,023.80  969
+58542  Lsh w/t/o ut 250 g or less  $3,557.40  360
+58543 26 Lsh uterus above 250 g  $3,616.20  969
+58543 26 Midlevel Lsh uterus above 250 g  $3,073.75  969
+58543  Lsh uterus above 250 g  $3,616.20  360
+58544 26 Lsh w/t/o uterus above 250 g  $3,914.40  969
+58544 26 Midlevel Lsh w/t/o uterus above 250 g  $3,327.25  969
+58544  Lsh w/t/o uterus above 250 g  $3,914.40  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+58545 26 Midlevel Laparoscopic myomectomy  $2,808.70  969
+58545 26 Laparoscopic myomectomy  $3,304.35  969
+58545  Laparoscopic myomectomy <=250 grams  $3,304.35  360
+58546 26 Laparo-myomectomy, complex  $4,166.40  969
+58546 26 Midlevel Laparo-myomectomy, complex  $3,541.45  969
+58546  Laparo-myomectomy, complex >250 grams  $4,166.40  360
+58548 26 Midlevel Lap radical hyst  $5,658.45  969
+58548 26 Lap radical hyst  $6,657.00  969
+58548  Lap radical hyst  $6,657.00  360
+58550 26 Midlevel Laparo-asst vag hysterectomy  $2,772.10  969
+58550 26 Laparo-asst vag hysterectomy  $3,261.30  969
+58550  Laparo-asst vag hysterectomy <=250 grams  $3,261.30  360
+58552 26 Laparo-vag hyst incl t/o  $3,622.50  969
+58552 26 Midlevel Laparo-vag hyst incl t/o  $3,079.15  969
+58552  Laparo-vag hyst incl t/o <= 250 grams  $3,622.50  360
+58553 26 Midlevel Laparo-vag hyst, complex  $3,565.55  969
+58553 26 Laparo-vag hyst, complex  $4,194.75  969
+58553  Laparo-vag hyst, complex >250 grams  $4,194.75  360
+58554 26 Midlevel Laparo-vag hyst w/t/o, compl  $4,123.35  969
+58554 26 Laparo-vag hyst w/t/o, compl  $4,851.00  969
+58554  Laparo-vag hyst w/t/o, compl > 250 grams  $4,851.00  360
+58555 26 Hysteroscopy, dx, sep proc  $701.40  969
+58555 26 Midlevel Hysteroscopy, dx, sep proc  $596.20  969
+58555  Hysteroscopy, dx, sep proc  $701.40  360
+58558 26 Hysteroscopy, biopsy  $985.95  969
+58558 26 Midlevel Hysteroscopy, biopsy  $838.05  969
+58558  Hysteroscopy, biopsy  $985.95  360
+58559 26 Midlevel Hysteroscopy, lysis  $1,079.05  969
+58559 26 Hysteroscopy, lysis  $1,269.45  969
+58559  Hysteroscopy, lysis  $1,269.45  360
+58560 26 Midlevel Hysteroscopy, resect septum  $1,216.50  969
+58560 26 Hysteroscopy, resect septum  $1,431.15  969
+58560  Hysteroscopy, resect septum  $1,431.15  360
+58561 26 Hysteroscopy, remove myoma  $2,024.40  969
+58561 26 Midlevel Hysteroscopy, remove myoma  $1,720.75  969
+58561  Hysteroscopy, remove myoma  $2,024.40  360
+58562 26 Hysteroscopy, remove fb  $1,071.00  969
+58562 26 Midlevel Hysteroscopy, remove fb  $910.35  969
+58562  Hysteroscopy, remove fb  $1,071.00  360
+58563 26 Hysteroscopy, ablation  $1,268.40  969
+58563 26 Midlevel Hysteroscopy, ablation  $1,078.15  969
+58563  Hysteroscopy, ablation  $1,268.40  360
+58565 26 Hysteroscopy, sterilization  $1,603.35  969
+58565 26 Midlevel Hysteroscopy, sterilization  $1,362.85  969
+58565  Hysteroscopy, sterilization  $1,603.35  360
+58571 26 TLH W/T/O 250 G OR LESS  $2,817.42  975
+58571 TC TLH W/T/O 250 G OR LESS  $15,483.26  360
+58572 26 TLH UTERUS OVER 250 G  $3,213.64  975
+58573 26 TLH W/T/O UTERUS OVER 250 G  $3,805.89  975
+58578  Laparo proc, uterus  $8,977.35  360
+58579  Hysteroscope procedure  $321.40  360
+58600 26 Division of fallopian tube  $1,347.15  969
+58600 26 Midlevel Division of fallopian tube  $1,145.10  969
+58600  Division of fallopian tube  $1,347.15  360
+58605 26 Midlevel Division of fallopian tube  $1,033.50  969
+58605 26 Division of fallopian tube  $1,215.90  969
+58605  Division of fallopian tube  $1,215.90  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+58611 26 Midlevel Ligate oviduct(s) add-on  $242.75  969
+58611 26 Ligate oviduct(s) add-on  $285.60  969
+58611  Ligate oviduct(s) add-on  $285.60  360
+58615 26 Midlevel Occlude fallopian tube(s)  $771.10  969
+58615 26 Occlude fallopian tube(s)  $907.20  969
+58615  Occlude fallopian tube(s)  $907.20  360
+58660 26 Laparoscopy, lysis  $2,482.20  969
+58660 26 Midlevel Laparoscopy, lysis  $2,109.85  969
+58660  Laparoscopy, lysis  $2,482.20  360
+58661 26 Laparoscopy, remove adnexa  $2,375.10  969
+58661 26 Midlevel Laparoscopy, remove adnexa  $2,018.85  969
+58661  Laparoscopy, remove adnexa  $2,375.10  360
+58662 26 Midlevel Laparoscopy, excise lesions  $2,212.50  969
+58662 26 Laparoscopy, excise lesions  $2,602.95  969
+58662  Laparoscopy excise lesions  $2,602.95  360
+58670 26 Midlevel Laparoscopy, tubal cautery  $1,148.65  969
+58670 26 Laparoscopy, tubal cautery  $1,351.35  969
+58670  Laparoscopy, tubal cautery  $1,351.35  360
+58671 26 Midlevel Laparoscopy, tubal block  $1,147.75  969
+58671 26 Laparoscopy, tubal block  $1,350.30  969
+58671  Laparoscopy tubal block  $1,350.30  360
+58672 26 Midlevel Laparoscopy, fimbrioplasty  $2,311.60  969
+58672 26 Laparoscopy, fimbrioplasty  $2,719.50  969
+58672  Laparoscopy, fimbrioplasty  $2,719.50  360
+58673 26 Laparoscopy, salpingostomy  $2,955.75  969
+58673 26 Midlevel Laparoscopy, salpingostomy  $2,512.40  969
+58673  Laparoscopy, salpingostomy  $2,955.75  360
+58679  Laparo proc, oviduct-ovary  $8,977.35  360
+58700 26 Midlevel Removal of fallopian tube  $2,429.40  969
+58700 26 Removal of fallopian tube  $2,858.10  969
+58700  Removal of fallopian tube  $2,858.10  360
+58720 26 Midlevel Removal of ovary/tube(s)  $2,264.25  969
+58720 26 Removal of ovary/tube(s)  $2,663.85  969
+58720  Removal of ovary/tube(s)  $2,663.85  360
+58740 26 Revise fallopian tube(s)  $3,234.00  969
+58740 26 Midlevel Revise fallopian tube(s)  $2,748.90  969
+58740  Adhesiolysis tube ovary  $3,234.00  360
+58750 26 Repair oviduct  $3,333.75  969
+58750 26 Midlevel Repair oviduct  $2,833.70  969
+58750  Repair oviduct  $3,333.75  360
+58752 26 Revise ovarian tube(s)  $3,143.70  969
+58752 26 Midlevel Revise ovarian tube(s)  $2,672.15  969
+58752  Revise ovarian tube(s)  $3,143.70  360
+58760 26 Midlevel Remove tubal obstruction  $2,547.20  969
+58760 26 Remove tubal obstruction  $2,996.70  969
+58760  Remove tubal obstruction  $2,996.70  360
+58770 26 Create new tubal opening  $3,136.35  969
+58770 26 Midlevel Create new tubal opening  $2,665.90  969
+58770  Create new tubal opening  $3,136.35  360
+58800 26 Drainage of ovarian cyst(s)  $1,103.55  969
+58800 26 Midlevel Drainage of ovarian cyst(s)  $938.00  969
+58800  Drainage of ovarian cyst(s)  $1,103.55  360
+58805 26 Drainage of ovarian cyst(s)  $1,486.80  969
+58805 26 Midlevel Drainage of ovarian cyst(s)  $1,263.80  969
+58805  Drainage of ovarian cyst(s)  $1,486.80  360
+58820 26 Midlevel Drain ovary abscess, open  $982.65  969
+58820 26 Drain ovary abscess, open  $1,156.05  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+58820  Drain ovary abscess, open  $1,156.05  360
+58822 26 Drain ovary abscess, percut  $2,721.60  969
+58822 26 Midlevel Drain ovary abscess, percut  $2,313.35  969
+58822  Drain ovary abscess percut  $2,721.60  360
+58825 26 Transposition, ovary(s)  $2,614.50  969
+58825 26 Midlevel Transposition, ovary(s)  $2,222.35  969
+58825  Transposition, ovary(s)  $2,614.50  360
+58900 26 Midlevel Biopsy of ovary(s)  $1,387.85  969
+58900 26 Biopsy of ovary(s)  $1,632.75  969
+58900  Biopsy of ovary(s)  $1,632.75  360
+58920 26 Midlevel Partial removal of ovary(s)  $2,195.55  969
+58920 26 Partial removal of ovary(s)  $2,583.00  969
+58920  Partial removal of ovary(s)  $2,583.00  360
+58925 26 Removal of ovarian cyst(s)  $2,727.90  969
+58925 26 Midlevel Removal of ovarian cyst(s)  $2,318.70  969
+58925  Removal of ovarian cyst(s)  $2,727.90  360
+58940 26 Removal of ovary(s)  $1,907.85  969
+58940 26 Midlevel Removal of ovary(s)  $1,621.65  969
+58940  Removal of ovary(s)  $1,907.85  360
+58943 26 Midlevel Removal of ovary(s)  $3,549.45  969
+58943 26 Removal of ovary(s)  $4,175.85  969
+58943  Removal of ovary(s)  $4,175.85  360
+58950 26 Resect ovarian malignancy  $3,994.20  969
+58950 26 Midlevel Resect ovarian malignancy  $3,395.05  969
+58950  Resect ovarian malignancy  $3,994.20  360
+58951 26 Midlevel Resect ovarian malignancy  $4,358.95  969
+58951 26 Resect ovarian malignancy  $5,128.20  969
+58951  Resect ovarian malignancy  $5,128.20  360
+58952 26 Midlevel Resect ovarian malignancy  $4,926.60  969
+58952 26 Resect ovarian malignancy  $5,796.00  969
+58952  Resect ovarian malignancy  $5,796.00  360
+58953 26 Midlevel Tah, rad dissect for debulk  $6,092.20  969
+58953 26 Tah, rad dissect for debulk  $7,167.30  969
+58953  Tah, rad dissect for debulk  $7,167.30  360
+58954 26 Midlevel Tah rad debulk/lymph remove  $6,602.70  969
+58954 26 Tah rad debulk/lymph remove  $7,767.90  969
+58954  Tah rad debulk/lymph remove  $7,767.90  360
+58956 26 Bso, omentectomy w/tah  $4,897.20  969
+58956 26 Midlevel Bso, omentectomy w/tah  $4,162.60  969
+58956  Bso, omentectomy w/tah  $4,897.20  360
+58957 26 Midlevel Resect recurrent gyn mal  $4,756.15  969
+58957 26 Resect recurrent gyn mal  $5,595.45  969
+58957  Resect recurrent gyn mal  $5,595.45  360
+58958 26 Midlevel Resect recur gyn mal w/lym  $5,225.60  969
+58958 26 Resect recur gyn mal w/lym  $6,147.75  969
+58958  Resect recur gyn mal w/lym  $6,147.75  360
+58960 26 Midlevel Exploration of abdomen  $2,911.35  969
+58960 26 Exploration of abdomen  $3,425.10  969
+58960  Exploration of abdomen  $3,425.10  360
+58999 26 UNLISTED PX FEMALE GENITAL SYSTEM
+NONOBSTETRICAL
+ $4,167.20  960
+59000 26 Midlevel Amniocentesis, diagnostic  $257.05  969
+59000 26 Amniocentesis, diagnostic  $302.40  969
+59000  Amniocentesis diagnostic  $302.40  360
+59001 26 Midlevel Amniocentesis, therapeutic  $573.90  969
+59001 26 Amniocentesis, therapeutic  $675.15  969
+59001  Amniocentesis, therapeutic  $675.15  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+59012 26 Midlevel Fetal cord puncture,prenatal  $636.35  969
+59012 26 Fetal cord puncture,prenatal  $748.65  969
+59012  Fetal cord puncture,prenatal  $748.65  360
+59015 26 Chorion biopsy  $493.50  969
+59015 26 Midlevel Chorion biopsy  $419.50  969
+59015  Chorion biopsy  $493.50  360
+59020 26 Fetal contract stress test  $259.35  960
+59020 26 Midlevel Fetal contract stress test  $220.45  960
+59020  Fetal contract stress test  $259.35  360
+59025 26 Fetal non-stress test  $175.35  960
+59025 26 Midlevel Fetal non-stress test  $149.05  960
+59025  Fetal non-stress test  $175.35  720
+59030 26 Fetal scalp blood sample  $360.15  969
+59030 26 Midlevel Fetal scalp blood sample  $306.15  969
+59030  Fetal scalp blood sample  $360.15  360
+59050 26 Midlevel Fetal monitor w/report  $160.65  969
+59050 26 Fetal monitor w/report  $189.00  969
+59050  Fetal monitor w/report  $189.00  360
+59051 26 Fetal monitor/interpret only  $157.50  969
+59051 26 Midlevel Fetal monitor/interpret only  $133.90  969
+59051  Fetal monitor/interpret only  $157.50  360
+59070 26 Transabdom amnioinfus w/us  $1,165.50  969
+59070 26 Midlevel Transabdom amnioinfus w/us  $990.70  969
+59070  Transabdom amnioinfus w/us  $1,165.50  360
+59072  Umbilical cord occlud w/us  $1,937.25  360
+59074 26 Midlevel Fetal fluid drainage w/us  $1,007.65  969
+59074 26 Fetal fluid drainage w/us  $1,185.45  969
+59074  Fetal fluid drainage w/us  $1,185.45  360
+59076  Fetal shunt placement w/us  $1,927.80  360
+59100 26 Midlevel Remove uterus lesion  $2,635.55  969
+59100 26 Remove uterus lesion  $3,100.65  969
+59100  Remove uterus lesion  $3,100.65  360
+59120 26 Treat ectopic pregnancy  $2,959.95  969
+59120 26 Midlevel Treat ectopic pregnancy  $2,515.95  969
+59120  Treat ectopic pregnancy  $2,959.95  360
+59121 26 Midlevel Treat ectopic pregnancy  $2,517.75  969
+59121 26 Treat ectopic pregnancy  $2,962.05  969
+59121  Treat ectopic pregnancy  $2,962.05  360
+59130 26 Treat ectopic pregnancy  $3,026.10  969
+59130 26 Midlevel Treat ectopic pregnancy  $2,572.20  969
+59130  Treat ectopic pregnancy  $3,026.10  360
+59135 26 Treat ectopic pregnancy  $3,077.55  969
+59135 26 Midlevel Treat ectopic pregnancy  $2,615.90  969
+59135  Treat ectopic pregnancy  $3,077.55  360
+59136 26 Midlevel Treat ectopic pregnancy  $2,761.40  969
+59136 26 Treat ectopic pregnancy  $3,248.70  969
+59136  Treat ectopic pregnancy  $3,248.70  360
+59140 26 Treat ectopic pregnancy  $1,326.15  969
+59140 26 Midlevel Treat ectopic pregnancy  $1,127.25  969
+59140  Treat ectopic pregnancy  $1,326.15  360
+59150 26 Midlevel Treat ectopic pregnancy  $2,434.75  969
+59150 26 Treat ectopic pregnancy  $2,864.40  969
+59150  Treat ectopic pregnancy  $2,864.40  360
+59151 26 Treat ectopic pregnancy  $2,787.75  969
+59151 26 Midlevel Treat ectopic pregnancy  $2,369.60  969
+59151  Treat ectopic pregnancy  $2,787.75  360
+59160 26 Midlevel D & c after delivery  $553.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+59160 26 D & c after delivery  $651.00  969
+59160  D & c after delivery  $651.00  360
+59200 26 Midlevel Insert cervical dilator  $142.80  969
+59200 26 Insert cervical dilator  $168.00  969
+59200  Insert cervical dilator  $168.00  360
+59300 26 Midlevel Episiotomy or vaginal repair  $467.65  969
+59300 26 Episiotomy or vaginal repair  $550.20  969
+59300  EPISIOTOMY OR VAGINAL REPAIR  $550.20  360
+59320 26 Midlevel Revision of cervix  $482.85  969
+59320 26 Revision of cervix  $568.05  969
+59320  Revision of cervix  $568.05  360
+59325 26 Revision of cervix  $798.00  969
+59325 26 Midlevel Revision of cervix  $678.30  969
+59325  Revision of cervix  $798.00  360
+59350 26 Midlevel Repair of uterus  $888.95  969
+59350 26 Repair of uterus  $1,045.80  969
+59350  Repair of uterus  $1,045.80  360
+59400 26 Obstetrical care  $7,708.05  969
+59400 26 Midlevel Obstetrical care  $6,551.85  969
+59400  Obstetrical care  $7,708.05  360
+59409 26 Midlevel Obstetrical care  $2,576.65  969
+59409 26 Obstetrical care  $3,031.35  969
+59409  Obstetrical care, Vag. Delivery only  $3,031.35  722
+59410 26 Midlevel Obstetrical care  $3,274.60  969
+59410 26 Obstetrical care  $3,852.45  969
+59410  VAGINAL DELIVERY ONLY; INCL PP  $3,852.45  722
+59412 26 Antepartum manipulation  $386.40  969
+59412 26 Midlevel Antepartum manipulation  $328.45  969
+59412  Antepartum manipulation  $386.40  360
+59414 26 Midlevel Deliver placenta  $290.05  969
+59414 26 Deliver placenta  $341.25  969
+59414  Deliver placenta  $341.25  360
+59425 26 Midlevel Antepartum care only  $1,126.35  969
+59425 26 Antepartum care only  $1,325.10  969
+59425  Antepartum care only  $1,325.10  360
+59426 26 Midlevel Antepartum care only  $1,986.70  969
+59426 26 Antepartum care only  $2,337.30  969
+59426  Antepartum care only  $2,337.30  360
+59430 26 Midlevel Care after delivery  $442.70  969
+59430 26 Care after delivery  $520.80  969
+59430  Care after delivery  $520.80  360
+59510 26 Midlevel Cesarean delivery  $7,264.95  969
+59510 26 Cesarean delivery  $8,547.00  969
+59510  Cesarean delivery  $8,547.00  360
+59514 26 Cesarean delivery only  $3,424.05  969
+59514 26 Midlevel Cesarean delivery only  $2,910.45  969
+59514  Cesarean delivery only  $3,424.05  722
+59515 26 Midlevel Cesarean delivery  $3,967.15  969
+59515 26 Cesarean delivery  $4,667.25  969
+59515  CESAREAN DELIVERY ONLY; INCL PP  $4,667.25  722
+59525 26 Remove uterus after cesarean  $1,811.25  969
+59525 26 Midlevel Remove uterus after cesarean  $1,539.55  969
+59525  Remove uterus after cesarean  $1,811.25  360
+59610 26 Vbac delivery  $8,099.70  969
+59610 26 Midlevel Vbac delivery  $6,884.75  969
+59610  Vbac delivery  $8,099.70  360
+59612 26 Vbac delivery only  $3,411.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+59612 26 Midlevel Vbac delivery only  $2,899.75  969
+59612  Vbac delivery only  $3,411.45  722
+59614 26 Vbac care after delivery  $4,219.95  969
+59614 26 Midlevel Vbac care after delivery  $3,586.95  969
+59614  Vbac care after delivery  $4,219.95  722
+59618 26 Midlevel Attempted vbac delivery  $7,381.85  969
+59618 26 Attempted vbac delivery  $8,684.55  969
+59618  Attempted vbac delivery  $8,684.55  360
+59620 26 Midlevel Attempted vbac delivery only  $3,020.20  969
+59620 26 Attempted vbac delivery only  $3,553.20  969
+59620  Attempted vbac delivery only  $3,553.20  360
+59622 26 Midlevel Attempted vbac after care  $4,091.20  969
+59622 26 Attempted vbac after care  $4,813.20  969
+59622  Attempted vbac after care  $4,813.20  360
+59812 26 Midlevel Treatment of miscarriage  $931.75  969
+59812 26 Treatment of miscarriage  $1,096.20  969
+59812  Treatment of miscarriage  $1,096.20  360
+59820 26 Care of miscarriage  $1,324.05  969
+59820 26 Midlevel Care of miscarriage  $1,125.45  969
+59820  Care of miscarriage  $1,324.05  360
+59821 26 Treatment of miscarriage  $1,329.30  969
+59821 26 Midlevel Treatment of miscarriage  $1,129.90  969
+59821  Treatment of miscarriage  $1,329.30  360
+59830 26 Midlevel Treat uterus infection  $1,380.70  969
+59830 26 Treat uterus infection  $1,624.35  969
+59830  Treat uterus infection  $1,624.35  360
+59840 26 Midlevel Abortion  $653.30  969
+59840 26 Abortion  $768.60  969
+59840  Abortion  $768.60  360
+59841 26 Midlevel Abortion  $1,139.70  969
+59841 26 Abortion  $1,340.85  969
+59841  Abortion  $1,340.85  360
+59850 26 Abortion  $1,261.05  969
+59850 26 Midlevel Abortion  $1,071.90  969
+59850  Abortion  $1,261.05  360
+59851 26 Abortion  $1,485.75  969
+59851 26 Midlevel Abortion  $1,262.90  969
+59851  Abortion  $1,485.75  360
+59852 26 Abortion  $1,825.95  969
+59852 26 Midlevel Abortion  $1,552.05  969
+59852  Abortion  $1,825.95  360
+59855 26 Abortion  $1,545.60  969
+59855 26 Midlevel Abortion  $1,313.75  969
+59855  Abortion  $1,545.60  360
+59856 26 Abortion  $1,816.50  969
+59856 26 Midlevel Abortion  $1,544.05  969
+59856  Abortion  $1,816.50  360
+59857 26 Midlevel Abortion  $1,594.00  969
+59857 26 Abortion  $1,875.30  969
+59857  Abortion  $1,875.30  360
+59866 26 Midlevel Abortion (mpr)  $664.90  969
+59866 26 Abortion (mpr)  $782.25  969
+59866  Abortion (mpr)  $782.25  360
+59870 26 Midlevel Evacuate mole of uterus  $1,495.85  969
+59870 26 Evacuate mole of uterus  $1,759.80  969
+59870  Evacuate mole of uterus  $1,759.80  360
+59871 26 Remove cerclage suture  $499.80  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+59871 26 Midlevel Remove cerclage suture  $424.85  969
+59871  Remove cerclage suture  $499.80  360
+59899  Maternity care procedure  $996.00  360
+60100  Biopsy of thyroid  $286.65  360
+60200  Remove thyroid lesion  $2,418.15  360
+60210  Partial thyroid excision  $2,587.20  360
+60212  Partial thyroid excision  $3,697.05  360
+60220  Partial removal of thyroid  $2,600.85  360
+60225  Partial removal of thyroid  $3,396.75  360
+60240  Removal of thyroid  $3,363.15  360
+60252  Removal of thyroid  $4,809.00  360
+60254  Extensive thyroid surgery  $6,116.25  360
+60260  Repeat thyroid surgery  $4,007.85  360
+60270  Removal of thyroid  $5,006.40  360
+60271  Removal of thyroid  $3,865.05  360
+60280  Remove thyroid duct lesion  $1,636.95  360
+60281  Remove thyroid duct lesion  $2,176.65  360
+60300  Aspir/inj thyroid cyst  $179.55  360
+60500  Explore parathyroid glands  $3,514.35  360
+60502  Re-explore parathyroids  $4,656.75  360
+60505  Explore parathyroid glands  $5,113.50  360
+60512  Autotransplant parathyroid  $885.15  360
+61055  INJECTION INTO BRAIN CANAL  $489.40  360
+61070  PUNCTURE SHUNT OR RSVR FOR ASP OR INJ  $191.55  360
+61154  BURR HOLE W DR HEMATOM
+EXTRAD/SUBDUR
+ $4,115.55  360
+61156  BURR HOLES; W ASP HEMAT/CYST;
+INTRACEREB
+ $3,983.95  360
+61210 26 BURR HOLE IMPLANT VENTRICULAR
+CATH/OTHER DEVICE
+$1,020.99 960
+61312  CRANIECTOMY; EVAC HEMATOM ST ED SD  $7,635.40  360
+61510  REMOVAL OF BRAIN LESION  $6,997.45  360
+61650  EVASC PRLNG ADMN RX AGNT 1ST  $395.85  360
+61651  EVASC PRLNG ADMN RX AGNT ADD  $395.85  360
+62263  Epidural lysis mult sessions  $1,239.00  360
+62264  Epidural lysis on single day  $868.35  360
+62267  Interdiscal perq aspir dx  $574.35  360
+62268  Drain spinal cord cyst  $945.00  360
+62269  Needle biopsy spinal cord  $962.85  360
+62270 26 Midlevel Lumbar puncture  $357.00  969
+62270 26 Lumbar puncture  $420.00  969
+62270  Spinal fluid tap diagnostic  $420.00  360
+62272  Drain cerebro spinal fluid  $309.75  360
+62273  Inject epidural patch  $411.60  360
+62273  INJECTION EPIDURAL BLOOD/CLOT PATCH $346.05 960
+62282  INJ NEUROLYTIC; EPIDURAL LUMB/CAUDAL  $480.70  360
+62284  INJECTION FOR MYELOGRAM  $185.00  360
+63321 26 NJX DX/THER SBST INTRLMNR CRV/THRC
+W/IMG GDN
+$321.66 960
+62322  Njx interlaminar lmbr/sac  $289.65  360
+62323  NJX INTERLAMINAR LMBR/SAC  $333.95  360
+62323 26 NJX DX/THER SBST INTRLMNR LMBR/SAC
+W/IMG GDN
+$297.36 960
+62324 26 NJX DX/THER SBST INTRLMNR CRV/THRC
+W/O IMG GDN
+$597.24
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+62324  NJX DX/THER SBST INTRLMNR CRV/THRC
+W/O IMG GDN
+$372.19
+62325 26 NJX DX/THER SBST INTRLMNR CRV/THRC W/
+IMG GDN
+$764.18
+62326 26 NJX DX/THER SBST INTRLMNR LMBR/SAC
+W/O IMG GDN
+$585.99
+62327 26 NJX DX/THER SBST INTRLMNR LMBR/SAC
+W/IMG GDN
+$777.74
+62328 26 DIAGNOSTIC LUMBAR SPINAL PUNCTURE
+W/FLUOR OR CT
+$253.44 960
+64400 26 Midlevel N block inj, trigeminal  $210.65  969
+64400 26 N block inj, trigeminal  $247.80  969
+64400  N block inj, trigeminal  $247.80  360
+64402 26 Midlevel N block inj, facial  $231.15  969
+64402 26 N block inj, facial  $271.95  969
+64402  N block inj, facial  $271.95  360
+64405 26 N block inj, occipital  $224.70  969
+64405 26 Midlevel N block inj, occipital  $191.00  969
+64405  N block inj, occipital  $224.70  360
+64408 26 N block inj, vagus  $285.60  969
+64408 26 Midlevel N block inj, vagus  $242.75  969
+64408  N block inj, vagus  $285.60  360
+64410 26 N block inj, phrenic  $318.15  969
+64410 26 Midlevel N block inj, phrenic  $270.45  969
+64410  N block inj, phrenic  $318.15  360
+64413 26 Midlevel N block inj, cervical plexus  $248.10  969
+64413 26 N block inj, cervical plexus  $291.90  969
+64413  N block inj, cervical plexus  $291.90  360
+64415 26 Midlevel N block inj, brachial plexus  $206.15  969
+64415 26 N block inj, brachial plexus  $242.55  969
+64415  N block inj, brachial plexus  $242.55  360
+64416 26 Midlevel N block cont infuse, b plex  $249.90  969
+64416 26 N block cont infuse, b plex  $294.00  969
+64416  N block cont infuse, b plex  $294.00  360
+64417 26 Midlevel N block inj, axillary  $219.55  969
+64417 26 N block inj, axillary  $258.30  969
+64417  N block inj, axillary  $258.30  360
+64418 26 Midlevel N block inj, suprascapular  $229.35  969
+64418 26 N block inj, suprascapular  $269.85  969
+64418  N block inj, suprascapular  $269.85  360
+64420 26 Midlevel N block inj, intercost, sng  $210.65  969
+64420 26 N block inj, intercost, sng  $247.80  969
+64420  N block inj, intercost, sng  $247.80  360
+64421 26 Midlevel N block inj, intercost, mlt  $290.95  969
+64421 26 N block inj, intercost, mlt  $342.30  969
+64421  N block inj, intercost, mlt  $342.30  360
+64425 26 N block inj, ilio-ing/hypogi  $346.50  969
+64425 26 Midlevel N block inj, ilio-ing/hypogi  $294.55  969
+64425  N block inj, ilio-ing/hypogi  $346.50  360
+64430 26 Midlevel N block inj, pudendal  $255.25  969
+64430 26 N block inj, pudendal  $300.30  969
+64430  N block inj, pudendal  $300.30  360
+64435 26 Midlevel N block inj, paracervical  $259.70  969
+64435 26 N block inj, paracervical  $305.55  969
+64435  N block inj, paracervical  $305.55  360
+64445 26 N block inj, sciatic, sng  $269.85  969
+64445 26 Midlevel N block inj, sciatic, sng  $229.35  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+64445  N block inj, sciatic, sng  $269.85  360
+64446 26 Midlevel N blk inj, sciatic, cont inf  $252.60  969
+64446 26 N blk inj, sciatic, cont inf  $297.15  969
+64446  N blk inj, sciatic, cont inf  $297.15  360
+64447 26 Midlevel N block inj fem, single  $205.30  969
+64447 26 N block inj fem, single  $241.50  969
+64447  N block inj fem, single  $241.50  360
+64448 26 Midlevel N block inj fem, cont inf  $224.90  969
+64448 26 N block inj fem, cont inf  $264.60  969
+64448  N block inj fem, cont inf  $264.60  360
+64449 26 N block inj, lumbar plexus  $306.60  969
+64449 26 Midlevel N block inj, lumbar plexus  $260.60  969
+64449  N block inj, lumbar plexus  $306.60  360
+64450 26 N block, other peripheral  $250.95  969
+64450 26 Midlevel N block, other peripheral  $213.30  969
+64450  N block other peripheral  $250.95  360
+64450 TC INJECTION AA&/STRD OTHER PERIPHERAL
+NERVE/BRANCH
+$1,317.80 361
+64450 26 INJECTION AA&/STRD OTHER PERIPHERAL
+NERVE/BRANCH
+$250.95 960
+64455  N block inj plantar digit  $131.25  360
+64455 26 NJX AA&/STRD PLANTAR COMMON DIGITAL
+NERVES
+$97.29 960
+64479 26 Inj foramen epidural c/t  $487.20  969
+64479 26 Midlevel Inj foramen epidural c/t  $414.10  969
+64479  Inj foramen epidural c/t  $487.20  360
+64480 26 Inj foramen epidural add-on  $242.55  969
+64480 26 Midlevel Inj foramen epidural add-on  $206.15  969
+64480  Inj foramen epidural add-on  $242.55  360
+64483 26 Inj foramen epidural l/s  $407.40  969
+64483 26 Midlevel Inj foramen epidural l/s  $346.30  969
+64483  Inj foramen epidural l/s  $407.40  360
+64484 26 Midlevel Inj foramen epidural add-on  $163.35  969
+64484 26 Inj foramen epidural add-on  $192.15  969
+64484  Inj foramen epidural add-on  $192.15  360
+64490  Inj paravert f jnt c/t 1 lev  $403.20  360
+64490 26 NJX DX/TH ER AGT PVRT FACET JT
+CRV/THRC 1 LEVEL
+$317.37 960
+64491  Inj paravert f jnt c/t 2 lev  $224.70  360
+64491 26 NJX DX/THER AGT PVRT FACET JT CRV/THRC
+2ND LEVEL
+$174.75 960
+64492  Inj paravert f jnt c/t >=3 lev  $227.85  360
+64492 26 NJX DX/THER AGT PVRT FACET JT CRV/THRC
+3+ LEVEL
+$178.14 960
+64493  Inj paravert f jnt l/s 1 lev  $339.15  360
+64494  Inj paravert f jnt l/s 2 lev  $190.05  360
+64495  Inj paravert f jnt l/s 3 lev  $194.25  360
+64505 26 Midlevel N block, spenopalatine gangl  $258.80  969
+64505 26 N block, spenopalatine gangl  $304.50  969
+64505  N block, spenopalatine gangl  $304.50  360
+64508 26 N block, carotid sinus s/p  $279.30  969
+64508 26 Midlevel N block, carotid sinus s/p  $237.40  969
+64508  N block, carotid sinus s/p  $279.30  360
+64510 26 N block, stellate ganglion  $263.55  969
+64510 26 Midlevel N block, stellate ganglion  $224.00  969
+64510  N block, stellate ganglion  $263.55  360
+64517 26 N block inj, hypogas plxs  $456.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+64517 26 Midlevel N block inj, hypogas plxs  $388.25  969
+64517  N block inj, hypogas plxs  $456.75  360
+64520 26 N block, lumbar/thoracic  $291.90  969
+64520 26 Midlevel N block, lumbar/thoracic  $248.10  969
+64520  N block, lumbar/thoracic  $291.90  360
+64530 26 N block inj, celiac pelus  $338.10  969
+64530 26 Midlevel N block inj, celiac pelus  $287.40  969
+64530  N block inj, celiac pelus  $338.10  360
+64550 26 Apply neurostimulator  $32.55  969
+64550 26 Midlevel Apply neurostimulator  $27.65  969
+64550  Apply neurostimulator  $32.55  360
+64615  CHEMODENERV MUSC MIGRAINE  $411.65  360
+64636 26 DSTR NROLYTC AGNT PARVERTEB FCT
+ADDL LMBR/SACRAL
+$173.07 960
+64624 TC DESTRUCTION NEUROLYTIC AGT
+GENICULAR NERVE W/IMG
+$3,679.26 361
+64624 26 DESTRUCTION NEUROLYTIC AGT
+GENICULAR NERVE W/IMG
+$442.23 960
+64646 26 CHEMODENERVATION OF TRUNK MUSCLE
+1-5 MUSCLES
+$344.91 960
+64646 TC CHEMODENERVATION OF TRUNK MUSCLE
+1-5 MUSCLES
+$1,317.80 369
+64721  CARPAL TUNNEL SURGERY  $1,371.50  975
+64831  SUTURE DIGITAL NERVE HAND/FOOT 1
+NERVE
+$2,208.63 969
+65205 26 Midlevel Remove foreign body from eye  $133.90  969
+65205 26 Remove foreign body from eye  $157.50  969
+65205  Remove foreign body from eye  $157.50  360
+65210 26 Midlevel Remove foreign body from eye  $165.10  969
+65210 26 Remove foreign body from eye  $194.25  969
+65210  Remove foreign body from eye  $194.25  360
+65220 26 Midlevel Remove foreign body from eye  $130.30  969
+65220 26 Remove foreign body from eye  $153.30  969
+65220  Remove foreign body from eye  $153.30  360
+65222 26 Remove foreign body from eye  $212.10  969
+65222 26 Midlevel Remove foreign body from eye  $180.30  969
+65222  Remove foreign body from eye  $212.10  360
+65235 26 Remove foreign body from eye  $2,541.00  969
+65235 26 Midlevel Remove foreign body from eye  $2,159.85  969
+65235  Remove foreign body from eye  $2,541.00  360
+65260 26 Midlevel Remove foreign body from eye  $2,834.60  969
+65260 26 Remove foreign body from eye  $3,334.80  969
+65260  Remove foreign body from eye  $3,334.80  360
+65265 26 Midlevel Remove foreign body from eye  $3,410.25  969
+65265 26 Remove foreign body from eye  $4,012.05  969
+65265  Remove foreign body from eye  $4,012.05  360
+65426 TC EXCISION/TRANSPOSITION PTERYGIUM
+W/GRAFG
+$4,452.96 369
+66625  IRIDECTOMY PERIPHERAL FOR GLAUCOMA  $1,494.60  360
+66820 26 Midlevel Incision, secondary cataract  $882.70  969
+66820 26 Incision, secondary cataract  $1,038.45  969
+66820  Incision, secondary cataract  $3,842.20  360
+66821 26 After cataract laser surgery  $412.65  969
+66821 26 Midlevel After cataract laser surgery  $350.70  969
+66821  After cataract laser surgery  $975.95  360
+66825 26 Reposition intraocular lens  $296.10  969
+66825 26 Midlevel Reposition intraocular lens  $252.10  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+66825  Reposition intraocular lens  $3,842.20  360
+66982 26 Cataract surgery, complex  $3,833.55  969
+66982 26 Midlevel Cataract surgery, complex  $3,258.50  969
+66982  Cataract surgery, complex  $3,833.55  360
+66983 26 Midlevel Cataract surg w/iol, 1 stage  $2,215.20  969
+66983 26 Cataract surg w/iol, 1 stage  $2,606.10  969
+66983  Cataract surg w/iol, 1 stage  $2,606.10  360
+66984 26 Midlevel Cataract surg w/iol, 1 stage  $2,350.85  969
+66984 26 Cataract surg w/iol, 1 stage  $2,765.70  969
+66984  CATRCT SURG W/IOL 1 STG EXTRACAP  $2,765.70  360
+66985 26 Insert lens prosthesis  $2,755.20  969
+66985 26 Midlevel Insert lens prosthesis  $2,341.90  969
+66985  Insert lens prosthesis  $2,755.20  360
+66986 26 Midlevel Exchange lens prosthesis  $2,770.30  969
+66986 26 Exchange lens prosthesis  $3,259.20  969
+66986  Exchange lens prosthesis  $3,259.20  360
+66990 26 Ophthalmic endoscope add-on  $315.00  969
+66990 26 Midlevel Ophthalmic endoscope add-on  $267.75  969
+66990  Ophthalmic endoscope add-on  $315.00  360
+66999  Eye surgery procedure  $3,842.20  360
+67005 26 Partial removal of eye fluid  $1,747.20  969
+67005 26 Midlevel Partial removal of eye fluid  $1,485.10  969
+67005  Partial removal of eye fluid  $1,747.20  360
+67010 26 Midlevel Partial removal of eye fluid  $1,656.50  969
+67010 26 Partial removal of eye fluid  $1,948.80  969
+67010  Partial removal of eye fluid  $1,948.80  360
+67015 26 Midlevel Release of eye fluid  $1,769.85  969
+67015 26 Release of eye fluid  $2,082.15  969
+67015  Release of eye fluid  $2,082.15  360
+67025 26 Replace eye fluid  $2,307.90  969
+67025 26 Midlevel Replace eye fluid  $1,961.70  969
+67025  Replace eye fluid  $2,307.90  360
+67027 26 Implant eye drug system  $3,115.35  969
+67027 26 Midlevel Implant eye drug system  $2,648.05  969
+67027  Implant eye drug system  $3,115.35  360
+67028 26 Midlevel Injection eye drug  $322.20  969
+67028 26 Injection eye drug  $379.05  969
+67028  Injection eye drug  $379.05  360
+67030 26 Incise inner eye strands  $1,849.05  969
+67030 26 Midlevel Incise inner eye strands  $1,571.70  969
+67030  Incise inner eye strands  $1,849.05  360
+67031 26 Laser surgery, eye strands  $1,275.75  969
+67031 26 Midlevel Laser surgery, eye strands  $1,084.40  969
+67031  Laser surgery, eye strands  $1,275.75  360
+67036 26 Removal of inner eye fluid  $3,449.25  969
+67036 26 Midlevel Removal of inner eye fluid  $2,931.85  969
+67036  Removal of inner eye fluid  $3,449.25  360
+67039 26 Midlevel Laser treatment of retina  $3,843.10  969
+67039 26 Laser treatment of retina  $4,521.30  969
+67039  Laser treatment of retina  $4,521.30  360
+67040 26 Laser treatment of retina  $5,109.30  969
+67040 26 Midlevel Laser treatment of retina  $4,342.90  969
+67040  Laser treatment of retina  $5,109.30  360
+67101 26 Repair detached retina  $2,461.20  969
+67101 26 Midlevel Repair detached retina  $2,092.00  969
+67101  Repair detached retina  $2,461.20  360
+67105 26 Repair detached retina  $2,312.10  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+67105 26 Midlevel Repair detached retina  $1,965.30  969
+67105  Repair detached retina  $2,312.10  360
+67107 26 Repair detached retina  $4,450.95  969
+67107 26 Midlevel Repair detached retina  $3,783.30  969
+67107  Repair detached retina  $4,450.95  360
+67108 26 Repair detached retina  $5,778.15  969
+67108 26 Midlevel Repair detached retina  $4,911.45  969
+67108  Repair detached retina  $5,778.15  360
+67110 26 Repair detached retina  $2,768.85  969
+67110 26 Midlevel Repair detached retina  $2,353.50  969
+67110  Repair detached retina  $2,768.85  360
+67113  Repair retinal detach cplx  $6,276.90  360
+67115 26 Release encircling material  $1,780.80  969
+67115 26 Midlevel Release encircling material  $1,513.70  969
+67115  Release encircling material  $1,780.80  360
+67120 26 Midlevel Remove eye implant material  $1,745.75  969
+67120 26 Remove eye implant material  $2,053.80  969
+67120  Remove eye implant material  $2,053.80  360
+67121 26 Remove eye implant material  $3,322.20  969
+67121 26 Midlevel Remove eye implant material  $2,823.85  969
+67121  Remove eye implant material  $3,322.20  360
+67141 26 Midlevel Treatment of retina  $1,511.00  969
+67141 26 Treatment of retina  $1,777.65  969
+67141  Treatment of retina  $1,777.65  360
+67145 26 Midlevel Treatment of retina  $1,515.45  969
+67145 26 Treatment of retina  $1,782.90  969
+67145  Treatment of retina  $1,782.90  360
+67208 26 Treatment of retinal lesion  $2,010.75  969
+67208 26 Midlevel Treatment of retinal lesion  $1,709.15  969
+67208  Treatment of retinal lesion  $2,010.75  360
+67210 26 Treatment of retinal lesion  $1,832.25  969
+67210 26 Midlevel Treatment of retinal lesion  $1,557.40  969
+67210  Treatment of retinal lesion  $1,832.25  360
+67218 26 Midlevel Treatment of retinal lesion  $4,093.90  969
+67218 26 Treatment of retinal lesion  $4,816.35  969
+67218  Treatment of retinal lesion  $4,816.35  360
+67220 26 Treatment of choroid lesion  $1,965.60  969
+67220 26 Midlevel Treatment of choroid lesion  $1,670.75  969
+67220  Treatment of choroid lesion  $1,965.60  360
+67221 26 Midlevel Ocular photodynamic ther  $659.55  969
+67221 26 Ocular photodynamic ther  $775.95  969
+67221  Ocular photodynamic ther  $775.95  360
+67225 26 Midlevel Eye photodynamic ther add-on  $83.00  969
+67225 26 Eye photodynamic ther add-on  $97.65  969
+67225  Eye photodynamic ther add-on  $97.65  360
+67227 26 Midlevel Treatment of retinal lesion  $1,687.70  969
+67227 26 Treatment of retinal lesion  $1,985.55  969
+67227  Treatment of retinal lesion  $1,985.55  360
+67228 26 Midlevel Treatment of retinal lesion  $2,989.90  969
+67228 26 Treatment of retinal lesion  $3,517.50  969
+67228  Treatment of retinal lesion  $3,517.50  360
+67229  Tr retinal les preterm inf  $3,900.75  360
+67250 26 Midlevel Reinforce eye wall  $2,413.30  969
+67250 26 Reinforce eye wall  $2,839.20  969
+67250  Reinforce eye wall  $2,839.20  360
+67255 26 Midlevel Reinforce/graft eye wall  $667.50  969
+67255 26 Reinforce/graft eye wall  $785.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+67255  Reinforce/graft eye wall  $3,842.20  360
+67299  Eye surgery procedure  $3,842.20  360
+67311 26 Revise eye muscle  $2,176.65  969
+67311 26 Midlevel Revise eye muscle  $1,850.15  969
+67311  REVISE EYE MUSCLE 1 HORIZONTAL
+MUSCLE
+ $2,176.65  360
+67312 26 Midlevel Revise two eye muscles  $2,236.60  969
+67312 26 Revise two eye muscles  $2,631.30  969
+67312  Revise two eye muscles  $2,631.30  360
+67314 26 Revise eye muscle  $2,449.65  969
+67314 26 Midlevel Revise eye muscle  $2,082.20  969
+67314  REVISE EYE MUSCLE 1 VERTICAL MUSCLE  $2,449.65  360
+67316 26 Midlevel Revise two eye muscles  $2,516.85  969
+67316 26 Revise two eye muscles  $2,961.00  969
+67316  Revise two eye muscles  $2,961.00  360
+67318 26 Midlevel Revise eye muscle(s)  $2,083.10  969
+67318 26 Revise eye muscle(s)  $2,450.70  969
+67318  Revise eye muscle(s)  $2,450.70  360
+67320 26 Revise eye muscle(s) add-on  $1,124.55  969
+67320 26 Midlevel Revise eye muscle(s) add-on  $955.85  969
+67320  Revise eye muscle(s) add-on  $1,124.55  360
+67331 26 Midlevel Eye surgery follow-up add-on  $956.75  969
+67331 26 Eye surgery follow-up add-on  $1,125.60  969
+67331  Eye surgery follow-up add-on  $1,125.60  360
+67332 26 Midlevel Rerevise eye muscles add-on  $1,039.75  969
+67332 26 Rerevise eye muscles add-on  $1,223.25  969
+67332  Rerevise eye muscles add-on  $1,223.25  360
+67334 26 Midlevel Revise eye muscle w/suture  $892.50  969
+67334 26 Revise eye muscle w/suture  $1,050.00  969
+67334  Revise eye muscle w/suture  $1,050.00  360
+67335 26 Eye suture during surgery  $549.15  969
+67335 26 Midlevel Eye suture during surgery  $466.80  969
+67335  Eye suture during surgery  $549.15  360
+67340 26 Revise eye muscle add-on  $1,249.50  969
+67340 26 Midlevel Revise eye muscle add-on  $1,062.10  969
+67340  Revise eye muscle add-on  $1,249.50  360
+67343 26 Midlevel Release eye tissue  $2,042.05  969
+67343 26 Release eye tissue  $2,402.40  969
+67343  Release eye tissue  $2,402.40  360
+67345 26 Destroy nerve of eye muscle  $807.45  969
+67345 26 Midlevel Destroy nerve of eye muscle  $686.35  969
+67345  Destroy nerve of eye muscle  $807.45  360
+67346 26 Midlevel Biopsy, eye muscle  $637.25  969
+67346 26 Biopsy, eye muscle  $749.70  969
+67346  Biopsy, eye muscle  $749.70  360
+67700  BLEPHAROTOMY DRAIN ABSC EYELID  $441.70  360
+67840  EXC LESION EYELID W/0 CLSR/W/SIMPLE DIR
+CLOSURE
+$1,745.28 360
+67840  EXC LESION EYELID W/0 CLSR/W/SIMPLE DIR
+CLOSURE
+$500.52 960
+67875 TC TEMPORARY CLOSURE EYELIDS SUTURE $1,745.28
+68811 26 Probe nasolacrimal duct  $760.20  969
+68811 26 Midlevel Probe nasolacrimal duct  $646.15  969
+68811  Probe nasolacrimal duct  $760.20  360
+68815 26 Probe nasolacrimal duct  $942.90  969
+68815 26 Midlevel Probe nasolacrimal duct  $801.45  969
+68815  Probe nasolacrimal duct  $942.90  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+68840 26 Midlevel Explore/irrigate tear ducts  $359.70  969
+68840 26 Explore/irrigate tear ducts  $423.15  969
+68840  Explore/irrigate tear ducts  $423.15  360
+68850 26 Injection for tear sac x-ray  $195.30  969
+68850 26 Midlevel Injection for tear sac x-ray  $166.00  969
+68850  Injection for tear sac x-ray  $195.30  360
+68899  Tear duct system surgery  $535.30  360
+69000 26 Midlevel Drainage external ear,simple  $375.75  969
+69000 26 Drainage external ear,simple  $442.05  969
+69000  Drainage external ear,simple  $442.05  360
+69005 26 Midlevel Drainage external ear,complex  $496.25  969
+69005 26 Drainage external ear,complex  $583.80  969
+69005  Drainage external ear,complex  $583.80  360
+69020 26 Midlevel Drainage,ext.auditory canal  $454.30  969
+69020 26 Drainage,ext.auditory canal  $534.45  969
+69020  Drainage,ext.auditory canal  $534.45  360
+69100 26 Biopsy of external ear  $180.60  969
+69100 26 Midlevel Biopsy of external ear  $153.50  969
+69100  Biopsy of external ear  $180.60  360
+69105 26 Biopsy of external ear canal  $236.25  969
+69105 26 Midlevel Biopsy of external ear canal  $200.80  969
+69105  Biopsy of external ear canal  $236.25  360
+69110 26 Remove external ear, partial  $1,209.60  969
+69110 26 Midlevel Remove external ear, partial  $1,028.15  969
+69110  Remove external ear, partial  $1,209.60  360
+69120 26 Removal of external ear  $1,498.35  969
+69120 26 Midlevel Removal of external ear  $1,273.60  969
+69120  Removal of external ear  $1,498.35  360
+69140 26 Remove ear canal lesion(s)  $3,283.35  969
+69140 26 Midlevel Remove ear canal lesion(s)  $2,790.85  969
+69140  Remove ear canal lesion(s)  $3,283.35  360
+69145 26 Midlevel Remove ear canal lesion(s)  $791.65  969
+69145 26 Remove ear canal lesion(s)  $931.35  969
+69145  Remove ear canal lesion(s)  $931.35  360
+69150 26 Midlevel Extensive ear canal surgery  $3,311.20  969
+69150 26 Extensive ear canal surgery  $3,895.50  969
+69150  Extensive ear canal surgery  $3,895.50  360
+69155 26 Extensive ear/neck surgery  $6,212.85  969
+69155 26 Midlevel Extensive ear/neck surgery  $5,280.90  969
+69155  Extensive ear/neck surgery  $6,212.85  360
+69200 26 Clear outer ear canal  $213.15  969
+69200 26 Midlevel Clear outer ear canal  $181.20  969
+69200  Clear outer ear canal  $213.15  360
+69205 26 Clear outer ear canal  $375.90  969
+69205 26 Midlevel Clear outer ear canal  $319.50  969
+69205  Clear outer ear canal  $375.90  360
+69209  REMOVE IMPACTED EAR WAX UNI  $44.05  360
+69210 26 Remove impacted ear wax  $118.65  983
+69210 26 Midlevel Remove impacted ear wax  $100.85  969
+69210  REMOVE IMPACTED EAR WAX
+W/INSTRUMENT
+ $118.65  510
+69220 26 Debridement,mast,simple  $229.95  969
+69220 26 Midlevel Debridement,mast,simple  $195.45  969
+69220  Debridement,mast,simple  $229.95  360
+69222 26 Debridement,mast,complex  $513.45  969
+69222 26 Midlevel Debridement,mast,complex  $436.45  969
+69222  Debridement,mast,complex  $513.45  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+69320 26 Reconstruction,external aud  $5,718.30  969
+69320 26 Midlevel Reconstruction,external aud  $4,860.55  969
+69320  Reconstruction,external aud  $5,718.30  360
+69420 26 Myringotomy w/o anesthesia  $450.45  969
+69420 26 Midlevel Myringotomy w/o anesthesia  $382.90  969
+69420  Myringotomy w/o anesthesia  $450.45  360
+69421 26 Myringotomy w/ anesthesia  $559.65  969
+69421 26 Midlevel Myringotomy w/ anesthesia  $475.70  969
+69421  Myringotomy w/ anesthesia  $559.65  360
+69424 26 Ventilating tube removal  $231.00  969
+69424 26 Midlevel Ventilating tube removal  $196.35  969
+69424  Ventilating tube removal  $231.00  360
+69433 26 Midlevel Tympanostomy,local anesth  $414.10  969
+69433 26 Tympanostomy,local anesth  $487.20  969
+69433  Tympanostomy,local anesth  $487.20  360
+69436 26 Tympanostomy,general anesth  $602.70  969
+69436 26 Midlevel Tympanostomy,general anesth  $512.30  969
+69436  Tympanostomy,general anesth  $602.70  360
+69440 26 Midlevel Middle ear exploration  $2,187.50  969
+69440 26 Middle ear exploration  $2,573.55  969
+69440  Middle ear exploration  $2,573.55  360
+69501 26 Midlevel Transmastoid antrotomy  $2,318.70  969
+69501 26 Transmastoid antrotomy  $2,727.90  969
+69501  Transmastoid antrotomy  $2,727.90  360
+69502 26 Midlevel Mastoidectomy, complete  $3,076.45  969
+69502 26 Mastoidectomy, complete  $3,619.35  969
+69502  Mastoidectomy, complete  $3,619.35  360
+69505 26 Mastoidectomy,mod. radical  $4,501.35  969
+69505 26 Midlevel Mastoidectomy,mod. radical  $3,826.15  969
+69505  Mastoidectomy,mod. radical  $4,501.35  360
+69511 26 Midlevel Mastoidectomy, radical  $3,920.75  969
+69511 26 Mastoidectomy, radical  $4,612.65  969
+69511  Mastoidectomy, radical  $4,612.65  360
+69540 26 Excision aural polyp  $478.80  969
+69540 26 Midlevel Excision aural polyp  $407.00  969
+69540  Excision aural polyp  $478.80  360
+69610 26 Tympanic memb repair  $1,086.75  969
+69610 26 Midlevel Tympanic memb repair  $923.75  969
+69610  Tympanic memb repair  $1,086.75  360
+69620 26 Midlevel Myringoplasty  $1,546.70  969
+69620 26 Myringoplasty  $1,819.65  969
+69620  Myringoplasty  $1,819.65  360
+69631 26 Tympanoplasty w/o ossicular  $3,302.25  969
+69631 26 Midlevel Tympanoplasty w/o ossicular  $2,806.90  969
+69631  Tympanoplasty w/o ossicular  $3,302.25  360
+69632 26 Tympanoplasty w/ ossicular  $4,024.65  969
+69632 26 Midlevel Tympanoplasty w/ ossicular  $3,420.95  969
+69632  Tympanoplasty w/ ossicular  $4,024.65  360
+69641 26 Midlevel Tympanoplasty, middle ear  $3,304.05  969
+69641 26 Tympanoplasty, middle ear  $3,887.10  969
+69641  Tympanoplasty, middle ear  $3,887.10  360
+69660 26 Midlevel Stapedectomy  $2,939.90  969
+69660 26 Stapedectomy  $3,458.70  969
+69660  Stapedectomy  $3,458.70  360
+69720 26 Decompression facial nerve  $4,422.60  969
+69720 26 Midlevel Decompression facial nerve  $3,759.20  969
+69720  Decompression facial nerve  $4,422.60  360
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+69801 TC LABYRINTHOTOMY TRANSCANAL $2,776.28
+69801 26 LABYRINTHOTOMY TRANSCANAL $386.73925
+69960 26 Midlevel Decompression, internal canal  $6,085.05  969
+69960 26 Decompression, internal canal  $7,158.90  969
+69960  Decompression, internal canal  $7,158.90  360
+70010 26 Midlevel Contrast x-ray of brain  $411.20  969
+70010 26 Contrast x-ray of brain  $483.75  969
+70010  MYELOGRAPHY POSTERIOR FOSSA  $344.40  320
+70015 26 Contrast x-ray of brain  $215.25  972
+70015 26 Midlevel Contrast x-ray of brain  $182.95  972
+70015  CISTERNOGRAPHY  $569.10  329
+70015 TC CISTERNOGRAPHY  $353.85  320
+70030 26 Midlevel X-ray eye for foreign body  $24.99  972
+70030 26 X-ray eye for foreign body  $29.40  972
+70030  X-RAY EYE FOR FOREIGN BODY  $106.05  329
+70030 TC X-RAY EYE FOR FOREIGN BODY  $76.65  320
+70100 26 Midlevel X-ray exam of jaw  $27.65  972
+70100 26 X-ray exam of jaw  $32.55  972
+70100  X-RAY EXAM OF JAW <4VIEWS  $127.05  329
+70100 TC X-RAY EXAM OF JAW <4VIEWS  $94.50  320
+70110 26 Midlevel X-ray exam of jaw  $37.45  972
+70110 26 X-ray exam of jaw  $44.10  972
+70110 TC X-RAY EXAM OF JAW 4+ VIEWS  $102.90  320
+70110  X-RAY EXAM OF JAW 4+ VIEWS  $147.00  320
+70120 26 X-ray exam of mastoids  $33.60  972
+70120 26 Midlevel X-ray exam of mastoids  $28.56  972
+70120  X-RAY EXAM OF MASTOIDS <3 VIEWS  $134.40  329
+70120 TC X-RAY EXAM OF MASTOIDS <3 VIEWS  $100.80  320
+70130 26 Midlevel X-ray exam of mastoids  $51.80  972
+70130 26 X-ray exam of mastoids  $60.90  972
+70130  X-RAY EXAM OF MASTOIDS 3+ VIEWS  $212.10  329
+70130 TC X-RAY EXAM OF MASTOIDS  $151.20  320
+70134 26 X-ray exam of middle ear  $64.05  972
+70134 26 Midlevel X-ray exam of middle ear  $54.45  972
+70134  X-RAY EXAM OF MIDDLE EAR  $207.90  329
+70134 TC X-RAY EXAM OF MIDDLE EAR  $143.85  320
+70140 26 Midlevel X-ray exam of facial bones  $30.35  972
+70140 26 X-ray exam of facial bones  $35.70  972
+70140  X-RAY EXAM OF FACIAL BONES <3 VIEWS  $112.35  329
+70140 TC X-RAY EXAM OF FACIAL BONES <3 VIEWS  $76.65  320
+70150 26 X-ray exam of facial bones  $46.20  972
+70150 26 Midlevel X-ray exam of facial bones  $39.30  972
+70150  X-RAY EXAM OF FACIAL BONES 3+ VIEWS  $158.55  329
+70150 TC X-RAY EXAM OF FACIAL BONES 3+ VIEWS  $112.35  320
+70160 26 X-ray exam of nasal bones  $31.50  972
+70160 26 Midlevel X-ray exam of nasal bones  $28.65  972
+70160  X-RAY EXAM OF NASAL BONES 3+ VIEWS  $123.90  320
+70160 TC X-RAY EXAM OF NASAL BONES 3+ VIEWS  $92.40  320
+70170 26 X-ray exam of tear duct  $54.60  972
+70170 26 Midlevel X-ray exam of tear duct  $46.41  972
+70170  X-ray exam of tear duct  $149.60  320
+70170 TC X-RAY EXAM OF TEAR DUCT  $95.00  320
+70190 26 Midlevel X-ray exam of eye sockets  $33.00  972
+70190 26 X-ray exam of eye sockets  $38.85  972
+70190  X-RAY EXAM OF EYE SOCKETS  $133.35  329
+70190 TC X-RAY EXAM OF EYE SOCKETS  $94.50  320
+70200 26 Midlevel X-ray exam of eye sockets  $41.94  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+70200 26 X-ray exam of eye sockets  $49.35  972
+70200  X-RAY EXAM OF EYE SOCKETS 4+ VIEWS  $161.70  329
+70200 TC X-RAY EXAM OF EYE SOCKETS  $112.35  320
+70210 26 Midlevel X-ray exam of sinuses  $25.90  972
+70210 26 X-ray exam of sinuses  $30.45  972
+70210  X-RAY EXAM OF SINUSES <3 VIEWS  $116.55  329
+70210 TC X-RAY EXAM OF SINUSES  $86.10  320
+70220 26 X-ray exam of sinuses  $44.10  972
+70220 26 Midlevel X-ray exam of sinuses  $37.50  972
+70220  X-RAY EXAM OF SINUSES 3+ VIEWS  $145.95  329
+70220 TC X-RAY EXAM OF SINUSES  $101.85  320
+70240 26 Midlevel X-ray exam, pituitary saddle  $29.45  972
+70240 26 X-ray exam, pituitary saddle  $34.65  972
+70240  X-RAY EXAM PITUITARY SADDLE  $111.30  329
+70240 TC X-RAY EXAM PITUITARY SADDLE  $76.65  320
+70250 26 X-ray exam of skull  $43.05  972
+70250 26 Midlevel X-ray exam of skull  $36.60  972
+70250  X-RAY EXAM OF SKULL <4 VIEWS  $137.55  320
+70250 TC X-RAY EXAM OF SKULL <4 VIEWS  $94.50  320
+70260 26 Midlevel X-ray exam of skull  $51.75  972
+70260 26 X-ray exam of skull  $60.90  972
+70260 TC X-RAY EXAM OF SKULL 4+ VIEWS  $115.50  320
+70260  X-RAY EXAM OF SKULL 4+ VIEWS  $176.40  320
+70300 26 X-ray exam of teeth  $21.00  972
+70300 26 Midlevel X-ray exam of teeth  $17.85  972
+70300  X-RAY EXAM OF TEETH  $54.60  329
+70300 TC X-RAY EXAM OF TEETH  $33.60  320
+70310 26 Midlevel X-ray exam of teeth  $25.00  972
+70310 26 X-ray exam of teeth  $29.40  972
+70310  TEETH; PARTIAL EXAM < FULL MOUTH  $139.65  329
+70310 TC X-RAY EXAM OF TEETH  $110.25  320
+70320 26 Midlevel Full mouth x-ray of teeth  $35.70  972
+70320 26 Full mouth x-ray of teeth  $42.00  972
+70320  FULL MOUTH X-RAY OF TEETH  $190.05  329
+70320 TC FULL MOUTH X-RAY OF TEETH  $148.05  320
+70328 26 X-ray exam of jaw joint  $32.55  972
+70328 26 Midlevel X-ray exam of jaw joint  $27.65  972
+70328  TMJ JOINT - UNILATERAL  $115.50  329
+70328 TC TMJ JOINT - UNILATERAL  $82.95  320
+70330 26 Midlevel X-ray exam of jaw joints  $37.50  972
+70330 26 X-ray exam of jaw joints  $44.10  972
+70330  TMJ JOINT - BILATERAL  $180.60  329
+70330 TC TMJ JOINT - BILATERAL  $136.50  320
+70332 26 Midlevel X-ray exam of jaw joint  $81.20  972
+70332 26 X-ray exam of jaw joint  $95.55  972
+
+[Rows 11001-12000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+70332  TMJ JOINT ARTHROGRAPHY  $278.25  329
+70332 TC TMJ JOINT ARTHROGRAPHY  $182.70  320
+70350 26 X-ray head for orthodontia  $34.65  972
+70350 26 Midlevel X-ray head for orthodontia  $29.45  972
+70350  X-RAY HEAD FOR ORTHODONTIA  $78.75  329
+70350 TC X-RAY HEAD FOR ORTHODONTIA  $44.10  320
+70355 26 Midlevel Panoramic x-ray of jaws  $33.00  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+70355 26 Panoramic x-ray of jaws  $38.85  972
+70355  PANORAMIC X-RAY OF JAWS  $77.70  329
+70355 TC PANORAMIC X-RAY OF JAWS  $38.85  320
+70360 26 Midlevel X-ray exam of neck  $33.30  972
+70360 26 X-ray exam of neck  $39.20  972
+70360 TC XR NECK SOFT TISSUE  $73.70  320
+70360  XR NECK SOFT TISSUE  $112.90  320
+70370 26 Throat x-ray & fluoroscopy  $56.70  972
+70370 26 Midlevel Throat x-ray & fluoroscopy  $48.20  972
+70370  THROAT X-RAY & FLUOROSCOPY  $319.20  329
+70370 TC THROAT X-RAY & FLUOROSCOPY  $262.50  320
+70371 26 Midlevel Speech evaluation, complex  $125.85  972
+70371 26 Speech evaluation, complex  $148.05  972
+70371  CINE OR VIDEO SPEECH EVAL  $346.50  329
+70371 TC CINE OR VIDEO SPEECH EVAL  $198.45  320
+70380 26 X-ray exam of salivary gland  $33.60  972
+70380 26 Midlevel X-ray exam of salivary gland  $28.60  972
+70380  X-RAY EXAM OF SALIVARY GLAND  $150.15  329
+70380 TC X-RAY EXAM OF SALIVARY GLAND  $116.55  320
+70390 26 X-ray exam of salivary duct  $68.25  972
+70390 26 Midlevel X-ray exam of salivary duct  $58.00  972
+70390  X-RAY EXAM OF SALIVARY DUCT  $380.10  329
+70390 TC X-RAY EXAM OF SALIVARY DUCT  $311.85  320
+70450 26 Midlevel Ct head/brain w/o dye  $127.65  972
+70450 26 Ct head/brain w/o dye  $150.15  972
+70450  Ct head/brain w/o dye  $403.56  351
+70450 TC Ct head/brain w/o dye  $253.41  351
+70460 26 Ct head/brain w/dye  $199.50  972
+70460 26 Midlevel Ct head/brain w/dye  $169.60  972
+70460  Ct head/brain w/dye  $569.40  351
+70460 TC Ct head/brain w/dye  $369.90  351
+70470 26 Ct head/brain w/o & w/dye  $224.70  972
+70470 26 Midlevel Ct head/brain w/o & w/dye  $199.99  972
+70470  Ct head/brain w/o & w/dye  $667.71  351
+70470 TC Ct head/brain w/o & w/dye  $443.01  351
+70480 26 CT - ORBIT SELLA MID/INNER EAR WO CONT  $227.85  972
+70480 26 Midlevel Ct orbit/ear/fossa w/o dye  $193.70  972
+70480  Ct orbit/ear/fossa w/o dye  $615.09  351
+70480 TC Ct orbit/ear/fossa w/o dye  $387.24  351
+70481 26 Midlevel Ct orbit/ear/fossa w/dye  $207.95  972
+70481 26 Ct orbit/ear/fossa w/dye  $244.65  972
+70481 TC Ct orbit/ear/fossa w/dye  $693.27  351
+70481  Ct orbit/ear/fossa w/dye  $937.92  351
+70482 26 Ct orbit/ear/fossa w/o&w/dye  $256.20  972
+70482 26 Midlevel Ct orbit/ear/fossa w/o&w/dye  $217.75  972
+70482 TC Ct orbit/ear/fossa w/o&w/dye  $692.70  351
+70482  Ct orbit/ear/fossa w/o&w/dye  $948.90  351
+70486 26 Ct maxillofacial w/o dye  $201.60  972
+70486 26 Midlevel Ct maxillofacial w/o dye  $171.35  972
+70486  Ct maxillofacial w/o dye  $911.40  351
+70486 TC Ct maxillofacial w/o dye  $709.80  351
+70487 26 Ct maxillofacial w/dye  $229.95  972
+70487 26 Midlevel Ct maxillofacial w/dye  $195.45  972
+70487  CT MAXILLOFACIAL W/DYE  $1,097.25  351
+70487 TC CT MAXILLOFACIAL W/DYE  $867.30  350
+70488 26 Midlevel Ct maxillofacial w/o & w/dye  $210.65  972
+70488 26 Ct maxillofacial w/o & w/dye  $247.80  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+70488 TC Ct maxillofacial w/o & w/dye  $1,076.25  351
+70488  Ct maxillofacial w/o & w/dye  $1,324.05  351
+70490 26 Midlevel Ct soft tissue neck w/o dye  $193.65  972
+70490 26 Ct soft tissue neck w/o dye  $227.85  972
+70490 TC Ct soft tissue neck w/o dye  $661.50  351
+70490  Ct soft tissue neck w/o dye  $889.35  351
+70491 26 CT - ST NECK W CONTR  $244.65  972
+70491 26 Midlevel Ct soft tissue neck w/dye  $207.95  972
+70491 TC Ct soft tissue neck w/dye  $827.40  351
+70491  Ct soft tissue neck w/dye  $1,072.05  351
+70492 26 Ct sft tsue nck w/o & w/dye  $256.20  972
+70492 26 Midlevel Ct sft tsue nck w/o & w/dye  $217.75  972
+70492 TC Ct sft tsue nck w/o & w/dye  $1,033.20  351
+70492  Ct sft tsue nck w/o & w/dye  $1,289.40  351
+70496 26 Midlevel Ct angiography, head  $264.20  972
+70496 26 Ct angiography head  $310.80  972
+70496  Ct angiography head  $2,043.30  351
+70496 TC Ct angiography head  $1,732.50  351
+70498 26 Ct angiography neck  $310.80  972
+70498 26 Midlevel Ct angiography, neck  $264.20  972
+70498 TC Ct angiography neck  $1,787.10  351
+70498  Ct angiography neck  $2,096.85  351
+71045 26 X-RAY EXAM CHEST 1 VIEW  $32.55  972
+71045  X-RAY EXAM CHEST 1 VIEW  $86.10  324
+71045  X-RAY EXAM CHEST 1 VIEW STEREO
+FRONTAL
+ $87.15  324
+71045 TC X-RAY EXAM CHEST 1 VIEW TECH COMP  $54.60  324
+71046 26 X-RAY EXAM CHEST 2 VIEWS  $34.35  972
+71046  X-RAY EXAM CHEST 2 VIEWS  $108.90  324
+71046 TC X-RAY EXAM CHEST 2 VIEWS TECH COMP  $74.55  324
+71047 26 X-RAY EXAM CHEST 3 VIEWS FRT LAT LORD  $44.70  972
+71047  X-RAY EXAM CHEST 3 VIEWS FRT LAT LORD  $130.77  324
+71047 TC X-RAY EXAM CHEST 3 VIEWS FRT LAT LORD  $86.06  324
+71048 26 X-RAY EXAM CHEST 4+ VIEWS  $54.60  972
+71048  X-RAY EXAM CHEST 4+ VIEWS FRT LAT
+OBLQUE
+ $116.55  324
+71048  X-RAY EXAM CHEST 4+ VIEWS  $171.15  324
+71048 TC X-RAY EXAM CHEST 4+ VIEWS TECH COMP  $116.55  324
+71100 26 X-ray exam of ribs  $39.90  972
+71100 26 Midlevel X-ray exam of ribs  $33.90  972
+71100 TC X-RAY EXAM OF RIBS 2 VIEWS UNILAT  $81.90  320
+71100  X-RAY EXAM OF RIBS 2 VIEWS UNILAT  $121.80  320
+71101 26 Midlevel X-ray exam of ribs/chest  $40.15  972
+71101 26 X-ray exam of ribs/chest  $47.25  972
+71101  X-RAY EXAM OF RIBS/CHEST 3+ VIEWS
+UNILAT
+ $145.95  324
+71101 TC X-RAY EXAM OF RIBS/CHEST 3+ VIEWS
+UNILAT
+ $97.70  324
+71110 26 X-ray exam of ribs  $48.30  972
+71110 26 Midlevel X-ray exam of ribs  $41.05  972
+71110  X-RAY EXAM RIBS BIL 3 VIEWS  $151.20  324
+71110 TC X-RAY EXAM RIBS BIL 3 VIEWS  $102.90  324
+71111 26 X-ray exam of ribs/chest  $56.70  972
+71111 26 Midlevel X-ray exam of ribs/chest  $48.20  972
+71111 TC X-RAY EXAM OF RIBS/CHEST 4+ VIEWS
+BILAT
+ $139.65  320
+71111  X-RAY EXAM OF RIBS/CHEST 4+ VIEWS
+BILAT
+ $196.35  320
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+71120 26 X-ray exam of breastbone  $35.70  972
+71120 26 Midlevel X-ray exam of breastbone  $30.35  972
+71120  X-RAY EXAM OF BREASTBONE 2+ VIEWS  $117.60  320
+71120 TC X-RAY EXAM OF BREASTBONE 2+ VIEWS  $81.90  320
+71130 26 Midlevel X-ray exam of breastbone  $33.90  972
+71130 26 X-ray exam of breastbone  $39.90  972
+71130  X-RAY EXAM OF BREASTBONE 3+ VIEWS  $138.60  324
+71130 TC X-RAY EXAM OF BREASTBONE 3+ VIEWS  $98.70  324
+71250 26 Midlevel Ct thorax w/o dye  $154.40  972
+71250 26 Ct thorax w/o dye  $181.65  972
+71250  Ct thorax w/o dye  $856.80  352
+71250 TC Ct thorax w/o dye  $675.15  352
+71260 26 Ct thorax w/dye  $220.50  972
+71260 26 Midlevel Ct thorax w/dye  $187.45  972
+71260  Ct thorax w/dye  $1,064.70  352
+71260 TC Ct thorax w/dye  $844.20  352
+71270 26 Midlevel Ct thorax w/o & w/dye  $207.05  972
+71270 26 Ct thorax w/o & w/dye  $243.60  972
+71270 TC Ct thorax w/o & w/dye  $1,058.40  352
+71270  Ct thorax w/o & w/dye  $1,302.00  352
+71275 26 Ct angiography chest  $340.20  972
+71275 26 Midlevel Ct angiography, chest  $289.20  972
+71275  Ct angiography chest  $1,623.30  352
+71275 TC Ct angiography chest  $1,283.10  352
+72020 26 X-ray exam of spine  $27.30  972
+72020 26 Midlevel X-ray exam of spine  $23.20  972
+72020  X-RAY EXAM OF SPINE 1 VIEW  $88.20  329
+72020 TC X-RAY EXAM OF SPINE 1 VIEW  $60.90  320
+72040 26 X-ray exam of neck spine  $42.00  972
+72040 26 Midlevel X-ray exam of neck spine  $35.70  972
+72040 TC X-RAY EXAM NECK SPINE 2-3 VW  $110.00  320
+72040  X-RAY EXAM NECK SPINE 2-3 VW  $152.00  320
+72050 26 Midlevel X-ray exam of neck spine  $48.20  972
+72050 26 X-ray exam of neck spine  $56.70  972
+72050 TC X-RAY EXAM NECK SPINE 4/5VWS  $140.70  320
+72050  X-RAY EXAM NECK SPINE 4/5VWS  $198.45  320
+72052 26 X-ray exam of neck spine  $70.40  972
+72052 26 Midlevel X-ray exam of neck spine  $59.85  972
+72052  X-RAY EXAM NECK SPINE 6/>VWS  $266.20  329
+72052 TC X-RAY EXAM NECK SPINE 6/>VWS  $195.80  320
+72070 26 X-ray exam of thoracic spine  $39.90  972
+72070 26 Midlevel X-ray exam of thoracic spine  $33.90  972
+72070 TC X-RAY EXAM OF THORACIC SPINE 2 VIEWS  $89.10  320
+72070  X-RAY EXAM OF THORACIC SPINE 2 VIEWS  $129.00  320
+72072 26 X-ray exam of thoracic spine  $38.85  972
+72072 26 Midlevel X-ray exam of thoracic spine  $33.05  972
+72072  X-RAY EXAM OF THORACIC SPINE 3 VIEWS  $138.60  329
+72072 TC X-RAY EXAM OF THORACIC SPINE 3 VIEWS  $99.75  320
+72074 26 Midlevel X-ray exam of thoracic spine  $33.05  972
+72074 26 X-ray exam of thoracic spine  $38.85  972
+72074 TC X-RAY EXAM OF THORACIC SPINE 4+ VIEWS  $126.00  320
+72074  X-RAY EXAM OF THORACIC SPINE 4+ VIEWS  $164.85  320
+72080 26 Midlevel X-ray exam of trunk spine  $35.70  972
+72080 26 X-ray exam of trunk spine  $42.00  972
+72080 TC X-RAY EXAM THORACOLMB 2/> VW  $94.50  320
+72080  X-RAY EXAM THORACOLMB 2/> VW  $136.50  320
+72081 26 X-RAY EXAM ENTIRE SPI 1 VW  $43.11  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+72081  X-RAY EXAM ENTIRE SPI 1 VW  $135.45  329
+72081 TC X-RAY EXAM ENTIRE SPI 1 VW  $92.34  320
+72082 26 X-RAY EXAM ENTIRE SPI 2/3 VW  AP &LAT  $50.97  972
+72082  X-RAY EXAM ENTIRE SPI 2/3 VW  AP &LAT  $220.17  329
+72082 TC X-RAY EXAM ENTIRE SPI 2/3 VW  AP &LAT  $169.17  320
+72083 26 X-RAY EXAM ENTIRE SPI 4/5 VW SCOLI ERCT  $57.78  972
+72083  X-RAY EXAM ENTIRE SPI 4/5 VW SCOLI ERCT  $260.43  329
+72083 TC X-RAY EXAM ENTIRE SPI 4/5 VW SCOLI ERCT  $202.62  320
+72084 26 X-RAY EXAM ENTIRE SPI 6/> VW  $66.18  972
+72084  X-RAY EXAM ENTIRE SPI 6/> VW  $303.51  320
+72084 TC X-RAY EXAM ENTIRE SPI 6/> VW TECH COMP  $133.35  320
+72100 26 Midlevel X-ray exam of lower spine  $35.70  972
+72100 26 X-ray exam of lower spine  $42.00  972
+72100 TC X-RAY EXAM OF LOWER SPINE 2-3 VIEWS  $100.10  320
+72100  X-RAY EXAM OF LOWER SPINE 2-3 VIEWS  $142.10  320
+72110 26 X-ray exam of lower spine  $56.70  972
+72110 26 Midlevel X-ray exam of lower spine  $48.20  972
+72110 TC X-RAY EXAM OF LOWER SPINE 4+ VIEWS  $136.40  320
+72110  X-RAY EXAM OF LOWER SPINE 4+ VIEWS  $193.10  320
+72114 26 X-ray exam of lower spine  $61.95  972
+72114 26 Midlevel X-ray exam of lower spine  $52.65  972
+72114  X-RAY EXAM OF L -S SPINE BENDING >=6
+VWS
+ $244.65  329
+72114 TC X-RAY EXAM OF L -S SPINE BENDING >=6
+VWS
+ $182.70  320
+72120 26 Midlevel X-ray exam of lower spine  $36.59  972
+72120 26 X-ray exam of lower spine  $43.05  972
+72120  XRAY EXAM OF LOWER SPINE 2-3 VWS  $163.80  329
+72120 TC XRAY EXAM OF LOWER SPINE 2-3 VWS  $120.75  320
+72125 26 Ct neck spine w/o dye  $189.00  972
+72125 26 Midlevel Ct neck spine w/o dye  $160.65  972
+72125  Ct neck spine w/o dye  $870.45  352
+72125 TC Ct neck spine w/o dye  $681.45  352
+72126 26 Ct neck spine w/dye  $216.30  972
+72126 26 Midlevel Ct neck spine w/dye  $183.85  972
+72126  CT NECK SPINE W/DYE  $1,065.75  352
+72126 TC CT NECK SPINE W/DYE  $849.45  350
+72127 26 Ct neck spine w/o & w/dye  $223.65  972
+72127 26 Midlevel Ct neck spine w/o & w/dye  $190.10  972
+72127  Ct neck spine w/o & w/dye  $1,277.85  352
+72127 TC Ct neck spine w/o & w/dye  $1,054.20  352
+72128 26 Midlevel Ct chest spine w/o dye  $151.70  972
+72128 26 Ct chest spine w/o dye  $178.50  972
+72128 TC Ct chest spine w/o dye  $679.35  352
+72128  Ct chest spine w/o dye  $857.85  352
+72129 26 Ct chest spine w/dye  $216.30  972
+72129 26 Midlevel Ct chest spine w/dye  $183.85  972
+72129  Ct chest spine w/dye  $1,064.70  352
+72129 TC Ct chest spine w/dye  $848.40  352
+72130 26 Ct chest spine w/o & w/dye  $224.70  972
+72130 26 Midlevel Ct chest spine w/o & w/dye  $190.99  972
+72130  Ct chest spine w/o & w/dye  $1,287.30  352
+72130 TC Ct chest spine w/o & w/dye  $1,062.60  352
+72131 26 Ct lumbar spine w/o dye  $178.50  972
+72131 26 Midlevel Ct lumbar spine w/o dye  $151.70  972
+72131 TC Ct lumbar spine w/o dye  $709.50  352
+72131  Ct lumbar spine w/o dye  $895.40  352
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+72132 26 Ct lumbar spine w/dye  $216.30  972
+72132 26 Midlevel Ct lumbar spine w/dye  $183.85  972
+72132  Ct lumbar spine w/dye  $1,113.20  352
+72132 TC Ct lumbar spine w/dye  $886.60  352
+72133 26 Ct lumbar spine w/o & w/dye  $224.70  972
+72133 26 Midlevel Ct lumbar spine w/o & w/dye  $190.99  972
+72133 TC Ct lumbar spine w/o & w/dye  $1,060.50  352
+72133  Ct lumbar spine w/o & w/dye  $1,285.20  352
+72170 26 X-ray exam of pelvis  $33.60  972
+72170 26 Midlevel X-ray exam of pelvis  $28.55  972
+72170 TC X-RAY EXAM OF PELVIS 1-2 VIEWS  $68.20  320
+72170  X-RAY EXAM OF PELVIS 1-2 VIEWS  $101.80  320
+72190 26 X-ray exam of pelvis  $40.95  972
+72190 26 Midlevel X-ray exam of pelvis  $34.80  972
+72190  X-RAY EXAM OF PELVIS 3+ VIEWS  $159.60  329
+72190 TC X-RAY EXAM OF PELVIS 3+ VIEWS  $115.65  320
+72191 26 Midlevel Ct angiograph pelv w/o&w/dye  $274.89  972
+72191 26 Ct angiograph pelv w/o&w/dye  $323.40  972
+72191  CT ANGIOGRAPH PELV W/O&W/DYE  $1,671.60  352
+72191 TC CT ANGIOGRAPH PELV W/O&W/DYE  $1,348.20  350
+72192 26 Ct pelvis w/o dye  $201.30  972
+72192 26 Midlevel Ct pelvis w/o dye  $171.10  972
+72192 TC Ct pelvis w/o dye  $566.61  352
+72192  Ct pelvis w/o dye  $767.91  352
+72193 26 Midlevel Ct pelvis w/dye  $175.80  972
+72193 26 Ct pelvis w/dye  $206.85  972
+72193  Ct pelvis w/dye  $1,045.05  352
+72193 TC Ct pelvis w/dye  $838.20  352
+72194 26 Ct pelvis w/o & w/dye  $216.30  972
+72194 26 Midlevel Ct pelvis w/o & w/dye  $183.85  972
+72194 TC Ct pelvis w/o & w/dye  $1,075.20  352
+72194  Ct pelvis w/o & w/dye  $1,291.50  352
+72200 26 X-ray exam sacroiliac joints  $30.45  972
+72200 26 Midlevel X-ray exam sacroiliac joints  $25.90  972
+72200  X-RAY EXAM SACROILIAC JOINTS <3 VIEWS  $111.30  329
+72200 TC X-RAY EXAM SACROILIAC JOINTS <3 VIEWS  $80.85  320
+72202 26 Midlevel X-ray exam sacroiliac joints  $28.56  972
+72202 26 X-ray exam sacroiliac joints  $33.60  972
+72202  X-RAY EXAM SACROILIAC JOINTS 3+ VIEWS  $129.15  320
+72202 TC X-RAY EXAM SACROILIAC JOINTS 3+ VIEWS  $95.55  320
+72220 26 Midlevel X-ray exam of tailbone  $30.45  972
+72220 26 X-ray exam of tailbone  $76.65  972
+72220 TC X-RAY EXAM OF TAILBONE 2+ VIEWS  $25.88  320
+72220  X-RAY EXAM OF TAILBONE 2+ VIEWS  $102.53  320
+72240 26 Midlevel Contrast x-ray of neck spine  $137.45  972
+72240 26 Contrast x-ray of neck spine  $161.70  972
+72240  MYELOGRAM CERVICAL  $508.20  329
+72240 TC MYELOGRAM CERVICAL  $346.50  320
+72255 26 Contrast x-ray, thorax spine  $160.65  972
+72255 26 Midlevel Contrast x-ray, thorax spine  $136.55  972
+72255  MYELOGRAM THORACIC  $483.00  329
+72255 TC MYELOGRAM THORACIC  $322.35  320
+72265 26 Contrast x-ray lower spine  $147.00  972
+72265 26 Midlevel Contrast x-ray, lower spine  $124.95  972
+72265  MYELOGRAM LUMBOSACRAL  $488.25  320
+72265 TC MYELOGRAM LUMBOSACRAL  $341.25  320
+72270 26 Midlevel Contrast x-ray, spine  $200.81  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+72270 26 Contrast x-ray, spine  $236.25  972
+72270  CONTRAST X-RAY SPINE 2+ REGIONS  $764.40  329
+72270 TC CONTRAST X-RAY SPINE 2+ REGIONS  $528.15  320
+72275 26 Epidurography  $139.65  972
+72275 26 Midlevel Epidurography  $118.70  972
+72275  EPIDUROGRAPHY  $437.85  320
+72275 TC EPIDUROGRAPHY  $298.20  320
+72285 26 Midlevel X-ray c/t spine disk  $181.20  972
+72285 26 X-ray c/t spine disk  $213.15  972
+72285  DISCOGRAPHY CERV/THOR SPINE  $491.40  329
+72285 TC DISCOGRAPHY CERV/THOR SPINE  $278.25  320
+72295 26 X-ray of lower spine disk  $154.35  972
+72295 26 Midlevel X-ray of lower spine disk  $131.20  972
+72295  X-RAY OF LOWER SPINE DISK  $434.70  329
+72295 TC X-RAY OF LOWER SPINE DISK  $280.35  320
+73000 26 X-ray exam of collar bone  $29.40  972
+73000 26 Midlevel X-ray exam of collar bone  $24.99  972
+73000 TC CLAVICLE COMPLETE  $81.40  320
+73000  CLAVICLE COMPLETE  $110.80  320
+73010 26 Midlevel X-ray exam of shoulder blade  $29.45  972
+73010 26 X-ray exam of shoulder blade  $34.65  972
+73010  SCAPULA COMPLETE  $105.15  320
+73010 TC SCAPULA COMPLETE  $70.50  320
+73020 26 X-ray exam of shoulder  $27.30  972
+73020 26 Midlevel X-ray exam of shoulder  $23.20  972
+73020 TC X-ray exam of shoulder  $64.90  320
+73020  X-ray exam of shoulder  $92.20  320
+73030 26 X-ray exam of shoulder  $35.70  972
+73030 26 Midlevel X-ray exam of shoulder  $30.35  972
+73030 TC X-RAY EXAM OF SHOULDER 2+ VIEWS  $82.50  320
+73030  X-RAY EXAM OF SHOULDER 2+ VIEWS  $118.20  320
+73040 26 Contrast x-ray of shoulder  $98.70  972
+73040 26 Midlevel Contrast x-ray of shoulder  $83.90  972
+73040  SHOULDER ARTHROGRAM  $402.15  329
+73040 TC SHOULDER ARTHROGRAM  $303.45  320
+73050 26 Midlevel X-ray exam of shoulders  $34.80  972
+73050 26 X-ray exam of shoulders  $40.95  972
+73050  ACJ BILATERAL W/WO WEIGHTS  $150.15  329
+73050 TC ACJ BILATERAL W/WO WEIGHTS  $109.20  320
+73060 26 Midlevel X-ray exam of humerus  $25.90  972
+73060 26 X-ray exam of humerus  $30.45  972
+73060  X-RAY EXAM OF HUMERUS 2+ VIEWS  $111.85  320
+73060 TC X-RAY EXAM OF HUMERUS 2+ VIEWS  $81.40  320
+73070 26 X-ray exam of elbow  $29.70  972
+73070 26 Midlevel X-ray exam of elbow  $25.25  972
+73070  X-RAY EXAM OF ELBOW 2 VIEWS  $140.80  329
+73070  X-RAY EXAM OF ELBOW 2 VIEWS  $111.10  320
+73070 TC X-RAY EXAM OF ELBOW 2 VIEWS  $111.10  320
+73080 26 Midlevel X-ray exam of elbow  $25.90  972
+73080 26 X-ray exam of elbow  $30.45  972
+73080  X-RAY EXAM OF ELBOW 3+ VIEWS  $126.00  320
+73080 TC X-RAY EXAM OF ELBOW 3+ VIEWS  $95.55  320
+73085 26 Midlevel Contrast x-ray of elbow  $84.80  972
+73085 26 Contrast x-ray of elbow  $99.75  972
+73085  ELBOW ARTHROGRAM  $374.85  329
+73085 TC ELBOW ARTHROGRAM  $275.10  320
+73090 26 Midlevel X-ray exam of forearm  $24.10  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+73090 26 X-ray exam of forearm  $28.35  972
+73090 TC X-RAY EXAM OF FOREARM 2 VIEWS  $78.10  320
+73090  X-RAY EXAM OF FOREARM 2 VIEWS  $106.45  320
+73092 26 X-ray exam of arm, infant  $28.35  972
+73092 26 Midlevel X-ray exam of arm, infant  $24.10  972
+73092  X-RAY EXAM OF ARM INFANT 2+ VIEWS  $103.95  329
+73092 TC X-RAY EXAM OF ARM INFANT 2+ VIEWS  $75.60  320
+73100 26 X-ray exam of wrist  $33.60  972
+73100 26 Midlevel X-ray exam of wrist  $28.55  972
+73100 TC X-RAY EXAM OF WRIST 2 VIEWS  $89.10  320
+73100  X-RAY EXAM OF WRIST 2 VIEWS  $122.70  320
+73110 26 Midlevel X-ray exam of wrist  $25.90  972
+73110 26 X-ray exam of wrist  $30.45  972
+73110  X-RAY EXAM OF WRIST 3+ VIEWS  $143.75  320
+73110 TC X-RAY EXAM OF WRIST 3+ VIEWS  $113.30  320
+73115 26 Midlevel Contrast x-ray of wrist  $86.55  972
+73115 26 Contrast x-ray of wrist  $101.85  972
+73115  WRIST ARTHROGRAM  $421.05  329
+73115 TC WRIST ARTHROGRAM  $319.20  320
+73120 26 X-ray exam of hand  $30.80  972
+73120 26 Midlevel X-ray exam of hand  $26.20  972
+73120 TC X-RAY EXAM OF HAND 2 VIEWS  $74.55  320
+73120  X-RAY EXAM OF HAND 2 VIEWS  $105.35  320
+73130 26 X-ray exam of hand  $31.90  972
+73130 26 Midlevel X-ray exam of hand  $27.10  972
+73130  X-RAY EXAM OF HAND 3+ VIEWS  $121.15  320
+73130 TC X-RAY EXAM OF HAND 3+ VIEWS  $89.25  320
+73140 26 X-ray exam of finger(s)  $25.20  972
+73140 26 Midlevel X-ray exam of finger(s)  $21.45  972
+73140  X-RAY EXAM OF FINGER(S) 2+ VIEWS  $127.50  320
+73140 TC X-RAY EXAM OF FINGER(S) 2+ VIEWS  $102.30  320
+73200 26 Midlevel Ct upper extremity w/o dye  $153.50  972
+73200 26 Ct upper extremity w/o dye  $180.60  972
+73200  Ct upper extremity w/o dye  $844.20  352
+73200 TC Ct upper extremity w/o dye  $663.60  352
+73201 26 Midlevel Ct upper extremity w/dye  $175.10  972
+73201 26 Ct upper extremity w/dye  $206.85  972
+73201  CT UPPER EXTREMITY W/DYE  $1,034.25  352
+73201 TC CT UPPER EXTREMITY W/DYE  $827.40  350
+73202 26 Midlevel Ct uppr extremity w/o&w/dye  $183.55  972
+73202 26 Ct uppr extremity w/o&w/dye  $216.30  972
+73202 TC Ct uppr extremity w/o&w/dye  $1,110.90  352
+73202  Ct uppr extremity w/o&w/dye  $1,327.20  352
+73206 26 Ct angio upr extrm w/o&w/dye  $319.20  972
+73206 26 Midlevel Ct angio upr extrm w/o&w/dye  $271.32  972
+73206  CT ANGIO UPR EXTRM W/O&W/DYE  $1,478.40  350
+73206 TC CT ANGIO UPR EXTRM W/O&W/DYE  $1,159.20  350
+73501 26 X-RAY EXAM HIP UNI 1 VIEW  $30.06  972
+73501  X-RAY EXAM HIP UNI 1 VIEW  $103.83  320
+73501 TC X-RAY EXAM HIP UNI 1 VIEW  $73.77  320
+73502 26 X-RAY EXAM HIP UNI 2-3 VIEWS  $35.61  972
+73502  X-RAY EXAM HIP UNI 2-3 VIEWS  $145.32  320
+73502 TC X-RAY EXAM HIP UNI 2-3 VIEWS  $109.71  320
+73503 26 X-RAY EXAM HIP UNI 4/> VIEWS  $44.19  972
+73503  X-RAY EXAM HIP UNI 4/> VIEWS  $181.14  329
+73503 TC X-RAY EXAM HIP UNI 4/> VIEWS  $136.95  320
+73521 26 X-RAY EXAM HIPS BI 2 VIEWS  $35.61  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+73521  X-RAY EXAM HIPS BI 2 VIEWS  $129.21  320
+73521 TC X-RAY EXAM HIPS BI 2 VIEWS  $93.60  320
+73522 26 X-RAY EXAM HIPS BI 3-4 VIEWS  $49.35  972
+73522 TC X-RAY EXAM HIPS BI 3-4 VIEWS TECH COMP  $103.95  320
+73522  X-RAY EXAM HIPS BI 3-4 VIEWS  $153.30  320
+73523 26 X-RAY EXAM HIPS BI 5/> VIEWS  $50.97  972
+73523  X-RAY EXAM HIPS BI 5/> VIEWS  $197.85  329
+73523 TC X-RAY EXAM HIPS BI 5/> VIEWS  $146.88  320
+73525 26 Contrast x-ray of hip  $102.90  972
+73525 26 Midlevel Contrast x-ray of hip  $87.46  972
+73525  HIP ARTHROGRAM  $387.45  329
+73525 TC HIP ARTHROGRAM  $284.55  320
+73551 26 X-RAY EXAM OF THIGH  $26.64  972
+73551  X-RAY EXAM OF THIGH  $95.46  320
+73551 TC X-RAY EXAM OF THIGH  $68.82  320
+73552 26 X-RAY EXAM OF FEMUR 2/>  $35.20  972
+73552 TC X-RAY EXAM OF FEMUR 2/> TECH COMP  $77.00  320
+73552  X-RAY EXAM OF FEMUR 2/>  $112.20  320
+73560 26 X-ray exam of knee 1 or 2  $34.65  972
+73560 26 Midlevel X-ray exam of knee, 1 or 2  $29.45  972
+73560 TC X-ray exam of knee 1 or 2  $116.55  320
+73560  X-ray exam of knee 1 or 2  $151.20  320
+73562 26 X-ray exam of knee, 3  $35.70  972
+73562 26 Midlevel X-ray exam of knee, 3  $30.34  972
+73562  X-RAY EXAM OF KNEE 3  $138.60  329
+73562 TC X-RAY EXAM OF KNEE 3  $102.90  320
+73564 26 X-ray exam knee 4 or more  $43.05  972
+73564 26 Midlevel X-ray exam, knee, 4 or more  $36.60  972
+73564  X-ray exam knee 4 or more  $161.70  320
+73564 TC X-ray exam knee 4 or more  $118.65  320
+73565 26 Midlevel X-ray exam of knees  $31.80  972
+73565 26 X-ray exam of knees  $37.40  972
+73565  KNEE; BOTH KNEES STANDING AP  $138.60  329
+73565 TC KNEE; BOTH KNEES STANDING AP  $101.20  320
+73580 26 Contrast x-ray of knee joint  $105.00  972
+73580 26 Midlevel Contrast x-ray of knee joint  $89.25  972
+73580  KNEE ARTHROGRAM  $504.00  329
+73580 TC KNEE ARTHROGRAM  $399.00  320
+73590 26 Midlevel X-ray exam of lower leg  $23.10  972
+73590 26 X-ray exam of lower leg  $25.41  972
+73590  X-RAY EXAM OF LOWER LEG 2 VIEWS  $99.18  320
+73590 TC X-RAY EXAM OF LOWER LEG 2 VIEWS  $73.77  320
+73592 26 X-ray exam of leg, infant  $29.40  972
+73592 26 Midlevel X-ray exam of leg, infant  $24.99  972
+73592  X-RAY EXAM OF LEG INFANT 2 VIEWS  $119.70  329
+73592 TC X-RAY EXAM OF LEG INFANT 2 VIEWS  $90.30  320
+73600 26 X-ray exam of ankle  $30.80  972
+73600 26 Midlevel X-ray exam of ankle  $26.20  972
+73600  X-RAY EXAM OF ANKLE 2 VIEWS  $108.50  320
+73600 TC X-RAY EXAM OF ANKLE 2 VIEWS  $77.70  320
+73610 26 Midlevel X-ray exam of ankle  $27.10  972
+73610 26 X-ray exam of ankle  $31.90  972
+73610 TC X-RAY EXAM OF ANKLE 3+ VIEWS  $96.80  320
+73610  X-RAY EXAM OF ANKLE 3+ VIEWS  $128.70  320
+73615 26 Contrast x-ray of ankle  $91.50  972
+73615 26 Midlevel Contrast x-ray of ankle  $83.20  972
+73615  ANKLE ARTHROGRAM  $401.91  329
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+73615 TC ANKLE ARTHROGRAM  $310.41  320
+73620 26 Midlevel X-ray exam of foot  $24.30  972
+73620 26 X-ray exam of foot  $28.60  972
+73620  X-RAY EXAM OF FOOT; 2 VIEWS  $106.70  320
+73620 TC X-RAY EXAM OF FOOT; 2 VIEWS  $78.10  320
+73630 26 Midlevel X-ray exam of foot  $26.20  972
+73630 26 X-ray exam of foot  $30.80  972
+73630 TC X-RAY EXAM OF FOOT; 3+ VIEWS  $92.40  320
+73630  X-RAY EXAM OF FOOT; 3+ VIEWS  $123.20  320
+73650 26 X-ray exam of heel  $28.35  972
+73650 26 Midlevel X-ray exam of heel  $24.10  972
+73650 TC X-RAY EXAM OF HEEL 2+ VIEWS  $76.65  320
+73650  X-RAY EXAM OF HEEL 2+ VIEWS  $105.00  320
+73660 26 Midlevel X-ray exam of toe(s)  $20.60  972
+73660 26 X-ray exam of toe(s)  $24.20  972
+73660  X-RAY EXAM OF TOE(S) 2+ VIEWS  $116.60  320
+73660 TC X-RAY EXAM OF TOE(S) 2+ VIEWS  $92.40  320
+73700 26 Ct lower extremity w/o dye  $188.10  972
+73700 26 Midlevel Ct lower extremity w/o dye  $159.90  972
+73700  Ct lower extremity w/o dye  $885.50  352
+73700 TC Ct lower extremity w/o dye  $697.40  352
+73701 26 Ct lower extremity w/dye  $206.85  972
+73701 26 Midlevel Ct lower extremity w/dye  $175.80  972
+73701  Ct lower extremity w/dye  $1,045.80  352
+73701 TC Ct lower extremity w/dye  $838.95  352
+73702 26 Midlevel Ct lwr extremity w/o&w/dye  $183.85  972
+73702 26 Ct lwr extremity w/o&w/dye  $216.30  972
+73702 TC Ct lwr extremity w/o&w/dye  $1,110.90  352
+73702  Ct lwr extremity w/o&w/dye  $1,327.20  352
+73706 26 Midlevel Ct angio lwr extr w/o&w/dye  $287.40  972
+73706 26 Ct angio lwr extr w/o&w/dye  $338.10  972
+73706 TC Ct angio lwr extr w/o&w/dye  $1,299.90  352
+73706  Ct angio lwr extr w/o&w/dye  $1,638.00  352
+74018 26 X-RAY EXAM ABDOMEN 1 VIEW  $59.85  972
+74018  X-RAY EXAM ABDOMEN 1 VIEW  $92.40  320
+74018 TC X-RAY EXAM ABDOMEN 1 VIEW TECH COMP  $32.55  320
+74019 26 X-RAY EXAM ABDOMEN 2 VIEWS  $36.72  972
+74019  X-RAY EXAM ABDOMEN 2 VIEWS  $116.67  329
+74019 TC X-RAY EXAM ABDOMEN 2 VIEWS  $79.95  320
+74021 26 X-RAY EXAM ABDOMEN 3+ VIEWS  $101.85  972
+74021  X-RAY EXAM ABDOMEN 3+ VIEWS  $149.10  320
+74021 TC X-RAY EXAM ABDOMEN 3+ VIEWS TECH
+COMP
+ $47.25  320
+74022 26 Midlevel X-ray exam series, abdomen  $49.55  972
+74022 26 X-ray exam series abdomen  $58.30  972
+74022  X-ray exam series abdomen  $187.00  320
+74022 TC X-ray exam series abdomen  $128.70  320
+74150 26 Ct abdomen w/o dye  $222.20  972
+74150 26 Midlevel Ct abdomen w/o dye  $188.90  972
+74150 TC Ct abdomen w/o dye  $663.30  352
+74150  Ct abdomen w/o dye  $885.50  352
+74160 26 Ct abdomen w/dye  $235.40  972
+74160 26 Midlevel Ct abdomen w/dye  $200.10  972
+74160 TC Ct abdomen w/dye  $969.10  352
+74160  Ct abdomen w/dye  $1,204.50  352
+74170 26 Ct abdomen w/o & w/dye  $248.85  972
+74170 26 Midlevel Ct abdomen w/o & w/dye  $211.55  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+74170 TC Ct abdomen w/o & w/dye  $1,275.75  352
+74170  Ct abdomen w/o & w/dye  $1,524.60  352
+74174 26 Ct angio abd&pelv w/o&w/dye  $401.50  972
+74174 TC Ct angio abd&pelv w/o&w/dye  $1,739.10  352
+74174  Ct angio abd&pelv w/o&w/dye  $2,140.60  352
+74175 26 Midlevel Ct angio abdom w/o & w/dye  $287.40  972
+74175 26 Ct angio abdom w/o & w/dye  $338.10  972
+74175  Ct angio abdom w/o & w/dye  $1,776.60  352
+74175 TC Ct angio abdom w/o & w/dye  $1,438.50  352
+74176 26 Ct abd & pelvis  $303.45  972
+74176  Ct abd & pelvis  $823.20  352
+74176 TC Ct abd & pelvis  $519.75  352
+74177 26 Ct abd & pelv w/contrast  $317.10  972
+74177  Ct abd & pelv w/contrast  $1,300.95  352
+74177 TC Ct abd & pelv w/contrast  $983.85  352
+74178 26 Ct abd & pelv 1/> regns  $351.75  972
+74178  Ct abd & pelv 1-2 regns  $1,651.65  352
+74178 TC Ct abd & pelv 1-2 regns  $1,299.90  352
+74190 26 Midlevel X-ray exam of peritoneum  $84.80  972
+74190 26 X-ray exam of peritoneum  $99.75  972
+74190  PERITONEOGRAM AFTER INJECTION  $99.75  320
+74210 26 Midlevel Contrst x-ray exam of throat  $53.55  972
+74210 26 Contrst x-ray exam of throat  $63.00  972
+74210  CONTRST X-RAY EXAM OF THROAT  $292.95  329
+74210 TC CONTRST X-RAY EXAM OF THROAT  $229.95  320
+74220 26 Contrast x-ray esophagus  $85.80  972
+74220 26 Midlevel Contrast x-ray, esophagus  $72.90  972
+74220 TC Contrast x-ray esophagus  $267.30  320
+74220  Contrast x-ray esophagus  $353.10  320
+74230 26 Midlevel Cine/vid x-ray, throat/esoph  $80.30  972
+74230 26 Cine/vid x-ray, throat/esoph  $94.50  972
+74230  CINE/VID X-RAY THROAT/ESOPH  $444.57  329
+74230 TC CINE/VID X-RAY THROAT/ESOPH  $350.07  320
+74235 26 Remove esophagus obstruction  $236.25  972
+74235 26 Midlevel Remove esophagus obstruction  $200.80  972
+74235  REMOVE ESOPHAGUS OBSTRUCTION  $236.25  329
+74240 26 X-ray exam, upper gi tract  $123.90  972
+74240 26 Midlevel X-ray exam, upper gi tract  $105.30  972
+74240  X-RAY UPPER GI DELAY W/O KUB  $424.20  329
+74240 TC X-RAY UPPER GI DELAY W/O KUB  $300.30  320
+74241 26 Midlevel X-ray exam, upper gi tract  $102.65  972
+74241 26 X-ray exam, upper gi tract  $120.75  972
+74241  X-RAYUPPER GI DELAY W/KUB  $444.15  329
+74241 TC X-RAYUPPER GI DELAY W/KUB  $323.40  320
+74245 26 Midlevel X-ray exam, upper gi tract  $136.55  972
+74245 26 X-ray exam, upper gi tract  $160.65  972
+74245  X-RAY UPPER GI&SMALL INTEST  $661.50  329
+74245 TC X-RAY UPPER GI&SMALL INTEST  $500.85  320
+74246 26 Contrst x-ray uppr gi tract  $122.85  972
+74246 26 Midlevel Contrst x-ray uppr gi tract  $104.45  972
+74246  CONTRST X-RAY UPPR GI TRACT  $476.70  329
+74246 TC CONTRST X-RAY UPPR GI TRACT  $353.85  320
+74247 26 Contrst x-ray uppr gi tract  $122.85  972
+74247 26 Midlevel Contrst x-ray uppr gi tract  $104.45  972
+74247  Contrst x-ray uppr gi tract  $530.25  320
+74247 TC Contrst x-ray uppr gi tract  $407.40  320
+74249 26 Contrst x-ray uppr gi tract  $160.65  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+74249 26 Midlevel Contrst x-ray uppr gi tract  $136.55  972
+74249  UGI W AIR  & BARIUM W SB  $715.05  329
+74249 TC UGI W AIR  & BARIUM W SB  $554.40  320
+74250 26 Midlevel X-ray exam of small bowel  $71.40  972
+74250 26 X-ray exam of small bowel  $84.00  972
+74250  X-ray exam of small bowel  $402.15  320
+74250 TC X-ray exam of small bowel  $318.15  320
+74251 26 Midlevel X-ray exam of small bowel  $103.70  972
+74251 26 X-ray exam of small bowel  $122.85  972
+74251  X-RAY EXAM OF SMALL BOWEL  $1,434.30  320
+74251 TC X-RAY EXAM OF SMALL BOWEL  $1,311.45  320
+74260 26 Midlevel X-ray exam of small bowel  $75.85  972
+74260 26 X-ray exam of small bowel  $89.25  972
+74260  X-RAY EXAM OF SMALL BOWEL  $1,192.80  329
+74260 TC X-RAY EXAM OF SMALL BOWEL  $1,103.55  320
+74261 26 CT COLONOGRAPHY DX  $378.06  972
+74261  CT COLONOGRAPHY DX  $765.30  350
+74261 TC CT COLONOGRAPHY DX  $387.24  350
+74262  CT COLONOGRAPHY DX W/DYE  $1,087.14  350
+74263  CT COLONOGRAPHY SCREENING  $2,941.05  350
+74270 26 Midlevel Contrast x-ray exam of colon  $104.45  972
+74270 26 Contrast x-ray exam of colon  $122.85  972
+74270  CONTRAST X-RAY EXAM OF COLON  $578.55  329
+74270 TC CONTRAST X-RAY EXAM OF COLON  $455.70  320
+74280 26 Midlevel Contrast x-ray exam of colon  $148.15  972
+74280 26 Contrast x-ray exam of colon  $174.30  972
+74280  BE COLON W AIR & BARIUM  $802.20  329
+74280 TC BE COLON W AIR & BARIUM  $627.90  320
+74283 26 Midlevel Contrast x-ray exam of colon  $298.00  972
+74283 26 Contrast x-ray exam of colon  $351.75  972
+74283  THER NMA RDCTJ INTUS/OBSTRCJ  $805.89  329
+74283 TC THER NMA RDCTJ INTUS/OBSTRCJ  $454.14  320
+74290 26 Midlevel Contrast x-ray, gallbladder  $47.30  972
+74290 26 Contrast x-ray, gallbladder  $55.65  972
+74290  CONTRAST X-RAY GALLBLADDER  $258.30  329
+74290 TC CONTRAST X-RAY GALLBLADDER  $202.65  320
+74300 26 X-ray bile ducts/pancreas  $65.10  972
+74300 26 Midlevel X-ray bile ducts/pancreas  $55.33  972
+74300  CHOLANGIOGRAM INTRAOP  $78.75  329
+74301 26 X-rays at surgery add-on  $39.90  972
+74301 26 Midlevel X-rays at surgery add-on  $33.90  972
+74301  CHOLANGIOGRAM ADDTL INTRAOP  $81.90  329
+74328 26 X-ray bile duct endoscopy  $129.15  972
+74328 26 Midlevel X-ray bile duct endoscopy  $109.75  972
+74328  X-RAY BILE DUCT ENDOSCOPY  $129.15  329
+74329 26 X-ray for pancreas endoscopy  $129.15  972
+74329 26 Midlevel X-ray for pancreas endoscopy  $109.75  972
+74329  X-RAY FOR PANCREAS ENDOSCOPY  $129.15  329
+74330 26 X-ray bile/panc endoscopy  $164.85  972
+74330 26 Midlevel X-ray bile/panc endoscopy  $140.15  972
+74330  X-RAY BILE/PANC ENDOSCOPY  $164.85  329
+74340 26 Midlevel X-ray guide for GI tube  $96.60  972
+74340 26 X-ray guide for GI tube  $96.60  972
+74340  X-RAY GUIDE FOR GI TUBE  $91.35  329
+74355 26 Midlevel X-ray guide, intestinal tube  $121.38  972
+74355 26 X-ray guide, intestinal tube  $142.80  972
+74355  X-RAY GUIDE INTESTINAL TUBE  $142.80  329
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+74360 26 Midlevel X-ray guide, GI dilation  $89.25  972
+74360 26 X-ray guide, GI dilation  $105.00  972
+74360  X-RAY GUIDE GI DILATION  $105.00  329
+74363 26 Midlevel X-ray, bile duct dilation  $135.65  972
+74363 26 X-ray, bile duct dilation  $159.60  972
+74363  X-RAY BILE DUCT DILATION  $159.60  329
+74400 26 Contrst x-ray, urinary tract  $86.10  972
+74400 26 Midlevel Contrst x-ray, urinary tract  $73.20  972
+74400  IVP W/WO TOMO/KUB  $416.85  329
+74400 TC CONTRST X-RAY, URINARY TRACT  $330.75  320
+74410 26 Contrst x-ray, urinary tract  $88.20  972
+74410 26 Midlevel Contrst x-ray, urinary tract  $75.00  972
+74410  INFUSION IVP  $422.10  329
+74410 TC INFUSION IVP  $333.90  320
+74415 26 Midlevel Contrst x-ray, urinary tract  $73.20  972
+74415 26 Contrst x-ray, urinary tract  $86.10  972
+74415  IVP W TOMOGRAPHY  $509.25  329
+74415 TC IVP W TOMOGRAPHY  $423.15  320
+74420 26 Midlevel Contrst x-ray, urinary tract  $73.78  972
+74420 26 Contrst x-ray, urinary tract  $81.15  972
+74420  RETROGRADE PYELOGRAM  $240.42  329
+74420 TC RETROGRADE PYELOGRAM  $159.27  320
+74425 26 Midlevel Contrst x-ray, urinary tract  $54.45  972
+74425 26 Contrst x-ray, urinary tract  $64.05  972
+74425  CONTRST X-RAY URINARY TRACT  $64.05  329
+74430 26 Contrast x-ray, bladder  $55.65  972
+74430 26 Midlevel Contrast x-ray, bladder  $47.30  972
+74430  CONTRAST X-RAY BLADDER 3+ VIEWS  $186.90  329
+74430 TC CONTRAST X-RAY BLADDER 3+ VIEWS  $131.25  320
+74440 26 Midlevel X-ray, male genital tract  $58.00  972
+74440 26 X-ray, male genital tract  $68.25  972
+74440  X-RAY MALE GENITAL TRACT  $307.65  329
+74440 TC X-RAY MALE GENITAL TRACT  $239.40  320
+74445 26 Midlevel X-ray exam of penis  $177.60  972
+74445 26 X-ray exam of penis  $208.95  972
+74445  X-RAY EXAM OF PENIS  $208.95  329
+74450 26 X-ray, urethra/bladder Retrograde  $60.90  972
+74450 26 Midlevel X-ray, urethra/bladder Retrograde  $93.45  972
+74450  X-RAY URETHRA/BLADDER RETRODGRADE  $93.45  329
+74455 26 X-ray, urethra/bladder voiding  $57.75  972
+74455 26 Midlevel X-ray, urethra/bladder voiding  $49.10  972
+74455  X-RAY URETHRA/BLADDER VOIDING  $327.60  329
+74455 TC X-RAY, URETHRA/BLADDER VOIDING  $269.85  320
+74470 26 Midlevel X-ray exam of kidney lesion  $82.10  972
+74470 26 X-ray exam of kidney lesion  $96.60  972
+74470  X-RAY EXAM OF KIDNEY LESION  $96.60  329
+74485 26 X-ray guide, GU dilation  $95.55  972
+74485 26 Midlevel X-ray guide, GU dilation  $81.20  972
+74485  X-RAY GUIDE GU DILATION  $389.55  329
+74485 TC X-RAY GUIDE GU DILATION  $294.00  320
+74710 26 Midlevel X-ray measurement of pelvis  $50.90  972
+74710 26 X-ray measurement of pelvis  $59.85  972
+74710  PELVIMETRY W/WO PLACENTAL
+LOCALIZATION
+ $139.65  329
+74710 TC PELVIMETRY W/WO PLACENTAL
+LOCALIZATION
+ $79.80  320
+74740 26 X-ray, female genital tract  $67.20  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+74740 26 Midlevel X-ray, female genital tract  $57.15  972
+74740  X-RAY FEMALE GENITAL TRACT  $294.00  329
+74740 TC X-RAY FEMALE GENITAL TRACT  $226.80  320
+74742 26 X-ray, fallopian tube  $111.30  972
+74742 26 Midlevel X-ray, fallopian tube  $94.60  972
+74742  X-RAY FALLOPIAN TUBE  $111.30  320
+74775 26 X-ray exam of perineum  $111.30  972
+74775 26 Midlevel X-ray exam of perineum  $94.60  972
+74775  X-RAY EXAM OF PERINEUM  $111.30  329
+75600 26 Midlevel Contrast x-ray exam of aorta  $75.85  972
+75600 26 Contrast x-ray exam of aorta  $89.25  972
+75600  THORACIC AORTOGRAM WO
+SERIALOGRAPHY
+ $892.50  323
+75600 TC THORACIC AORTOGRAM WO
+SERIALOGRAPHY
+ $803.25  320
+75605 26 Midlevel Contrast x-ray exam of aorta  $173.15  972
+75605 26 Contrast x-ray exam of aorta  $203.70  972
+75605  THORACIC AORTOGRAM W
+SERIALOGRAPHY
+ $475.71  323
+75605 TC MIDLEVEL CONTRAST X -RAY EXAM OF
+AORTA
+ $272.01  320
+75625 26 Contrast x-ray exam of aorta  $203.70  972
+75625 26 Midlevel Contrast x-ray exam of aorta  $173.15  972
+75625  ABDOMINAL AORTOGRAM  $684.60  323
+75625 TC ABDOMINAL AORTOGRAM  $480.90  320
+75630 26 X-ray aorta, leg arteries  $317.10  972
+75630 26 Midlevel X-ray aorta, leg arteries  $269.55  972
+75630  ABD AORTOGRAM W BILATERAL RUNOFF  $803.25  323
+75630 TC ABD AORTOGRAM W BILATERAL RUNOFF  $486.15  320
+75635 26 Ct angio abdominal arteries  $425.25  972
+75635 26 Midlevel Ct angio abdominal arteries  $361.45  972
+75635  CT ANGIO ABDOMINAL ARTERIES  $1,827.00  350
+75635 TC CT ANGIO ABDOMINAL ARTERIES  $1,401.75  350
+75705 26 Artery x-rays, spine  $387.45  972
+75705 26 Midlevel Artery x-rays, spine  $329.35  972
+75705  ARTERY X-RAYS SPINE  $984.90  323
+75705 TC ARTERY X-RAYS SPINE  $597.45  320
+75710 26 Midlevel Artery x-rays, arm/leg  $169.55  972
+75710 26 Artery x-rays, arm/leg  $199.50  972
+75710  EXTREMITY ANGIO - UNIL  $758.10  323
+75710 TC EXTREMITY ANGIO - UNIL  $558.60  320
+75716 26 Artery x-rays, arms/legs  $234.15  972
+75716 26 Midlevel Artery x-rays, arms/legs  $199.00  972
+75716  EXTREMITY ANGIO - BILAT  $893.55  323
+75716 TC EXTREMITY ANGIO - BILAT  $659.40  320
+75726 26 Midlevel Artery x-rays, abdomen  $172.25  972
+75726 26 Artery x-rays, abdomen  $202.65  972
+75726  ARTERY X-RAYS ABDOMEN  $756.00  323
+75726 TC ARTERY X-RAYS ABDOMEN  $553.35  320
+75731 26 Artery x-rays, adrenal gland  $203.70  972
+75731 26 Midlevel Artery x-rays, adrenal gland  $173.15  972
+75731  ADRENAL ANGIOGR - UNIL  $729.75  323
+75731 TC ADRENAL ANGIOGR - UNIL  $526.05  320
+75733 26 Artery x-rays, adrenals  $235.20  972
+75733 26 Midlevel Artery x-rays, adrenals  $199.90  972
+75733  ADRENAL ANGIOGR - BILAT  $875.70  323
+75733 TC ADRENAL ANGIOGR - BILAT  $640.50  320
+75736 26 Midlevel Artery x-rays, pelvis  $169.55  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+75736 26 Artery x-rays, pelvis  $199.50  972
+75736  PELVIC ANGIOGRAM  $744.45  323
+75736 TC PELVIC ANGIOGRAM  $544.95  320
+75741 26 Artery x-rays, lung  $231.00  972
+75741 26 Midlevel Artery x-rays, lung  $196.35  972
+75741  PULMONARY UNILATSELECTIVE ANGIO  $700.35  323
+75741 TC PULMONARY UNILATSELECTIVE ANGIO  $469.35  320
+75743 26 Artery x-rays, lungs  $294.00  972
+75743 26 Midlevel Artery x-rays, lungs  $249.90  972
+75743  PULMONARY BILAT SELECTIVE ANGIOGR  $798.00  323
+75743 TC PULMONARY BILAT SELECTIVE ANGIOGR  $504.00  320
+75746 26 Midlevel Artery x-rays, lung  $172.25  972
+75746 26 Artery x-rays, lung  $202.65  972
+75746  PULMONARY NONSELECTIVE ANGIO  $728.70  323
+75746 TC PULMONARY NONSELECTIVE ANGIO  $409.62  320
+75756 26 Artery x-rays, chest  $223.65  972
+75756 26 Midlevel Artery x-rays, chest  $190.10  972
+75756  INTERNAL MAMMARY ANGIO  $840.00  323
+75756 TC INTERNAL MAMMARY ANGIO  $616.35  320
+75774 26 Midlevel Artery x-ray, each vessel  $54.45  972
+75774 26 Artery x-ray, each vessel  $64.05  972
+75774  ARTERY X-RAY EACH VESSEL  $480.90  323
+75774 TC ARTERY X-RAY EACH VESSEL  $416.85  320
+75801 26 Lymph vessel x-ray, arm/leg  $161.70  972
+75801 26 Midlevel Lymph vessel x-ray, arm/leg  $147.00  972
+75801  LYMPHANGIO EXTREM ONLY; UNILAT  $161.70  329
+75803 26 Lymph vessel x-ray,arms/legs  $213.15  972
+75803 26 Midlevel Lymph vessel x-ray,arms/legs  $181.15  972
+75803  LYMPHANGIOGRAM EXTREMITY; BILAT  $213.15  329
+75805 26 Midlevel Lymph vessel x-ray, trunk  $124.95  972
+75805 26 Lymph vessel x-ray, trunk  $147.00  972
+75805  LYMPHANGIOGRAM PELVIC/ABD; UNILAT  $147.00  329
+75807 26 Lymph vessel x-ray, trunk  $213.15  972
+75807 26 Midlevel Lymph vessel x-ray, trunk  $181.15  972
+75807  LYMPHANGIOGRAM PELVIC/ABD; BILAT  $213.15  329
+75809 26 Midlevel Nonvascular shunt, x-ray  $72.30  972
+75809 26 Nonvascular shunt, x-ray  $85.05  972
+75809  NONVASCULAR SHUNT X-RAY  $382.20  320
+75809 TC NONVASCULAR SHUNT X-RAY  $297.15  320
+75810 26 Midlevel Vein x-ray, spleen/liver  $176.70  972
+75810 26 Vein x-ray, spleen/liver  $207.90  972
+75810  SPLENOPORTOGRAM  $207.90  329
+75820 26 Midlevel Vein x-ray, arm/leg  $106.20  972
+75820 26 Vein x-ray, arm/leg  $124.95  972
+75820  VENOGRAM EXTREMITY; UNILATERAL  $467.25  329
+75820 TC VENOGRAM EXTREMITY; UNILATERAL  $342.29  320
+75822 26 Vein x-ray, arms/legs  $187.95  972
+75822 26 Midlevel Vein x-ray, arms/legs  $159.75  972
+75822  VENOGRAPHY EXTREMITY; BILATERAL  $575.40  329
+75822 TC VENOGRAPHY EXTREMITY; BILATERAL  $387.45  320
+75825 26 Vein x-ray, trunk  $201.60  972
+75825 26 Midlevel Vein x-ray, trunk  $171.35  972
+75825  VENOGRAM IVC W SERIALOGRAPHY  $657.30  329
+75825 TC VENOGRAM IVC W SERIALOGRAPHY  $455.70  320
+75827 26 Vein x-ray, chest  $199.50  972
+75827 26 Midlevel Vein x-ray, chest  $169.55  972
+75827  VENOGRAM SVC W SERIALOGRAPHY  $669.90  329
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+75827 TC VENOGRAM SVC W SERIALOGRAPHY  $470.40  320
+75831 26 Vein x-ray, kidney  $221.55  972
+75831 26 Midlevel Vein x-ray, kidney  $188.30  972
+75831  UNIL SELCTV RENAL VENOGRAM  $691.95  329
+75831 TC UNIL SELCTV RENAL VENOGRAM  $470.40  320
+75833 26 Vein x-ray, kidneys  $257.25  972
+75833 26 Midlevel Vein x-ray, kidneys  $218.65  972
+75833  BILAT SELCTV RENAL VENOGRAM  $786.45  329
+75833 TC BILAT SELCTV RENAL VENOGRAM  $529.20  320
+75840 26 Midlevel Vein x-ray, adrenal gland  $189.20  972
+75840 26 Vein x-ray, adrenal gland  $222.60  972
+75840  UNIL SELCTV ADRENAL VENOGRAM  $686.70  329
+75840 TC UNIL SELCTV ADRENAL VENOGRAM  $464.10  320
+75842 26 Midlevel Vein x-ray, adrenal glands  $224.90  972
+75842 26 Vein x-ray, adrenal glands  $264.60  972
+75842  BILAT SELCTV ADRENAL VENOGRAM  $798.00  329
+75842 TC BILAT SELCTV ADRENAL VENOGRAM  $533.40  320
+75860 26 Vein x-ray, neck  $205.80  972
+75860 26 Midlevel Vein x-ray, neck  $174.95  972
+75860  SINUS OR JUGL CATH VENOGRAM  $678.30  329
+75860 TC SINUS OR JUGL CATH VENOGRAM  $472.50  320
+75870 26 Midlevel Vein x-ray, skull  $172.25  972
+75870 26 Vein x-ray, skull  $202.65  972
+75870  SUPERIOR SAGITTAL SINUS VENOGRAM  $670.95  329
+75870 TC SUPERIOR SAGITTAL SINUS VENOGRAM  $468.30  320
+75872 26 Midlevel Vein x-ray, skull  $187.40  972
+75872 26 Vein x-ray, skull  $220.50  972
+75872  EPIDURAL VENOGRAM  $523.50  329
+75872 TC EPIDURAL VENOGRAM  $303.00  320
+75880 26 Vein x-ray, eye socket  $123.90  972
+75880 26 Midlevel Vein x-ray, eye socket  $105.30  972
+75880  ORBITAL VENOGRAM  $487.20  329
+75880 TC ORBITAL VENOGRAM  $363.30  320
+75885 26 Vein x-ray, liver  $255.15  972
+75885 26 Midlevel Vein x-ray, liver  $216.85  972
+75885  PERC TRANSHEP PORTOGRAM W HDM  $722.40  329
+75885 TC PERC TRANSHEP PORTOGRAM W HDM  $467.25  320
+75887 26 Midlevel Vein x-ray, liver  $212.40  972
+75887 26 Vein x-ray, liver  $249.90  972
+75887  PERC TRANSHEP PORTOGRAM WO HDM  $722.40  329
+75887 TC PERC TRANSHEP PORTOGRAM WO HDM  $428.10  320
+75889 26 Vein x-ray, liver  $201.60  972
+75889 26 Midlevel Vein x-ray, liver  $171.35  972
+75889  HEPATIC  VENOGRAM W HDM  $672.00  329
+75889 TC HEPATIC  VENOGRAM W HDM  $470.40  320
+75891 26 Vein x-ray, liver  $201.60  972
+75891 26 Midlevel Vein x-ray, liver  $171.35  972
+75891  HEPATIC VENOGRAM WO HDM  $673.05  329
+75891 TC HEPATIC VENOGRAM WO HDM  $471.45  320
+75893 26 Venous sampling by catheter  $92.40  972
+75893 26 Midlevel Venous sampling by catheter  $78.55  972
+75893  VENOUS SAMPLING BY CATHETER  $560.70  329
+75893 TC VENOUS SAMPLING BY CATHETER  $468.30  320
+75894 26 X-rays, transcath therapy  $241.50  960
+75894 26 Midlevel X-rays, transcath therapy  $205.25  960
+75894  X-RAYS TRANSCATH THERAPY  $241.50  329
+75898 26 Midlevel Follow-up angiography  $260.60  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+75898 26 Follow-up angiography  $306.60  960
+75898  Follow-up angiography  $306.60  320
+75901 26 Midlevel Remove cva device obstruct  $73.20  960
+75901 26 Remove cva device obstruct  $86.10  960
+75901  REMOVE CVA DEVICE OBSTRUCT  $640.50  329
+75901 TC REMOVE CVA DEVICE OBSTRUCT  $554.40  320
+75902 26 Remove cva lumen obstruct  $70.35  960
+75902 26 Midlevel Remove cva lumen obstruct  $59.80  960
+75902  REMOVE CVA LUMEN OBSTRUCT  $285.60  329
+75902 TC REMOVE CVA LUMEN OBSTRUCT  $215.25  320
+75956 26 Midlevel Xray, endovasc thor ao repr  $1,125.45  960
+75956 26 Xray, endovasc thor ao repr  $1,324.05  960
+75956  XRAY ENDOVASC THOR AO REPR  $1,324.05  329
+75957 26 Midlevel Xray, endovasc thor ao repr  $963.00  960
+75957 26 Xray, endovasc thor ao repr  $1,132.95  960
+75957  XRAY ENDOVASC THOR AO REPR  $1,132.95  329
+75958 26 Midlevel Xray, place prox ext thor ao  $641.70  960
+75958 26 Xray, place prox ext thor ao  $754.95  960
+75958  XRAY PLACE PROX EXT THOR AO  $754.95  329
+75959 26 Midlevel Xray, place dist ext thor ao  $561.35  960
+75959 26 Xray, place dist ext thor ao  $660.45  960
+75959  XRAY PLACE DIST EXT THOR AO  $660.45  329
+75970 26 Vascular biopsy  $150.15  960
+75970 26 Midlevel Vascular biopsy  $127.65  960
+75970  VASCULAR BIOPSY  $150.15  329
+75984 26 Xray control catheter change  $127.05  972
+75984 26 Midlevel Xray control catheter change  $108.00  972
+75984  XRAY CONTROL CATHETER CHANGE  $421.05  329
+75984 TC XRAY CONTROL CATHETER CHANGE  $186.21  320
+75989 26 Abscess drainage under x-ray  $207.90  972
+75989 26 Midlevel Abscess drainage under x-ray  $176.70  972
+75989  ABSCESS DRAINAGE UNDER X-RAY  $480.90  329
+75989 TC ABSCESS DRAINAGE UNDER X-RAY  $273.00  320
+76000 26 FLUOROSCOPY <=1 HR PHYS/QHP  $207.90  972
+76000 26 Midlevel Fluoroscope examination  $176.70  972
+76000 TC FLUOROSCOPY <=1 HR PHYS/QHP  $383.80  320
+76000  FLUOROSCOPY <=1 HR PHYS/QHP  $591.70  320
+76001 26 Midlevel Fluoroscope exam, extensive  $108.00  972
+76001 26 Fluoroscope exam, extensive  $127.05  972
+76001  FLUOROSCOPE EXAM EXTENSIVE >1 HR  $451.50  329
+76010 26 Midlevel X-ray, nose to rectum  $55.45  972
+76010 26 X-ray nose to rectum  $68.25  972
+76010  NOSE TO RECTUM FOR FB CHILD  $159.69  320
+76010 TC NOSE TO RECTUM FOR FB CHILD  $191.00  320
+76080 26 Midlevel X-ray exam of fistula  $81.20  972
+76080 26 X-ray exam of fistula  $95.55  972
+76080  X-RAY EXAM OF FISTULA  $224.70  329
+76080 TC X-RAY EXAM OF FISTULA  $129.15  320
+76098 26 Midlevel X-ray exam, breast specimen  $24.10  972
+76098 26 X-ray exam, breast specimen  $28.35  972
+76098  X-RAY EXAM BREAST SPECIMEN  $68.25  329
+76098 TC X-RAY EXAM BREAST SPECIMEN  $39.90  320
+76100 26 X-ray exam of body section  $112.35  972
+76100 26 Midlevel X-ray exam of body section  $95.50  972
+76100  X-RAY EXAM OF BODY SECTION  $414.75  329
+76100 TC X-RAY EXAM OF BODY SECTION  $302.40  320
+76101 26 Midlevel Complex body section x-ray  $106.20  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76101 26 Complex body section x-ray  $124.95  972
+76101  COMPLEX MOTION; UNILATERAL  $609.00  329
+76101 TC COMPLEX MOTION; UNILATERAL  $484.05  320
+76102 26 Midlevel Complex body section x-rays  $107.10  972
+76102 26 Complex body section x-rays  $126.00  972
+76102  COMPLEX MOTION; BILATERAL  $821.10  329
+76102 TC COMPLEX MOTION; BILATERAL  $695.10  320
+76120 26 Cine/video x-rays  $68.25  972
+76120 26 Midlevel Cine/video x-rays  $58.00  972
+76120  CINE/VIDEO X-RAYS  $358.86  329
+76120 TC CINE/VIDEO X-RAYS  $290.61  320
+76125 26 Midlevel Cine/video x-rays add-on  $54.60  972
+76125 26 Cine/video x-rays add-on  $54.60  972
+76125  Cine/video x-rays add-on  $49.60  320
+76376 26 Midlevel 3d render w/o postprocess  $30.35  972
+76376 26 3d render w/o postprocess  $35.70  972
+76376  3D RENDER W/INTRP POSTPROCES  $242.55  350
+76376 TC 3D RENDER W/INTRP POSTPROCES  $206.85  350
+76377 26 3d rendering w/postprocess  $139.65  972
+76377 26 Midlevel 3d rendering w/postprocess  $118.70  972
+76377  3D RENDER W/INTRP POSTPROCES  $318.15  350
+76377 TC 3D RENDER W/INTRP POSTPROCES  $178.50  350
+76380 26 CAT scan follow-up study  $173.25  972
+76380 26 Midlevel CAT scan follow-up study  $147.25  972
+76380  CAT SCAN FOLLOW-UP STUDY  $658.35  350
+76380 TC CAT SCAN FOLLOW-UP STUDY  $485.10  350
+76496  UNLISTED FLUORO  $124.25  320
+76497  UNLISTED CT  $124.25  350
+76499  AIR CONTRAST X-RAY OF BRAIN  $257.25  329
+76499  CONTRAST X-RAY OF LARYNX  $394.80  329
+76499  CONTRAST XRAY BRONCHI BILAT  $220.50  320
+76499  CONTRAST XRAY BRONCHI UNILAT  $112.35  320
+76506 26 Midlevel Echo exam of head  $90.10  972
+76506 26 Echo exam of head  $99.99  972
+76506  Echo exam of head  $632.79  402
+76506 TC Echo exam of head  $532.80  402
+76510 26 Ophth us, b & quant a  $340.20  972
+76510 26 Midlevel Ophth us, b & quant a  $289.20  972
+76510  OPHTH US B & QUANT A  $626.85  402
+76510 TC OPHTH US B & QUANT A  $286.65  402
+76511 26 Midlevel Ophth us, quant a only  $158.85  972
+76511 26 Ophth us, quant a only  $186.90  972
+76511  OPHTH US QUANT A ONLY  $367.50  402
+76511 TC OPHTH US QUANT A ONLY  $180.60  402
+76512 26 Midlevel Ophth us, b w/non-quant a  $241.25  972
+76512 26 Ophth us, b w/non-quant a  $283.80  972
+76512  OPHTH US B W/NON-QUANT A  $338.10  402
+76512 TC OPHTH US B W/NON-QUANT A  $54.30  402
+76513 26 Echo exam of eye, water bath  $45.50  972
+76513 26 Midlevel Echo exam of eye, water bath  $38.65  972
+76513  ECHO EXAM OF EYE WATER BATH  $333.90  402
+76513 TC ECHO EXAM OF EYE WATER BATH  $288.40  402
+76514 26 Echo exam of eye, thickness  $34.65  972
+76514 26 Midlevel Echo exam of eye, thickness  $29.45  972
+76514 TC ECHO EXAM OF EYE THICKNESS  $15.54  402
+76514  ECHO EXAM OF EYE THICKNESS  $50.19  402
+76516 26 Echo exam of eye  $73.68  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76516 26 Midlevel Echo exam of eye  $67.00  972
+76516  EYE BIOMETRY BY US A-SCAN;  $182.13  402
+76516 TC EYE BIOMETRY BY US A-SCAN;  $108.45  402
+76519 26 Echo exam of eye  $101.22  972
+76519 26 Midlevel Echo exam of eye  $92.00  972
+76519  A-SCAN EYE US W IOL MEASR  $222.09  402
+76519 TC A-SCAN EYE US W IOL MEASR  $120.84  402
+76529 26 Midlevel Echo exam of eye  $98.80  972
+76529 26 Echo exam of eye  $108.69  972
+76529  US TO LOCALIZE FB IN EYE  $280.35  402
+76529 TC US TO LOCALIZE FB IN EYE  $171.66  402
+76536 26 Midlevel Us exam of head and neck  $87.99  972
+76536 26 Us exam of head and neck  $103.40  972
+76536  Us exam of head and neck  $393.25  402
+76536 TC Us exam of head and neck  $289.85  402
+76604 26 Midlevel Us exam, chest  $82.10  972
+76604 26 Us exam chest  $96.60  972
+76604 TC Us exam chest  $443.55  402
+76604  Us exam chest  $540.15  402
+76641 26 ULTRASOUND BREAST COMPLETE  $96.60  972
+76641 TC ULTRASOUND BREAST COMPLETE  $264.60  402
+76641  ULTRASOUND BREAST COMPLETE  $361.20  402
+76642 26 ULTRASOUND BREAST LIMITED  $107.22  972
+76642  ULTRASOUND BREAST LIMITED  $371.82  402
+76642 TC ULTRASOUND BREAST LIMITED  $264.60  402
+76700 26 Midlevel Us exam, abdom, complete  $122.25  972
+76700 26 Us exam abdom complete  $143.85  972
+76700  Us exam abdom complete  $483.90  402
+76700 TC Us exam abdom complete  $340.05  402
+76705 26 Midlevel Echo exam of abdomen  $88.35  972
+76705 26 Echo exam of abdomen  $103.95  972
+76705  Echo exam of abdomen  $524.30  402
+76705 TC Echo exam of abdomen  $420.35  402
+76706 26 US ABDL AORTA SCREEN AAA  $91.20  972
+76706  US ABDL AORTA SCREEN AAA  $428.70  402
+76706 TC US ABDL AORTA SCREEN AAA  $337.50  402
+76770 26 Midlevel Us exam abdo back wall, comp  $111.55  972
+
+[Rows 12001-13000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+76770 26 Us exam abdo back wall comp  $131.25  972
+76770  Us exam abdo back wall comp  $478.45  402
+76770 TC Us exam abdo back wall comp  $347.20  402
+76775 26 Us exam abdo back wall lim  $102.90  972
+76775 26 Midlevel Us exam abdo back wall, lim  $87.45  972
+76775 TC Us exam abdo back wall lim  $482.85  402
+76775  Us exam abdo back wall lim  $585.75  402
+76776 26 Us exam k transpl w/doppler  $133.35  972
+76776 26 Midlevel Us exam k transpl w/doppler  $113.35  972
+76776  Us exam k transpl w/doppler  $547.45  402
+76776 TC Us exam k transpl w/doppler  $414.10  402
+76800 26 Midlevel Us exam, spinal canal  $166.90  972
+76800 26 Us exam spinal canal  $196.35  972
+76800 TC Us exam spinal canal  $407.00  402
+76800  Us exam spinal canal  $603.35  402
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76801 26 Ob us < 14 wks single fetus  $175.35  972
+76801 26 Midlevel Ob us < 14 wks, single fetus  $149.05  972
+76801 TC Ob us < 14 wks single fetus  $303.45  402
+76801  Ob us < 14 wks single fetus  $478.80  402
+76802 26 Ob us < 14 wks, add'l fetus  $176.43  972
+76802 26 Midlevel Ob us < 14 wks, add'l fetus  $160.40  972
+76802  OB US < 14 WKS ADDL FETUS  $252.00  402
+76802 TC OB US < 14 WKS ADDL FETUS  $75.57  402
+76805 26 Ob us >/= 14 wks sngl fetus  $175.35  972
+76805 26 Midlevel Ob us >/= 14 wks, sngl fetus  $149.05  972
+76805  Ob us >/= 14 wks sngl fetus  $483.25  402
+76805 TC Ob us >/= 14 wks sngl fetus  $307.90  402
+76810 26 Midlevel Ob us >/= 14 wks, addl fetus  $148.15  972
+76810 26 Ob us >/= 14 wks addl fetus  $174.30  972
+76810  Ob us >/= 14 wks addl fetus  $362.25  402
+76810 TC Ob us >/= 14 wks addl fetus  $187.95  402
+76811 26 Midlevel Ob us, detailed, sngl fetus  $290.05  972
+76811 26 Ob us detailed sngl fetus  $341.25  972
+76811  Ob us detailed sngl fetus  $658.65  402
+76811 TC Ob us detailed sngl fetus  $317.40  402
+76812 26 Ob us, detailed, addl fetus  $287.52  972
+76812 26 Midlevel Ob us, detailed, addl fetus  $261.40  972
+76812  OB US DETAILED ADDL FETUS  $671.04  402
+76812 TC OB US DETAILED ADDL FETUS  $383.52  402
+76813 26 Midlevel Ob us nuchal meas, 1 gest  $216.20  972
+76813 26 Ob us nuchal meas, 1 gest  $254.35  972
+76813  OB US NUCHAL MEAS 1 GEST  $465.15  402
+76813 TC OB US NUCHAL MEAS 1 GEST  $210.80  402
+76814 26 Midlevel Ob us nuchal meas, add-on  $245.05  972
+76814 26 Ob us nuchal meas, add-on  $288.30  972
+76814  OB US NUCHAL MEAS ADD-ON  $388.08  402
+76814 TC OB US NUCHAL MEAS ADD-ON  $99.78  402
+76815 26 Ob us limited fetus(s)  $113.40  972
+76815 26 Midlevel Ob us, limited, fetus(s)  $96.40  972
+76815  Ob us limited fetus(s)  $490.05  402
+76815 TC Ob us limited fetus(s)  $376.65  402
+76816 26 Midlevel Ob us, follow-up, per fetus  $179.20  972
+76816 26 Ob us, follow-up, per fetus  $197.10  972
+76816  OB US FOLLOW-UP PER FETUS  $443.10  402
+76816 TC OB US FOLLOW-UP PER FETUS  $246.00  402
+76817 26 Transvaginal us obstetric  $133.35  972
+76817 26 Midlevel Transvaginal us, obstetric  $113.35  972
+76817 TC Transvaginal us obstetric  $388.25  402
+76817  Transvaginal us obstetric  $382.20  402
+76818 26 Fetal biophys profile w/nst  $189.00  972
+76818 26 Midlevel Fetal biophys profile w/nst  $160.65  972
+76818 TC Fetal biophys profile w/nst  $287.40  402
+76818  Fetal biophys profile w/nst  $476.40  402
+76819 26 Fetal biophys profil w/o nst  $136.55  972
+76819 26 Midlevel Fetal biophys profil w/o nst  $116.05  972
+76819  FETAL BIOPHYS PROFIL W/O NST  $338.10  402
+76819 TC FETAL BIOPHYS PROFIL W/O NST  $201.55  402
+76820 26 Midlevel Umbilical artery echo  $75.85  972
+76820 26 Umbilical artery echo  $89.25  972
+76820  Umbilical artery echo  $160.65  402
+76820 TC Umbilical artery echo  $71.40  402
+76821 26 Midlevel Middle cerebral artery echo  $118.70  972
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76821 26 Middle cerebral artery echo  $100.91  972
+76821  MIDDLE CEREBRAL ARTERY ECHO  $314.25  402
+76821 TC MIDDLE CEREBRAL ARTERY ECHO  $195.55  402
+76825 26 Echo exam of fetal heart  $297.15  972
+76825 26 Midlevel Echo exam of fetal heart  $252.60  972
+76825 TC FETAL CARDIOVASC 2-D US  $669.15  402
+76825  FETAL CARDIOVASC 2-D US  $966.30  402
+76826 26 Midlevel Echo exam of fetal heart  $170.65  972
+76826 26 Echo exam of fetal heart  $200.80  972
+76826  FETAL CARDIOVASC 2-D FOLLOWUP US  $627.70  402
+76826 TC FETAL CARDIOVASC 2-D FOLLOWUP US  $426.90  402
+76827 26 Midlevel Echo exam of fetal heart  $124.40  972
+76827 26 Echo exam of fetal heart  $146.35  972
+76827  COMPL FETAL DOPPLER ECHOCARGIOGRAM  $305.62  402
+76827 TC COMPL FETAL DOPPLER ECHOCARGIOGRAM  $159.27  402
+76828 26 Echo exam of fetal heart  $98.70  972
+76828 26 Midlevel Echo exam of fetal heart  $83.90  972
+76828  LIMIT FETAL DOPPLER ECHOCARDIOGRAM  $172.20  402
+76828 TC LIMIT FETAL DOPPLER ECHOCARDIOGRAM  $73.50  402
+76830 26 Transvaginal us non-ob  $122.85  972
+76830 26 Midlevel Transvaginal us, non-ob  $104.40  972
+76830  Transvaginal us non-ob  $525.35  402
+76830 TC Transvaginal us non-ob  $402.50  402
+76831 26 Midlevel Echo exam, uterus  $110.67  972
+76831 26 Echo exam, uterus  $130.20  972
+76831  ECHO EXAM UTERUS  $473.55  402
+76831 TC ECHO EXAM UTERUS  $343.35  402
+76856 26 Midlevel Us exam, pelvic, complete  $102.65  972
+76856 26 Us exam pelvic complete  $120.75  972
+76856  Us exam pelvic complete  $463.05  402
+76856 TC Us exam pelvic complete  $342.30  402
+76857 26 Midlevel Us exam, pelvic, limited  $71.30  972
+76857 26 Us exam pelvic limited  $78.42  972
+76857  Us exam pelvic limited  $160.86  402
+76857 TC Us exam pelvic limited  $82.44  402
+76870 26 Us exam scrotum  $113.40  972
+76870 26 Midlevel Us exam, scrotum  $96.40  972
+76870 TC Us exam scrotum  $347.55  402
+76870  Us exam scrotum  $460.95  402
+76872 26 Midlevel Us, transrectal  $105.30  972
+76872 26 Us, transrectal  $123.90  972
+76872  US TRANSRECTAL  $454.14  402
+76872 TC US TRANSRECTAL  $330.24  402
+76873 26 Echograp trans r, pros study  $277.20  972
+76873 26 Midlevel Echograp trans r, pros study  $235.96  972
+76873  ECHOGRAP TRANS R PROS STUDY  $609.93  402
+76873 TC ECHOGRAP TRANS R PROS STUDY  $332.73  402
+76881 26 Us xtr non-vasc complete  $110.25  972
+76881 TC Us xtr non-vasc complete  $38.00  402
+76881  Us xtr non-vasc complete  $448.35  402
+76882 26 Us xtr non-vasc lmtd  $86.25  972
+76882  Us xtr non-vasc lmtd  $199.68  402
+76882 TC Us xtr non-vasc lmtd  $113.43  402
+76885 26 Us exam infant hips, dynamic  $132.30  972
+76885 26 Midlevel Us exam infant hips, dynamic  $122.45  972
+76885  US EXAM INFANT HIPS DYNAMIC  $418.95  402
+76885 TC US EXAM INFANT HIPS DYNAMIC  $286.39  402
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76886 26 Us exam infant hips, static  $106.05  972
+76886 26 Midlevel Us exam infant hips, static  $90.15  972
+76886  US EXAM INFANT HIPS STATIC  $319.83  402
+76886 TC US EXAM INFANT HIPS STATIC  $213.78  402
+76930 26 Echo guide, cardiocentesis  $118.65  972
+76930 26 Midlevel Echo guide, cardiocentesis  $100.85  972
+76930  ECHO GUIDE CARDIOCENTESIS  $118.65  402
+76932 26 Echo guide for heart biopsy  $122.85  972
+76932 26 Midlevel Echo guide for heart biopsy  $104.40  972
+76932  ECHO GUIDE FOR HEART BIOPSY  $122.85  402
+76936 26 Midlevel Echo guide for artery repair  $307.00  960
+76936 26 Echo guide for artery repair  $361.20  960
+76936  ECHO GUIDE FOR ARTERY REPAIR  $1,103.55  402
+76936 TC ECHO GUIDE FOR ARTERY REPAIR  $742.35  402
+76937 26 Midlevel Us guide, vascular access  $46.40  972
+76937 26 Us guide vascular access  $54.60  972
+76937  Us guide vascular access  $129.15  402
+76937 TC Us guide vascular access  $74.55  402
+76940 26 Midlevel Us guide, tissue ablation  $320.40  960
+76940 26 Us guide, tissue ablation  $376.95  960
+76940  US GUIDE TISSUE ABLATION  $376.95  402
+76941 26 Echo guide for transfusion  $241.50  972
+76941 26 Midlevel Echo guide for transfusion  $205.25  972
+76941  ECHO GUIDE FOR TRANSFUSION  $241.50  402
+76942 26 Echo guide for biopsy  $119.70  972
+76942 26 Midlevel Echo guide for biopsy  $101.75  972
+76942 TC US GUIDED NEEDLE PLACEMENT  $631.05  402
+76942  US GUIDED NEEDLE PLACEMENT  $750.75  402
+76945 26 Echo guide, villus sampling  $123.90  972
+76945 26 Midlevel Echo guide, villus sampling  $105.30  972
+76945  ECHO GUIDE VILLUS SAMPLING  $123.90  402
+76946 26 Midlevel Echo guide for amniocentesis  $58.00  972
+76946 26 Echo guide for amniocentesis  $68.25  972
+76946  ECHO GUIDE FOR AMNIOCENTESIS  $129.15  402
+76946 TC ECHO GUIDE FOR AMNIOCENTESIS  $60.90  402
+76948 26 Midlevel Echo guide, ova aspiration  $59.80  972
+76948 26 Echo guide, ova aspiration  $70.35  972
+76948  ECHO GUIDE OVA ASPIRATION  $209.79  402
+76948 TC ECHO GUIDE OVA ASPIRATION  $139.44  402
+76965 26 Echo guidance radiotherapy  $241.50  960
+76965 26 Midlevel Echo guidance radiotherapy  $205.25  960
+76965  ECHO GUIDANCE RADIOTHERAPY  $327.66  402
+76965 TC ECHO GUIDANCE RADIOTHERAPY  $86.16  402
+76970 26 Ultrasound exam follow-up  $73.50  972
+76970 26 Midlevel Ultrasound exam follow-up  $62.45  972
+76970  ULTRASOUND EXAM FOLLOW-UP  $374.85  402
+76970 TC ULTRASOUND EXAM FOLLOW-UP  $301.35  402
+76975 26 Midlevel GI endoscopic ultrasound  $133.85  972
+76975 26 GI endoscopic ultrasound  $157.50  972
+76975  GI ENDOSCOPIC ULTRASOUND  $157.50  402
+76977 26 Midlevel Us bone density measure  $8.05  972
+76977 26 Us bone density measure  $9.45  972
+76977  US BONE DENSITY - PERIPHERAL  $31.50  402
+76977 TC US BONE DENSITY - PERIPHERAL  $22.05  402
+76998 26 Us guide, intraop  $236.25  972
+76998 26 Midlevel Us guide, intraop  $200.80  972
+76998  US GUIDE INTRAOP  $236.25  402
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+76999  UNLISTED ULTRASOUND  $124.25  402
+77001 26 Fluoroguide for vein device  $71.50  972
+77001 26 Midlevel Fluoroguide for vein device  $60.75  972
+77001 TC Fluoroguide for vein device  $366.45  320
+77001  Fluoroguide for vein device  $437.95  320
+77002 26 Needle localization by xray  $98.70  972
+77002 26 Midlevel Needle localization by xray  $83.90  972
+77002 TC NEEDLE LOCALIZATION BY XRAY  $255.90  320
+77002  NEEDLE LOCALIZATION BY XRAY  $354.60  320
+77003 26 Midlevel Fluoroguide for spine inject  $92.80  972
+77003 26 Fluoroguide for spine inject  $109.20  972
+77003 TC FLUOROGUIDE FOR SPINE INJECT  $236.07  320
+77003  FLUOROGUIDE FOR SPINE INJECT  $345.27  320
+77011 26 Midlevel Ct scan for localization  $184.75  972
+77011 26 Ct scan for localization  $217.35  972
+77011  CT SCAN FOR LOCALIZATION  $796.65  350
+77011 TC CT SCAN FOR LOCALIZATION  $579.30  350
+77012 26 Midlevel Ct scan for needle biopsy  $231.51  972
+77012 26 Ct scan for needle biopsy  $210.50  972
+77012  CT SCAN FOR NEEDLE BIOPSY  $499.80  350
+77012 TC CT SCAN FOR NEEDLE BIOPSY  $268.29  350
+77013 26 Ct guide for tissue ablation  $722.40  972
+77013 26 Midlevel Ct guide for tissue ablation  $614.05  972
+77013  CT GUIDE FOR TISSUE ABLATION  $722.40  350
+77014 26 Ct scan for therapy guide  $152.25  960
+77014 26 Midlevel Ct scan for therapy guide  $129.40  960
+77014  CT SCAN FOR THERAPY GUIDE  $416.82  350
+77014 TC CT SCAN FOR THERAPY GUIDE  $264.57  350
+77053 26 Midlevel X-ray of mammary duct  $52.65  972
+77053 26 X-ray of mammary duct  $61.95  972
+77053  X-RAY OF MAMMARY DUCT  $198.90  320
+77053 TC X-RAY OF MAMMARY DUCT  $136.95  320
+77054 26 Midlevel X-ray of mammary ducts  $68.70  972
+77054 26 X-ray of mammary ducts  $80.85  972
+77054  X-RAY OF MAMMARY DUCTS  $262.41  320
+77054 TC X-RAY OF MAMMARY DUCTS  $181.56  320
+77062  DIGITAL BREASTTOMOSYNTHESIS
+BILATERAL
+$87.33
+77063  SCREENING DIGITAL BREAST
+TOMOSYNTHESIS BI
+$87.33
+77063 26 SCREENING DIGITAL BREAST
+TOMOSYNTHESIS BI
+$106.47
+77065 26 DX MAMMO INCL CAD UNI  $124.95  972
+77065 TC DX MAMMO INCL CAD UNI TECH COMP  $319.20  401
+77065  DX MAMMO INCL CAD UNI  $444.15  401
+77066 26 DX MAMMO INCL CAD BI  $158.04  972
+77066  DX MAMMO INCL CAD BI  $571.32  401
+77066 TC DX MAMMO INCL CAD BI TECH COMP  $413.25  401
+77067 26 SCR MAMMO BI INCL CAD  $119.61  972
+77067 26 Comp screen mammogram add-on  $11.55  972
+77067 TC SCR MAMMO BI INCL CAD TECH COMP  $341.40  403
+77067 TC Comp screen mammogram add-on  $296.10  403
+77067 52 MAMMOGRAM SCREENING, UNILAT  $124.95  403
+77067  MAMMOGRAM SCREENING  $461.01  403
+77071 26 X-ray stress view  $72.30  960
+77071 26 Midlevel X-ray stress view  $65.70  960
+77071  X-ray stress view  $72.30  320
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+77072 26 Midlevel X-rays for bone age  $28.55  972
+77072 26 X-rays for bone age  $33.60  972
+77072  X-RAYS FOR BONE AGE  $83.82  320
+77072 TC X-RAYS FOR BONE AGE  $50.22  320
+77073 26 X-rays, bone length studies  $53.55  972
+77073 26 Midlevel X-rays, bone length studies  $45.50  972
+77073  X-RAYS BONE LENGTH STUDIES  $133.50  320
+77073 TC X-RAYS BONE LENGTH STUDIES  $79.95  320
+77074 26 X-rays, bone survey, limited  $80.85  972
+77074 26 Midlevel X-rays, bone survey, limited  $68.70  972
+77074  X-RAYS BONE SURVEY LIMITED  $177.45  320
+77074 TC X-RAYS BONE SURVEY LIMITED  $155.55  320
+77075 26 X-rays, bone survey complete  $96.60  972
+77075 26 Midlevel X-rays, bone survey complete  $82.10  972
+77075  X-RAYS BONE SURVEY COMPLETE  $385.35  320
+77075 TC X-RAYS BONE SURVEY COMPLETE  $226.17  320
+77076 26 X-rays, bone survey, infant  $124.95  972
+77076 26 Midlevel X-rays, bone survey, infant  $106.20  972
+77076  X-RAYS BONE SURVEY INFANT  $353.58  320
+77076 TC X-RAYS BONE SURVEY INFANT  $228.63  320
+77077 26 Midlevel Joint survey, single view  $51.75  972
+77077 26 Joint survey, single view  $60.90  972
+77077  JOINT SURVEY SINGLE VIEW  $138.39  320
+77077 TC JOINT SURVEY SINGLE VIEW 2+ JOINTS  $77.49  320
+77078 26 Ct bone density, axial  $43.05  972
+77078 26 Midlevel Ct bone density, axial  $36.60  972
+77078  CT BONE DENSITY AXIAL  $256.83  352
+77078 TC MIDLEVEL CT BONE DENSITY, AXIAL  $213.78  350
+77080 26 Midlevel Dxa bone density, axial  $33.90  972
+77080 26 Dxa bone density, axial  $39.90  972
+77080  DXA BONE DENSITY AXIAL  $144.63  320
+77080 TC DXA BONE DENSITY, AXIAL  $104.73  320
+77081 26 Dxa bone density/peripheral  $39.90  972
+77081 26 Midlevel Dxa bone density/peripheral  $33.90  972
+77081  DXA BONE DENSITY/PERIPHERAL  $119.85  320
+77081 TC DXA BONE DENSITY/PERIPHERAL  $79.95  320
+77086 26 FRACTURE ASSESSMENT VIA DXA  $26.49  972
+77086  FRACTURE ASSESSMENT VIA DXA  $118.86  320
+77086 TC FRACTURE ASSESSMENT VIA DXA  $92.34  320
+80047  Metabolic panel ionized ca  $27.30  300
+80048  Metabolic panel total ca  $30.80  301
+80050  GENERAL HEALTH PANEL  $18.90  300
+80051  Electrolyte panel  $27.50  301
+80053  Comprehen metabolic panel  $38.50  301
+80055  OBSTETRIC PANEL  $159.36  300
+80061  Lipid panel  $49.50  301
+80069  Renal function panel  $30.80  301
+80074  Acute hepatitis panel  $162.75  301
+80076  Hepatic function panel  $29.70  301
+80143 TC DRUG ASSAY ACETAMINOPHEN $55.92 300
+80150  ASSAY OF AMIKACIN  $50.40  300
+80156  Assay carbamazepine total  $63.00  301
+80157  ASSAY CARBAMAZEPINE FREE  $63.00  300
+80158  Assay of cyclosporine  $63.00  301
+80159 TC DRUG ASSAY CLOZAPINE $60.45 300
+80162  Assay of digoxin  $66.00  301
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+80164  Assay dipropylacetic acid  $66.00  301
+80168  ASSAY OF ETHOSUXIMIDE  $71.40  300
+80170  Assay of gentamicin  $71.40  301
+80173  ASSAY OF HALOPERIDOL  $50.40  300
+80175  DRUG SCREEN QUAN LAMOTRIGINE  $44.19  301
+80176  ASSAY OF LIDOCAINE  $60.90  300
+80177  DRUG SCRN QUAN LEVETIRACETAM  $44.19  301
+80178  ASSAY OF LITHIUM  $34.65  300
+80179 TC DRUG ASSAY SALICYLATE $55.92
+80184  Assay of phenobarbital  $49.60  301
+80185  Assay of phenytoin total  $60.15  301
+80186  ASSAY OF PHENYTOIN FREE  $59.60  300
+80188  ASSAY OF PRIMIDONE  $71.85  300
+80190  ASSAY OF PROCAINAMIDE  $72.55  300
+80192  PROCAINAMIDE W METABOLITES  $72.55  300
+80194  ASSAY OF QUINIDINE  $63.20  300
+80195  ASSAY OF SIROLIMUS  $59.45  300
+80197  ASSAY OF TACROLIMUS  $59.45  300
+80198  Assay of theophylline  $61.25  301
+80200  ASSAY OF TOBRAMYCIN  $69.80  300
+80201  ASSAY OF TOPIRAMATE  $51.65  300
+80202  Assay of vancomycin  $58.70  301
+80299  QUANTITATIVE ASSAY DRUG NOS  $59.30  300
+80305  DRUG TEST PRSMV DIR OPT OBS  $29.90  301
+80306  DRUG TEST PRSMV INSTRMNT  $39.90  301
+80307  DRUG TEST PRSMV CHEM ANLYZR  $159.60  301
+80320  DRUG SCREEN QUANTALCOHOLS  $52.00  301
+80321  ALCOHOLS BIOMARKERS 1OR 2  $46.80  301
+80322  ALCOHOLS BIOMARKERS 3/MORE  $46.80  300
+80323  ALKALOIDS NOS  $129.95  300
+80324  DRUG SCREEN AMPHETAMINES 1/2  $67.30  300
+80325  AMPHETAMINES 3OR 4  $-    301
+80326  AMPHETAMINES 5 OR MORE  $-    301
+80327  ANABOLIC STEROID 1 OR 2  $49.95  300
+80328  ANABOLIC STEROID 3 OR MORE  $126.75  300
+80329  ANALGESICS NON-OPIOID 1 OR 2  $-    301
+80330  ANALGESICS NON-OPIOID 3-5  $30.70  300
+80331  ANALGESICS NON-OPIOID 6/MORE  $30.70  301
+80335  ANTIDEPRESSANT TRICYCLIC 1/2  $63.00  300
+80336  ANTIDEPRESSANT TRICYCLIC 3-5  $63.00  300
+80337  TRICYCLIC & CYCLICALS 6/MORE  $63.00  300
+80339  ANTIEPILEPTICS NOS 1-3  $64.15  300
+80340  ANTIEPILEPTICS NOS 4-6  $89.45  300
+80341  ANTIEPILEPTICS NOS 7/MORE  $-    301
+80342  ANTIPSYCHOTICS NOS 1-3  $67.45  300
+80343  ANTIPSYCHOTICS NOS 4-6  $-    301
+80344  ANTIPSYCHOTICS NOS 7/MORE  $-    301
+80345  DRUG SCREENING BARBITURATES  $49.60  300
+80346  BENZODIAZEPINES1-12  $63.00  300
+80347  BENZODIAZEPINES 13 OR MORE  $57.65  300
+80353  DRUG SCREENING COCAINE  $65.60  300
+80358  DRUG SCREENING METHADONE  $70.70  300
+80361  OPIATES 1 OR MORE  $84.25  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+80362  OPIOIDS & OPIATE ANALOGS 1/2  $-    301
+80363  OPIOIDS & OPIATE ANALOGS 3/4  $-    301
+80364  OPIOID &OPIATE ANALOG 5/MORE  $-    301
+80369  SKELETAL MUSCLE RELAXANT 1/2  $76.30  300
+80370  SKEL MUSC RELAXANT 3 OR MORE  $-    301
+80375  DRUG/SUBSTANCE NOS 1-3  $71.40  300
+80400  Acth stimulation panel  $141.20  301
+80402  ACTH STIMULATION PANEL  $376.50  300
+80406  ACTH STIMULATION PANEL  $338.80  300
+80408  ALDOSTERONE SUPPRESSION EVAL  $543.45  300
+80410  CALCITONIN STIMUL PANEL  $347.95  300
+80412  CRH STIMULATION PANEL  $1,427.15  300
+80414  TESTOSTERONE RESPONSE  $223.60  300
+80415  ESTRADIOL RESPONSE PANEL  $242.00  300
+80416  RENIN STIMULATION PANEL  $571.55  300
+80417  RENIN STIMULATION PANEL  $190.50  300
+80418  PITUITARY EVALUATION PANEL  $2,509.65  300
+80420  DEXAMETHASONE PANEL 48 HR  $311.85  300
+80422  GT PANEL; FOR INSULINOMA  $199.40  300
+80424  GT PANEL; FOR PHEOCHROMOCYTOMA  $218.65  300
+80426  GONADOTROPIN HORMONE PANEL  $642.60  300
+80428  GH STIM PANEL  $288.90  300
+80430  GH SUPPRESSION PANEL  $339.85  300
+80432  INSULIN SUPPRESSION PANEL  $585.00  300
+80434  INSULIN TOLERANCE PANEL  $437.85  300
+80435  INSULIN TOLERANCE PANEL  $446.05  300
+80436  METYRAPONE PANEL  $394.70  300
+80438  TRH STIMULATION PANEL 1 HOUR  $218.30  300
+80439  TRH STIMULATION PANEL 2 HOURS  $291.05  300
+80500 26 Midlevel Lab pathology consultation  $535.50  969
+80500 26 Lab pathology consultation  $630.00  969
+80500  PATH CONSULT; LIMITED  $64.05  310
+80502 26 Lab pathology consultation  $21.00  969
+80502 26 Midlevel Lab pathology consultation  $18.00  969
+80502  PATH CONSULT; COMPREH  $222.60  310
+81000  Urinalysis nonauto w/scope  $13.70  307
+81001  Urinalysis auto w/scope  $13.70  307
+81002  Urinalysis nonauto w/o scope  $11.10  307
+81003  Urinalysis auto w/o scope  $9.75  307
+81005  URINALYSIS  $9.40  300
+81007  URINE SCREEN FOR BACTERIA  $11.10  300
+81015  Microscopic exam of urine  $13.15  307
+81020  URINALYSIS GLASS TEST  $14.50  300
+81025  Urine pregnancy test  $28.70  307
+81050  Urinalysis volume measure  $13.00  307
+81099  URINALYSIS TEST PROCEDURE UNLISTED  $157.50  300
+81206  BCR/ABL1 GENE MAJOR BP  $674.73  301
+81207  BCR/ABL1 GENE MINOR BP  $596.04  301
+81208  BCR/ABL1 GENE OTHER BP  $661.89  301
+81220  CFTR GENE ANALYSIS COMMON VARIANTS $1,669.80 310
+81229  CYTOG ALYS CHRML ABNR SNPCGH $3,480.00
+81234  DMPK GENE ANALYSIS EVAL DETECT
+ABNORMAL ALLELES
+$411.00
+81235  EGFR GENE ANALYSIS COMMON VARIANTS $973.74
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+81243  FMRl ANALYSIS EVAL TO DETECT
+ABNORMALAUELES
+$171.12
+81256  HFE HEMOCHROMATOSIS GENE ANAL
+COMMON VARIANTS
+$196.08
+81257  HBA1/HBA2 GENE  $306.78  310
+81270  JAK2 GENE $366.64 300
+82009  TEST FOR ACETONE/KETONES  $19.55  300
+82010  Acetone assay  $35.35  301
+82013  ACETYLCHOLINESTERASE ASSAY  $48.40  300
+82016  ACYLCARNITINES QUAL  $60.05  300
+82017  Acylcarnitines quant  $73.00  301
+82024  Assay of acth  $175.25  301
+82030  ASSAY OF ADP & AMP  $111.70  300
+82040  Assay of serum albumin  $22.45  301
+82042  ASSAY OF URINE ALBUMIN  $22.40  300
+82043  Microalbumin quantitative  $26.25  301
+82044  Microalbumin semiquant  $19.80  301
+82045  ALBUMIN ISCHEMIA MODIFIED  $147.00  300
+82075  ASSAY OF BREATH ETHANOL  $52.20  300
+82085  ASSAY OF ALDOLASE  $42.00  300
+82088  Assay of aldosterone  $176.45  301
+82103  Alpha-1-antitrypsin total  $60.95  301
+82104  Alpha-1-antitrypsin pheno  $62.60  301
+82105  Alpha-fetoprotein serum  $76.10  301
+82106  Alpha-fetoprotein amniotic  $72.65  301
+82107  ALPHA-FETOPROTEIN L3  $278.90  300
+82108  ASSAY OF ALUMINUM  $68.05  300
+82120  AMINES VAGINAL FLUID QUAL  $16.30  300
+82127  AMINO ACID SINGLE QUAL  $60.05  300
+82128  Amino acids mult qual  $60.05  301
+82131  Amino acids single quant  $73.00  301
+82135  ASSAY AMINOLEVULINIC ACID  $71.25  300
+82136  AMINO ACIDS QUANT 2-5  $73.00  300
+82139  Amino acids quan 6 or more  $73.00  301
+82140  ASSAY OF AMMONIA  $66.10  300
+82143  AMNIOTIC FLUID SCAN  $29.75  300
+82150  Assay of amylase  $29.40  301
+82154  ANDROSTANEDIOL GLUCURONIDE  $124.85  300
+82157  ASSAY OF ANDROSTENEDIONE  $126.75  300
+82160  ASSAY OF ANDROSTERONE  $108.25  300
+82163  ASSAY OF ANGIOTENSIN II  $88.85  300
+82164  ANGIOTENSIN I ENZYME TEST  $63.20  300
+82166 TC ASSAY OF ANTI-MULLERIAN HORMONE $115.86 300
+82172  ASSAY OF APOLIPOPROTEIN  $67.10  300
+82175  ASSAY OF ARSENIC  $82.15  300
+82180  ASSAY OF ASCORBIC ACID  $42.80  300
+82190  ATOMIC ABSORPTION  $64.55  300
+82232  ASSAY OF BETA-2 PROTEIN  $70.05  300
+82239  Bile acids total  $74.20  301
+82240  BILE ACIDS CHOLYLGLYCINE  $115.05  300
+82247  Bilirubin total  $22.75  301
+82248  Bilirubin direct  $22.75  301
+82252  FECAL BILIRUBIN TEST  $19.70  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+82261  ASSAY OF BIOTINIDASE  $73.00  300
+82270  Occult blood feces  $14.80  301
+82271  OCCULT BLOOD OTHER SOURCES  $14.10  300
+82272  OCCULT BLD FECES 1-3 TESTS  $14.10  300
+82274  OCCULT BLD FHG QUAL 1-3  $68.85  300
+82286  ASSAY OF BRADYKININ  $29.85  300
+82300  ASSAY OF CADMIUM  $100.20  300
+82306  Vitamin d 25 hydroxy  $134.30  301
+82308  ASSAY OF CALCITONIN  $116.00  300
+82310  CALCIUM; TOTAL  $23.40  301
+82330  CALCIUM; IONIZED  $59.20  301
+82331  CALCIUM INFUSION TEST  $22.40  300
+82340  ASSAY OF CALCIUM IN URINE  $26.10  300
+82355  CALCULUS ANALYSIS QUAL  $50.10  300
+82360  Calculus assay quant  $55.70  301
+82365  Calculus spectroscopy  $35.85  301
+82370  X-RAY ASSAY CALCULUS  $54.25  300
+82373  ASSAY C-D TRANSFER MEASURE  $78.20  300
+82374  Assay blood carbon dioxide  $21.15  301
+82375  ASSAY CARBOXYHB QUANT  $53.35  300
+82376  ASSAY CARBOXYHB QUAL  $25.95  300
+82378  Carcinoembryonic antigen  $86.05  301
+82379  Assay of carnitine  $73.00  301
+82380  ASSAY OF CAROTENE  $39.95  300
+82382  ASSAY URINE CATECHOLAMINES  $74.45  300
+82383  ASSAY BLOOD CATECHOLAMINES  $108.50  300
+82384  ASSAY THREE CATECHOLAMINES  $109.35  300
+82387  ASSAY OF CATHEPSIN-D  $90.10  300
+82390  Assay of ceruloplasmin  $46.50  301
+82397  CHEMILUMINESCENT ASSAY  $61.15  300
+82415  ASSAY OF CHLORAMPHENICOL  $54.85  300
+82435  Assay of blood chloride  $19.90  301
+82436  Assay of urine chloride  $22.80  301
+82438  ASSAY OTHER FLUID CHLORIDES  $21.15  300
+82441  TEST FOR CHLOROHYDROCARBONS  $26.00  300
+82465  Assay bld/serum cholesterol  $19.75  301
+82480  ASSAY SERUM CHOLINESTERASE  $34.10  300
+82482  ASSAY RBC CHOLINESTERASE  $33.25  300
+82485  ASSAY CHONDROITIN SULFATE  $89.45  300
+82495  ASSAY OF CHROMIUM  $87.80  300
+82507  ASSAY OF CITRATE  $120.40  300
+82523  COLLAGEN CROSSLINKS  $80.90  300
+82525  ASSAY OF COPPER  $80.90  300
+82528  ASSAY OF CORTICOSTERONE  $53.75  300
+82530  Cortisol free  $97.50  301
+82533  Total cortisol  $75.80  301
+82540  ASSAY OF CREATINE  $70.60  300
+82542  COLUMN CHROMOTOGRAPHY QUANT  $78.20  300
+82550  Assay of ck (cpk)  $29.55  301
+82552  ASSAY OF CPK IN BLOOD  $28.20  301
+82553  Creatine mb fraction  $50.00  301
+82554  CREATINE ISOFORMS  $58.00  300
+82565  Assay of creatinine  $23.25  301
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+82570  Assay of urine creatinine  $23.45  301
+82575  Creatinine clearance test  $40.90  301
+82585  ASSAY OF CRYOFIBRINOGEN  $22.20  300
+82595  Assay of cryoglobulin  $22.40  301
+82600  ASSAY OF CYANIDE  $22.40  300
+82607  Vitamin B-12  $42.85  301
+82608  B-12 BINDING CAPACITY  $37.15  300
+82610  CYSTATIN C  $28.00  300
+82615  TEST FOR URINE CYSTINES  $84.00  300
+82626  DEHYDROEPIANDROSTERONE  $65.25  300
+82627  Dehydroepiandrosterone  $62.00  301
+82633  DESOXYCORTICOSTERONE  $58.85  300
+82634  DEOXYCORTISOL  $35.35  300
+82638  ASSAY OF DIBUCAINE NUMBER  $109.45  300
+82652  Vit d 1 25-dihydroxy  $53.05  301
+82656  PANCREATIC ELASTASE FECAL  $111.30  300
+82657  ENZYME CELL ACTIVITY  $111.75  300
+82658  ENZYME CELL ACTIVITY RA  $166.70  300
+82664  ELECTROPHORETIC TEST  $59.95  300
+82668  ASSAY OF ERYTHROPOIETIN  $78.20  300
+82670  Assay of estradiol  $78.20  301
+82671  ESTROGENS; FRACTIONATED  $148.75  301
+82672  ESTROGENS; TOTAL  $93.00  300
+82677  Assay of estriol  $104.75  301
+82679  ASSAY OF ESTRONE  $121.00  300
+82693  ASSAY OF ETHYLENE GLYCOL  $93.95  300
+82696  ASSAY OF ETIOCHOLANOLONE  $104.75  300
+82705  FATS/LIPIDS FECES QUAL  $108.10  300
+82710  FATS/LIPIDS FECES QUANT  $108.10  300
+82715  ASSAY OF FECAL FAT  $74.80  300
+82725  ASSAY OF BLOOD FATTY ACIDS  $64.50  300
+82726  LONG CHAIN FATTY ACIDS  $102.10  300
+82728  Assay of ferritin  $51.85  301
+82731  ASSAY OF FETAL FIBRONECTIN  $72.75  300
+82735  ASSAY OF FLUORIDE  $74.55  300
+82746  Blood folic acid serum  $78.20  301
+82747  Assay of folic acid rbc  $49.50  301
+82757  ASSAY OF SEMEN FRUCTOSE  $278.90  300
+82759  ASSAY OF RBC GALACTOKINASE  $80.30  300
+82760  ASSAY OF GALACTOSE  $85.70  300
+82775  ASSAY GALACTOSE TRANSFERASE  $63.65  300
+82776  Galactose transferase test  $75.00  301
+82777  GALECTIN-3  $56.05  300
+82784  Assay iga/igd/igg/igm each  $33.10  301
+82785  ASSAY OF IGE  $71.30  300
+82787  IGG 1 2 3 OR 4 EACH  $34.75  300
+82800  Blood pH  $36.65  301
+82803  Blood gases any combination  $83.80  301
+82805  BLOOD GASES W/O2 SATURATION  $122.90  300
+82810  BLOOD GASES O2 SAT ONLY  $37.80  300
+82820  HEMOGLOBIN-OXYGEN AFFINITY  $40.30  300
+82930  GASTRIC ANALY W/PH EA SPEC  $23.65  300
+82938  GASTRIN TEST  $76.60  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+82941  ASSAY OF GASTRIN  $76.35  300
+82943  ASSAY OF GLUCAGON  $61.85  300
+82945  Glucose other fluid  $17.80  301
+82946  GLUCAGON TOLERANCE TEST  $65.25  300
+82947  Assay glucose blood quant  $65.25  301
+82948  Reagent strip/blood glucose  $13.70  301
+82950  GLUCOSE; POST GLUCOSE DOSE  $20.55  301
+82951  GLUCOSE TOLERANCE TEST (GTT) 3 SPECM  $55.70  301
+82952  GTT-added samples  $17.00  301
+82955  ASSAY OF G6PD ENZYME  $42.00  300
+82960  TEST FOR G6PD ENZYME  $26.20  300
+82962  GLUCOSE; BLD BY MONITOR DEVICE  $8.20  301
+82963  ASSAY OF GLUCOSIDASE  $93.00  300
+82965  ASSAY OF GDH ENZYME  $33.50  300
+82977  Assay of GGT  $31.20  301
+82978  ASSAY OF GLUTATHIONE  $61.75  300
+82979  ASSAY RBC GLUTATHIONE  $29.85  300
+82985  ASSAY OF GLYCATED PROTEIN  $65.25  300
+83001  Gonadotropin (FSH)  $80.45  301
+83002  Gonadotropin (LH)  $80.20  301
+83003  ASSAY GROWTH HORMONE (HGH)  $72.25  300
+83009  H PYLORI (C-13) BLOOD  $291.65  300
+83010  ASSAY OF HAPTOGLOBIN QUANT  $57.05  300
+83012  ASSAY OF HAPTOGLOBINS  $74.45  300
+83013  H PYLORI (C-13) BREATH  $291.65  300
+83014  H PYLORI DRUG ADMIN  $34.05  300
+83015  HEAVY METAL SCREEN  $62.00  300
+83018  QUANTITATIVE SCREEN METALS  $95.10  300
+83020 26 Midlevel Hemoglobin electrophoresis  $22.30  971
+83020 26 Hemoglobin electrophoresis  $26.25  971
+83020 TC HGB FRACT & QUAN; EP  $70.35  301
+83021  HEMOGLOBIN CHROMOTOGRAPHY  $78.20  300
+83026  HEMOGLOBIN COPPER SULFATE  $10.25  300
+83030  FETAL HEMOGLOBIN CHEMICAL  $35.80  300
+83033  FETAL HEMOGLOBIN ASSAY QUAL  $25.80  300
+83036  Glycosylated hemoglobin test  $44.00  301
+83037  Glycosylated hb home device  $42.00  301
+83045  BLOOD METHEMOGLOBIN TEST  $21.45  300
+83050  BLOOD METHEMOGLOBIN ASSAY  $31.70  300
+83051  ASSAY OF PLASMA HEMOGLOBIN  $31.65  300
+83060  BLOOD SULFHEMOGLOBIN ASSAY  $35.80  300
+83065  ASSAY OF HEMOGLOBIN HEAT  $29.85  300
+83068  HEMOGLOBIN STABILITY SCREEN  $36.65  300
+83069  ASSAY OF URINE HEMOGLOBIN  $17.10  300
+83070  ASSAY OF HEMOSIDERIN QUAL  $20.55  300
+83080  ASSAY OF B HEXOSAMINIDASE  $73.00  300
+83088  ASSAY OF HISTAMINE  $127.90  300
+83090  ASSAY OF HOMOCYSTINE  $73.05  300
+83150  ASSAY OF HOMOVANILLIC ACID  $62.00  300
+83491  ASSAY OF CORTICOSTEROIDS 17  $75.85  300
+83497  ASSAY OF 5-HIAA  $55.80  300
+83498  ASSAY OF PROGESTERONE 17-D  $117.65  300
+83500  ASSAY FREE HYDROXYPROLINE  $98.05  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+83505  ASSAY TOTAL HYDROXYPROLINE  $105.25  300
+83516  IMMUNOASSAY NONANTIBODY  $49.95  300
+83518  IMMUNOASSAY DIPSTICK  $36.70  300
+83519  RIA NONANTIBODY  $58.50  300
+83520  Immunoassay quant nos nonab  $56.05  301
+83521  IMMUNOGLOBULIN LIGHT CHAINS FREE
+EACH
+$51.81 300
+83525  INSULIN; TOTAL  $49.50  301
+83527  FREE INSULIN  $56.05  300
+83528  ASSAY OF INTRINSIC FACTOR  $68.85  300
+83540  Assay of iron  $29.35  301
+83550  Iron binding test  $37.85  301
+83570  ASSAY OF IDH ENZYME  $38.30  300
+83582  ASSAY OF KETOGENIC STEROIDS  $61.35  300
+83586  ASSAY 17- KETOSTEROIDS  $55.45  300
+83593  FRACTIONATION KETOSTEROIDS  $113.85  300
+83605  ASSAY OF LACTIC ACID  $48.45  300
+83615  Lactate (LD) (LDH) enzyme  $27.40  301
+83625  ASSAY OF LDH ENZYMES  $55.45  300
+83630  LACTOFERRIN FECAL (QUAL)  $85.00  300
+83631  LACTOFERRIN FECAL (QUANT)  $85.00  300
+83632  PLACENTAL LACTOGEN  $87.55  300
+83633  TEST URINE FOR LACTOSE  $23.80  300
+83655  Assay of lead  $52.40  301
+83661  L/S RATIO FETAL LUNG  $95.20  300
+83662  FOAM STABILITY FETAL LUNG  $81.90  300
+83663  FLUORO POLARIZE FETAL LUNG  $81.90  300
+83664  LAMELLAR BDY FETAL LUNG  $81.90  300
+83670  ASSAY OF LAP ENZYME  $39.65  300
+83690  Assay of lipase  $31.25  301
+83695  ASSAY OF LIPOPROTEIN(A)  $56.05  300
+83698  ASSAY LIPOPROTEIN PLA2  $147.00  300
+83700  LIPOPRO BLD ELECTROPHORETIC  $48.75  300
+83701  LIPOPROTEIN BLD HR FRACTION  $107.50  300
+83704  LIPOPROTEIN BLD BY NMR  $136.60  300
+83718  LIPOPROTEIN; HDL  $37.15  301
+83719  ASSAY OF BLOOD LIPOPROTEIN VLDL  $50.35  300
+83721  ASSAY OF BLOOD LIPOPROTEIN LDL  $41.30  300
+83727  ASSAY OF LRH HORMONE  $74.45  300
+83735  Assay of magnesium  $30.40  301
+83775  ASSAY MALATE DEHYDROGENASE  $31.90  300
+83785  ASSAY OF MANGANESE  $106.45  300
+83789  Mass spectrometry quant  $109.48  301
+83825  ASSAY OF MERCURY  $70.40  300
+83835  ASSAY OF METANEPHRINES  $73.35  300
+83857  ASSAY OF METHEMALBUMIN  $46.50  300
+83861  MICROFLUID ANALY TEARS  $71.55  300
+83864  MUCOPOLYSACCHARIDES  $86.20  300
+83872  ASSAY SYNOVIAL FLUID MUCIN  $25.40  300
+83873  ASSAY OF CSF PROTEIN  $74.50  300
+83874  ASSAY OF MYOGLOBIN  $55.90  300
+83876  ASSAY MYELOPEROXIDASE  $147.00  300
+83880  Natriuretic peptide  $147.00  301
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+83883  ASSAY NEPHELOMETRY NOT SPEC  $58.85  300
+83885  ASSAY OF NICKEL  $106.10  300
+83915  ASSAY OF NUCLEOTIDASE  $48.30  300
+83916  OLIGOCLONAL BANDS  $87.05  300
+83918  Organic acids total quant  $71.25  301
+83919  ORGANIC ACIDS QUAL EACH  $71.25  300
+83921  ORGANIC ACID SINGLE QUANT  $71.25  300
+83930  ASSAY OF BLOOD OSMOLALITY  $28.65  300
+83935  Assay of urine osmolality  $29.50  301
+83937  ASSAY OF OSTEOCALCIN  $129.25  300
+83945  Assay of oxalate  $55.70  301
+83950  ONCOPROTEIN HER-2/NEU  $278.90  300
+83951  ONCOPROTEIN DCP  $278.90  300
+83970  Assay of parathormone  $178.75  301
+83986  Assay ph body fluid nos  $15.50  301
+83987  EXHALED BREATH CONDENSATE  $68.75  300
+83992  ASSAY FOR PHENCYCLIDINE  $63.65  300
+83993  ASSAY FOR CALPROTECTIN FECAL  $85.00  300
+84030  Assay of blood pku  $23.80  301
+84035  ASSAY OF PHENYLKETONES  $15.85  300
+84060  ASSAY ACID PHOSPHATASE  $31.95  300
+84066  ASSAY PROSTATE PHOSPHATASE  $41.85  300
+84075  Assay alkaline phosphatase  $23.45  301
+84078  ASSAY ALKALINE PHOSPHATASE  $31.60  300
+84080  ASSAY ALKALINE PHOSPHATASES  $64.05  300
+84081  ASSAY PHOSPHATIDYLGLYCEROL  $71.55  300
+84085  ASSAY OF RBC PG6D ENZYME  $29.15  300
+84087  ASSAY PHOSPHOHEXOSE ENZYMES  $44.70  300
+84100  Assay of phosphorus  $21.50  301
+84105  ASSAY OF URINE PHOSPHORUS  $22.40  300
+84106  TEST FOR PORPHOBILINOGEN  $18.50  300
+84110  ASSAY OF PORPHOBILINOGEN  $36.55  300
+84112  EVAL AMNIOTIC FLUID PROTEIN  $278.90  300
+84119  TEST URINE FOR PORPHYRINS  $37.30  300
+84120  ASSAY OF URINE PORPHYRINS  $63.70  300
+84126  ASSAY OF FECES PORPHYRINS  $110.30  300
+84132  Assay of serum potassium  $20.85  301
+84133  Assay of urine potassium  $19.50  301
+84134  Assay of prealbumin  $63.15  301
+84135  ASSAY OF PREGNANEDIOL  $82.85  300
+84138  ASSAY OF PREGNANETRIOL  $82.00  300
+84140  ASSAY OF PREGNENOLONE  $89.50  300
+84143  ASSAY OF 17-HYDROXYPREGNENO  $98.80  300
+84144  Assay of progesterone  $90.35  301
+84145  PROCALCITONIN (PCT)  $116.00  300
+84146  PROLACTIN ASSAY  $251.75  300
+84146  ASSAY OF PROLACTIN  $83.90  300
+84150  ASSAY OF PROSTAGLANDIN  $108.10  300
+84152  ASSAY OF PSA COMPLEXED  $79.65  300
+84153  Assay of psa total  $83.45  301
+84154  ASSAY OF PSA FREE  $79.65  300
+84155  Assay of protein serum  $16.65  301
+84156  Assay of protein urine  $16.65  301
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+84157  ASSAY OF PROTEIN OTHER  $16.65  300
+84160  ASSAY OF PROTEIN ANY SOURCE  $14.50  300
+84163  PAPPA SERUM  $65.20  300
+84165 26 Protein e-phoresis serum  $26.25  971
+84165 26 Midlevel Protein e-phoresis, serum  $22.30  971
+84165 TC PROTEIN; EP FRACT & QUAN  $69.30  301
+84166 26 Protein e-phoresis/urine/csf  $26.25  971
+84166 26 Midlevel Protein e-phoresis/urine/csf  $22.30  971
+84166  PROTEIN E-PHORESIS/URINE/CSF  $26.25  300
+84181 26 Midlevel Western blot test  $22.30  971
+84181 26 Western blot test  $26.25  971
+84181  WESTERN BLOT TEST  $26.25  300
+84182 26 Protein, western blot test  $26.25  971
+84182 26 Midlevel Protein, western blot test  $22.30  971
+84182  PROTEIN WESTERN BLOT TEST  $26.25  300
+84202  ASSAY RBC PROTOPORPHYRIN  $62.10  300
+84203  TEST RBC PROTOPORPHYRIN  $37.25  300
+84206  ASSAY OF PROINSULIN  $77.15  300
+84207  ASSAY OF VITAMIN B-6  $82.55  300
+84210  ASSAY OF PYRUVATE  $47.00  300
+84220  ASSAY OF PYRUVATE KINASE  $40.85  300
+84228  ASSAY OF QUININE  $50.35  300
+84233  ASSAY OF ESTROGEN  $278.90  300
+84234  ASSAY OF PROGESTERONE  $280.90  300
+84235  ASSAY OF ENDOCRINE HORMONE  $226.60  300
+84238  ASSAY NONENDOCRINE RECEPTOR  $158.35  300
+84244  Assay of renin  $95.25  301
+84252  ASSAY OF VITAMIN B-2  $82.55  300
+84255  ASSAY OF SELENIUM  $110.55  300
+84260  ASSAY OF SEROTONIN  $134.15  300
+84270  ASSAY OF SEX HORMONE GLOBUL  $41.10  300
+84275  ASSAY OF SIALIC ACID  $58.20  300
+84285  ASSAY OF SILICA  $101.95  300
+84295  Assay of serum sodium  $20.85  301
+84300  Assay of urine sodium  $22.10  301
+84302  ASSAY OF SWEAT SODIUM  $21.05  300
+84305  ASSAY OF SOMATOMEDIN  $92.05  300
+84307  ASSAY OF SOMATOSTATIN  $79.15  300
+84311  SPECTROPHOTOMETRY  $30.25  300
+84315  BODY FLUID SPECIFIC GRAVITY  $10.85  300
+84375  CHROMATOGRAM ASSAY SUGARS  $84.90  300
+84376  SUGARS SINGLE QUAL  $23.80  300
+84377  SUGARS MULTIPLE QUAL  $23.80  300
+84378  SUGARS SINGLE QUANT  $49.90  300
+84379  SUGARS MULTIPLE QUANT  $49.90  300
+84392  ASSAY OF URINE SULFATE  $20.55  300
+84402  ASSAY OF FREE TESTOSTERONE  $110.25  300
+84403  Assay of total testosterone  $111.80  301
+84425  ASSAY OF VITAMIN B-1  $86.50  300
+84430  ASSAY OF THIOCYANATE  $50.35  300
+84431  THROMBOXANE URINE  $72.75  300
+84432  ASSAY OF THYROGLOBULIN  $69.55  300
+84436  Assay of total thyroxine  $31.15  301
+84437  Assay of neonatal thyroxine  $28.00  301
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+84439  Assay of free thyroxine  $39.05  301
+84442  ASSAY OF THYROID ACTIVITY  $64.05  300
+84443  Assay thyroid stim hormone  $76.25  301
+84445  ASSAY OF TSI GLOBULIN  $103.15  300
+84446  ASSAY OF VITAMIN E  $61.40  300
+84449  ASSAY OF TRANSCORTIN  $77.95  300
+84450  Transferase (AST) (SGOT)  $23.45  301
+84460  Alanine amino (ALT) (SGPT)  $24.00  301
+84466  Assay of transferrin  $55.30  301
+84478  Assay of triglycerides  $26.05  301
+84479  Assay of thyroid (t3 or t4)  $28.00  301
+84480  Assay triiodothyronine (t3)  $61.40  301
+84481  Free assay (FT-3)  $73.35  301
+84482  T3 REVERSE  $68.25  300
+84484  Assay of troponin quant  $44.65  301
+84485  ASSAY DUODENAL FLUID TRYPSIN  $32.50  300
+84488  TEST FECES FOR TRYPSIN  $31.60  300
+84490  TRYPSIN; FECES QUAN 24-HR  $32.95  300
+84510  ASSAY OF TYROSINE  $45.05  300
+84512  ASSAY OF TROPONIN QUAL  $33.35  300
+84520  Assay of urea nitrogen  $17.90  301
+84525  UREA NITROGEN SEMI-QUANT  $16.30  300
+84540  ASSAY OF URINE/UREA-N  $20.55  300
+84545  UREA-N CLEARANCE TEST  $28.60  300
+84550  Assay of blood/uric acid  $20.50  301
+84560  Assay of urine/uric acid  $21.55  301
+84577  ASSAY OF FECES/UROBILINOGEN  $54.00  300
+84578  TEST URINE UROBILINOGEN  $14.10  300
+84580  ASSAY OF URINE UROBILINOGEN  $30.70  300
+84583  ASSAY OF URINE UROBILINOGEN  $21.75  300
+84585  ASSAY OF URINE VMA  $67.10  300
+84586  ASSAY OF VIP  $144.90  300
+84588  ASSAY OF VASOPRESSIN  $147.00  300
+84590  ASSAY OF VITAMIN A  $50.25  300
+84591  ASSAY OF NOS VITAMIN  $50.25  300
+84597  ASSAY OF VITAMIN K  $59.40  300
+84600  ASSAY OF VOLATILES  $69.60  300
+84620  XYLOSE TOLERANCE TEST  $51.30  300
+84630  ASSAY OF ZINC  $49.30  300
+84681  ASSAY OF C-PEPTIDE  $90.10  300
+84702  HCG; QUAN  $68.30  301
+84703  HCG; QUAL  $34.10  301
+84704  HCG FREE BETACHAIN TEST  $65.20  300
+84830  OVULATION TESTS  $43.45  300
+84999  CLINICAL CHEMISTRY TEST UNLISTED  $157.50  300
+85002  BLEEDING TIME TEST  $19.50  300
+85004  AUTOMATED DIFF WBC COUNT  $28.00  300
+85007  BL SMEAR W/DIFF WBC COUNT  $14.90  300
+85008  BL SMEAR W/O DIFF WBC COUNT  $14.90  300
+85009  MANUAL DIFF WBC COUNT B-COAT  $16.10  300
+85013  Spun microhematocrit  $10.25  305
+85014  Hematocrit  $10.25  305
+85018  Hemoglobin  $10.75  305
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+85025  Complete cbc w/auto diff wbc  $33.65  305
+85027  Complete cbc automated  $28.00  305
+85032  MANUAL CELL COUNT EACH  $18.60  300
+85041  Automated rbc count  $13.05  305
+85044  Manual reticulocyte count  $19.50  305
+85045  AUTOMATED RETICULOCYTE COUNT  $17.30  300
+85046  RETICYTE/HGB CONCENTRATE  $24.15  300
+85048  Automated leukocyte count  $11.00  305
+85049  Automated platelet count  $19.35  305
+85055  RETICULATED PLATELET ASSAY  $78.35  300
+85060 26 Blood smear interpretation  $84.00  971
+85060 26 Midlevel Blood smear interpretation  $71.40  971
+85060  Blood smear interpretation  $84.00  305
+85097 26 Bone marrow interpretation  $168.00  969
+85097 26 Midlevel Bone marrow interpretation  $142.80  969
+85097  BONE MARROW INTERPRETATION  $168.00  300
+85130  CHROMOGENIC SUBSTRATE ASSAY  $51.50  300
+85170  BLOOD CLOT RETRACTION  $15.65  300
+85175  BLOOD CLOT LYSIS TIME  $19.70  300
+85210  CLOT FACTOR II PROTHROM SPEC  $56.25  300
+85220  BLOOC CLOT FACTOR V TEST  $76.40  300
+85230  CLOT FACTOR VII PROCONVERTIN  $77.50  300
+85240  Blood clot factor VIII test  $77.50  305
+85244  CLOT FACTOR VIII RELTD ANTGN  $88.40  300
+85245  CLOTTING; FACTOR VIII RISTOCETIN
+COFACT
+ $99.35  305
+85246  CLOTTING: FACTOR VIII VW FACTOR AG  $99.35  305
+85247  FACTOR 8 VWF MULTIMRIC  $99.35  305
+85250  CLOT FACTOR IX PTC/CHRSTMAS  $82.45  300
+85260  CLOT FACTOR X STUART-POWER  $77.50  300
+85270  Blood clot factor XI test  $77.50  305
+85280  CLOT FACTOR XII HAGEMAN  $83.80  300
+85290  CLOT FACTOR XIII FIBRIN STAB  $70.80  300
+85291  CLOT FACTOR XIII FIBRIN SCRN  $38.50  300
+85292  CLOT FACTOR FLETCHER FACT  $82.00  300
+85293  CLOT FACTOR WGHT KININOGEN  $82.00  300
+85300  Antithrombin III test  $51.30  305
+85301  ANTITHROMBIN III ANTIGEN  $46.80  300
+85302  CLOT INHIBIT PROT C ANTIGEN  $52.05  300
+85303  CLOT INHIBIT PROT C ACTIVITY  $59.90  300
+85305  CLOT INHIBIT PROT S TOTAL  $50.25  300
+85306  CLOT INHIBIT PROT S FREE  $66.35  300
+85307  ASSAY ACTIVATED PROTEIN C  $66.35  300
+85335  FACTOR INHIBITOR TEST  $55.70  300
+85337  THROMBOMODULIN  $45.15  300
+85345  COAGULATION TIME LEE & WHITE  $18.60  300
+85347  COAGULATION TIME ACTIVATED  $18.45  300
+85348  COAGULATION TIME OTR METHOD  $16.15  300
+85360  EUGLOBULIN LYSIS  $36.40  300
+85362  FIBRIN DEGRADATION PRODUCTS  $29.85  300
+85366  FIBRINOGEN TEST PARACOAGULATION  $37.30  300
+85370  FIBRINOGEN TEST QUANTITATIVE  $49.15  300
+85378  FIBRIN DEGRADE SEMIQUANT  $30.90  300
+85379  FIBRIN DEGRADATION QUANT  $46.15  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+85380  FIBRIN DEGRADJ D-DIMER  $44.05  300
+85384  Fibrinogen  $36.80  305
+85385  FIBRINOGEN ANTIGEN  $36.80  300
+85390 26 Midlevel Fibrinolysins screen  $33.90  971
+85390 26 Fibrinolysins screen  $39.90  971
+85390  FIBRINOLYSINS SCREEN I&R  $39.90  300
+85396 26 Clotting assay, whole blood  $69.30  969
+85396 26 Midlevel Clotting assay, whole blood  $58.90  969
+85396  CLOTTING ASSAY WHOLE BLOOD  $69.30  300
+85397  CLOTTING FUNCT ACTIVITY  $99.35  300
+85400  FIBRINOLYTIC PLASMIN  $38.30  300
+85410  FIBRINOLYTIC ANTIPLASMIN  $33.40  300
+85415  PLASMINOGEN ACTIVATOR  $74.45  300
+85420  FUNCTIONAL PLASMINOGEN  $28.30  300
+85421  PLASMINOGEN ANTIGEN LEVEL  $44.10  300
+85441  HEINZ BODIES DIRECT  $18.20  300
+85445  HEINZ BODIES INDUCED  $29.50  300
+85460  K-B STAIN FOR FETAL HGB  $33.50  300
+85461  FETAL HGB SCREENING TEST  $28.75  300
+85475  HEMOLYSIN ACID  $38.45  300
+85520  HEPARIN ASSAY  $49.50  300
+85525  HEPARIN NEUTRALIZATION  $50.55  300
+85530  HEPARIN-PROTAMINE TOLERANCE  $61.40  300
+85536  IRON STAIN PERIPHERAL BLOOD  $28.00  300
+85540  WBC ALKALINE PHOSPHATASE  $37.25  300
+85547  RBC MECHANICAL FRAGILITY  $37.25  300
+85549  MURAMIDASE  $81.20  300
+85555  OSMOTIC FRAGILITY RBC; UNINCUBATED  $28.90  300
+85557  OSMOTIC FRAGILITY RBC; INCUBATED  $57.85  300
+85576 26 Blood platelet aggregation  $40.95  971
+85576 26 Midlevel Blood platelet aggregation  $34.80  971
+85576  BLOOD PLATELET AGGREGATION  $40.95  300
+85597  PHOSPHOLIPID PLTLT NEUTRALIZ  $77.85  300
+85598  HEXAGNAL PHOSPH PLTLT NEUTRL  $77.85  300
+85610  Prothrombin time  $17.80  305
+85611  PROTHROMBIN TEST  $17.05  300
+85612  VIPER VENOM PROTHROMBIN TIME  $41.45  300
+85613  RUSSELL VIPER VENOM DILUTED  $41.45  300
+85635  REPTILASE TEST  $42.60  300
+85651  Rbc sed rate nonautomated  $15.40  305
+85652  RBC SED RATE AUTOMATED  $11.70  300
+85660  RBC SICKLE CELL TEST  $23.90  300
+85670  THROMBIN TIME PLASMA  $25.00  300
+85675  THROMBIN TIME TITER  $29.65  300
+85705  THROMBOPLASTIN INHIBITION  $41.65  300
+85730  PTT; PLASMA OR WHOLE BLOOD  $27.25  305
+85732  PTT; SUBSTITUTION PLASMA FRACTIONS EA  $28.00  300
+85810  BLOOD VISCOSITY EXAMINATION  $50.55  300
+85999  HEMATOLOGY PROCEDURE UNLISTED  $157.50  300
+86000  AGGLUTININS FEBRILE ANTIGEN  $29.00  300
+86001  ALLERG SP  IGG QUAN OR SEMIQUAN  $22.60  300
+86003  ALLG SPEC IGE CRUDE XTRC EA  $22.60  300
+86005  ALLG SPEC IGE MULTIALLG SCR  $5.45  300
+86021  WBC ANTIBODY IDENTIFICATION  $65.20  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+86022  PLATELET ANTIBODIES  $79.55  300
+86023  IMMUNOGLOBULIN ASSAY  $53.95  300
+86037  ANTINEUTROPHIL CYTOPLASMIC ANTB
+TITER EA ANTB
+$36.15
+86038  Antinuclear antibodies  $52.35  302
+86039  Antinuclear antibodies (ANA)  $50.65  302
+86060  Antistreptolysin o titer  $31.60  302
+86063  ANTISTREPTOLYSIN O SCREEN  $82.95  300
+86077 26 Physician blood bank service  $21.00  969
+86077 26 Midlevel Physician blood bank service  $18.00  969
+86077  DIFFICULT CROSS MATCH  $173.25  300
+86078 26 Midlevel Physician blood bank service  $45.80  969
+86078 26 Physician blood bank service  $53.55  969
+86078  INVESTIG TRANSFUS REACTION  $174.30  302
+86079 26 Midlevel Physician blood bank service  $46.20  969
+86079 26 Physician blood bank service  $54.60  969
+86079  PHYS BLOOD BANK SERV AUTHRJ  $174.30  300
+86140  C-reactive protein  $23.45  302
+86141  C-REACTIVE PROTEIN HS  $56.05  300
+86146  BETA-2 GLYCOPROTEIN ANTIBODY  $110.15  300
+86147  CARDIOLIPIN ANTIBODY EA IG  $110.15  300
+86148  ANTI-PHOSPHOLIPID ANTIBODY  $69.55  300
+86155  CHEMOTAXIS ASSAY  $69.20  300
+86156  COLD AGGLUTININ SCREEN  $29.00  300
+86157  COLD AGGLUTININ TITER  $34.95  300
+86160  Complement antigen  $52.00  302
+86161  COMPLEMENT/FUNCTION ACTIVITY  $52.00  300
+86162  COMPLEMENT TOTAL (CH50)  $88.00  300
+86171  COMPLEMENT FIXATION EACH  $43.35  300
+86200  CCP ANTIBODY  $56.05  300
+86215  DEOXYRIBONUCLEASE ANTIBODY  $57.35  300
+86225  DNA antibody  $59.45  302
+86226  Dna antibody single strand  $52.45  302
+86235  Nuclear antigen antibody  $77.65  302
+86255 26 Fluorescent antibody screen  $29.40  971
+86255 26 Midlevel Fluorescent antibody, screen  $25.00  971
+86255 TC FLUORESCENT AB; SCRN EA AB  $70.35  302
+86256 26 Fluorescent antibody, titer  $29.40  971
+86256 26 Midlevel Fluorescent antibody, titer  $25.00  971
+86256  FLUORESCENT AB; TITER EA AB  $29.40  300
+86258  GLIADIN ANTIBODY EACH
+IMMUNOGLOBULIN CLASS
+$36.15 300
+86270  AK2 GENE ANALYSIS P.VAL617PHE
+VARIANT
+$274.98
+86277  GROWTH HORMONE ANTIBODY  $68.15  300
+86280  HEMAGGLUTINATION INHIBITION  $35.45  300
+86294  IMMUNOASSAY TUMOR QUAL  $84.95  300
+86300 TC Immunoassay tumor ca 15-3  $94.40  302
+86301  IMMUNOASSAY TUMOR CA 19-9  $90.10  300
+86304 TC Immunoassay tumor ca 125  $90.10  302
+86305  HUMAN EPIDIDYMIS PROTEIN 4  $90.10  300
+86308 TC QUAL HETEROPHILE AB  $22.40  302
+86309  QUAN HETEROPHILE AB  $28.00  300
+86310  HETEROPHILE ANTIBODY ABSRBJ  $31.90  300
+86316  IMMUNOASSAY TUMOR OTHER  $90.10  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+86317 TC IA INFECTIOUS AGENT AB QUAN  $64.90  302
+86318  IA INFECTIOUS AGENT SGL STEP  $56.05  300
+86320 26 Serum immunoelectrophoresis  $34.65  971
+86320 26 Midlevel Serum immunoelectrophoresis  $29.40  971
+86320  SERUM IMMUNOELECTROPHORESIS  $29.40  300
+86325 26 Other immunoelectrophoresis  $34.65  971
+86325 26 Midlevel Other immunoelectrophoresis  $29.40  971
+86325  OTHER IMMUNOELECTROPHORESIS  $29.40  300
+86327 26 Immunoelectrophoresis assay  $47.25  971
+86327 26 Midlevel Immunoelectrophoresis assay  $39.90  971
+86327  IMMUNOELECTROPHORESIS ASSAY  $39.90  300
+86329  IMMUNODIFFUSION NES  $60.80  300
+86331  IMMUNODIFFUSION OUCHTERLONY  $51.90  300
+86332  IMMUNE COMPLEX ASSAY  $105.55  300
+86334 26 Immunofix e-phoresis, serum  $39.90  971
+86334 26 Midlevel Immunofix e-phoresis, serum  $33.90  971
+86334  IMMUNOFIX E-PHORESIS SERUM  $41.80  300
+86335 26 Immunfix e-phorsis/urine/csf  $42.00  971
+86335 26 Midlevel Immunfix e-phorsis/urine/csf  $35.55  971
+86335  IMMUNFIX E-PHORSIS/URINE/CSF  $39.90  300
+86336  Inhibin A  $56.05  302
+86337  INSULIN ANTIBODIES  $92.70  300
+86340  Intrinsic factor antibody  $65.25  302
+86341  ISLET CELL ANTIBODY  $78.80  300
+86343  LEUKOCYTE HISTAMINE RELEASE  $53.95  300
+86344  LEUKOCYTE PHAGOCYTOSIS  $34.60  300
+86352  CELL FUNCTION ASSAY W/STIM  $588.25  300
+86353  LYMPHOCYTE TRANSFORMATION  $212.30  300
+86355  B CELLS TOTAL COUNT  $163.35  300
+86356  MONONUCLEAR CELL ANTIGEN  $78.35  300
+86357  NK CELLS TOTAL COUNT  $163.35  300
+86359  T cells total count  $163.35  302
+86360  T cell absolute count/ratio  $203.45  302
+86361  T CELL ABSOLUTE COUNT  $78.35  300
+86364  TISSUE TRANSGLUTAMINASE EA
+IMMUNOGLOBULIN CLASS
+$34.59
+86367  STEM CELLS TOTAL COUNT  $163.35  300
+
+[Rows 13001-14000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+86376  Microsomal antibody  $62.95  302
+86382  NEUTRALIZATION TEST VIRAL  $73.25  300
+86384  NITROBLUE TETRAZOLIUM DYE  $49.30  300
+86386  NUCLEAR MATRIX PROTEIN 22  $69.15  300
+86403  Particle agglutination test  $44.15  302
+86406  PARTICLE AGGLUT ANTBDY TITR  $46.05  300
+86430  Rheumatoid factor test  $25.75  302
+86431  Rheumatoid factor quant  $24.55  302
+86480  TB TEST CELL IMMUN MEASURE  $268.40  300
+86481  TB AG RESPONSE T-CELL SUSP  $324.40  300
+86485  SKIN TEST CANDIDA  $20.30  300
+86486  SKIN TEST NOS ANTIGEN  $26.10  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+86490  COCCIDIOIDOMYCOSIS SKIN TEST  $23.10  300
+86510  HISTOPLASMOSIS SKIN TEST  $23.10  300
+86580  TB intradermal test  $28.35  302
+86590  STREPTOKINASE ANTIBODY  $47.80  300
+86592  Syphilis test non-trep qual  $47.80  302
+86593  SYPHILIS TEST NON-TREP QUANT  $19.05  300
+86602  ANTINOMYCES ANTIBODY  $44.05  300
+86603  ADENOVIRUS ANTIBODY  $55.70  300
+86606  ASPERGILLUS ANTIBODY  $65.20  300
+86609  BACTERIUM ANTIBODY  $55.80  300
+86611  BARTONELLA ANTIBODY  $44.05  300
+86612  BLASTOMYCES ANTIBODY  $55.90  300
+86615  BORDETELLA ANTIBODY  $57.10  300
+86617  LYME DISEASE ANTIBODY  $67.10  300
+86618  LYME DISEASE ANTIBODY  $73.75  300
+86619  BORRELIA ANTIBODY  $57.95  300
+86622  BRUCELLA ANTIBODY  $38.70  300
+86625  CAMPYLOBACTER ANTIBODY  $56.80  300
+86628  CANDIDA ANTIBODY  $52.00  300
+86631  CHLAMYDIA ANTIBODY  $51.20  300
+86632  CHLAMYDIA IGM ANTIBODY  $54.95  300
+86635  COCCIDIOIDES ANTIBODY  $49.70  300
+86638  Q FEVER ANTIBODY  $52.50  300
+86641  CRYPTOCOCCUS ANTIBODY  $62.40  300
+86644  CMV antibody  $62.35  302
+86645  CMV ANTIBODY IGM  $72.90  300
+86648  DIPHTHERIA ANTIBODY  $65.85  300
+86651  ENCEPHALITIS CALIFORN ANTBDY  $57.10  300
+86652  ENCEPHALTIS EAST EQNE ANBDY  $57.10  300
+86653  ENCEPHALTIS ST LOUIS ANTBODY  $57.10  300
+86654  ENCEPHALTIS WEST EQNE ANTBDY  $57.10  300
+86658  ENTEROVIRUS ANTIBODY  $56.40  300
+86663  EPSTEIN-BARR ANTIBODY  $56.80  300
+86664  EPSTEIN-BARR NUCLEAR ANTIGEN  $66.25  300
+86665  EPSTEIN-BARR CAPSID VCA  $78.55  300
+86666  EHRLICHIA ANTIBODY  $44.05  300
+86668  FRANCISELLA TULARENSIS  $45.05  300
+86671  FUNGUS NES ANTIBODY  $53.10  300
+86674  GIARDIA LAMBLIA ANTIBODY  $63.75  300
+86677  Helicobacter pylori  $65.85  302
+86682  HELMINTH ANTIBODY  $41.70  300
+86684  HEMOPHILUS INFLUENZA ANTIBDY  $68.60  300
+86687  HTLV-I ANTIBODY  $36.35  300
+86688  HTLV-II ANTIBODY  $60.65  300
+86689  HTLV/HIV CONFIRMJ ANTIBODY  $83.80  300
+86692  HEPATITIS DELTA AGENT ANTBDY  $74.30  300
+86694  HERPES SIMPLEX NES ANTBDY  $62.35  300
+86695  Herpes simplex test  $57.10  302
+86696  Herpes simplex type 2  $83.80  302
+86698  HISTOPLASMA ANTIBODY  $54.10  300
+86701  HIV-1  $38.45  302
+86702  HIV-2 ANTIBODY  $58.55  300
+86703  Hiv-1/hiv-2 single result  $59.40  302
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+86704  Hep b core antibody total  $52.20  302
+86705  Hep b core antibody igm  $50.95  302
+86706  Hep b surface antibody  $48.70  302
+86707  Hep be antibody  $50.10  302
+86708  Hep a antibody total  $39.65  302
+86709  Hep a antibody igm  $48.75  302
+86710  INFLUENZA VIRUS ANTIBODY  $58.70  300
+86711  JOHN CUNNINGHAM ANTIBODY  $62.35  300
+86713  LEGIONELLA ANTIBODY  $66.30  300
+86717  LEISHMANIA ANTIBODY  $53.05  300
+86720  LEPTOSPIRA ANTIBODY  $57.10  300
+86723  LISTERIA MONOCYTOGENES  $57.10  300
+86727  LYMPH CHORIOMENINGITIS AB  $55.70  300
+86732  MUCORMYCOSIS ANTIBODY  $57.10  300
+86735  Mumps antibody  $56.50  302
+86738  MYCOPLASMA ANTIBODY  $57.35  300
+86741  NEISSERIA MENINGITIDIS  $57.10  300
+86744  NOCARDIA ANTIBODY  $57.10  300
+86747  PARVOVIRUS ANTIBODY  $65.10  300
+86750  MALARIA ANTIBODY  $5,710.95  300
+86753  PROTOZOA ANTIBODY NOS  $53.65  300
+86756  RESPIRATORY VIRUS ANTIBODY  $55.80  300
+86757  RICKETTSIA ANTIBODY  $83.80  300
+86759  ROTAVIRUS ANTIBODY  $57.10  300
+86762  Rubella antibody  $62.35  302
+86765  Rubeola antibody  $55.80  302
+86768  SALMONELLA ANTIBODY  $57.10  300
+86771  SHIGELLA ANTIBODY  $57.10  300
+86774  TETANUS ANTIBODY  $64.05  300
+86777  TOXOPLASMA ANTIBODY  $62.35  300
+86778  TOXOPLASMA ANTIBODY IGM  $62.35  300
+86780  Treponema pallidum  $57.35  302
+86784  TRICHINELLA ANTIBODY  $54.40  300
+86787  Varicella-zoster antibody  $55.80  302
+86788  WEST NILE VIRUS AB IGM  $72.90  300
+86789  WEST NILE VIRUS ANTIBODY  $62.35  300
+86790  VIRUS ANTIBODY NOS  $55.80  300
+86793  YERSINIA ANTIBODY  $57.10  300
+86800  Thyroglobulin antibody  $68.85  302
+86803  Hepatitis c ab test  $64.75  302
+86804  HEP C AB TEST CONFIRM  $67.10  300
+86805  LYMPHOCYTOTOX VC;  W TITRATE  $145.80  300
+86806  LYMPHOCYTOTOX VC; WO TITRATE  $131.25  300
+86807  PRA SCREEN  $145.80  300
+86808  PRA SCREEN; QUICK METHOD  $128.50  300
+86812  HLA TYPE; A B C SGL AG  $111.75  300
+86813  HLA TYPE; A B C MULTI AG  $251.10  300
+86816  HLA TYPE; DR/DQ SGL AG  $76.40  300
+86817  HLA TYPE; DR/DQ MULTI AG  $176.65  300
+86821  Lymphocyte culture, mixed  $154.90  300
+86825  HLA X-MATH NON-CYTOTOXIC  $235.10  300
+86826  HLA X-MATCH NONCYTOTOXC ADDL  $78.35  300
+86828  HLA CLASS I&II ANTIBODY QUAL  $145.80  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+86829  HLA CLASS I/II ANTIBODY QUAL  $128.50  300
+86830  HLA CLASS I PHENOTYPE QUAL  $349.60  300
+86831  HLA CLASS II PHENOTYPE QUAL  $299.65  300
+86832  HLA CLASS I HIGH DEFIN QUAL  $549.35  300
+86833  HLA CLASS II HIGH DEFIN QUAL  $499.45  300
+86834  HLA CLASS I SEMIQUANT PANEL  $1,548.20  300
+86835  HLA CLASS II SEMIQUANT PANEL  $1,398.40  300
+86849  UNLISTED IMMUNOLOGY PROCEDURE  $37.65  300
+86850  RBC ANTIBODY SCREEN  $21.15  300
+86860  RBC ANTIBODY ELUTION  $81.15  300
+86870  RBC antibody identification  $23.30  302
+86880  Coombs test direct  $24.40  302
+86885  COOMBS TEST INDIRECT QUAL  $24.80  300
+86886  COOMBS TEST INDIRECT TITER  $22.40  300
+86890  AUTOLOG BLOOD PREDEPOSITED  $365.15  300
+86891  AUTOLOGOUS BLOOD OP SALVAGE  $12.90  300
+86900  Blood typing abo  $13.55  300
+86901  Blood typing rh (d)  $13.55  300
+86902  Blood type antigen donor ea  $16.55  300
+86904  BLOOD TYPING PATIENT SERUM  $20.75  300
+86905  BLOOD TYPING RBC ANTIGENS  $16.55  300
+86906  BLD TYPING SEROLOGIC RH PHNT  $33.60  300
+86910  BLD TYPE PATERNITY; ABO RH MN  $72.45  300
+86911  BLD TYPE PATERNITY; EA ADDTL AG  $69.55  300
+86920  Compatibility test spin  $10.50  300
+86921  COMPATIBILITY TEST INCUBATE  $37.65  300
+86922  COMPATIBILITY TEST ANTIGLOB  $113.00  300
+86923  COMPATIBILITY TEST ELECTRIC  $72.45  300
+86927  PLASMA FRESH FROZEN  $52.50  300
+86930  FROZEN BLOOD PREP  $266.60  300
+86931  FROZEN BLOOD THAW  $52.50  300
+86932  FROZEN BLOOD FREEZE/THAW  $35.50  300
+86940  HEMOLYSINS/AGGLUTININS AUTO  $35.50  300
+86941  HEMOLYSINS/AGGLUTININS  $52.45  300
+86945  BLOOD PRODUCT/IRRADIATION  $188.35  300
+86950  LEUKACYTE TRANSFUSION  $-    300
+86960  VOL REDUCTION OF BLOOD/PROD  $46.35  300
+86965  POOLING BLOOD PLATELETS  $49.25  300
+86972  RBC PRETX INCUBATJ W/DENSITY  $29.00  300
+86977  RBC SERUM PRETX INCUBJ/INHIB  $81.15  300
+86978  RBC PRETREATMENT SERUM  $52.15  300
+86985  SPLIT BLOOD OR PRODUCTS  $52.50  300
+86999  TRANSFUSION PROCEDURE UNLISTED  $157.50  300
+87003  SMALL ANIMAL INOCULATION  $44.70  300
+87015  SPECIMEN INFECT AGNT CONCNTJ  $28.90  300
+87040  AEROB BACTERIAL BLOOD CULTURE  $46.85  300
+87045  FECES CULTURE AEROBIC BACT  $37.30  300
+87046  AEROBIC STOOL CULTR ADDTL PATHOG EA
+PLATE
+ $40.85  300
+87070  BACTERIAL CULTURE - OTHR SOURCE  $39.05  300
+87071  CULTURE AEROBIC QUANT OTHER  $41.00  300
+87073  CULTURE BACTERIA ANAEROBIC  $40.85  300
+87075  ANAEROB BACT CULTURE W ID  $41.00  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87076  CULTURE ANAEROBE IDENT EACH  $28.75  300
+87077  Culture aerobic identify  $36.65  300
+87081  Culture screen only  $28.75  300
+87084  CULTURE OF SPECIMEN BY KIT  $37.30  300
+87086  Urine culture/colony count  $36.65  300
+87088  URINE BACTERIA CULTURE  $34.65  300
+87101  SKIN FUNGI CULTURE  $33.40  300
+87102  FUNGUS ISOLATION CULTURE  $36.40  300
+87103  BLOOD FUNGUS CULTURE  $39.05  300
+87106  FUNGI IDENTIFICATION YEAST  $44.70  300
+87107  FUNGI IDENTIFICATION MOLD  $44.70  300
+87109  MYCOPLASMA  $49.25  300
+87110  CHLAMYDIA CULTURE  $84.85  300
+87116  Mycobacteria culture  $44.75  300
+87118  MYCOBACTERIC IDENTIFICATION  $47.40  300
+87140  CULTURE TYPE IMMUNOFLUORESC  $24.15  300
+87143  CULTURE TYPING GLC/HPLC  $54.25  300
+87147  Culture type immunologic  $23.45  300
+87149  DNA/RNA DIRECT PROBE  $86.85  300
+87150  DNA/RNA AMPLIFIED PROBE  $151.95  300
+87152  CULTURE TYPE PULSE FIELD GEL  $22.65  300
+87153  DNA/RNA SEQUENCING  $499.50  300
+87154  CULTURE TYPING ID BLD PTHGN&RESIST
+TYPING 6+ TRGT
+$654.18
+87158  CULTURE TYPING ADDED METHOD  $22.65  300
+87164 26 Dark field examination  $40.95  971
+87164 26 Midlevel Dark field examination  $34.80  971
+87164  DARK FIELD; W SPEC COLLECT  $40.95  300
+87166  DARK FIELD; WO SPEC COLLECT  $48.90  300
+87168  MACROSCOPIC EXAM ARTHROPOD  $18.50  300
+87169  MACROSCOPIC EXAM PARASITE  $18.50  300
+87172  PINWORM EXAM  $38.50  300
+87176  TISSUE HOMOGENIZATION CULTR  $25.50  300
+87177 TC OVA & PARASITES DIR SMR W ID  $38.50  300
+87181  MICROBE SUSCEPTIBLE DIFFUSE  $8.05  300
+87184  MICROBE SUSCEPTIBLE DISK  $29.90  300
+87185 26 Microbe susceptible enzyme  $8.05  971
+87185  MICROBE SUSCEPTIBLE ENZYME  $8.05  300
+87186 TC Microbe susceptible mic  $39.20  300
+87187  MICROBE SUSCEPTIBLE MLC  $44.90  300
+87188  MICROBE SUSCEPT MACROBROTH  $28.75  300
+87190  MICROBE SUSCEPT MYCOBACTERI  $18.50  300
+87197  BACTERICIDAL LEVEL SERUM  $23.30  300
+87205 26 Smear gram stain  $18.50  971
+87205  SMEAR GRAM STAIN  $18.50  300
+87206 TC SMEAR; FLUORESCENT OR AFB STAIN  $23.30  300
+87207 26 Midlevel Smear, special stain  $39.25  971
+87207 26 Smear, special stain  $46.20  971
+87207  SMEAR SPECIAL STAIN  $46.20  300
+87209  SMEAR COMPLEX STAIN  $57.50  300
+87210  Smear wet mount saline/ink  $19.35  300
+87220  KOH FOR FUNGI/PARASITES/MITES  $18.50  300
+87230  ASSAY TOXIN OR ANTITOXIN  $85.50  300
+87250  VIRUS INOCULATE EGGS/ANIMAL  $84.65  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87252  VIRUS INOCULATION TISSUE  $112.85  300
+87253  VIRUS INOCULATE TISSUE ADDL  $38.85  300
+87254  VIRUS INOCULATION SHELL VIA  $84.65  300
+87255  GENET VIRUS ISOLATE HSV  $133.00  300
+87260  ADENOVIRUS AG IF  $51.95  300
+87265  PERTUSSIS AG IF  $51.95  300
+87267  ENTEROVIRUS ANTIBODY DFA  $51.95  300
+87269  GIARDIA AG IF  $51.95  300
+87270  CHLAMYDIA TRACHOMATIS AG IF  $51.95  300
+87271  CYTOMEGALOVIRUS DFA  $51.95  300
+87272  CRYPTOSPORIDIUM AG IF  $51.95  300
+87273  HERPES SIMPLEX 2 AG IF  $51.95  300
+87274  HERPES SIMPLEX 1 AG IF  $51.95  300
+87275  INFLUENZA B AG IF  $51.95  300
+87276  INFLUENZA A AG IF  $51.95  300
+87278  LEGION PNEUMOPHILIA AG IF  $51.95  300
+87279  PARAINFLUENZA AG IF  $51.95  300
+87280  RESPIRATORY SYNCYTIAL AG IF  $51.95  300
+87281  PNEUMOCYSTIS CARINII AG IF  $51.95  300
+87283  RUBEOLA AG IF  $51.95  300
+87285  TREPONEMA PALLIDUM AG IF  $51.95  300
+87290  VARICELLA ZOSTER AG IF  $51.95  300
+87299  ANTIBODY DETECTION NOS IF  $51.95  300
+87300  AG DETECTION POLYVAL IF  $51.95  300
+87301  ADENOVIRUS AG EIA  $51.95  300
+87305  ASPERGILLUS AG EIA  $51.95  300
+87320  CHYLMD TRACH AG EIA  $51.95  300
+87324  Clostridium ag eia  $51.95  306
+87327  CRYPTOCOCCUS NEOFORM AG EIA  $51.95  300
+87328  CRYPTOSPORIDIUM AG EIA  $51.95  300
+87329  GIARDIA AG EIA  $51.95  300
+87332  CYTOMEGALOVIRUS AG EIA  $51.95  300
+87335  E COLI 0157 AG EIA  $51.95  300
+87336  ENTAMOEB HIST DISPR AG EIA  $51.95  300
+87337  ENTAMOEB HIST GROUP AG EIA  $51.95  300
+87338  Hpylori stool eia  $51.95  306
+87339  H PYLORI AG EIA  $51.95  300
+87340  Hepatitis b surface ag eia  $46.85  306
+87341  HEPATITIS B SURFACE AG EIA  $44.75  300
+87350  Hepatitis be ag eia  $49.90  306
+87380  HEPATITIS DELTA AG EIA  $71.05  300
+87385  HISTOPLASMA CAPSUL AG EIA  $51.95  300
+87389  HIV-1 AG W/HIV-1 & HIV-2 AB  $104.30  300
+87390  HIV-1 AG EIA  $65.55  300
+87391  HIV-2 AG EIA  $65.55  300
+87400  INFLUENZA A/B AG EIA  $51.95  300
+87420  RESP SYNCYTIAL AG EIA  $51.95  300
+87425  ROTAVIRUS AG EIA  $51.95  300
+87427  SHIGA-LIKE TOXIN AG EIA  $51.95  300
+87430  Strep a ag eia  $51.95  306
+87449  AG DETECT NOS EIA MULT  $51.95  300
+87450  AG DETECT NOS EIA SINGLE  $41.50  300
+87451  AG DETECT POLYVAL EIA MULT  $41.50  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87471  BARTONELLA DNA AMP PROBE  $151.95  300
+87472  BARTONELLA DNA QUANT  $185.45  300
+87475  LYME DIS DNA DIR PROBE  $86.85  300
+87476  LYME DIS DNA AMP PROBE  $151.95  300
+87480  CANDIDA DNA DIR PROBE  $86.85  300
+87481  CANDIDA DNA AMP PROBE  $151.95  300
+87482  CANDIDA DNA QUANT  $180.80  300
+87483  CNS DNA/RNA AMP PROBE MULTIPLE
+SUBTYPES 12-25 TARGETS
+$1250.34
+87485  Chylmd pneum dna dir probe  $86.85  306
+87486  CHYLMD PNEUM DNA AMP PROBE  $112.30  300
+87487  CHYLMD PNEUM DNA QUANT  $185.45  300
+87490  Chylmd trach dna dir probe  $86.85  306
+87491  Chylmd trach dna amp probe  $159.20  306
+87492  CHYLMD TRACH DNA QUANT  $151.40  300
+87493  C DIFF AMPLIFIED PROBE  $151.95  300
+87495  CYTOMEG DNA DIR PROBE  $86.85  300
+87496  CYTOMEG DNA AMP PROBE  $151.95  300
+87497  CYTOMEG DNA QUANT  $185.45  300
+87498  ENTEROVIRUS PROBE&REVRS TRNS  $151.95  300
+87500  VANOMYCIN DNA AMP PROBE  $151.95  300
+87501  INFLUENZA DNA AMP PROB 1+  $222.20  300
+87502  INFLUENZA DNA AMP PROBE  $368.40  300
+87503  INFLUENZA DNA AMP PROB ADDL  $89.95  300
+87505  NFCT AGENT DNA/RNA GASTROINTESTINAL
+PATHOGEN
+$384.87
+87506  IADNA-DNA/RNA GI PTHGN MULTIPLEX
+PROBE TQ 6-11
+$788.97
+87507  IADNA-DNA/RNA GI PTHGN MULTIPLEX
+PROBE TO 12-25
+$1,250.34
+87510  GARDNER VAG DNA DIR PROBE  $86.85  300
+87511  GARDNER VAG DNA AMP PROBE  $151.95  300
+87512  GARDNER VAG DNA QUANT  $180.80  300
+87516  HEPATITIS B DNA AMP PROBE  $151.95  300
+87517  Hepatitis b dna quant  $185.45  306
+87520  HEPATITIS C RNA DIR PROBE  $86.85  300
+87521  HEPATITIS C PROBE&RVRS TRNSC  $151.95  300
+87522  HEPATITIS C REVRS TRNSCRPJ  $185.45  300
+87525  HEPATITIS G DNA DIR PROBE  $86.85  300
+87526  HEPATITIS G DNA AMP PROBE  $151.95  300
+87527  HEPATITIS G DNA QUANT  $180.80  300
+87528  HSV DNA DIR PROBE  $86.85  300
+87529  Hsv dna amp probe  $151.95  306
+87530  HSV DNA QUANT  $185.45  300
+87531  HHV-6 DNA DIR PROBE  $86.85  300
+87532  HHV-6 DNA AMP PROBE  $151.95  300
+87533  HHV-6 DNA QUANT  $180.80  300
+87534  HIV-1 DNA DIR PROBE  $86.85  300
+87535  HIV-1 PROBE&REVERSE TRNSCRPJ  $151.95  300
+87536  Hiv-1 dna quant  $368.40  306
+87537  HIV-2 DNA DIR PROBE  $86.85  300
+87538  HIV-2 PROBE&REVRSE TRNSCRIPJ  $151.95  300
+87539  HIV-2 QUANT&REVRSE TRNSCRIPJ  $185.45  300
+87540  LEGION PNEUMO DNA DIR PROB  $86.85  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87541  LEGION PNEUMO DNA AMP PROB  $151.95  300
+87542  LEGION PNEUMO DNA QUANT  $180.80  300
+87550  MYCOBACTERIA DNA DIR PROBE  $86.85  300
+87551  MYCOBACTERIA DNA AMP PROBE  $151.95  300
+87552  MYCOBACTERIA DNA QUANT  $185.45  300
+87555  M.TUBERCULO DNA DIR PROBE  $185.45  300
+87556  M.tuberculo dna amp probe  $86.85  306
+87557  M.TUBERCULO DNA QUANT  $185.45  300
+87560  M.AVIUM-INTRA DNA DIR PROB  $86.85  300
+87561  M.AVIUM-INTRA DNA AMP PROB  $151.95  300
+87562  M.AVIUM-INTRA DNA QUANT  $185.45  300
+87580  M.PNEUMON DNA DIR PROBE  $86.85  300
+87581  M.PNEUMON DNA AMP PROBE  $112.30  300
+87582  M.PNEUMON DNA QUANT  $180.80  300
+87590  N.gonorrhoeae dna dir prob  $86.85  306
+87591  N.gonorrhoeae dna amp prob  $159.20  306
+87592  N.GONORRHOEAE DNA QUANT  $185.45  300
+87623  HPV LOW-RISK TYPES  $151.95  306
+87624  HPV HIGH-RISK TYPES  $151.95  306
+87625  HPV TYPES 16 & 18 ONLY  $180.80  300
+87631  RESP VIRUS 3-5 TARGETS  $555.45  300
+87632  RESP VIRUS 6-11 TARGETS  $924.10  300
+87633  RESP VIRUS 12-25 TARGETS  $1,804.65  300
+87636  IADAN SARSCOV2 & INF A&B MUT
+AOMPLIFIED PROBE TQ
+$427.89
+87637  ADNA SARSCOV2 & INF A&B & RSV MULT
+AMP PROBE TQ
+$427.89 300
+87640  STAPH A DNA AMP PROBE  $151.95  300
+87641  MR-STAPH DNA AMP PROBE  $151.95  300
+87650  STREP A DNA DIR PROBE  $86.85  300
+87651  Strep a, dna, amp probe  $96.30  300
+87652  Strep a, dna, quant  $114.55  300
+87653  Strep b, dna, amp probe  $96.30  300
+87660  Trichomonas vagin, dir probe  $55.00  300
+87797  Detect agent nos, dna, dir  $55.00  300
+87798  DETECT AGENT NOS DNA AMP  $112.30  306
+87799  DETECT AGENT NOS DNA QUANT  $185.45  300
+87800  DETECT AGNT MULT DNA DIREC  $173.70  300
+87801  Detect agnt mult, dna, ampli  $192.60  300
+87802  STREP B ASSAY W/OPTIC  $51.95  300
+87803  CLOSTRIDIUM TOXIN A W/OPTIC  $51.95  300
+87804  Influenza assay w/optic  $54.40  306
+87807  RSV ASSAY W/OPTIC  $51.95  300
+87808  TRICHOMONAS ASSAY W/OPTIC  $51.95  300
+87809  ADENOVIRUS ASSAY W/OPTIC  $51.95  300
+87810  CHYLMD TRACH ASSAY W/OPTIC  $51.95  300
+87850  N. GONORRHOEAE ASSAY W/OPTIC  $51.95  300
+87880  Strep a assay w/optic  $54.40  306
+87899  AGENT NOS ASSAY W/OPTIC  $51.95  300
+87900  PHENOTYPE INFECT AGENT DRUG  $564.40  300
+87901  GENOTYPE DNA HIV REVERSE T  $1,114.70  300
+87902  GENOTYPE DNA/RNA HEP C  $1,114.70  300
+87903  Phenotype, dna hiv w/culture  $1,340.60  300
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87904  Phenotype, dna hiv w/clt add  $71.50  300
+87910  GENOTYPE CYTOMEGALOVIRUS  $1,114.70  300
+87912  GENOTYPE DNA HEPATITIS B  $1,114.70  300
+87999  Microbiology procedure unlisted  $-    300
+88000  Necropsy (autopsy), gross examination only; without
+CNS
+ $995.00  310
+88005  Necropsy (autopsy), gross examination only; with
+brain
+ $1,114.00  310
+88007  Necropsy (autopsy), gross examination only; with
+brain and spinal cord
+ $1,226.00  310
+88012  Necropsy (autopsy), gross examination only; infant
+with brain
+ $1,020.00  310
+88014  Necropsy (autopsy), gross examination only;
+stillborn or newborn with brain
+ $1,009.00  310
+88016  Necropsy (autopsy), gross examination only;
+macerated stillborn
+ $969.00  310
+88020  Necropsy (autopsy), gross and microscopic; without
+CNS
+ $1,282.00  310
+88025  Necropsy (autopsy), gross and microscopic; with
+brain
+ $1,393.00  310
+88027  Necropsy (autopsy), gross and microscopic; with
+brain and spinal cord
+ $1,455.00  310
+88028  Necropsy (autopsy), gross and microscopic; infant
+with brain
+ $1,198.00  310
+88029  AUTOPSY GROSS&MICRO SB/NB W BR  $1,245.30  310
+88036  AUTOPSY LIMITED REGIONAL  $1,032.00  310
+88037  AUTOPSY LIMITED SGL ORGAN  $813.00  310
+88040  FORENSIC AUTOPSY (NECROPSY)  $3,060.00  310
+88045  CORONERS AUTOPSY (NECROPSY)  $650.75  310
+88099  NECROPSY (AUTOPSY) PROCEDURE
+UNLISTED
+ $539.70  310
+88104 26 Cytopath fl nongyn smears  $116.55  971
+88104 26 Midlevel Cytopath fl nongyn, smears  $98.70  960
+88104  Cytopath fl nongyn smears  $245.70  311
+88104 TC Cytopath fl nongyn smears  $147.00  311
+88106 26 Cytopath fl nongyn, filter  $79.80  960
+88106 26 Midlevel Cytopath fl nongyn, filter  $68.25  960
+88106  CYTOPATH FL NONGYN FILTER  $264.60  310
+88108 26 Midlevel Cytopath, concentrate tech  $77.70  960
+88108 26 Cytopath, concentrate tech  $91.35  960
+88108  CYTOPATH CONCENTRATE TECH  $257.25  310
+88112 26 Cytopath cell enhance tech  $239.40  971
+88112 26 Midlevel Cytopath, cell enhance tech  $203.70  960
+88112  Cytopath cell enhance tech  $372.75  311
+88112 TC Cytopath cell enhance tech  $168.00  311
+88120  CYTP URNE 3-5 PROBES EA SPEC  $2,051.20  310
+88121  CYTP URINE 3-5 PROBES CMPTR  $1,849.30  310
+88125 26 Forensic cytopathology  $55.65  960
+88125 26 Midlevel Forensic cytopathology  $47.25  960
+88125  FORENSIC CYTOPATHOLOGY  $80.85  310
+88130  SEX C  ID; BARR BODIES  $65.15  310
+88140  SEX C ID; PERIPH BLD SMR  $34.60  310
+88141 26 Midlevel Cytopath, c/v, interpret  $12.45  960
+88141 26 Cytopath, c/v, interpret  $14.70  960
+88141  CYTOPATH C/V INTERPRET  $106.05  310
+88142  Cytopath c/v thin layer  $87.75  311
+88143  CYTOPATH C/V THIN LAYER REDO  $65.80  310
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+88147  CYTOPATH C/V AUTOMATED  $36.40  310
+88148  Cytopath c/v auto rescreen  $65.80  311
+88150  CYTOPATH C/V MANUAL  $45.75  310
+88152  CYTOPATH C/V AUTO REDO  $45.75  310
+88153  CYTOPATH C/V REDO  $45.75  310
+88155  CYTOPATH C/V INDEX ADD-ON  $23.80  310
+88160 26 Midlevel Cytopath smear, other source  $88.20  960
+88160 26 Cytopath smear, other source  $103.95  960
+88160  CP SMR OTHR; SCRN & INT  $202.65  310
+88161 26 Midlevel Cytopath smear, other source  $86.10  960
+88161 26 Cytopath smear, other source  $100.80  960
+88161  CP SMR OTHR; PREP SCRN INT  $207.90  310
+88162 26 Cytopath smear, other source  $161.70  960
+88162 26 Midlevel Cytopath smear, other source  $137.55  960
+88162  CP SMR OTHR; > 5 SLIDES  $311.85  310
+88164  CYTOPATH TBS C/V MANUAL  $61.95  310
+88165  CYTOPATH TBS C/V REDO  $61.95  310
+88166  CYTOPATH TBS C/V AUTO REDO  $61.95  310
+88167  CYTOPATH TBS C/V SELECT  $61.95  310
+88172 26 Cytopathology eval of fna  $144.90  960
+88172 26 Midlevel Cytopathology eval of fna  $122.85  960
+88172  CYTP DX EVAL FNA 1ST EA SITE  $192.15  310
+88173 26 Cytopath eval fna report  $288.75  971
+88173 26 Midlevel Cytopath eval, fna, report  $245.70  960
+88173 TC Cytopath eval fna report  $258.30  311
+88173  Cytopath eval fna report  $505.05  311
+88174  CYTOPATH C/V AUTO IN FLUID  $114.45  310
+88175  Cytopath c/v auto fluid redo  $114.45  311
+88177  CYTP FNA EVAL EA ADDL  $99.75  310
+88182 26 Cell marker study  $145.95  960
+88182 26 Midlevel Cell marker study  $123.90  960
+88182  CELL MARKER STUDY  $371.70  310
+88184  FLOWCYTOMETRY/ TC 1 MARKER  $300.30  310
+88185  FLOWCYTOMETRY/TC ADD-ON  $181.65  310
+88187 26 Flowcytometry/read, 2-8  $43.05  960
+88187 26 Midlevel Flowcytometry/read, 2-8  $36.55  960
+88187  FLOWCYTOMETRY/READ 2-8  $223.65  310
+88188 26 Flowcytometry/read, 9-15  $72.45  960
+88188 26 Midlevel Flowcytometry/read, 9-15  $61.20  960
+88188  FLOWCYTOMETRY/READ 9-15  $304.50  310
+88189 26 Flowcytometry/read, 16 & >  $89.25  960
+88189 26 Midlevel Flowcytometry/read, 16 & >  $75.90  960
+88189  FLOWCYTOMETRY/READ 16 & >  $372.75  310
+88230  TISSUE CULTURE LYMPHOCYTE  $626.85  310
+88233  TISSUE CULTURE SKIN/BIOPSY  $941.85  310
+88235  TISSUE CULTURE; AMNIOTIC FLUID  $630.00  310
+88237  TISSUE CULTURE BONE MARROW  $598.50  310
+88239  TISSUE CULTURE TUMOR  $577.50  310
+88240  CELL CRYOPRESERVE/STORAGE  $136.50  310
+88241  THAW FROZEN CELLS/ALIQUOT  $162.75  310
+88245  CHROMOSOME ANALYSIS 20-25  $577.50  310
+88248  CHROMOSOME ANALYSIS 50-100  $787.50  310
+88249  CHROMOSOME ANALYSIS 100  $997.50  310
+88261  CHROMOSOME ANALYSIS 5  $577.50  310
+88262  Chromosome analysis 15-20  $603.75  311
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+88263  CHROMOSOME ANALYSIS 45  $682.50  310
+88264  CHROMOSOME ANALYSIS 20-25  $609.00  310
+88267  CHROM ANALY; AF/CV 15 CELLS  $785.40  310
+88269  CHROMOSOME ANALYS AMNIOTIC  $742.35  310
+88271  CYTOGENETICS DNA PROBE  $134.40  310
+88272  CYTOGENETICS 3-5  $155.40  310
+88273  CYTOGENETICS 10-30  $162.75  310
+88274  CYTOGENETICS 25-99  $134.40  310
+88275  CYTOGENETICS 100-300  $163.80  310
+88280  CHROMOSOME KARYOTYPE STUDY  $112.35  310
+88283  CHROMOSOME BANDING STUDY  $334.95  310
+88285  CHROMOSOME COUNT ADDITIONAL  $115.50  310
+88289  CHROMOSOME STUDY ADDITIONAL  $115.50  310
+88291 26 Cyto/molecular report  $116.55  960
+88291 26 Midlevel Cyto/molecular report  $98.90  960
+88299  CYTOGENETIC STUDY UNLISTED  $21.75  310
+88300 26 Surgical path, gross  $18.90  960
+88300 26 Midlevel Surgical path, gross  $15.75  960
+88300  SURG PATH LEVEL-I GROSS ONLY  $102.90  310
+88302 26 Tissue exam by pathologist  $27.30  971
+88302 26 Midlevel Tissue exam by pathologist  $23.10  960
+88302 TC SURG PATH LVL 2  $188.10  310
+88302  SURG PATH LVL 2  $212.30  310
+88304 26 Tissue exam by pathologist  $49.35  971
+88304 26 Midlevel Tissue exam by pathologist  $41.80  960
+88304 TC TISSUE EXAM BY PATHOLOGIST LVL 3  $185.85  310
+88304  TISSUE EXAM BY PATHOLOGIST LVL 3  $224.70  310
+88305 26 Tissue exam by pathologist  $154.35  971
+88305 26 Midlevel Tissue exam by pathologist  $131.25  960
+88305  TISSUE EXAM BY PATHOLOGIST LVL 4  $384.30  310
+88305 TC TISSUE EXAM BY PATHOLOGIST LVL 4  $254.10  310
+88307 26 Tissue exam by pathologist  $337.05  960
+88307 26 Midlevel Tissue exam by pathologist  $286.65  960
+88307  TISSUE EXAM BY PATHOLOGIST LVL 5  $852.60  310
+88309 26 Tissue exam by pathologist  $594.30  960
+88309 26 Midlevel Tissue exam by pathologist  $505.05  960
+88309  TISSUE EXAM BY PATHOLOGIST LVL 6  $1,291.50  310
+88311 26 Decalcify tissue  $50.40  960
+88311 26 Midlevel Decalcify tissue  $43.05  960
+88311  DECALCIFY TISSUE  $69.30  310
+88312 26 Midlevel Special stains  $94.50  960
+88312 26 Special stains  $111.30  960
+88312  SPECIAL STAINS GROUP 1  $340.20  310
+88313 26 Special stains group 2  $49.35  971
+88313 26 Midlevel Special stains  $42.00  960
+88313  Special stains group 2  $238.35  310
+88313 TC Special stains group 2  $196.35  310
+88314 26 Midlevel Histochemical stain  $78.75  960
+88314 26 Histochemical stain  $92.40  960
+88314  HISTOCHEMICAL STAINS ADD-ON  $290.85  310
+88319 26 Enzyme histochemistry  $112.35  960
+88319 26 Midlevel Enzyme histochemistry  $95.55  960
+88319  ENZYME HISTOCHEMISTRY  $355.95  310
+88321 26 Microslide consultation  $30.45  969
+88321 26 Midlevel Microslide consultation  $25.60  969
+88323 26 Midlevel Microslide consultation  $296.10  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+88323 26 Microslide consultation  $348.60  960
+88323  MICROSLIDE CONSULTATION  $498.75  310
+88325 26 Comprehensive review of data  $95.55  969
+88325 26 Midlevel Comprehensive review of data  $81.65  969
+88329 26 Path consult introp  $137.55  969
+88329 26 Midlevel Path consult introp  $116.65  969
+88331 26 Path consult intraop, 1 bloc  $252.00  960
+88331 26 Midlevel Path consult intraop, 1 bloc  $214.20  960
+88331  PATH CONSULT INTRAOP 1 BLOC  $337.05  310
+88332 26 Midlevel Path consult intraop, addÆl  $106.05  960
+88332 26 Path consult intraop, addÆl  $124.95  960
+88332  PATH CONSULT INTRAOP ADDL  $148.05  310
+88333 26 Intraop cyto path consult, 1  $256.20  960
+88333 26 Midlevel Intraop cyto path consult, 1  $217.35  960
+88333  INTRAOP CYTO PATH CONSULT 1  $352.80  310
+88334 26 Intraop cyto path consult, 2  $156.45  960
+88334 26 Midlevel Intraop cyto path consult, 2  $133.35  960
+88334  INTRAOP CYTO PATH CONSULT 2  $219.45  310
+88342 26 Immunohistochemistry  $174.30  960
+88342 26 Midlevel Immunohistochemistry  $148.05  960
+88342  IMMUNOHISTO ANTIBODY STAIN  $383.25  310
+88346 26 Immunofluorescent study  $176.40  960
+88346 26 Midlevel Immunofluorescent study  $150.15  960
+88346  IMMUNOFLUORESCENT STUDY  $375.90  310
+88348 26 Electron microscopy  $308.70  960
+88348 26 Midlevel Electron microscopy  $262.50  960
+88348  ELECTRON MICROSCOPY  $2,556.75  310
+88350  IMMUNOFLUOR ANTB ADDL STAIN  $133.35  310
+88355 26 Analysis, skeletal muscle  $350.70  960
+88355 26 Midlevel Analysis, skeletal muscle  $298.20  960
+88355  MORPHOMETRICS; SKEL MSCL  $705.60  310
+88356 26 Analysis, nerve  $543.90  960
+88356 26 Midlevel Analysis, nerve  $462.00  960
+88356  MORPHOMETRICS; NERVE  $991.20  310
+88358 26 Midlevel Analysis, tumor  $152.25  960
+88358 26 Analysis, tumor  $179.55  960
+88358  MORPHOMETRICS; TUMOR  $275.10  310
+88360 26 Tumor immunohistochem/manual  $218.40  960
+88360 26 Midlevel Tumor immunohistochem/manual  $185.85  960
+88360  TUMOR IMMUNOHISTOCHEM/MANUAL  $437.85  310
+88361 26 Midlevel Tumor immunohistochem/comput  $172.25  960
+88361 26 Tumor immunohistochem/comput  $202.65  960
+88361  TUMOR IMMUNOHISTOCHEM/COMPUT  $550.20  310
+88362 26 Midlevel Nerve teasing preparations  $389.55  960
+88362 26 Nerve teasing preparations  $457.80  960
+88362  NERVE TEASING PREPARATIONS  $1,098.30  310
+88363  Xm archive tissue molec anal  $56.70  310
+88365 26 Insitu hybridization (fish)  $242.55  960
+88365 26 Midlevel Insitu hybridization (fish)  $205.80  960
+88365  INSITU HYBRIDIZATION (FISH)  $602.70  310
+88367 26 Insitu hybridization, auto  $258.30  960
+88367 26 Midlevel Insitu hybridization, auto  $219.45  960
+88367  INSITU HYBRIDIZATION AUTO  $959.70  310
+88368 26 Insitu hybridization, manual  $261.45  960
+88368 26 Midlevel Insitu hybridization, manual  $222.60  960
+88368  INSITU HYBRIDIZATION MANUAL  $804.30  310
+88371 26 Protein, western blot tissue  $68.25  971
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+88371 26 Midlevel Protein, western blot tissue  $58.00  971
+88371  PROTEIN WESTERN BLOT TISSUE  $68.25  310
+88372 26 Protein analysis w/probe  $68.25  971
+88372 26 Midlevel Protein analysis w/probe  $58.00  971
+88372  PROTEIN ANALYSIS W/PROBE  $68.25  310
+88380  MICRODISSECTION LASER  $23.85  310
+88381  MICRODISSECTION MANUAL  $18.70  310
+88399  SURGICAL PATHOLOGY PROCEDURE
+UNLISTED
+ $157.50  310
+88720  BILIRUBIN TOTAL TRANSCUT  $21.75  300
+88738  HGB QUANT TRANSCUTANEOUS  $21.75  300
+88740  TRANSCUTANEOUS CARBOXYHB PER DAY  $21.75  300
+88741  TRANSCUTANEOUS METHB PER DAY  $21.75  300
+88749  IN VIVO LAB SERVICE  $20.50  300
+89049 26 Midlevel Chct for mal hyperthermia  $18.00  969
+89049 26 Chct for mal hyperthermia  $21.00  969
+89050  CELL COUNT NOT BLOOD  $26.25  300
+89051  DIFF CELL COUNT NOT BLOOD  $26.25  300
+89055  LEUKOCYTE ASSESSMENT FECAL  $26.25  300
+89060 26 Midlevel Exam,synovial fluid crystals  $37.50  971
+89060 26 Exam synovial fluid crystals  $44.10  971
+89060 TC Exam synovial fluid crystals  $69.30  300
+89125  SPECIMEN FAT STAIN  $18.90  300
+89160  EXAM FECES FOR MEAT FIBERS  $18.90  300
+89190  NASAL SMEAR FOR EOSINOPHILS  $18.90  300
+89220  SPUTUM SPECIMEN COLLECTION  $59.85  300
+89300  SEMEN ANALYSIS W/HUHNER  $38.60  300
+89310  SEMEN ANALYSIS W/COUNT  $37.25  300
+89320  Semen anal vol/count/mot  $52.20  300
+89321  SEMEN ANAL SPERM DETECTION  $52.20  300
+89322  SEMEN ANAL STRICT CRITERIA  $67.10  300
+89325  SPERM ANTIBODY TEST  $46.20  300
+89329  SPERM EVALUATION TEST  $90.80  300
+89330  EVALUATION CERVICAL MUCUS  $42.85  300
+89331  RETROGRADE EJACULATION ANAL  $84.85  300
+90460  Vaccine administration <=19 yrs (related to
+contraceptive device)
+ $56.00  771
+90461  Im admin each addl component <=19 yrs  $36.00  771
+90471  IMMUNIZATION ADMIN 1 VACCINE  $52.00  771
+90472  Immunization admin each add  $35.00  771
+90473  Immune admin oral/nasal  $52.00  771
+90474  Immune admin oral/nasal addl  $31.00  771
+90677  PCV20 VACCINE FOR INTRAMUSCULAR USE $304.61
+90785 26 Intac group psytx  $28.35  961
+90785  PSYTX COMPLEX INTERACTIVE  $109.20  900
+90791 26 PSYCH DIAGNOSTIC EVALUATION  $258.20  961
+90791  PSYCH DIAGNOSTIC EVALUATION  $258.20  900
+90792 26 PSYCH DIAG EVAL W/MED SRVCS  $291.20  961
+90792  PSYCH DIAG EVAL W/MED SRVCS  $291.20  900
+90832 26 PSYTX PT&/FAMILY 30 MINUTES  $128.45  961
+90832  PSYTX W PT 30 MINUTES  $128.45  914
+90833  PSYTX W PT W E/M 30 MIN  $134.30  961
+90833  PSYTX W PT W E/M 30 MIN  $134.30  914
+90834 26 PSYTX PT&/FAMILY 45 MINUTES  $171.15  961
+90834  PSYTX W PT 45 MINUTES  $171.15  914
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90836 26 PSYTX W PT W E/M 45 MIN  $169.35  961
+90836  PSYTX W PT W E/M 45 MIN  $169.35  914
+90837 26 PSYTX PT&/FAMILY 60 MINUTES  $257.40  961
+90837  PSYTX W PT 60 MINUTES  $257.40  914
+90838 26 PSYTX W PT W E/M 60 MIN  $223.80  961
+90838  PSYTX W PT W E/M 60 MIN  $118.05  914
+90845 26 Psychoanalysis  $184.60  961
+90845  Psychoanalysis  $275.10  900
+90846 26 Family psytx w/o patient  $207.50  961
+90846  FAMILY PSYTX W/O PT 50 MIN  $285.60  900
+90847 26 Family psytx w/patient  $216.35  961
+90847  FAMILY PSYTX W/PT 50 MIN  $340.20  900
+90849 26 Multiple family group psytx  $66.10  961
+90849  Multiple family group psytx  $101.85  900
+90853 26 Group psychotherapy  $50.85  961
+90853  GROUP THERAPY NOT MULTI-FAMILY  $103.95  900
+90863 26 Medication management  $-    961
+90863  PHARMACOLOGIC MGMT W/PSYTX  $160.65  900
+90865 26 Narcosynthesis  $264.80  961
+90865  Narcosynthesis  $451.50  900
+90867 26 Tcranial magn stim tx plan  $-    961
+90867  Tcranial magn stim tx plan  $631.05  900
+90868 26 Tcranial magn stim tx deli  $-    961
+90868  Tcranial magn stim tx deli  $86.10  900
+90869 26 Tcran magn stim redetemine  $-    961
+90869  Tcran magn stim redetemine  $421.05  900
+90870 26 Electroconvulsive therapy  $228.30  961
+90870  Electroconvulsive therapy  $387.45  900
+90875 26 Psychophysiological therapy  $-    961
+90875  Psychophysiological therapy 20-30 min  $220.50  900
+90876 26 Psychophysiological therapy  $-    961
+90876  Psychophysiological therapy 45-50 min  $346.50  900
+90880 26 Hypnotherapy  $188.60  961
+90880  Hypnotherapy  $327.60  900
+90882 26 ENVIRONMENTAL MANAGEMENT  $-    961
+90882  ENVIRONMENTAL MANAGEMENT  $-    900
+90885 26 Psy evaluation of records  $-    961
+90885  Psy evaluation of records  $178.50  900
+90887 26 Consultation with family  $-    961
+90887  Consultation with family  $270.90  900
+90889 26 PREPARATION OF REPORT  $-    961
+90889 26 PREPARATION OF REPORT  $-    961
+90889 22 PREPARATION OF REPORT  $-    900
+90889  PREPARATION OF REPORT  $-    900
+90901 26 Biofeedback train any meth  $41.15  961
+90901  Biofeedback train any meth  $74.55  917
+90911 26 Biofeedback peri/uro/rectal  $93.20  961
+90911  Biofeedback peri/uro/rectal  $161.70  917
+90935  Hemodialysis one evaluation  $429.45  983
+90935  Hemodialysis one evaluation  $429.45  820
+90937  Hemodialysis repeated eval  $534.45  983
+90945  PERITONEAL DIALYSIS  $429.45  983
+90945  PERITONEAL DIALYSIS  $429.45  830
+90947  CAPD SERVICES  $660.45  983
+90951  Esrd serv 4 visits p mo <2  $3,384.15  983
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90951  Esrd serv 4 visits p mo <2 yrs  $3,384.15  821
+90954  Esrd serv 4 vsts p mo 2-11  $2,886.45  983
+90954  Esrd serv 4 vsts p mo 2-11 yrs  $2,886.45  821
+90955  Esrd srv 2-3 vsts p mo 2-11  $1,631.70  983
+90955  Esrd srv 2-3 vsts p mo 2-11 ys  $1,631.70  821
+90956  Esrd srv 1 visit p mo 2-11  $1,128.75  983
+90956  Esrd srv 1 visit p mo 2-11 yrs  $1,128.75  821
+90957  Esrd srv 4 vsts p mo 12-19  $2,307.90  983
+90957  Esrd srv 4 vsts p mo 12-19 yrs  $2,307.90  821
+90958  Esrd srv 2-3 vsts p mo 12-19  $1,563.45  983
+90958  Esrd srv 2-3 vsts p mo 12-19 yrs  $1,563.45  821
+90959  Esrd serv 1 vst p mo 12-19  $1,050.00  983
+90959  Esrd serv 1 vst p mo 12-19 yrs  $1,050.00  821
+90960  Esrd srv 4 visits p mo 20+  $1,025.85  983
+90960  Esrd srv 4 visits p mo 20+ yrs  $1,025.85  821
+90961  Esrd srv 2-3 vsts p mo 20+  $853.65  983
+90961  Esrd srv 2-3 vsts p mo 20+ yrs  $853.65  821
+90962  Esrd serv 1 visit p mo 20+  $649.95  983
+90962  Esrd serv 1 visit p mo 20+ yrs  $649.95  821
+90963  Esrd home pt serv p mo <2 yrs  $1,957.20  821
+90964  Esrd home pt serv p mo 2-11 yrs  $1,684.20  821
+90965  Esrd home pt serv p mo 12-19 yrs  $1,604.40  821
+90966  Esrd home pt serv p mo 20+ ys  $850.50  821
+90967  ESRD SVC PR DAY PT <2 YRS  $86.10  821
+90968  ESRD SVC PR DAY PT 2-11 YRS  $75.60  821
+90969  ESRD SVC PR DAY PT 12-19 YRS  $74.55  821
+90970  ESRD SVC PR DAY PT 20+ YRS  $59.85  821
+90989  DIALYSIS TRAINING COMPLETE  $900.00  821
+90993  DIALYSIS TRAINING INCOMPLETE  $160.00  821
+90997  Hemoperfusion  $320.25  800
+90999  UNLISTED DIALYSIS PROCEDURE  $997.75  821
+91010 26 Esophagus motility study  $680.40  960
+91010 26 Midlevel Esophagus motility study  $578.35  960
+91013 26 Esophgl motil w/stim/perfus  $34.65  960
+91013  Esophgl motil w/stim/perfus  $88.20  920
+91013 TC Esophgl motil w/stim/perfus  $53.55  920
+91020 26 Midlevel Gastric motility studies  $758.65  960
+91020 26 Gastric motility studies  $892.50  960
+91022 26 Duodenal motility study  $663.60  960
+91022 26 Midlevel Duodenal motility study  $564.05  960
+91030 26 Midlevel Acid perfusion of esophagus  $444.45  960
+91030 26 Acid perfusion of esophagus  $522.90  960
+91034 26 Midlevel Gastroesophageal reflux test  $617.60  960
+91034 26 Gastroesophageal reflux test  $726.60  960
+91302  SARSCOV2 VAC 5X10"10VP/.SMLIM  $-
+91303  SARSCOV2 VAC AD26 .5ML IM $-
+92002 26 Eye exam, new patient  $55.65  969
+92002 26 Midlevel Eye exam, new patient  $46.95  969
+92002  INTERM EYE EXAM NEW PT  $227.40  510
+92004 26 Eye exam, new patient  $49.35  969
+92004 26 Midlevel Eye exam, new patient  $41.80  969
+92004  EYE EXAM NEW PATIENT 1+ VISITS  $227.40  510
+92012 26 Eye exam established pat  $94.50  969
+92012 26 Midlevel Eye exam established pat  $80.35  969
+92012  Eye exam established pat  $227.40  510
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+92014 26 Midlevel Eye exam & treatment  $33.05  969
+92014 26 Eye exam & treatment  $38.85  969
+92014  Eye exam & treatment  $227.40  510
+92015  Refraction  $120.00  510
+92018 26 New eye exam & treatment  $63.00  969
+92018 26 Midlevel New eye exam & treatment  $53.95  969
+92018  EYE EXAM W ANESTH; COMPLETE  $3,622.70  510
+92019 26 Midlevel Eye exam & treatment  $123.40  969
+92019 26 Eye exam & treatment  $144.90  969
+92019  EYE EXAM W ANESTH; LIMITED  $3,622.70  510
+92020 26 Midlevel Special eye evaluation  $64.25  969
+92020 26 Special eye evaluation  $75.60  969
+92020  GONIOSCOPY  $75.60  510
+92025 26 Corneal topography  $21.00  960
+92025 26 Midlevel Corneal topography  $18.00  960
+92025  Corneal topography  $111.90  510
+92060 26 Special eye evaluation  $18.90  960
+92060 26 Midlevel Special eye evaluation  $16.10  960
+92060  BINOCULAR VISION EXAM  $111.90  510
+92065 26 Orthoptic/pleoptic training  $39.90  960
+92065 26 Midlevel Orthoptic/pleoptic training  $33.75  960
+92065  Orthoptic/pleoptic training  $111.90  510
+92081 26 Visual field examination(s)  $178.50  960
+92081 26 Midlevel Visual field examination(s)  $151.70  960
+92081  LIMITED VISUAL FIELD EXAM  $178.50  510
+92082 26 Visual field examination(s)  $254.10  960
+92082 26 Midlevel Visual field examination(s)  $216.00  960
+92082  INTERM VISUAL FIELD EXAM  $254.10  510
+92083 26 Midlevel Visual field examination(s)  $276.70  960
+92083 26 Visual field examination(s)  $325.50  960
+92083  Visual field examination(s)  $325.50  510
+92100 26 Midlevel Serial tonometry exam(s)  $152.60  969
+92100 26 Serial tonometry exam(s)  $179.55  969
+92100  Serial tonometry exam(s)  $179.55  510
+92132 26 Cmptr ophth dx img ant segmt  $74.55  960
+92132  Cmptr ophth dx img ant segmt  $134.40  920
+92132 TC Cmptr ophth dx img ant segmt  $60.90  920
+92133 26 Cmptr ophth img optic nerve  $103.95  960
+92133 TC Cmptr ophth img optic nerve  $59.85  920
+92133  Cmptr ophth img optic nerve  $163.80  920
+92134 26 Cptr ophth dx img post segmt  $103.95  960
+92134 TC Cptr ophth dx img post segmt  $59.85  920
+92134  Cptr ophth dx img post segmt  $163.80  920
+92136 26 Midlevel Ophthalmic biometry  $269.55  960
+92136 26 Ophthalmic biometry  $317.10  960
+92136  Ophthalmic biometry  $317.10  510
+92225 26 Special eye exam, initial  $76.65  969
+92225 26 Midlevel Special eye exam, initial  $65.15  969
+92225  OPTHALMOSCOPY; INITIAL  $76.65  510
+92226 26 Midlevel Special eye exam, subsequent  $57.10  969
+92226 26 Special eye exam, subsequent  $67.20  969
+92226  OPHTHALMOSCOPY; FOLLOW-UP  $67.20  510
+92227  Remote dx retinal imaging  $44.10  920
+92228 26 Remote retinal imaging mgmt  $75.60  960
+92228  Remote retinal imaging mgmt  $124.95  920
+92228 TC Remote retinal imaging mgmt  $49.35  920
+92230 26 Eye exam with photos  $198.45  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+92230 26 Midlevel Eye exam with photos  $168.70  969
+92230  FLUORESCEIN ANGIOSCOPY W INT & REP  $198.45  510
+92235 26 Midlevel Eye exam with photos  $423.95  960
+92235 26 Eye exam with photos  $498.75  960
+92235  FLUORESCEIN ANGRPH UNI/BI  $498.75  510
+92240 26 Midlevel Icg angiography  $767.55  960
+92240 26 Icg angiography  $903.00  960
+92240  Icg angiography  $903.00  510
+92250 26 Eye exam with photos  $278.25  960
+92250 26 Midlevel Eye exam with photos  $236.50  960
+92250  FUNDUS PHOTOGRAPHY  $278.25  510
+92260 26 Midlevel Ophthalmoscopy/dynamometry  $79.45  969
+92260 26 Ophthalmoscopy/dynamometry  $93.45  969
+92260  Ophthalmoscopy/dynamometry  $93.45  510
+92265 26 Eye muscle evaluation  $298.20  960
+92265 26 Midlevel Eye muscle evaluation  $253.45  960
+92265  Eye muscle evaluation  $298.20  510
+92270 26 Electro-oculography  $333.90  960
+92270 26 Midlevel Electro-oculography  $283.80  960
+92270  Electro-oculography  $333.90  510
+92275 26 Midlevel Electroretinography  $467.65  960
+92275 26 Electroretinography  $550.20  960
+92275  Electroretinography  $550.20  510
+92283 26 Color vision examination  $190.05  960
+92283 26 Midlevel Color vision examination  $161.55  960
+92283  Color vision examination  $190.05  510
+92284 26 Midlevel Dark adaptation eye exam  $188.30  960
+92284 26 Dark adaptation eye exam  $221.55  960
+92284  Dark adaptation eye exam  $221.55  510
+92285 26 Eye photography  $89.25  960
+92285 26 Midlevel Eye photography  $75.85  960
+92285  SLIT LAMP PHOTOGRAPHY (EXT)  $89.25  510
+92286 26 Internal eye photography  $445.20  960
+92286 26 Midlevel Internal eye photography  $378.40  960
+92286  Internal eye photography  $445.20  510
+92287 26 Internal eye photography  $165.90  960
+92287 26 Midlevel Internal eye photography  $141.00  960
+92287  Internal eye photography  $165.90  510
+92502 26 Ear and throat examination  $353.85  969
+92502 26 Midlevel Ear and throat examination  $300.75  969
+92502  OTOLARYNGOLOGIC EXAM W ANESTH  $353.85  510
+92504 26 Ear microscopy examination  $34.65  969
+92504 26 Midlevel Ear microscopy examination  $29.45  969
+92504  Ear microscopy examination  $34.65  510
+92507  SPEECH/HEARING THERAPY INDIV  $271.95  440
+92508  SPEECH/HEARING THERAPY GROUP  $166.95  440
+92511 TC NASOPHARYNGOSCOPY W/ENDOSCOPE SPX $536.25
+92511 26 NASOPHARYNGOSCOPY W/ENDOSCOPE SPX $119.46
+92520 TC LARYNGEAL FUNCTION STUDIES $232.22
+92521 TC EVALUATION OF SPEECH FLUENCY
+(STUTTER CLUTTER)
+$425.58
+92522 TC EVALUATION OF SPEECH SOUND
+PRODUCTION ARTICULATE
+$353.97
+92523 TC EVAL SPEECH SOUND PRODUCT LANGUAGE
+COMPREHENSION
+$729.87
+92524 TC BEHAVIORAL & QUALIT ANALYSIS VOICE
+AND RESONANCE
+$349.26
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+92526 TC TX SWALLOWING DYSFUNCTION&/ORAL
+FUNCJ FEEDING
+$273.12
+92550  TYMPANOMETRY & REFLEX THRESH  $71.05  471
+92551  SCREENING PURE TONE AIR ONLY  $219.45  470
+92552  Pure tone audiometry air  $261.45  471
+92553  Audiometry, air & bone  $997.50  470
+92555  Speech threshold audiometry  $466.20  471
+92556  Speech audiometry, complete  $470.40  470
+92557  Comprehensive hearing test  $324.45  471
+92558  Evoked otoacoustic emissions, screening  $144.00  470
+92561  Bekesy audiometry, diagnosis  $429.45  470
+92562  Loudness balance test  $454.65  470
+92563  Tone decay hearing test  $454.65  470
+92564  Sisi hearing test  $454.65  470
+92565  Stenger test, pure tone  $454.65  470
+92567  Tympanometry  $124.95  471
+92568  Acoustic refl threshold tst  $513.45  470
+92570  Acoustic immitance testing  $108.15  471
+92571  Filtered speech hearing test  $488.25  470
+92572  Staggered spondaic word test  $1,579.20  470
+92575  Sensorineural acuity test  $409.50  470
+92576  Synthetic sentence test  $439.95  470
+92577  Stenger test, speech  $1,594.95  470
+92579  Visual audiometry (vra)  $995.40  470
+92582  Conditioning play audiometry  $1,059.45  470
+92583  Select picture audiometry  $932.40  470
+92584  Electrocochleography  $1,479.45  470
+92585 26 Midlevel Auditor evoke potent, compre  $1,961.70  960
+92585 26 Auditor evoke potent, compre  $2,307.90  960
+92585  AUDITORY EP - COMPREHENSIVE  $2,307.90  470
+92586  AUDITORY EP - LIMITED  $291.90  471
+92587 26 Evoked auditory test limited  $262.50  960
+92587 26 Midlevel Evoked auditory test  $223.15  960
+92587  Evoked auditory test limited  $262.50  471
+92587 TC Evoked auditory test limited  $197.40  471
+92588 26 Evoked auditory test  $1,142.40  960
+92588 26 Midlevel Evoked auditory test  $971.05  960
+92588  EVOKED AUDITORY TST COMPLETE  $1,142.40  470
+92591 26 HEARING AID EXAMINATION & SELECTION
+BINAURAL
+ $150.00  960
+92592 26 HEARING AID CHECK MONAURAL  $65.00  960
+92593 26 HEARING AID CHECK BINAURAL  $85.00  960
+92596  Ear protector evaluation  $428.40  470
+92610 TC EVAL ORAL&PHARYNGEAL SWLNG FUNCJ $273.72
+92611  MOTION FLUORO SWALLOW FCN  $281.36  320
+92612 TC FLEXIBLE ENDOSCOPIC EVAL SWALLOW C/V
+REC
+$663.36
+92613 26 FLEXIBLE ENDOSCOPIC EVAL SWLLOW C/V
+REC I&R
+$114.51
+92614 TC FLEXIBLE ENDOSCOPIC EVAL LARYN
+SENSORY C/V REC
+$489.24
+92615 26 FLEXIBLE ENDOSCOPIC EVAL LARYN SENS
+C/V REC I&R
+$101.70
+92616 TC FLEXIBLE NDSC EVAL SWLNG&LARYN SENS
+C/V REC
+$747.87
+92617 26 FLEXIBLE NDSC EVAL SWLNG&LARYN SENS $126.18
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+C/V I&R
+92620 26 Auditory function, 60 min  $1,047.90  960
+92620 26 Midlevel Auditory function, 60 min  $890.70  960
+92620  Auditory function, 60 min  $1,047.90  471
+92621 26 Auditory function, + 15 min  $65.10  960
+92621 26 Midlevel Auditory function, + 15 min  $55.35  960
+92621  AUDITORY FUNCTION + 15 MIN  $65.10  471
+92625 26 Midlevel Tinnitus assessment  $890.70  960
+92625 26 Tinnitus assessment  $1,047.90  960
+92625  Tinnitus assessment  $1,047.90  471
+92626 26 Midlevel Eval aud rehab status  $900.55  960
+92626 26 Eval aud rehab status  $1,059.45  960
+92626  Eval aud rehab status 1 hr  $1,059.45  470
+92627 26 Eval aud status rehab add-on  $65.10  960
+92627 26 Midlevel Eval aud status rehab add-on  $55.35  960
+92627  EVAL AUD STATUS REHAB EA ADDL 15 MIN  $65.10  440
+92630 TC AUDITORY REHABILITATION PREUNGUAL
+HEARING LOSS
+$205.20
+92633 TC AUDITORY REHABILITATION POSTLINGUAL
+HEARING LOSS
+$118.80
+92640 26 Aud brainstem implt programg  $1,059.45  960
+92640 26 Midlevel Aud brainstem implt programg  $900.55  960
+92640  Aud brainstem implt programg 1 hr  $1,059.45  471
+92700  UNLISTED ENT PROCED/SERVICE  $34.95  470
+92950 26 Cardiopulmonary Resuscitation  $666.75  969
+92950 26 Midlevel Cardiopulmonary Resuscitation  $566.75  969
+92950  Heart/lung resuscitation cpr  $666.75  410
+92953 26 Midlevel Temporary external pacing  $33.90  969
+92953 26 Temporary external pacing  $39.90  969
+92953  Temporary external pacing  $39.90  480
+92960  Cardioversion electric ext  $366.70  480
+92975 26 Midlevel Coronary Thrombolysis,intracoronary  $1,253.95  969
+92975 26 Coronary Thrombolysis,intracoronary  $1,475.25  969
+92975  Coronary Thrombolysis,intracoronary  $1,475.25  480
+92977  Coronary Thrombolysis,intravenous  $701.40  480
+93000  Electrocardiogram complete  $84.00  730
+93005  Electrocardiogram tracing  $49.35  730
+93010  Electrocardiogram report  $45.15  985
+93010 26 Electrocardiogram report  $45.15  985
+93010 26 Midlevel Electrocardiogram report  $38.40  985
+93015  Cardiovascular stress test  $321.30  482
+93016 26 Midlevel Cardiovascular stress test  $68.70  985
+93016 26 Cardiovascular stress test  $80.85  985
+93016  Cardiovascular stress test  $80.85  985
+93017  CVSLR STRESS TEST; TRACING  $159.60  482
+93018  Cardiovascular stress test  $54.60  985
+93018 26 Midlevel Cardiovascular stress test  $46.40  985
+93018 26 Cardiovascular stress test  $54.60  985
+93024 26 Cardiac drug stress test  $3,675.00  960
+93024 26 Midlevel Cardiac drug stress test  $3,123.75  960
+93024  Cardiac drug stress test  $3,675.00  481
+93025 26 Midlevel Microvolt t-wave assess  $558.70  960
+93025 26 Microvolt t-wave assess  $657.30  960
+93040  Rhythm ECG with report  $53.55  985
+93040  Midlevel Rhythm ECG with report  $22.30  985
+93041  Rhythm ECG, tracing 1-3 leads  $27.30  730
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+93042 26 Rhythm ECG, report  $63.00  985
+93042 26 Midlevel Rhythm ECG, report  $53.55  985
+93224  Ecg monit/reprt up to 48 hrs  $360.15  731
+93225  ECG UP TO 48 HRS RECORD  $174.30  731
+93226  ECG UP TO 48 HRS SCANNING ANALYSIS
+REPORT
+ $157.50  731
+93227 26 ECG monitor/review, 24 hrs  $96.60  960
+93227 26 Midlevel ECG monitor/review, 24 hrs  $82.10  960
+93227  Ecg monit/reprt up to 48 hrs  $96.60  960
+93228  Remote <=30 days ecg rev/report  $92.40  732
+93229  Remote <=30 days ecg tech supp  $2,523.15  732
+93268  ECG record/review <=30 days  $866.25  731
+93270  REMOTE PT <=30 DAY ECG REV/REPORT  $355.95  730
+93271  Ecg/monitoring and analysis <=30 days  $730.80  731
+93272 26 Ecg/review, interpret only  $90.30  960
+93272 26 Midlevel Ecg/review, interpret only  $76.75  960
+93278 26 ECG/signal-averaged  $119.70  960
+93278 26 Midlevel ECG/signal-averaged  $101.75  960
+93279 26 PM DEVICE PROGR EVAL SNGL  $75.50  960
+93279  PM DEVICE PROGR EVAL SNGL  $117.40  480
+93279 TC PM DEVICE PROGR EVAL SNGL  $75.50  480
+93285 26 PRGRMG DEV EVAL SCRMS IN PERSON $80.85
+93285 TC PRGRMG DEV EVAL SCRMS IN PERSON $114.09
+93288 26 Pm device eval in person  $75.50  960
+93288 TC Pm device eval in person  $75.50  480
+93288  Pm device eval in person  $161.40  480
+93291 26 INTERROG DEV EVAL SCRMS IN PERSON $75.69
+93291 TC INTERROG DEV EVAL SCRMS IN PERSON $82.26
+93294  PM DEVICE INTERROGATE REMOTE  $106.10  960
+93296 26 REM INTERROG EVL PM/IDS  $88.63  960
+93298 26 REMOTE INTEROG DEV EVAL SCRMS $82.26
+93303 26 Echo transthoracic  $756.00  972
+93303 26 Midlevel Echo transthoracic  $642.60  972
+93303  TTE CONG ABN; COMPLETE  $756.00  480
+93304 26 Midlevel Echo transthoracic  $416.80  972
+93304 26 Echo transthoracic  $490.35  972
+93304  TTE CONG ABN; LIMITED/F-UP  $490.35  480
+93306 26 Tte w/doppler complete  $235.20  960
+93306  Tte w/doppler complete  $774.90  483
+93306 TC Tte w/doppler complete  $539.70  483
+93307 26 Midlevel Echo exam of heart  $408.75  972
+93307 26 Tte w/o doppler complete  $480.90  960
+93307 TC Tte w/o doppler complete  $313.95  483
+93307  Tte w/o doppler complete  $480.90  483
+93308 26 Echo exam of heart  $369.60  972
+93308 26 Midlevel Echo exam of heart  $314.15  972
+93308  TTE F-UP OR LMTD  $369.60  480
+93312 26 Echo transesophageal  $1,146.60  960
+93312 26 Midlevel Echo transesophageal  $974.60  960
+93313 26 Midlevel Echo transesophageal  $129.40  969
+93313 26 Echo transesophageal  $152.25  969
+93313  ECHO TRANSESOPHAGEAL PROBE PLACE
+ONLY
+ $152.25  480
+93314 26 Echo transesophageal  $1,041.60  960
+93314 26 Midlevel Echo transesophageal  $885.35  960
+93315 26 Midlevel Echo transesophageal  $979.95  960
+93315 26 Echo transesophageal  $1,152.90  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+93316 26 Midlevel Echo transesophageal  $552.45  969
+93316 26 Echo transesophageal  $649.95  969
+93316  TEE CONGENITAL; PROBE PLCMT  $649.95  480
+93317 26 Midlevel Echo transesophageal  $714.00  960
+93317 26 Echo transesophageal  $840.00  960
+93318 26 Midlevel Echo transesophageal intraop  $721.15  960
+93318 26 Echo transesophageal intraop  $848.40  960
+93320 26 Midlevel Doppler echo exam, heart  $166.90  972
+93320 26 Doppler echo exam, heart  $196.35  972
+93320  DOPPLER ECHO; COMPLETE  $196.35  480
+93321 26 Doppler echo exam, heart  $145.95  972
+
+[Rows 14001-15000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+93321 26 Midlevel Doppler echo exam, heart  $124.05  972
+93321  DOPPLER ECHO; LIMITED/ F-UP  $145.95  480
+93325 26 Midlevel Doppler color flow add-on  $118.70  972
+93325 26 DOPPLER COLOR FLOW  $139.65  960
+93325 TC DOPPLER COLOR FLOW  $126.00  483
+93325  DOPPLER COLOR FLOW  $139.65  483
+93350 26 Midlevel Echo transthoracic  $641.70  972
+93350 26 Echo transthoracic  $754.95  972
+93350  STRESS TTE ONLY  $754.95  480
+93351 26 Stress tte complete  $318.15  960
+93351 TC Stress tte complete  $563.85  483
+93351  Stress tte complete  $882.00  480
+93355  ECHO TRANSESOPHAGEAL (TEE)  $475.00  483
+93662  INTRACARDIAC ECG AT OP  $303.60  480
+93792  PT/CAREGIVER TRAINJ HOME INR  $115.50  920
+93793  Anticoag mgmt init  $300.30  960
+93880 26 Midlevel Extracranial study  $779.15  972
+93880 26 Extracranial study  $916.65  960
+93880  CAROTID DUPLEX SCAN; BILAT  $916.65  921
+93880 TC CAROTID DUPLEX SCAN; BILAT  $809.55  921
+93882 26 Extracranial study  $649.95  972
+93882 26 Midlevel Extracranial study  $552.45  972
+93882  CAROTID DUPLEX SCAN; UNIL/LIMIT  $649.95  920
+93886 26 Midlevel Intracranial study  $1,101.35  972
+93886 26 Intracranial study  $1,295.70  972
+93886  INTRACRANIAL ARTERY DOPPLER; COMPL  $1,295.70  920
+93888 26 Midlevel Intracranial study  $672.95  972
+93888 26 Intracranial study  $791.70  972
+93888  INTRACRANIAL ARTERY DOPPLER; LIMITED  $791.70  920
+93890 26 Tcd, vasoreactivity study  $1,035.30  972
+93890 26 Midlevel Tcd, vasoreactivity study  $880.00  972
+93890  Tcd, vasoreactivity study  $1,035.30  920
+93892 26 Midlevel Tcd, emboli detect w/o inj  $1,010.30  972
+93892 26 Tcd, emboli detect w/o inj  $1,188.60  972
+93892  Tcd, emboli detect w/o inj  $1,188.60  920
+93893 26 Tcd, emboli detect w/inj  $1,200.15  972
+93893 26 Midlevel Tcd, emboli detect w/inj  $1,020.15  972
+93893  Tcd, emboli detect w/inj  $1,200.15  920
+93922 26 Midlevel Extremity study  $322.20  972
+93922 26 Upr/l xtremity art 2 levels  $379.05  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+93922  Upr/l xtremity art 1-2 levels  $379.05  921
+93922 TC Upr/l xtremity art 1-2 levels  $334.95  921
+93923 26 Extremity study  $586.95  972
+93923 26 Midlevel Extremity study  $498.90  972
+93923  UPR/LXTR ART STDY 3+ LVLS  $586.95  920
+93924 26 Midlevel Extremity study  $627.45  972
+93924 26 Extremity study  $738.15  972
+93924  LWR XTR VASC STDY BILAT  $738.15  920
+93925 26 Midlevel Lower extremity study  $980.85  972
+93925 26 Lower extremity study  $1,153.95  960
+93925 TC DUPLEX LE ART/BPG; BILAT  $1,052.10  921
+93925  DUPLEX LE ART/BPG; BILAT  $1,153.95  921
+93926 26 Midlevel Lower extremity study  $640.80  972
+93926 26 Lower extremity study  $753.90  960
+93926  DUPLEX LE ART/BPG; UNIL/LIMIT  $753.90  921
+93926 TC DUPLEX LE ART/BPG; UNIL/LIMIT  $682.50  921
+93930 26 Midlevel Upper extremity study  $783.60  972
+93930 26 Upper extremity study  $921.90  960
+93930 TC DUPLEX UE ART/BPG; BILAT  $838.95  921
+93930  DUPLEX UE ART/BPG; BILAT  $921.90  921
+93931 26 Midlevel Upper extremity study  $520.35  972
+93931 26 Upper extremity study  $612.15  960
+93931  DUPLEX UE ART/BPG; UNIL/LIMIT  $612.15  921
+93931 TC DUPLEX UE ART/BPG; UNIL/LIMIT  $556.50  921
+93970 26 Midlevel Extremity study  $806.80  972
+93970 26 Extremity study  $949.20  960
+93970  DUPLEX EXT VEINS; BILAT  $949.20  921
+93970 TC DUPLEX EXT VEINS; BILAT  $826.35  921
+93971 26 Midlevel Extremity study  $479.25  972
+93971 26 Extremity study  $563.85  960
+93971  DUPLEX EXT VEINS; UNIL/LIMIT  $563.85  921
+93971 TC DUPLEX EXT VEINS; UNIL/LIMIT  $484.05  921
+93975 26 Midlevel Vascular study  $1,178.10  972
+93975 26 Vascular study  $1,386.00  960
+93975 TC DUPLEX ARTERIAL FLOW; COMPL  $1,062.60  921
+93975  DUPLEX ARTERIAL FLOW; COMPL  $1,386.00  921
+93976 26 Midlevel Vascular study  $673.85  972
+93976 26 Vascular study  $792.75  960
+93976 TC DUPLEX ARTERIAL FLOW; LIMITED  $577.50  921
+93976  DUPLEX ARTERIAL FLOW; LIMITED  $792.75  921
+93978 26 Midlevel Vascular study  $754.15  972
+93978 26 Vascular study  $887.25  960
+93978  DUPLEX A IVC IL/BPG; COMPL  $887.25  921
+93978 TC DUPLEX A IVC IL/BPG; COMPL  $769.65  921
+93979 26 Midlevel Vascular study  $525.70  972
+93979 26 Vascular study  $618.45  972
+93979  DUPLEX A IVC IL/BPG; UNIL/LIM  $618.45  920
+93990 26 Midlevel Doppler flow testing  $668.50  972
+93990 26 Doppler flow testing  $786.45  960
+93990  DUPLEX HEMODIALYSIS ACCESS  $786.45  921
+93990 TC DUPLEX HEMODIALYSIS ACCESS  $741.30  921
+94002  Vent mgmt inpat init day  $332.85  410
+94003  Vent mgmt inpat subq day  $238.35  410
+94004  Vent mgmt nf per day  $174.30  410
+94005  Home vent mgmt supervision  $331.80  960
+94010 26 Breathing capacity test  $152.25  960
+94010 26 Midlevel Breathing capacity test  $129.40  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+94010  SPIROMETRY, P/P BRONCHODIL  $152.25  460
+94011  Spirometry thru 2 yrs old  $365.40  460
+94012  Spirometry w/brnchdil inf thru 2 yrs  $577.50  460
+94013  Meas lung vol thru 2 yrs  $119.70  460
+94014  Patient recorded spirometry per 30 days  $1,248.45  460
+94015  Patient recorded spirometry per 30 days  $1,030.05  460
+94016 26 Midlevel Review patient spirometry  $185.65  960
+94016 26 Review patient spirometry  $218.40  960
+94016  Review patient spirometry per 30 days  $218.40  460
+94060 26 EVALUATION OF WHEEZING  $244.65  960
+94060 26 Midlevel Evaluation of wheezing  $207.95  960
+94060 TC BRONCHOSPASM - PRE & POST BD  $198.45  460
+94060  BRONCHOSPASM - PRE & POST BD  $244.65  460
+94070 26 Evaluation of wheezing  $406.35  960
+94070 26 Midlevel Evaluation of wheezing  $345.40  960
+94070  EVALUATION OF WHEEZING  $406.35  460
+94150  TOTAL VITAL CAPACITY  $118.65  460
+94200 26 Midlevel Lung function test (MBC/MVV)  $882.70  960
+94200 26 Lung function test (MBC/MVV)  $1,038.45  960
+94200  MVV  $1,038.45  460
+94250 26 Midlevel Expired gas collection  $882.70  960
+94250 26 Expired gas collection  $1,038.45  960
+94250  Expired gas collection  $1,038.45  460
+94375 26 Respiratory flow volume loop  $142.80  960
+94375 26 Midlevel Respiratory flow volume loop  $121.40  960
+94375  Respiratory flow volume loop  $142.80  460
+94400 26 Midlevel CO2 breathing response curve  $882.70  960
+94400 26 CO2 breathing response curve  $1,038.45  960
+94400  CO2 breathing response curve  $1,038.45  460
+94450 26 Midlevel Hypoxia response curve  $1,489.60  960
+94450 26 Hypoxia response curve  $1,752.45  960
+94450  Hypoxia response curve  $1,752.45  460
+94452 26 Hast w/report  $1,575.00  960
+94452 26 Midlevel Hast w/report  $1,338.75  960
+94452  Hast w/report  $1,575.00  460
+94453 26 Hast w/oxygen titrate  $288.75  960
+94453 26 Midlevel Hast w/oxygen titrate  $245.45  960
+94453  Hast w/oxygen titrate  $288.75  460
+94610 26 Surfactant admin thru tube  $216.30  969
+94610 26 Midlevel Surfactant admin thru tube  $183.85  969
+94610  Surfactant admin thru tube  $216.30  460
+94621 26 Pulm stress test/complex  $595.35  960
+94621 26 Midlevel Pulm stress test/complex  $506.05  960
+94621  Pulm stress test/complex  $595.35  460
+94640  Airway inhalation treatment  $92.40  460
+94642  AEROSOL PENTAMIDEN FOR P. CARINII  $71.40  410
+94644  Cbt 1st hour  $158.55  410
+94645  Cbt each addl hour  $51.45  410
+94660 26 Midlevel Pos airway pressure, CPAP  $167.80  969
+94660 26 Pos airway pressure, CPAP  $197.40  969
+94660  Pos airway pressure cpap  $197.40  410
+94662 26 Neg press ventilation, cnp  $194.25  969
+94662 26 Midlevel Neg press ventilation, cnp  $165.10  969
+94662  Neg press ventilation, cnp  $194.25  410
+94664  Evaluate pt use of inhaler  $61.95  410
+94667  CHEST PT; INIT OR EVAL  $88.20  410
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+94668  CHEST PT; SUBSEQUENT  $86.10  410
+94669  MECHANICAL CHEST WALL OSCILL EA
+SESSION
+ $372.75  410
+94680 26 Exhaled air analysis, o2  $216.30  960
+94680 26 Midlevel Exhaled air analysis, o2  $183.85  960
+94680  Exhaled air analysis, o2  $216.30  460
+94681 26 Exhaled air analysis, o2/co2  $196.35  960
+94681 26 Midlevel Exhaled air analysis, o2/co2  $166.90  960
+94681  Exhaled air analysis, o2/co2  $196.35  460
+94690 26 Midlevel Exhaled air analysis  $160.65  960
+94690 26 Exhaled air analysis  $189.00  960
+94690  Exhaled air analysis  $189.00  460
+94729  C0 DIFFUSE CAPACITY  $106.05  460
+94750 26 Pulmonary compliance study  $4.20  960
+94750 26 Midlevel Pulmonary compliance study  $3.20  960
+94750  Pulmonary compliance study  $272.65  460
+94760  PULSE OX SGL  $24.15  460
+94761  O2 SATURATION, MULTIPLE  $22.05  460
+94762  O2 SATURATION, CONTINUOUS  $89.25  460
+94770 26 Exhaled carbon dioxide test  $56.70  969
+94770 26 Midlevel Exhaled carbon dioxide test  $48.20  969
+94770  CO EXPIRED GAS BY IR  $56.70  460
+94780  CAR SEAT/BED TEST 60 MIN  $63.60  410
+94781  CAR SEAT/BED TEST + 30 MIN  $17.65  410
+94799  UNLISTED PULMONARY SERVICE  $272.65  460
+95800 TC SLP STOY UNATND W/HRT RATE/02
+SAT/RESP/SLP TIME
+$418.65
+95800 26 SLP STOY UNATND W/HRT RATE/02
+SAT/RESP/SLP TIME
+$224.25
+95801 TC SLP STOY UNATND W/MIN HRT RATE/02
+SAT/RESP ANAL
+$335.85
+95801 26 SLP STDY UNATND W/MIN HRT RATE/02
+SAT/RESP ANAL
+$224.25
+95806 26 SLEEP STD AIRFLOW HRT RATE&02 SAT
+EFFORT U NATI
+$493.65
+95808 26 POLYSOM ANY AGE 1-3> PARAM $348.63
+95810 26 POLYSOM 6/> YRS 4/> PARAM $508.74
+95810 TC POLYSOM 6/> YRS 4/> PARAM $2,759.46
+95811 TC POLYSOM 6/>YRS CPAP 4/> PARM $2,759.46
+95811 26 POLYSOM 6/>YRS CPAP 4/> PARM $525.03
+95812 26 Eeg, 41-60 minutes  $1,333.50  960
+95812 26 Midlevel Eeg, 41-60 minutes  $1,133.50  960
+95812  Eeg, 41-60 minutes  $1,333.50  740
+95813 26 Midlevel Eeg, over 1 hour  $1,313.75  960
+95813 26 Eeg, over 1 hour  $1,545.60  960
+95813  Eeg, over 1 hour  $1,545.60  740
+95816 26 Eeg, awake and drowsy  $1,225.35  960
+95816 26 Midlevel Eeg, awake and drowsy  $1,041.55  960
+95816  Eeg, awake and drowsy  $1,225.35  740
+95819 26 Midlevel Eeg, awake and asleep  $1,182.55  960
+95819 26 Eeg, awake and asleep  $1,391.25  960
+95819  Eeg, awake and asleep  $1,391.25  740
+95827 26 Eeg, all night recording  $2,440.20  960
+95827 26 Midlevel Eeg, all night recording  $2,074.15  960
+95827  Eeg, all night recording  $2,440.20  740
+95830  Insert electrodes for EEG  $313.95  983
+95831 26 Limb muscle testing, manual  $78.75  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+95831 26 Midlevel Limb muscle testing, manual  $66.95  969
+95831  MUSCLE TEST; EXTREM OR TRUNK  $78.75  920
+95832 26 Hand muscle testing, manual  $81.90  969
+95832 26 Midlevel Hand muscle testing, manual  $69.60  969
+95832  Hand muscle testing, manual  $81.90  920
+95833 26 Midlevel Body muscle testing, manual  $70.50  969
+95833 26 Body muscle testing, manual  $82.95  969
+95833  MUSCLE TEST; TOT BODY WO HANDS  $82.95  920
+95834 26 Body muscle testing, manual  $114.45  969
+95834 26 Midlevel Body muscle testing, manual  $97.30  969
+95834  MUSCLE TEST; TOT BODY W HANDS  $114.45  920
+95851 26 Range of motion measurements  $30.45  969
+95851 26 Midlevel Range of motion measurements  $25.90  969
+95851  ROM; EA EXTREMTTRUNK (NOT HAND)  $30.45  920
+95852 26 Range of motion measurements  $29.40  969
+95852 26 Midlevel Range of motion measurements  $25.00  969
+95852  ROM MEASURE & REP; HAND  $29.40  920
+95857 26 Tensilon test  $113.40  969
+95857 26 Midlevel Tensilon test  $96.40  969
+95857  Tensilon test  $113.40  920
+95860 26 Muscle test, one limb  $348.60  960
+95860 26 Midlevel Muscle test, one limb  $296.30  960
+95860  Muscle test, one limb  $348.60  920
+95861 26 Midlevel Muscle test, 2 limbs  $431.10  960
+95861 26 Muscle test, 2 limbs  $507.15  960
+95861  Muscle test, 2 limbs  $507.15  920
+95863 26 Muscle test, 3 limbs  $613.20  960
+95863 26 Midlevel Muscle test, 3 limbs  $521.20  960
+95863  Muscle test, 3 limbs  $613.20  920
+95864 26 Midlevel Muscle test, 4 limbs  $564.95  960
+95864 26 Muscle test, 4 limbs  $664.65  960
+95864  Muscle test, 4 limbs  $664.65  920
+95865 26 Midlevel Muscle test, larynx  $383.80  960
+95865 26 Muscle test, larynx  $451.50  960
+95865  Muscle test, larynx  $451.50  920
+95866 26 Midlevel Muscle test, hemidiaphragm  $343.60  960
+95866 26 Muscle test, hemidiaphragm  $404.25  960
+95866  Muscle test, hemidiaphragm  $404.25  920
+95867 26 Midlevel Muscle test cran nerv unilat  $282.90  960
+95867 26 Muscle test cran nerv unilat  $332.85  960
+95867  Muscle test cran nerv unilat  $332.85  920
+95868 26 Midlevel Muscle test cran nerve bilat  $378.40  960
+95868 26 Muscle test cran nerve bilat  $445.20  960
+95868  Muscle test cran nerve bilat  $445.20  920
+95869 26 Midlevel Muscle test, thor paraspinal  $210.65  960
+95869 26 Muscle test, thor paraspinal  $247.80  960
+95869  Muscle test, thor paraspinal  $247.80  920
+95870 26 Midlevel Muscle test, nonparaspinal  $201.70  960
+95870 26 Muscle test, nonparaspinal  $237.30  960
+95870  Muscle test, nonparaspinal  $237.30  920
+95872 26 Midlevel Muscle test, one fiber  $572.10  960
+95872 26 Muscle test, one fiber  $673.05  960
+95872  Muscle test, one fiber  $673.05  920
+95873 26 Guide nerv destr, elec stim  $242.55  960
+95873 26 Midlevel Guide nerv destr, elec stim  $206.15  960
+95873  Guide nerv destr, elec stim  $242.55  920
+95874 26 Guide nerv destr, needle emg  $229.95  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+95874 26 Midlevel Guide nerv destr, needle emg  $195.45  960
+95874  Guide nerv destr, needle emg  $229.95  920
+95875 26 Limb exercise test  $406.35  960
+95875 26 Midlevel Limb exercise test  $345.40  960
+95875  Limb exercise test  $406.35  920
+95885 26 Musc tst done w/nerv tst lim  $64.05  960
+95885 TC Musc tst done w/nerv tst lim  $138.60  920
+95885  Musc tst done w/nerv tst lim  $202.65  920
+95886 26 Musc test done w/n test comp  $172.20  960
+95886  Musc test done w/n test comp  $318.15  920
+95886 TC Musc test done w/n test comp  $145.95  920
+95887 26 Musc tst done w/n tst nonext  $134.40  960
+95887  Musc tst done w/n tst nonext  $283.50  920
+95887 TC Musc tst done w/n tst nonext  $148.05  920
+95905 26 Motor/sens nrve conduct test  $9.45  960
+95905  Motor/sens nrve conduct test  $244.65  920
+95905 TC Motor/sens nrve conduct test  $235.20  920
+95907 26 NVR CNDJ TST 1-2 STUDIES  $102.75  983
+95907  NVR CNDJ TST 1-2 STUDIES  $102.75  922
+95908 26 NRV CNDJ TST 3-4 STUDIES  $137.40  983
+95908  NRV CNDJ TST 3-4 STUDIES  $137.40  922
+95909 26 NRV CNDJ TST 5-6 STUDIES  $163.80  983
+95909  NRV CNDJ TST 5-6 STUDIES  $163.80  922
+95910 26 NRV CNDJ TEST 7-8 STUDIES  $212.50  983
+95910  NRV CNDJ TEST 7-8 STUDIES  $212.50  922
+95911 26 NRV CNDJ TEST 9-10 STUDIES  $239.70  983
+95911  NRV CNDJ TEST 9-10 STUDIES  $239.70  922
+95912 26 NRV CNDJ TEST 11-12 STUDIES  $241.40  983
+95912  NRV CNDJ TEST 11-12 STUDIES  $241.40  922
+95913 26 NRV CNDJ TEST 13/> STUDIES  $266.95  983
+95913  NRV CNDJ TEST 13/> STUDIES  $266.95  922
+95921 26 Autonomic nerv function test  $305.55  960
+95921 26 Midlevel Autonomic nerv function test  $259.70  960
+95921  AUTONOMIC NERV FUNCTION TEST
+CARDIOVAGAL
+ $305.55  920
+95922 26 Midlevel Autonomic nerv function test  $325.75  960
+95922 26 Autonomic nerv function test  $383.25  960
+95922  AUTONOMIC NERV FUNCTION TEST
+VASOMOTOR
+ $383.25  920
+95923 26 Autonomic nerv function test  $574.35  960
+95923 26 Midlevel Autonomic nerv function test  $488.20  960
+95923  AUTONOMIC NERV FUNCTION TEST
+SUDOMOTOR
+ $574.35  920
+95925 26 Somatosensory testing  $604.80  960
+95925 26 Midlevel Somatosensory testing  $514.10  960
+95925  SLS-EPS; PERIPH NRV; UP LIMBS  $604.80  920
+95926 26 Somatosensory testing  $586.95  960
+95926 26 Midlevel Somatosensory testing  $498.90  960
+95926  SLS-EPS PERIPH NRV; LWR LIMBS  $586.95  920
+95927 26 Midlevel Somatosensory testing  $505.15  960
+95927 26 Somatosensory testing  $594.30  960
+95927  SLS-EPS PERIPH NRV; TRUNK/HD  $594.30  920
+95928 26 Midlevel C motor evoked, uppr limbs  $788.10  960
+95928 26 C motor evoked, uppr limbs  $927.15  960
+95928  C motor evoked, uppr limbs  $927.15  920
+95929 26 Midlevel C motor evoked, lwr limbs  $800.55  960
+95929 26 C motor evoked, lwr limbs  $941.85  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+95929  C motor evoked, lwr limbs  $941.85  920
+95930 26 Visual evoked potential test  $654.15  960
+95930 26 Midlevel Visual evoked potential test  $556.05  960
+95930  Visual evoked potential test  $654.15  920
+95933 26 Midlevel Blink reflex test  $249.90  960
+95933 26 Blink reflex test  $294.00  960
+95933  Blink reflex test  $294.00  920
+95937 26 Neuromuscular junction test  $252.00  960
+95937 26 Midlevel Neuromuscular junction test  $214.20  960
+95937  NEUROMUSCULAR JUNCTION TEST EA
+NERVE
+ $252.00  920
+95938 26 Somatosensory testing  $158.55  960
+95938  Somatosensory testing  $1,075.20  920
+95938 TC Somatosensory testing  $916.65  920
+95939 26 C motor evoked upr&lwr limbs  $416.85  960
+95939 TC C motor evoked upr&lwr limbs  $1,265.25  920
+95939  C motor evoked upr&lwr limbs  $1,683.15  920
+95950  Ambulatory eeg monitoring  $1,083.60  983
+95950 26 Midlevel Ambulatory eeg monitoring  $921.05  960
+95950 26 Ambulatory eeg monitoring  $1,083.60  960
+95951  EEG monitoring/videorecord  $2,646.00  983
+95951 26 EEG monitoring/videorecord  $2,646.00  960
+95951 26 Midlevel EEG monitoring/videorecord  $2,249.10  960
+95953  EEG monitoring/computer  $1,561.35  983
+95953 26 Midlevel EEG monitoring/computer  $1,327.15  960
+95953 26 EEG monitoring/computer  $1,561.35  960
+95954  EEG monitoring/giving drugs  $1,475.25  983
+95954 26 Midlevel EEG monitoring/giving drugs  $1,253.95  960
+95954 26 EEG monitoring/giving drugs  $1,475.25  960
+95955  EEG during surgery  $705.60  983
+95955 26 Midlevel EEG during surgery  $599.75  960
+95955 26 EEG during surgery  $705.60  960
+95956  Eeg monitoring, cable/radio  $4,286.10  983
+95956 26 Midlevel Eeg monitoring, cable/radio  $3,643.20  960
+95956 26 Eeg monitoring, cable/radio  $4,286.10  960
+95957  EEG digital analysis  $1,405.95  983
+95957 26 Midlevel EEG digital analysis  $1,195.05  960
+95957 26 EEG digital analysis  $1,405.95  960
+95958  EEG monitoring/function test  $1,800.75  983
+95958 26 Midlevel EEG monitoring/function test  $1,530.65  960
+95958 26 EEG monitoring/function test  $1,800.75  960
+96040  Genetic counseling 30 min  $168.00  510
+96101 26 Psycho testing by psych/phys  $162.70  961
+96101  Psycho testing by psych/phys 1 hr  $277.20  918
+96102 26 Psycho testing by technician  $48.90  961
+96102  Psycho testing by technician 1 hr  $81.90  918
+96103 26 Psycho testing admin by comp  $55.00  961
+96103  Psycho testing admin by comp  $88.20  918
+96105  APHASIA ASSESMENT PER HR  $369.60  920
+96110  Developmental screen  $35.70  420
+96111  Developmental test extend  $431.55  420
+96116 26 Neurobehavioral status exam  $176.80  961
+96116  Neurobehavioral status exam 1 hr  $303.45  918
+96118 26 Neuropsych tst by psych/phys  $161.10  961
+96118  Neuropsych tst by psych/phys 1 hr  $275.10  918
+96119 26 Neuropsych testing by tec  $48.80  961
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+96119  Neuropsych testing by tech 1 hr  $81.90  918
+96120 26 Neuropsych tst admin w/comp  $53.75  961
+96120  Neuropsych tst admin w/comp  $88.20  918
+96125  Cognitive test by hc pro 1 hr  $360.15  440
+96150 26 Assess hlth/behave init  $43.50  961
+96150  ASSESS HLTH/BEHAVE EA 15 MINS INIT  $73.50  900
+96151 26 Assess hlth/behave subseq  $42.10  961
+96151  ASSESS HLTH/BEHAVE EA 15 MINS SUBSEQ  $70.35  900
+96152 26 Intervene hlth/behave indiv  $39.80  961
+96152  INTERVENE HLTH/BEHAVE EA 15 MINS
+INDIV
+ $67.20  900
+96153 26 Intervene hlth/behave group  $8.50  961
+96153  INTERVENE HLTH/BEHAVE EA 15 MINS
+GROUP
+ $15.75  900
+96154 26 Interv hlth/behav fam w/pt  $38.25  961
+96154  INTERV HLTH/BEHAV EA 15 MINS FAM W/PT  $65.10  900
+96155 26 Interv hlth/behav fam no pt  $-    961
+96155  INTERV HLTH/BEHAV EA 15 MINS FAM NO PT  $80.85  900
+96160  Health risk assessment test  $38.85  450
+96360  HYDRATION IV INFUSION INIT 31-60 MINS  $207.90  260
+96361  Hydrate iv infusion add-on 1 hr  $55.65  260
+96365  THER/PROPH/DIAG IV INF INIT =<1 HR  $263.55  260
+96366  THER/PROPH/DIAG IV INF ADDON 1 HR  $77.70  260
+96367  Tx/proph/dg addl seq iv inf <=1 hr  $117.60  260
+96368  Ther/diag concurrent inf  $69.30  260
+96369  Sc ther infusion up to 1 hr  $680.40  260
+96370  SC THER INFUSION ADDL HR  $56.70  260
+96371  Sc ther infusion reset pump  $312.90  260
+96372  Ther/proph/diag inj sc/im  $88.20  260
+96373  Ther/proph/diag inj ia  $71.40  260
+96374  Ther/proph/diag inj iv push  $202.65  260
+96375  Tx/pro/dx inj new drug addon  $81.90  260
+96376  TX/PRO/DX INJ SAME DRUG ADDON  $61.95  260
+96401  Chemo anti-neopl sq/im  $630.00  331
+96402  Chemo hormon antineopl sq/im  $630.00  331
+96405  Chemo intralesional, up to 7  $630.00  331
+96406  Chemo intralesional over 7  $630.00  331
+96409  CHEMO IV PUSH SNGL DRUG  $1,470.00  331
+96411  Chemo iv push addl drug  $1,470.00  331
+96413  Chemo iv infusion <=1 hr  $2,305.00  335
+96415  Chemo iv infusion addl hr  $735.00  335
+96416  CHEMO PROLONG 8+ HRS INFUSE W/PUMP  $2,200.00  335
+96417  CHEMO IV INFUS EACH ADDL SEQ =<1 HR  $735.00  335
+96420  Chemo, ia, push tecnique  $1,584.45  331
+96422  Chemo ia infusion up to 1 hr  $624.75  335
+96423  Chemo ia infuse each addl hr  $286.65  335
+96425  CHEMO IA; INFUSION; > 8 HRS  $2,109.45  335
+96440  CHEMO - PLEURAL CAV W THORAC  $2,109.45  335
+96446  Chemotx admn prtl cavity  $76.65  331
+96450  Chemotherapy, into CNS  $2,109.45  331
+96521  Refill/maint portable pump  $506.35  260
+96522  Refill/maint pump/resvr syst  $409.85  260
+96523  Irrig drug delivery device  $90.40  335
+96542  CHEMO INJ VIA SQ RESERVOIR  $630.00  331
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+96567  Photodynamic tx skin  $496.65  360
+96570  Photodynmc tx 30 min add-on  $210.00  360
+96571  Photodynamic tx addl 15 min  $96.60  360
+96900  Ultraviolet light therapy  $77.70  940
+96902  MICRO EXAM OF HAIRS  $75.60  940
+96904  Whole body photography  $258.30  920
+96910  Photochemotherapy with UV-B  $262.50  940
+96912  Photochemotherapy with UV-A  $337.05  940
+96913  Photochemotherapy uv-a or b >=4 hrs  $469.35  940
+96920  Laser tx skin < 250 sq cm  $242.55  940
+96921  Laser tx skin 250-500 sq cm  $243.60  940
+96922  Laser tx skin > 500 sq cm  $437.85  940
+97010  Hot or cold packs therapy  $21.00  420
+97012  MECHANICAL TRACTION THERAPY 1+
+AREAS
+ $56.70  420
+97014  ELECTRIC STIMULATION THERAPY 1+
+AREAS
+ $55.65  420
+97016  Vasopneumatic device therapy  $67.20  420
+97018  Paraffin bath therapy  $36.75  420
+97022  WHIRLPOOL THERAPY 1+ AREAS  $80.85  420
+97024  Diathermy eg, microwave  $23.10  420
+97026  INFRARED THERAPY 1+ AREAS  $21.00  420
+97028  ULTRAVIOLET THERAPY 1+ AREAS  $78.75  420
+97032  Electrical stimulation per 15 min  $67.20  420
+97033  Electric current therapy per 15 min  $111.30  420
+97034  CONTRAST BATH THERAPY EA 15 MINS  $61.95  420
+97035  Ultrasound therapy per 15 min  $44.10  420
+97036  Hydrotherapy per 15 min  $112.35  420
+97039  Physical therapy treatment, unlisted  $40.95  420
+97110  Therapeutic exercises per 15 min  $111.30  420
+97112  Neuromuscular reeducation per 15 min  $116.55  420
+97113  Aquatic therapy/exercises per 15 min  $148.05  420
+97116  Gait training therapy per 15 min  $98.70  420
+97124  Massage therapy per 15 min  $91.35  420
+97139  Physical medicine procedure, unlisted  $-    420
+97140  Manual therapy per 15 min  $103.95  420
+97150  Group therapeutic procedures  $71.40  420
+97161  PT EVAL LOW COMPLEX 20 MIN  $181.95  424
+97162  PT EVAL MODERATE COMPLEX 30 MIN  $181.95  424
+97163  PT EVAL HIGH COMPLEX 45 MIN  $181.95  424
+97164  PT RE-EVAL EST PLAN CARE  $148.05  424
+97165  OCCUPATIONAL THERAPY EVAL LOW
+COMPLEX 30 MIN
+$328.95
+97166  OCCUPATIONAL THERAPY EVAL HIGH
+COMPLEX 45 MINS
+$328.95
+97167  OCCUPATIONAL THERAPY EVAL HIGH
+COMPLEX 60 MINS
+$328.95
+97168  OCCUPATIONAL THER RE -EVAL EST PLAN
+CARE 30 MIN
+$228.06
+97530  Therapeutic activities per 15 min  $122.85  420
+97533  Sensory integration per 15 min  $102.90  420
+97535  Self care mngment training per 15 min  $120.75  420
+97537  COMMUNITY/WORK REINTEGRATION PER 15
+MIN
+ $105.00  420
+97542  WHEELCHAIR MNGMENT TRAINING EA 15  $108.15  420
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+MINS
+97597  Rmvl devital tis 20 cm/<  $236.25  983
+97597  Rmvl devital tis 20 cm/<  $236.25  420
+97598  Rmvl devital tis addl 20 cm<  $257.25  983
+97598  Rmvl devital tis addl 20 cm<  $257.25  420
+97602  Wound(s) care non-selective per session  $315.00  420
+97605  Neg press wound tx, <= 50 sq cm  $97.65  420
+97606  Neg press wound tx, > 50 cm  $108.15  420
+97750  Physical performance test per 15 min  $117.60  420
+97755  Assistive technology assess per 15 min  $127.05  420
+97760  Orthotic mgmt and training per 15 min  $133.35  420
+97761  Prosthetic training per 15 min  $116.55  420
+97763  ORTHC/PROSTC MGMT SBSQ ENC  $160.65  420
+97799  Physical medicine procedure, unlisted  $-    420
+97802  INIT NUTRITION THERAPY; EACH 15M  $115.50  942
+97803  RE-ASSESS NUTRITION THER; EA 15M  $98.70  942
+97804  GRP NUTRITION THERAPY; EA 30M  $53.55  942
+97810  Acupunct w/o stimul 15 min  $110.25  374
+97811  Acupunct w/o stimul addl 15m  $90.30  374
+97813  Acupunct w/stimul 15 min  $118.65  374
+97814  Acupunct w/stimul addl 15m  $101.85  374
+98925  OSTEOPATHIC MANIPULATION 1 -2 BODY
+REGIONS
+ $84.00  530
+98926  OSTEOPATHIC MANIPULATION 3 -4 BODY
+REGIONS
+ $126.00  530
+98927  OSTEOPATHIC MANIPULATION 5 -6 BODY
+REGIONS
+ $166.95  530
+98928  OSTEOPATHIC MANIPULATION 7 -8 BODY
+REGIONS
+ $212.10  530
+98929  OSTEOPATHIC MANIPULATION 9 -10 BODY
+REGIONS
+ $254.10  530
+98940  CHIROPRACTIC MANIPULATION 1 -2
+REGIONS
+ $75.60  940
+98941  CHIROPRACTIC MANIPULATION 3 -4
+REGIONS
+ $111.30  940
+98942  CHIROPRACTIC MANIPULATION 5 REGIONS  $147.00  940
+98943  CHIRO MANIPULATION EXTRASPINAL 1+
+REGIONS
+ $74.55  940
+98960  Self-mgmt educ & train, 1 pt 30 min  $535.50  942
+98961  Self-mgmt educ/train, 2-4 pt 30 min  $220.50  942
+98962  Self-mgmt educ/train, 5-8 pt 30 min  $219.45  942
+98966  Hc pro phone call 5-10 min  $44.10  960
+98967  Hc pro phone call 11-20 min  $90.30  960
+98968  Hc pro phone call 21-30 min  $137.55  960
+99000  SPECIMEN HANDLING OFFICE-LAB  $52.50  300
+99001  SPECIMEN HANDLING PT-LAB  $63.00  300
+99024  Postop follow-up visit  $63.00  960
+99026  In-hospital on call service 1 hr  $31.50  940
+99027  Out-of-hosp on call service 1 hr  $42.00  940
+99050  Medical services after hrs  $73.50  960
+99051  Med serv eve/wkend/holiday  $42.00  969
+99056  Med service out of office  $42.00  960
+99058  Office emergency care  $63.00  960
+99075  Medical testimony  $630.00  960
+99078  Group health education  $52.50  942
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99080  Special reports or forms  $73.50  960
+99082  Unusual physician travel  $42.00  983
+99090  Computer data analysis  $84.00  960
+99091  Collect/review data from pt >=30 min  $200.55  456
+99100  Special anesthesia service  $105.00  963
+99116  Anesthesia with hypothermia  $472.50  963
+99135  Special anesthesia procedure  $315.00  963
+99140  Emergency anesthesia  $183.75  963
+99151  MOD SED SAME PHYS/QHP <5 YRS  $183.75  370
+99152  MOD SED SAME PHYS/QHP 5/>YRS  $194.25  370
+99153  MOD SED SAME PHYS/QHP EA 15 MIN ADD
+ON
+ $89.25  370
+99155  Mod cs diff phys < 5 yrs  $316.40  370
+99156  MOD SED OTH PHYS/QHP 5/>YRS  $178.50  370
+99157  Mod cs diff phys 5 yrs + 15 min  $178.50  370
+99170  ANOGENITAL EXAM CHILD W IMAG  $323.40  920
+99172  Ocular function screen  $40.95  920
+99173  Visual acuity screen  $42.00  920
+99174  Ocular photoscreening  $105.00  920
+99175  IPECAC ADMINISTRATION  $429.45  450
+99183  Hyperbaric oxygen therapy  $434.70  960
+99190  PUMP W OXYGENAT/HEATEXCHAN; EA HR  $945.00  480
+99191  SPECIAL PUMP SERVICES 45 MINS  $735.00  480
+99192  SPECIAL PUMP SERVICES 30 MINS  $420.00  480
+99195  PHLEBOTOMY THERAPEUTIC  $339.15  940
+99199  UNLISTED SPECIAL SERVICE OR REPORT  $5.25  940
+99201 26 PRO FEE OFFICE OUTPT NEW LVL 1  $94.50  983
+99201 26 Midlevel Office/outpatient visit, new  $80.35  969
+99201  Labor Check/Outpatient New Level 1  $57.75  769
+99201  Office/outpatient visit new  $57.75  510
+99202 26 Office/outpatient visit new  $178.50  983
+99202 26 Midlevel Office/outpatient visit, new  $151.70  969
+99202  Labor Check/Outpatient New Level 2  $68.25  769
+99202  Office/outpatient visit new  $68.25  510
+99203 26 Office/outpatient visit new  $271.95  983
+99203 26 Midlevel Office/outpatient visit, new  $231.15  969
+99203  Labor Check/Outpatient New Level 3  $89.25  769
+99203  Office/outpatient visit new  $89.25  510
+99204 26 Office/outpatient visit new  $462.00  983
+99204 26 Midlevel Office/outpatient visit, new  $392.70  969
+99204  Labor Check/Outpatient New Level 4  $120.75  769
+99204  Office/outpatient visit new  $120.75  510
+99205 26 Office/outpatient visit new  $591.15  983
+99205 26 Midlevel Office/outpatient visit, new  $502.50  969
+99205  Labor Check/Outpatient New Level 5  $183.75  769
+99205  Office/outpatient visit new  $183.75  510
+99211 26 Office/outpatient visit est  $68.25  983
+99211 FP Family planning supply visit  $19.20  969
+99211 26 Midlevel Office/outpatient visit, est  $58.00  969
+99211  Labor Check/Outpatient Established Level 1  $57.75  769
+99211  Office/outpatient visit est  $57.75  510
+99211  MEDICINE REFILL, NO FACE-TO-FACE  $68.25  510
+99211  BP CHECK, NO E&M DONE  $68.25  510
+99212 26 Office/outpatient visit est  $91.35  983
+99212 26 Midlevel Office/outpatient visit, est  $77.65  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99212  Labor Check/Outpatient Established Level 2  $68.25  769
+99212  Office/outpatient visit est  $68.25  510
+99213 26 Office/outpatient visit est  $180.60  983
+99213 26 Midlevel Office/outpatient visit, est  $153.50  969
+99213  Labor Check/Outpatient Established Level 3  $89.25  769
+99213  Office/outpatient visit est  $89.25  510
+99214 26 Office/outpatient visit est  $277.20  983
+99214 26 Midlevel Office/outpatient visit, est  $235.60  969
+99214  Labor Check/Outpatient Established Level 4  $120.75  769
+99214  Office/outpatient visit est  $120.75  510
+99215 26 Office/outpatient visit est  $389.55  983
+99215 26 Midlevel Office/outpatient visit, est  $331.10  969
+99215  Labor Check/Outpatient Established Level 5  $183.75  769
+99215  Office/outpatient visit est  $183.75  510
+99217 26 Midlevel Observation care discharge  $216.90  969
+99217 26 Observation care discharge  $255.15  960
+99218 26 Midlevel Observation care  $290.95  969
+99218 26 Observation care  $342.30  969
+99218  Initial observation care per day low level  $342.30  762
+99219 26 Midlevel Observation care  $400.75  969
+99219 26 Observation care  $471.45  969
+99219  Initial observation care per day moderate level  $471.45  762
+99220 26 Observation care  $646.80  969
+99220 26 Midlevel Observation care  $549.80  969
+99220  Initial observation care per day high level  $646.80  762
+99221 26 Initial hospital care  $358.05  987
+99221 26 Midlevel Initial hospital care  $304.35  969
+99222 26 Initial hospital care  $484.05  987
+99222 26 Midlevel Initial hospital care  $411.45  969
+99223 26 Initial hospital care  $709.80  987
+99223 26 Midlevel Initial hospital care  $603.35  969
+99224 26 Subsequent observation care  $140.70  987
+99225 26 Subsequent observation care  $255.15  987
+99226 26 Subsequent observation care  $366.45  987
+99231 26 Subsequent hospital care  $138.60  987
+99231 26 Midlevel Subsequent hospital care  $117.80  969
+99232 26 Subsequent hospital care  $254.10  987
+99232 26 Midlevel Subsequent hospital care  $216.00  969
+99233 26 Subsequent hospital care  $363.30  987
+99233 26 Midlevel Subsequent hospital care  $308.80  969
+99234 26 Midlevel Observ/hosp same date  $406.10  969
+99234 26 Observ/hosp same date  $477.75  960
+99235 26 Midlevel Observ/hosp same date  $508.75  969
+99235 26 Observ/hosp same date  $598.50  960
+99236 26 Midlevel Observ/hosp same date  $655.10  969
+99236 26 Observ/hosp same date  $770.70  960
+99238 26 Hospital discharge day  $254.10  987
+99238 26 Midlevel Hospital discharge day  $216.00  969
+99239 26 Hospital discharge day  $374.85  987
+99239 26 Midlevel Hospital discharge day  $318.60  969
+99241 26 Office consultation  $117.60  988
+99241 26 Midlevel Office consultation  $99.95  960
+99241  Office consultation  $117.60  510
+99242 26 Office consultation  $245.70  988
+99242 26 Midlevel Office consultation  $208.85  960
+99242  Office consultation  $245.70  510
+99243 26 Office consultation  $342.30  988
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99243 26 Midlevel Office consultation  $290.95  960
+99243  Office consultation  $342.30  510
+99244 26 Office consultation  $541.80  988
+99244 26 Midlevel Office consultation  $460.55  960
+99244  Office consultation  $541.80  510
+99245 26 Office consultation  $673.05  988
+99245 26 Midlevel Office consultation  $572.10  960
+99245  Office consultation  $673.05  510
+99251 26 Inpatient consultation  $172.20  988
+99251 26 Midlevel Inpatient consultation  $146.35  960
+99252 26 Inpatient consultation  $264.60  960
+99252 26 Midlevel Inpatient consultation  $224.90  960
+99253 26 Inpatient consultation  $403.20  988
+99253 26 Midlevel Inpatient consultation  $342.70  960
+99254 26 Inpatient consultation  $581.70  960
+99254 26 Midlevel Inpatient consultation  $494.45  960
+99255 26 Inpatient consultation  $702.45  960
+99255 26 Midlevel Inpatient consultation  $597.10  960
+99281 26 Midlevel Emergency dept visit  $106.05  981
+99281 26 Emergency dept visit  $124.95  981
+99281  Emergency dept visit  $111.10  450
+99282 26 Emergency dept visit  $154.35  981
+99282 26 Midlevel Emergency dept visit  $130.90  981
+99282  Emergency dept visit  $130.90  450
+99283 26 Emergency dept visit  $270.90  981
+99283 26 Midlevel Emergency dept visit  $229.90  981
+99283  Emergency dept visit  $229.90  450
+99284 26 Midlevel Emergency dept visit  $436.70  981
+99284 26 Emergency dept visit  $513.45  981
+99284  Emergency dept visit  $436.70  450
+99285 26 Midlevel Emergency dept visit  $640.20  981
+99285 26 Emergency dept visit  $752.85  981
+99285  Emergency dept visit  $640.20  450
+99291 26 Midlevel Critical care, first hour  $827.20  981
+99291 26 Critical care first hour  $973.35  981
+99291  CRITICAL CARE 1ST 30-74 MIN  $789.60  450
+99292 26 Midlevel Critical care, add'l 30 min  $640.50  981
+99292 26 Critical care addl 30 min  $753.90  981
+99292  Critical care addl 30 min  $640.50  450
+99341 26 Midlevel Home Visit, Straight forward, New  $166.90  969
+99341 26 Home Visit, Straight forward, New  $196.35  969
+99342 26 Home Visit, Low complexity, New  $285.60  969
+99342 26 Midlevel Home Visit, Low complexity, New  $242.75  969
+99343 26 Midlevel Home Visit,Moderate, New  $397.15  969
+99343 26 Home Visit,Moderate, New  $467.25  969
+99344 26 Home Visit,Comprehensive, New  $640.50  969
+99344 26 Midlevel Home Visit,Comprehensive, New  $544.45  969
+99345 26 Midlevel Home Visit,Comp. High complexity, New  $650.65  969
+99345 26 Home Visit,Comp. High complexity, New  $765.45  969
+99347 26 Home Visit, EST, problem focused  $198.45  969
+99347 26 Midlevel Home Visit, EST, problem focused  $168.70  969
+99348 26 Midlevel Home Visit, EST, expanded  $253.45  969
+99348 26 Home Visit, EST, expanded  $298.20  969
+99349 26 Home Visit, EST, detailed  $448.35  969
+99349 26 Midlevel Home Visit, EST, detailed  $381.10  969
+99350 26 Midlevel Home Visit, EST, comprehensive  $529.25  969
+99350 26 Home Visit, EST, comprehensive  $622.65  969
+99354  PROLONG E&M/PSYCTX SERV O/P 1 HR  $325.50  510
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99355  PROLONG E&M/PSYCTX SERV O/P 30 MIN  $319.20  510
+99356  Prolonged service inpatient  $321.30  983
+99357  Prolonged service inpatient  $320.25  983
+99358  Prolong service w/o contact 1 hr  $388.50  450
+99359  Prolong serv w/o contact add 30 min  $187.95  450
+99360  Physician standby services  $219.45  960
+99366  TEAM CONF W/PAT BY HC PRO 30+ MINS  $148.05  510
+99367  TEAM CONF W/O PAT BY PHYS 30+ MINS  $200.55  510
+99368  TEAM CONF W/O PAT BY HC PRO 30+ MINS  $130.20  510
+99374 26 Midlevel Home health care supervision  $170.45  960
+99374 26 Home health care supervision  $200.55  960
+99375 26 Midlevel Home health care supervision  $52.65  960
+99375 26 Home health care supervision  $61.95  960
+99377  Hospice care supervision 15-29 min  $200.55  657
+99378  Hospice care supervision  $327.60  960
+99379  Nursing fac care supervision  $200.55  960
+99380  Nursing fac care supervision  $315.00  960
+99381 26 Init pm e/m, new pat, inf  $269.85  960
+99381 26 Midlevel Init pm e/m, new pat, inf  $229.35  960
+99381  INIT PM E/M NEW PAT INF <1 YR  $269.85  510
+99382 26 Init pm e/m, new pat 1-4 yrs  $286.65  960
+99382 26 Midlevel Init pm e/m, new pat 1-4 yrs  $243.65  960
+99382  Init pm e/m new pat 1-4 yrs  $286.65  510
+99383 26 Prev visit, new, age 5-11  $304.50  960
+99383 26 Midlevel Prev visit, new, age 5-11  $258.80  960
+99383  Prev visit new age 5-11  $304.50  510
+99384 26 Midlevel Prev visit, new, age 12-17  $305.25  960
+99384 26 Prev visit, new, age 12-17  $359.10  960
+99384 FP FAMILY PLANNING VISIT NEW AGE 12-17  $294.55  510
+99384  Prev visit new age 12-17  $359.10  510
+99385 26 Midlevel Prev visit, new, age 18-39  $294.55  960
+99385 26 Prev visit, new, age 18-39  $346.50  960
+99385 FP FAMILY PLANNING VISIT NEW AGE 18-39  $356.10  510
+99385  Prev visit new age 18-39  $346.50  510
+99386 26 Midlevel Prev visit, new, age 40-64  $356.10  960
+99386 26 Prev visit, new, age 40-64  $418.95  960
+99386  Prev visit new age 40-64  $418.95  510
+99386 FP FAMILY PLANNING VISIT NEW AGE 40-64  $384.65  510
+99387 26 Midlevel Init pm e/m, new pat 65+ yrs  $384.65  960
+99387 26 Init pm e/m, new pat 65+ yrs  $452.55  960
+99387  Init pm e/m new pat 65+ yrs  $452.55  510
+99391 26 Per pm reeval, est pat, inf  $245.70  960
+99391 26 Midlevel Per pm reeval, est pat, inf  $208.85  960
+99391  Per pm reeval est pat inf <1 yr  $245.70  510
+99392 26 Prev visit, est, age 1-4  $269.85  960
+99392 26 Midlevel Prev visit, est, age 1-4  $229.35  960
+99392  Prev visit est age 1-4  $269.85  510
+99393 26 Prev visit, est, age 5-11  $269.85  960
+99393 26 Midlevel Prev visit, est, age 5-11  $229.35  960
+99393  Prev visit est age 5-11  $269.85  510
+99394 26 Midlevel Prev visit, est, age 12-17  $258.80  960
+99394 26 Prev visit, est, age 12-17  $304.50  960
+99394 FP FAMILY PLANNING VISIT EST AGE 12-17  $265.95  510
+99394  Prev visit est age 12-17  $304.50  510
+99395 26 Prev visit, est, age 18-39  $312.90  960
+99395 26 Midlevel Prev visit, est, age 18-39  $265.95  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99395  Prev visit est age 18-39  $312.90  510
+99395 FP FAMILY PLANNING VISIT EST AGE 18-39  $290.05  510
+99396 26 Prev visit, est, age 40-64  $341.25  960
+99396 26 Midlevel Prev visit, est, age 40-64  $290.05  960
+99396 FP FAMILY PLANNING VISIT EST AGE 40-64  $307.90  510
+99396  PREV VISIT EST AGE 40-64  $341.25  510
+99397 26 Midlevel Per pm reeval est pat 65+ yr  $307.90  960
+99397 26 Per pm reeval est pat 65+ yr  $362.25  960
+99397  Per pm reeval est pat 65+ yr  $362.25  510
+99401 26 Preventive counseling, indiv  $88.20  960
+99401 26 Midlevel Preventive counseling, indiv  $74.95  960
+99401  PREVENTIVE COUNSELING INDIV; 15 MIN  $88.20  510
+99401 FP HIV counseling (pre-test) 15 min  $152.60  510
+99402 26 Midlevel Preventive counseling, indiv  $152.60  960
+99402 26 Preventive counseling, indiv  $179.55  960
+99402  HIV counseling (post-test) 30 min  $179.55  510
+99402 FP HIV counseling (post-test) 30 min  $227.60  510
+99403 26 Preventive counseling, indiv  $267.75  960
+99403 26 Midlevel Preventive counseling, indiv  $227.60  960
+99403 FP FAMILY PLANNING COUNSELING INDIV; 45
+MIN
+ $301.65  510
+99403  FAMILY PLANNING COUNSELING INDIV; 45
+MIN
+ $267.75  510
+99404 26 Midlevel Preventive counseling, indiv  $301.65  960
+99404 26 Preventive counseling, indiv  $354.90  960
+99404  PREVENTIVE COUNSELING INDIV; 60 MIN  $354.90  510
+99406  Behav chng smoking 3-10 min  $42.00  983
+99406  Behav chng smoking 3-10 min  $42.00  942
+99407  Behav chng smoking > 10 min  $90.30  983
+99407  Behav chng smoking > 10 min  $90.30  942
+99408  Audit/dast 15-30 min  $118.65  450
+99409  Audit/dast over 30 min  $236.25  450
+99411 26 Preventive counseling, group  $51.45  960
+99411 26 Midlevel Preventive counseling, group  $43.75  960
+99412 26 Preventive counseling, group  $78.75  960
+99412 26 Midlevel Preventive counseling, group  $66.95  960
+99417 26 PROLONGED OFFICE/OUTPATIENT E/M SVC
+EA 15 MIN
+$114.45
+99441  Phone e/m by phys 5-10 min  $44.10  960
+99442  Phone e/m by phys 11-20 min  $90.30  960
+99443  Phone e/m by phys 21-30 min  $137.55  960
+99444  Online e/m by phys  $92.40  960
+99450  Basic life disability exam  $57.75  960
+99455  Work related disability exam  $162.75  960
+99456  Disability examination  $162.75  960
+99460  Init nb em per day hosp  $339.15  724
+99461  Init nb em per day non-fac  $228.90  960
+99462  Sbsq nb em per day hosp  $152.25  987
+99463  Same day nb discharge  $401.10  960
+99464  Attendance at delivery  $261.45  722
+99465  Nb resuscitation  $526.05  722
+99466  Ped crit care transport 30-74 min  $967.05  540
+99467  Ped crit care transport addl 30 min  $431.55  540
+99468  Neonate crit care initial  $3,269.70  987
+99469  Neonate crit care subsq  $1,472.10  960
+99471  Ped critical care initial  $2,796.15  960
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+99472  Ped critical care subsq  $1,421.70  960
+99475  Ped crit care age 2-5 init  $1,988.70  960
+99476  Ped crit care age 2-5 subsq  $1,206.45  960
+99477  Init day hosp neonate care  $1,228.50  987
+99478  Ic lbw inf < 1500 gm subsq  $490.35  987
+99479  Ic lbw inf 1500-2500 g subsq  $450.45  987
+99480  Ic inf pbw 2501-5000 g subsq  $424.20  987
+99497 26 ADVANCE CARE PLANNING FIRST 30 MINS $228.84 960
+99498 26 ADVANCE CARE PLANNING EA ADDL 30
+MINS
+$215.40
+A0420  ALS/BLS WAITING TIME PER 1/2 HR  $-    540
+A0425  GROUND MILEAGE PER STATUTE MILE  $-    540
+A0426  ALS 1  $-    540
+A0427  ALS1-EMERGENCY  $-    540
+A0428  BLS - NON-EMERGENT  $-    540
+A0429  BLS-emergency  $-    540
+A0433  ALS 2  $-    540
+C8921  TTE W OR W/O FOL W/CONT COM  $1,363.75  483
+C8922  TTE W OR W/O FOL W/CONT F/U  $1,363.75  483
+C8923  2D TTE W OR W/O FOL W/CON CO  $1,363.75  483
+C8924  2D TTE W OR W/O FOL W/CON FU  $912.75  483
+C8925  2D TEE W OR W/O FOL W/CON IN  $1,363.75  483
+C8926  TEE W OR W/O FOL W/CONT CONG  $1,363.75  483
+C8927  TEE W OR W/O FOL W/CONT MON  $1,363.75  483
+C8928  TTE W OR W/O FOL W/CON STRES  $1,363.75  483
+C8929  TTE W OR WO FOL WCON DOPPLER  $1,363.75  483
+C8930  TTE W OR W/O CONTR CONT ECG  $1,363.75  483
+C8957  PROLONGED IV INF REQ PUMP >8 HOURS  $595.15  260
+D0120  PERIODIC ORAL EVALUATION -
+ESTABLISHED P
+ $20.00  512
+D0140  LIMITED ORAL EVALUATION - PROBLEM
+FOCUSE
+ $30.00  512
+D0150  COMPREHENSIVE ORAL EVALUATION - NEW
+OR E
+ $50.00  512
+D0170  RE-EVAL,EST PT,PROBLEM FOCUS  $10.00  512
+D0210  INTRAORAL - COMPLETE SERIES OF
+RADIOGRAP
+ $90.00  512
+D0220  INTRAORAL - PERIAPICAL FIRST
+RADIOGRAPHI
+ $20.00  512
+D0230  INTRAORAL - PERIAPICAL EACH
+ADDITIONAL R
+ $15.00  512
+D0240  Intraoral occlusal film  $-    512
+D0250  Extraoral first film  $-    512
+D0270  Dental bitewing single film  $-    512
+D0272  BITEWINGS - TWO RADIOGRAPHIC IMAGES  $30.00  512
+D0274  BITEWINGS - FOUR RADIOGRAPHIC IMAGES  $45.00  512
+D0277  Vert bitewings-sev to eight  $-    512
+D0330  PANORAMIC IMAGE  $80.00  512
+D0460  Pulp vitality test  $-    512
+D1110  DENTAL PROPHYLAXIS ADULT STAINS  $80.00  512
+D1110  PROPHYLAXIS - ADULT  $60.00  512
+D1120  PROPHYLAXIS - CHILD  $45.00  512
+D1206  TOPICAL APPLICATION OF FLUORIDE
+VARNISH
+ $35.00  512
+D1208  TOPICAL APPLICATION OF FLUORIDE -  $35.00  512
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+EXCLUD
+D1330  ORAL HYGIENE INSTRUCTION  $20.00  512
+D1351  SEALANT - PER TOOTH  $40.00  512
+D1353  SEALANT REPAIR PER TOOTH  $20.00  512
+D1354  INT CARIES MED APP PER TOOTH  $35.00  512
+D1510  Space maintainer fxd unilat  $325.00  512
+D1515  Fixed bilat space maintainer  $425.00  512
+D1520  Remove unilat space maintain  $-    512
+D1525  Remove bilat space maintain  $-    512
+D1550  Recement space maintainer  $-    512
+D2140  Amalgam, 1 Surface Permanent  $80.00  512
+D2140  Amalgam, 1 Surface Deciduous  $70.00  512
+D2150  Amalgam, 2 Surface Deciduous  $85.00  512
+D2150  Amalgam, 2 Surface Permanent  $100.00  512
+D2160  Amalgam, 3 Surface Permanent  $120.00  512
+D2160  Amalgam, 3 Surface Deciduous  $105.00  512
+D2161  Amalgam, 4 or more Surface Permanent  $145.00  512
+D2161  Amalgam, 4 or more Surface Deciduous  $125.00  512
+D2330  RESIN-BASED COMPOSITE - ONE SURFACE,
+ANT
+ $100.00  512
+D2331  RESIN-BASED COMPOSITE - TWO SURFACES,
+AN
+ $120.00  512
+D2332  RESIN-BASED COMPOSITE - THREE
+SURFACES,
+ $150.00  512
+D2335  RESIN-BASED COMPOSITE - FOUR OR MORE
+SUR
+ $190.00  512
+D2391  RESIN-BASED COMPOSITE - ONE SURFACE,
+POS
+ $100.00  512
+D2392  RESIN-BASED COMPOSITE - TWO SURFACES,
+PO
+ $120.00  512
+D2393  RESIN-BASED COMPOSITE - THREE
+SURFACES,
+ $150.00  512
+D2394  RESIN-BASED COMPOSITE - FOUR OR MORE
+SUR
+ $190.00  512
+D2920  RECEMENT CROWN  $50.00  512
+D2930  CROWN-STAINLESS STEEL, PRIMARY TOOTH  $265.00  512
+D2931  PREFAB STNLSS STEEL CROWN PE  $280.00  512
+D2932  PREFABRICATED RESIN CROWN  $250.00  512
+D2940  PROTECTIVE RESTORATION  $50.00  512
+D2999  Dental unspec restorative pr  $-    512
+D3110  PULP CAP DIRECT  $70.00  512
+D3220  THERAPEUTIC PULPOTOMY (EXCLUDING
+FINAL R
+ $125.00  512
+D3310  END THXPY, ANTERIOR TOOTH  $450.00  512
+D3320  END THXPY, PREMOLAR TOOTH  $600.00  512
+D3330  END THXPY, MOLAR TOOTH  $700.00  512
+D3460  Endodontic endosseous implan  $-    512
+D3999  Endodontic procedure  $-    512
+D4210  GINGIVECTOMY/PLASTY 4 OR MOR  $75.00  512
+D4211  GINGIVECTOMY/PLASTY 1 TO 3  $20.00  512
+D4260  Osseous surgery per quadrant  $-    512
+D4263  Bone replce graft first site  $-    512
+D4264  Bone replce graft each add  $-    512
+D4268  Surgical revision procedure  $-    512
+D4270  Pedicle soft tissue graft pr  $-    512
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+D4273  Subepithelial tissue graft  $-    512
+D4341  PERIODONTAL SCALING & ROOT  $75.00  512
+D4342  PERIODONTAL SCALING 1-3TEETH  $45.00  512
+D4355  Full mouth debridement  $-    512
+D4381  Localized delivery antimicro  $-    512
+D4910  PERIODONTAL MAINTENANCE  $60.00  512
+D5110  DENTURES COMPLETE MAXILLARY  $800.00  512
+D5120  DENTURES COMPLETE MANDIBLE  $800.00  512
+D5130  DENTURES IMMEDIAT MAXILLARY  $800.00  512
+D5140  DENTURES IMMEDIAT MANDIBLE  $800.00  512
+D5211  DENTURES MAXILL PART RESIN  $200.00  512
+D5211  DENTURES MAXILL PART RESIN (ADDTL PER
+TOOTH)
+ $50.00  512
+D5212  DENTURES MAND PART RESIN (ADDTL PER
+TOOTH)
+ $50.00  512
+D5410  DENTURES ADJUST CMPLT MAXIL  $50.00  512
+D5411  DENTURES ADJUST CMPLT MAND  $550.00  512
+D5421  DENTURES ADJUST PART MAXILL  $50.00  512
+D5422  DENTURES ADJUST PART MANDBL  $50.00  512
+D5611  REP RESIN PART DENT BASE MAN  $150.00  512
+D5612  REP RESIN PART DENT BASE MAX  $150.00  512
+D5621  REP CAST PART FRAME MAN  $200.00  512
+D5622  REP CAST PART FRAME MAX  $200.00  512
+D5660  ADD CLASP TO PARTIAL DENTURE  $20.00  512
+D5730  DENTURE RELN CMPLT MAXIL CH  $200.00  512
+D5731  DENTURE RELN CMPLT MAND CHR  $200.00  512
+D5740  DENTURE RELN PART MAXIL CHR  $250.00  512
+D5741  DENTURE RELN PART MAND CHR  $250.00  512
+D5911  Facial moulage sectional  $-    512
+D5912  Facial moulage complete  $-    512
+D5983  Radiation applicator  $-    512
+D5984  Radiation shield  $-    512
+D5985  Radiation cone locator  $-    512
+D5987  Commissure splint  $-    512
+D6920  Dental connector bar  $-    512
+D6930  Recement Bridge  $50.00  512
+D7111  Extraction coronal remnants  $-    512
+D7140  EXTRACTION, ERUPTED DECIDUOUS  $75.00  512
+D7140  EXTRACTION, SIMPLE PERMANENT  $85.00  512
+D7210  SURGICAL REMOVAL OF ERUPTED TOOTH
+REQUIR
+ $150.00  512
+D7220  Impact tooth remov soft tiss  $175.00  512
+D7230  Impact tooth remov part bony  $265.00  512
+D7240  Impact tooth remov comp bony  $275.00  512
+D7241  Impact tooth rem bony w/comp  $-    512
+D7250  REMOVE RESIDUAL ROOTS, UNEXPOSED  $120.00  512
+D7250  REMOVE RESIDUAL ROOTS EXPOSED  $85.00  512
+D7260  Oral antral fistula closure  $-    512
+D7261  Primary closure sinus perf  $-    512
+D7285  BIOPSY OF ORAL TISSUE HARD  $300.00  512
+D7286  BIOPSY OF ORAL TISSUE SOFT  $300.00  512
+D7291  Transseptal fiberotomy  $-    512
+D7471  REM EXOSTOSIS ANY SITE  $100.00  512
+D7510  I&D ABSC INTRAORAL SOFT TISS  $50.00  512
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+D7940  Reshaping bone orthognathic  $-    512
+D7999  ORAL SURGERY PROCEDURE  $50.00  512
+D9110  EMERGENCY TX DENTAL PAIN (PALLIATIVE)  $25.00  512
+D9230  ANALGESIA  $150.00  512
+D9630  Other drugs/medicaments  $-    512
+D9910  DENT APPL DESENSITIZING MED  $25.00  512
+D9930  Treatment of complications  $-    512
+D9940  Dental occlusal guard  $-    512
+D9950  Occlusion analysis  $-    512
+D9951  Limited occlusal adjustment  $-    512
+D9952  Complete occlusal adjustment  $-    512
+D9991  CASE MGMT, APPT BARRIERS-REFUSED TX  $-    512
+D9999  ADJUNCTIVE PROCEDURE  $25.00  512
+G0008  Admin influenza virus vac  $74.05  771
+G0009  Admin pneumococcal vaccine  $74.05  771
+G0010  Admin hepatitis b vaccine  $74.05  771
+G0027  Semen analysis  $28.15  300
+G0101 26 Midlevel CA screen;pelvic/breast exam  $35.00  969
+G0101 26 CA screen;pelvic/breast exam  $40.95  969
+G0101  CA screen;pelvic/breast exam  $90.10  510
+G0102 26 Prostate ca screening; dre  $9.45  969
+G0102 26 Midlevel Prostate ca screening; dre  $8.00  969
+G0103  Psa screening  $79.65  300
+G0104 26 CA screen;flexi sigmoidscope  $63.00  969
+G0104 26 Midlevel CA screen;flexi sigmoidscope  $53.90  969
+G0104  CA screen;flexi sigmoidscope  $1,419.95  750
+G0105 26 Colorectal scrn; hi risk ind  $222.60  969
+G0105 26 Midlevel Colorectal scrn; hi risk ind  $188.95  969
+G0105  Colorectal scrn; hi risk ind  $623.70  750
+G0106 26 Colon CA screen;barium enema  $53.55  972
+G0106 26 Midlevel Colon CA screen;barium enema  $45.15  972
+G0106  Colon CA screen;barium enema  $505.50  320
+G0108 26 Midlevel Diab manage trn  per indiv  $30.70  969
+G0108 26 Diab manage trn  per indiv  $35.70  969
+G0108  DM OP SMT INDIV PER 30 MIN  $113.65  942
+G0109 26 Midlevel Diab manage trn ind/group  $17.65  969
+G0109 26 Diab manage trn ind/group  $21.00  969
+G0109  DM OP SMT GRP PER 30 MIN  $30.85  942
+G0117 26 Midlevel Glaucoma scrn hgh risk direc  $43.80  969
+G0117 26 Glaucoma scrn hgh risk direc  $51.45  969
+G0117  GLAUCOMA SCRN FOR HI RISK PT  $63.60  770
+G0118 26 Glaucoma scrn hgh risk direc  $34.65  969
+G0118 26 Midlevel Glaucoma scrn hgh risk direc  $29.35  969
+G0118  GLAUCOMA SCRN W DIR SUPERV  $63.60  770
+G0120 26 Midlevel Colon ca scrn; barium enema  $45.15  972
+G0120 26 Colon ca scrn; barium enema  $53.55  972
+G0120  Colon ca scrn; barium enema  $505.50  320
+G0121 26 Midlevel Colon ca scrn not hi rsk ind  $188.95  969
+G0121 26 Colon ca scrn not hi rsk ind  $222.60  969
+G0121  Colon ca scrn not hi rsk ind  $625.10  750
+G0122  Colon ca scrn; barium enema  $-    320
+G0123  Screen cerv/vag thin layer  $87.75  923
+G0124 26 Midlevel Screen c/v thin layer by MD  $22.45  969
+G0124 26 Screen c/v thin layer by MD  $26.25  969
+G0127 26 Trim nail(s)  $9.45  969
+G0127 26 Midlevel Trim nail(s)  $8.40  969
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+G0127  Trim nail(s)  $111.90  360
+G0130 26 Single energy x-ray study  $11.55  972
+G0130 26 Midlevel Single energy x-ray study  $10.20  972
+G0141 26 Midlevel Scr c/v cyto,autosys and md  $22.45  969
+G0141 26 Scr c/v cyto,autosys and md  $26.25  969
+G0143  SCRN PAP TL; SCRN & RESCRN BY TECH  $87.75  923
+G0144  TL PAP W AUTOM SCRN  $92.50  923
+G0145  TL PAP W AUTO SCRN & MANUAL RSCR  $114.70  923
+G0147  Scr c/v cyto, automated sys  $49.30  923
+G0148  Scr c/v cyto, autosys, rescr  $65.80  923
+G0166 26 Midlevel Extrnl counterpulse, per tx  $153.00  969
+G0166 26 Extrnl counterpulse, per tx  $179.55  969
+G0168 26 Midlevel Wound closure by adhesive  $23.80  969
+G0168 26 Wound closure by adhesive  $28.35  969
+G0179 26 Midlevel MD recertification HHA PT  $50.00  969
+G0179  MD recertification HHA PT  $142.05  960
+G0180 26 Midlevel MD certification HHA patient  $65.35  969
+G0180  MD certification HHA patient  $180.00  960
+G0181 26 Midlevel Home health care supervision  $109.80  969
+G0181  Home health care supervision  $351.35  960
+G0182 26 Midlevel Hospice care supervision  $115.35  969
+G0182 26 Hospice care supervision  $135.45  969
+G0237  Therapeutic procd strg endur per 15 min  $63.60  410
+G0238  Oth resp proc, indiv per 15 min  $63.60  410
+
+[Rows 15001-16000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+G0239  Oth resp proc, group  $63.60  410
+G0245 26 Initial foot exam pt lops  $49.35  969
+G0245 26 Midlevel Initial foot exam pt lops  $41.55  969
+G0245  Initial foot exam pt lops  $227.40  510
+G0246 26 Midlevel Followup eval of foot pt lop  $21.15  969
+G0246 26 Followup eval of foot pt lop  $25.20  969
+G0246  Followup eval of foot pt lop  $227.40  510
+G0247 26 Routine footcare pt w lops  $29.40  969
+G0247 26 Midlevel Routine footcare pt w lops  $24.55  969
+G0247  Routine footcare pt w lops  $337.90  510
+G0249 26 Midlevel Provide test material,equipm  $141.40  960
+G0249 26 INR TEST MATERIALS/EQ, 1 TEST/WK  $165.90  960
+G0249  INR TEST MATERIALS/EQ, 1 TEST/WK  $206.70  920
+G0250 26 MD review interpret of test  $10.50  960
+G0250 26 Midlevel MD review interpret of test  $8.75  960
+G0260  Inj for sacroiliac jt anesth  $1,086.75  360
+G0268 26 Removal of impacted wax md  $34.65  969
+G0268 26 Midlevel Removal of impacted wax md  $29.30  969
+G0281  WND CARE ELEC STIM UA, STAGE 3 - 4
+ULCERS
+ $32.40  420
+G0282  NC WND CR ELECTR STIM UA  $-    420
+G0283  Elec stim other than wound  $32.40  420
+G0289 26 Arthro, loose body + chondro  $99.75  969
+G0289 26 Midlevel Arthro, loose body + chondro  $84.40  969
+G0289  Arthro, loose body + chondro  $180.55  360
+G0297 26 LDCT FOR LUNG CA SCREEN  $161.46  960
+G0297  LDCT FOR LUNG CA SCREEN  $911.50  770
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+G0297 TC LDCT FOR LUNG CA SCREEN  $647.43  350
+G0306  Cbc/diffwbc w/o platelet  $33.65  300
+G0307  Cbc without platelet  $28.00  300
+G0328  Fecal blood scrn immunoassay  $68.85  300
+G0329  Electromagntic tx for ulcers stage III & IV  $24.55  420
+G0341 26 Midlevel Percutaneous islet celltrans  $334.80  969
+G0341 26 Percutaneous islet celltrans  $393.75  969
+G0342 26 Laparoscopy islet cell trans  $741.30  969
+G0342 26 Midlevel Laparoscopy islet cell trans  $630.55  969
+G0343 26 Laparotomy islet cell transp  $1,223.25  969
+G0343 26 Midlevel Laparotomy islet cell transp  $1,039.65  969
+G0365 26 Vessel mapping hemo access  $13.65  972
+G0365 26 Midlevel Vessel mapping hemo access  $11.55  972
+G0372 26 MD service required for PMD  $9.45  969
+G0372 26 Midlevel MD service required for PMD  $8.00  969
+G0378  HOSPITAL OBSERVATION PER HR  $105.00  762
+G0379  Direct refer hospital observ  $1,041.70  762
+G0396  ALCOHOL/SUBS INTERV 15-30MN  $60.85  510
+G0397  ALCOHOL/SUBS INTERV >30 MIN  $143.90  510
+G0400  HOME SLEEP TEST/TYPE 4 PORTA $793.35
+G0406  INPT/TELE FOLLOW UP 15  $120.71  988
+G0407  INPT/TELE FOLLOW UP 25  $226.12  988
+G0408  INPT/TELE FOLLOW UP 35  $324.42  988
+G0425  INPT/ED TELECONSULT30  $207.30  988
+G0426  INPT/ED TELECONSULT50  $281.80  988
+G0427  INPT/ED TELECONSULT70  $420.45  988
+G0432  Eia hiv-1/hiv-2 screen  $59.40  300
+G0433  Elisa hiv-1/hiv-2 screen  $59.40  300
+G0435  Oral hiv-1/hiv-2 screen  $51.95  300
+G0438  PPPS INITIAL VISIT  $370.35  770
+G0439  PPPS SUBSEQ VISIT  $253.60  770
+G0442  ANNUAL ALCOHOL MISUSE SCREENING, 15
+MINUTES
+ $60.85  770
+G0443  BRIEF FACE -TO-FACE BEHAVIORAL
+COUNSELING FOR ALCOHOL MISUSE, 15
+MINUTES
+ $143.90  770
+G0444  ANNUAL DEPRESSION SCREENING, 15
+MINUTES
+ $60.85  770
+G0459  TELEHEALTH INPT PHARM MGMT  $84.25  960
+G0463  Hospital outpt clinic visit  $227.40  510
+G0480  DRUG TEST DEF 1-7 CLASSES  $235.30  301
+G0481  DRUG TEST DEF 8-14 CLASSES  $322.00  301
+G0482  DRUG TEST DEF 15-21 CLASSES  $408.70  301
+G0483  DRUG TEST DEF 22+ CLASSES  $507.75  301
+G0498  CHEMO EXTEND IV INFUS W/PUMP  $595.15  335
+G0500 26 MOD SEDAT ENDO SERVICE >5 YRS  $17.09  963
+G0508  CRIT CARE TELEHEA CONSULT 60  $416.10  960
+G0509  CRIT CARE TELEHEA CONSULT 50  $401.90  960
+G0515  COGNITIVE SKILLS DEVELOPMENT 15 MIN  $92.40  420
+G0659  DRUG TEST DEF SIMPLE ALL CL  $159.60  301
+G8978  Mobility current status  $-    420
+G8979  Mobility goal status  $-    420
+G8980  Mobility D/C status  $-    420
+G8984  Carry current status  $-    420
+G8985  Carry goal status  $-    420
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+G8986  Carry D/C status  $-    420
+G8990  Other PT/OT current status  $-    420
+G8991  Other PT/OT goal status  $-    420
+G8992  Other PT/OT D/C status  $-    420
+G8993  Sub PT/OT current status  $-    420
+G9143  Warfarin respon genetic test  $522.70  300
+H1011  Family assessment by licensed behavioral health
+professional for state defined purposes
+ $-    944
+H2000  Comprehensive multidisciplinary evaluation  $808.00  944
+H2001  Rehabilitation program, per 1/2 day  $-    944
+H2011  Crisis intervention service, per 15 minutes  $69.00  944
+H2012  Behavioral health day treatment, per hour  $27.00  944
+H2015  Comprehensive community support services, per 15
+minutes
+ $6.00  944
+H2017  Psychosocial rehabilitation services, per 15 minutes  $28.00  944
+H2019  Therapeutic behavioral services, per 15 minutes  $9.00  944
+H2021  Community-based wrap -around services, per 15
+minutes
+ $20.00  944
+H2023  Supported employment, per 15 minutes  $16.88  944
+H2025  Ongoing support to maintain employment, per 15
+minutes
+ $20.00  944
+H2027  Psychoeducational service, per 15 minutes  $29.00  944
+H2030  Mental health clubhouse services, per 15 minutes  $8.00  944
+H2032  Activity therapy, per 15 minutes  $8.44  944
+H2033  Multisystemic therapy for juveniles, per 15 minutes  $34.00  944
+H2034  Alcohol and/or drug abuse halfway house services,
+per diem
+ $-    944
+H2037  Developmental delay prevention activities,
+dependent child of client, per 15 minutes
+ $18.75  944
+P2038  Blood mucoprotein  $21.75  300
+P3000  Screen pap by tech w md supv  $45.75  960
+P3001 26 Screening pap smear by phys  $70.75  969
+P9011  BLOOD SPLIT UNIT  $205.35  390
+P9012  CRYOPRECIPITATE EA UNIT  $88.00  390
+P9017  FRESH FROZEN PLASMA  $840.00  390
+P9019  Platelets, each unit  $229.90  390
+P9021  PACKED RED BLOOD CELLS  $630.00  390
+P9034  PLATELET, PHERESIS  $1,370.25  390
+P9044  CRYOPR REDUCED PLASMA EA UNIT  $211.10  390
+P9059  Plasma, frz between 8-24hour  $148.50  390
+P9612  CATH FOR SPECIMEN COLLECT SGL PT  $9.45  300
+P9615  CATH FOR SPECIMEN COLLECT MULTI PT  $9.45  300
+Q0035 26 Midlevel Cardiokymography  $8.00  960
+Q0035 26 Cardiokymography  $9.45  960
+Q0091 26 Midlevel Obtaining screen pap smear  $17.45  969
+Q0091 26 Obtaining screen pap smear  $21.00  969
+Q0091  Obtaining screen pap smear  $61.70  923
+Q0091  Obtaining screen pap smear  $61.70  311
+Q0111  Wet mounts/ w preparations  $18.50  300
+Q0112  Potassium hydroxide preps  $18.50  300
+Q0113  Pinworm examinations  $23.45  300
+Q0114  Fern test  $30.95  309
+Q0115  Post-coital mucous exam  $42.85  300
+Q3014  TELEHEALTH FACILITY FEE  $65.00  780
+Q4081  Epoetin alfa, 100 units ESRD  $-    634
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  MORPHINE 60MG EXTENDED-RELEASE  $-    250
+  TOTAL PARENTERAL NUTRITION 200  $-    250
+  GLUCAGON DIAGNOSTIC KIT  $-    250
+  MORPHINE SULFATE 10MG/ML TUBEX  $-    250
+  FERROGELS FORTE,100  $-    250
+  PACLitaxel 6MG/ML, 50ML VIAL I  $-    250
+  SODIUM ACETATE 2MEQ/ML INJ  $-    250
+  LEUCOVORIN CALCIUM PF, 350MG/V  $-    250
+  DERMAGINATE ROPE 12 IN  $-    250
+  SODIUM CHLORIDE 0.9% 10ML PF I  $-    250
+  INJECTION, MALOGEN LA IN OIL  $351.00  250
+  MORPHINE 15MG/ML, 20ML MDV INJ  $-    250
+  PHENYTOIN SOD 100MG/2ML VIAL  $-    250
+  CASPOFUNGIN ACETATE 70MG VIAL,  $-    250
+  TOTAL PARENTERAL NUTRITION 300  $-    250
+  HEPARIN 10,000 UNITS/ML 4ML  $-    250
+  POTASSIUM CHLORIDE 20MEQ/PACKE  $-    250
+  SODIUM CHLORIDE 23.4%(4mEq/ml)  $-    250
+  MULTIVITAMINS/FLUORIDE 0.5MG/M  $-    250
+  DOPAMINE 800MG/500ML D5W INJ  $-    250
+  HYDROCORTISONE 100MG/2ML VIAL  $-    250
+  BACITRACIN TOP. UNG 1/32 OZ  $-    250
+  DEXTROSE 5% 100ML INJ  $-    250
+  ESMOLOL 100MG/10ML INJECTION  $-    250
+  EPOETIN ALFA 1 UNIT  $-    250
+  IMIPENEM/CILASTATIN 500MG ADD-  $-    250
+  PRALIDOXIME 1GM/20ML INJ  $-    250
+  INTRALIPID FAT EMULSION 20% 50  $-    250
+  LEUPROLIDE ACETATE 22.5MG DEPO  $-    250
+  VARICELLA VIRUS VACCINE INJ.  $-    250
+  LEVONORGESTREL/ETHINYL ESTRADI  $-    250
+  CISPLATIN 200MG VIAL, 200ML  $-    250
+  CYTARABINE 100MG INJ  $-    250
+  PROPARACAINE 0.5% OPHTHALMIC S  $-    250
+  BACITRACIN/POLYMIX OPHTH UNG 3  $-    250
+  MEPERIDINE 100MG/ML SYRINGE IN  $-    250
+  CARBACHOL 3% OPHTHALMIC SOLN  $-    250
+  FENTANYL 25MCG/HOUR TRANSDERMA  $-    250
+  BUTALBITAL/ACETAMINOPHEN/CAFFE  $-    250
+  AMINOCAPROIC ACID 25% SYRUP  $-    250
+  SELENIUM SULFIDE 1% SHAMPOO  $-    250
+  ENGERIX-B HEPATITIS B SDV PF 2  $-    250
+  MAGNESIUM SULFATE 40MG/ML 100M  $-    250
+  CEFAZOLIN 1GM/50ML DEXTROSE PR  $-    250
+  VERAPAMIL 2.5MG/ML, 2ML/VL INJ  $-    250
+  CASPOFUNGIN ACETATE 50MG VIAL,  $-    250
+  LIDOCAINE MPF 2% INJ. (20MG/ML  $-    250
+  CARBOPLATIN 450MG /VIAL INJ.  $-    250
+  NYSTATIN/TRIAMCINOLONE 100,000  $-    250
+  QUININE SULFATE QUALAQUIN 324M  $-    250
+  WATER FOR INJ PRESERVATIVE FRE  $-    250
+  TRIMETHOPRIM/POLYMYXIN OPHTHAL  $-    250
+  ALBUTEROL/IPRATROPIUM 90-18MCG  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  DARBEPOETIN ALFA 100 MCG/0.5ML  $-    250
+  PACLITAXEL 6MG/ML 16.7ML  $-    250
+  DALTEPARIN 2500IU/O.2ML  $-    250
+  SEVOFLURANE P.E.N. BOTTLE, 250  $-    250
+  TEMSIROLIMUS 25MG/ML KIT INJ  $-    250
+  PNEUMOCOCCAL VACCINE POLYVALEN  $-    250
+  LIDOCAINE 2%, 20ML VIAL  $-    250
+  HYDROXYZINE 50MG/ML, 1ML INJ  $-    250
+  OXALIPLATIN 50MG INJ.  $-    250
+  PLASMA PROTEIN FRACTION 5%, HU  $-    250
+  AMINO ACID 10% 500ML INJ  $-    250
+  ASPIRIN/DIPYRIDAMOL 25/200MG E  $-    250
+  AMYL NITRATE INH 0.3ML AMP, 12  $-    250
+  PACLITAXEL 6MG/ML, 16.7 ML VIA  $-    250
+  PROPRANOLOL 1MG/ML INJ  $-    250
+  MILRINONE 20MG/100ML PREMIX IN  $-    250
+  HYDROMORPHONE CPJ 2MG/ML, 1ML  $-    250
+  BOOSTRIX PFS 0.5ML  $-    250
+  MANNITOL 25% 50ML INJ  $-    250
+  PEMETREXED 100MG VIAL  $-    250
+  IMMUNE GLOBULIN I.V. 5GM (10%)  $-    250
+  SULFACETAMIDE 10% OPHTH SOLN  $-    250
+  CYCLOPENTOLATE 0.5% OPHTHALMIC  $-    250
+  STREPTOMYCIN 1GM INJ  $-    250
+  MORPHINE 30MG IMMEDIATE-RELEAS  $-    250
+  BUDESONIDE/FORMOTEROL 160MCG/S  $-    250
+  PEGINTERFERON REDIPEN 120MCG/0  $-    250
+  GEMCITABINE HCL 1GM/ML, 50ML  $-    250
+  ERYTHROMYCIN 0.5% OPHTHALMIC O  $-    250
+  FLUCONAZOLE LIQ 40MG/ML NF , 3  $-    250
+  METHYLPREDNISOLONE 80MG 1ML VI  $-    250
+  OXALIPLATIN 5MG/ML, 20ML VIAL  $-    250
+  CARBIDOPA/LEVODOPA 25MG-100MG  $-    250
+  FLUTICASONE 44MCG INHALER  $-    250
+  TROPICAMIDE 1% OPHTHALMIC SOLN  $-    250
+  MITOMYCIN 40MG/VIAL INJ  $-    250
+  PROCHLORPERAZINE 5MG/ML, 2ML V  $-    250
+  FENTANYL 50MCG/HOUR TRANSDERMA  $-    250
+  SODIUM CHLORIDE 5% OPHTHALMIC  $-    250
+  IMIPENEM/CILASTATIN 250MG ADD-  $-    250
+  MULTIVITAMIN PEDIATRIC SDV INJ  $-    250
+  EPIRUBICIN 2MG/ML, 25ML VIAL I  $-    250
+  FILGRASTIM 300MCG/ML, 1ML  $-    250
+  METHYLERGONOVINE 0.2MG/ML VIAL  $-    250
+  PROMETHAZINE/CODEINE 6.25MG-10  $-    250
+  MEPERIDINE 50MG/ML INJ, VI/AMP  $-    250
+  MORPHINE 30MG EXTENDED-RELEASE  $-    250
+  AZTREONAM 1GM VIAL  $-    250
+  CYCLOPENTOLATE 1% OPTH DROPS,  $-    250
+  DIPHENOXYLATE/ATROPINE 2.5MG-0  $-    250
+  DEGARELIX 80MG/VIAL INJ  $-    250
+  CARBIDOPA/LEVODOPA 25MG-250MG  $-    250
+  MORPHINE SULFATE 60MG SR, BULK  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  LEVOLEUCOVORIN 50MG/VIAL INJ  $-    250
+  DIMERCAPROL 100MG/ML INJ  $-    250
+  EPHEDRINE SULFATE 50 MG/ML INJ  $-    250
+  FENTANYL 50MCG/ML, 5ML VIAL  $-    250
+  MEGLUMINE IODIPAMIDE 20% INJ.  $-    250
+  CARBIDOPA/LEVODOPA 25/250  $-    250
+  THEOPHYLLINE 80MG/15ML ELIXER  $-    250
+  RANITIDINE 25MG/ML 6ML/VIAL IN  $-    250
+  CISPLATIN 1MG/ML, 100ML MDV  $-    250
+  PROVENTIL HFA 6.7GM 200DOSE  $-    250
+  TESTOSTERONE CYPIONATE 200MG/M  $-    250
+  HEPARIN LOCK  100U/ML, 1ML  $-    250
+  DEXAMETHASONE 10MG 1ML VIAL NF  $-    250
+  TRASTUZUMAB 440MG VIAL INJ  $-    250
+  TOTAL PARENTERAL NUTRITION 100  $-    250
+  SUMATRIPTAN SUCCINATE 6MG/0.5M  $-    250
+  PANCRELIPASE (10,000 UNITS LIP  $-    250
+  TETRACAINE PONTOCAINE 1% 20MG/  $-    250
+  DORZOLAMIDE 2% OPHTH SOL., 5ML  $-    250
+  AMINO ACID 8.5% W/O ELECTROLYT  $-    250
+  ALBUTEROL 0.083% NEBULIZER SOL  $-    250
+  OXALIPLATIN 50MG/VIL (5MG/ML)  $-    250
+  ATROPINE SULFATE 1% OPHTHALMIC  $-    250
+  DERMAGINATE 4X4 DER, 10/BX  $-    250
+  PILOCARPINE 1% OPHTHALMIC SOLN  $-    250
+  ERYTHROMYCIN 200MG/ 5ML SUSP  $-    250
+  DEFEROXAMINE 500MG/VIAL INJ  $-    250
+  WATER FOR IRRIGATION 1 LITER  $-    250
+  KETOROLAC 0.5% OPHTHALMIC SOLN  $-    250
+  FERROUS SULFATE 25MG/ML LIQ  $-    250
+  CYANOCOBALAMINE 1,000MCG/ML IN  $-    250
+  D5W/NACL 0.45%/POTASSIUM CL 20  $-    250
+  TRIPTORELIN PAMOATE 11.25MG KI  $-    250
+  PACLITAXEL 30MG/5ML INJ  $-    250
+  POTASSIUM ACETATE 19.6% (2MEQ/  $-    250
+  MULTIVITAMINS/FLUORIDE 0.25MG/  $-    250
+  LIDOCAINE 5%/DEXTROSE 7.5% SPI  $-    250
+  LOPINAVIR/RITONAVIR 200MG/50MG  $-    250
+  EMTRICITABINE/TENOFOVIR 200MG-  $-    250
+  DOPAMINE 400MG/10ML INJECTION  $-    250
+  PHENYLEPHRINE 2.5% OPHTHALMIC  $-    250
+  FERRIC SUBSULFATE SOLN  $-    250
+  FORMOTEROL FUM (FORADIL) 12MCG  $-    250
+  RISPERIDONE LA 25MG INJ.  $-    250
+  AMMONIA INHALANT AMPS  $-    250
+  METHYLCELLULOSE OPHTH SOL  $-    250
+  SODIUM NITROPRUSSIDE 50MG INJ  $-    250
+  GENTAMICIN 0.3% OPHTHALMIC SOL  $-    250
+  BELLADONNA/PHENOBARBITAL 0.129  $-    250
+  GLYCOPYRROLATE SDV 0.2MG/ML, 1  $-    250
+  SULFACETAMIDE/PREDNISOLONE 10%  $-    250
+  FLUOROURACIL 50MG/ML, 50ML VIA  $-    250
+  ISOMETHEPTENE/DICHLORALPHENAZO  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  CISPLATIN 1MG/ML 50ML VIAL INJ  $-    250
+  NALOXONE 0.02MG/ML INJ  $-    250
+  MORPHINE 15MG IMMEDIATE-RELEAS  $-    250
+  PYRIDOXINE 100MG/ML INJ  $-    250
+  OXACILLIN 2GM VIAL INJ  $-    250
+  MORPHINE 15MG EXTENDED-RELEASE  $-    250
+  LIDOCAINE JEL 2% 5ML URO-JET  $-    250
+  PILOCARPINE 2% OPHTHALMIC SOLN  $-    250
+  METHOTREXATE 25MG/ML 10ML/VIAL  $-    250
+  IMIPENEM/CILASTATIN 500MG/VIAL  $-    250
+  DOCETAXEL 20MG/VIAL INJ  $-    250
+  LEVOTHYROXINE 500 MCG INJ.  $-    250
+  COAGULATION FACTOR IX (HUMAN)  $-    250
+  TRIAMTERENE/HYDROCHLOROTHIAZID  $-    250
+  INTRASITE GEL 0.52oz.  $-    250
+  PROTAMINE SO4 10MG/ML, 5ML VIA  $-    250
+  SODIUM CHLORIDE 0.9% NEBULIZER  $-    250
+  CARBOPLATIN 150MG/VIAL INJ.  $-    250
+  CYTARABINE 500MG INJ  $-    250
+  LOVENOX ENOXAPARIN NA 80mg/0.8  $-    250
+  ondansetron  $-    250
+  HOMATROPINE 5% OPHTHALMIC SOLN  $-    250
+  CARBOPLATIN MDV 10MG/ML,5ML  $-    250
+  PHENIRAMINE 0.3%/NAPHAZOLINE 0  $-    250
+  DORZOLAMIDE 2% OPHTHALMIC SOLN  $-    250
+  HYDROCODONE/ACETAMINOPHEN 5MG-  $-    250
+  POLYVINYL ALCOHOL 1.4% OPHTHAL  $-    250
+  CALCITONIN SALMON 200IU/ML INJ  $-    250
+  GLYCERIN, USP  $-    250
+  ACETIC ACID 2% OTIC SOLN  $-    250
+  LIDOCAINE 2%, 100MG/5ML SYRING  $-    250
+  MITOMYCIN 20MG/VIAL INJ  $-    250
+  LIDOCAINE 2% W/EPI  20ML INJ.  $-    250
+  CARBIDOPA/LEVODOPA 10MG-100MG  $-    250
+  GEMCITABINE HCL 200MG/ML, 10ML  $-    250
+  ERYTHROMYCIN 0.5% OPHTHALMIC O  $-    250
+  MULTIVITAMIN PEDIATRIC  SDV IN  $-    250
+  IMMUNE GLOBULIN I.V. 10GM (10%  $-    250
+  DOCUSATE SOD 50MG/5ML,16OZ  $-    250
+  MINERAL OIL RECTAL ENEMA  $-    250
+  AMINOSALICYLIC ACID 4 GRAM  $-    250
+  ZIDOVUDINE 10MG/ML, 20ML SDV I  $-    250
+  PROCAINAMIDE 100MG/ML 10ML/VIA  $-    250
+  DALTEPARIN 5000IU/O.2ML  $-    250
+  CYCLOPENTOLATE 1% OPHTHALMIC S  $-    250
+  TOPOTECAN HCL 4MG PF SDV  $-    250
+  TUBERCULIN PURIFIED PROTEIN, 1  $-    250
+  OLANZAPINE 5MG RAPID-DISINTEGR  $-    250
+  BEVACIZUMAB 25MG/ML, 16ML VIAL  $-    250
+  LEVETIRACETAM 100MG/ML, 500ML  $-    250
+  TRACE ELEMENTS (MTE-4) 5ML/VIA  $-    250
+  CHLORPROMAZINE AMP 25MG 1ML  $-    250
+  MONONINE 915 UNITS VIAL  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  LIDOCAINE 2% VISCOUS SOLN  $-    250
+  INFLIXIMAB 100MG INJ  $-    250
+  CEFTRIAXONE 1GM/50ML DEXTROSE  $-    250
+  BENZOIN TINCTURE, COMPOUND  $-    250
+  TIMOLOL 0.5% OPHTHALMIC SOLN  $-    250
+  VINORELBINE 10MG/ML, 1ML VIAL  $-    250
+  POTASSIUM CHLORIDE ER 10MEQ TA  $-    250
+  MESNA 100MG/ML 10ML/VIAL INJ  $-    250
+  hydroxyzine  $-    250
+  FLUOROURACIL 50MG/ML, 10ML/VIA  $-    250
+  PODOPHYLLIN 25% SOL  $-    250
+  DULOXETINE HCL CYMBALTA 30MG T  $-    250
+  VITAMIN E SFTGEL 400IU, 300  $-    250
+  GRISEOFULVIN  125MG/5ML  $-    250
+  IOPAMIDOL 61% INJECTION  $-    250
+  DARBEPOETIN ALFA 40 MCG/0.4ML  $-    250
+  ANTIPYRINE/BENZOCAINE 5.4%-1.4  $-    250
+  FILGRASTIM 480MCG/1.6ML, 1.6ML  $-    250
+  MORPHINE SULFATE 10MG/ML 1ML V  $-    250
+  HEPATITIS B VACCINE 10MCG/0.5M  $-    250
+  PREDNISOLONE 1% OPHTHALMIC SOL  $-    250
+  FRAGMIN DALTEPARIN 25000IU/ML,  $-    250
+  OPTI-CHAMBER ADVANTAGE  $-    250
+  GEMCITABINE 1GM VIAL INJ  $-    250
+  BENDAMUSTINE HCL TREANDA 100MG  $-    250
+  SODIUM CHLORIDE 0.9% ADD-VANTA  $-    250
+  VINCRISTINE 2MG/2ML,VIAL  $-    250
+  IXABEPILONE 45MG KIT INJ  $-    250
+  SODIUM METABISULFITE  1LB  $-    250
+  SODIUM CHLORIDE 0.9% BACTERIOS  $-    250
+  PILOCARPINE 4% OPHTHALMIC SOLN  $-    250
+  VENTOLIN HFA 60 DOSE W/ COUNTE  $-    250
+  LIDOCAINE 2% JELLY, 30ML  $-    250
+  ACETYLCYSTEINE 20%  SOLUTION 3  $-    250
+  BUTALBITAL/ASPIRIN/CAFFEINE 50  $-    250
+  INFUVITE ADL INF 2VL SYS  $-    250
+  PNEUMOCOCCAL VACCINE INJ, 2.5M  $-    250
+  DOPAMINE 200MG/5ML  INJECTION  $-    250
+  NALBUPHINE 10MG/ML INJ  $-    250
+  ALBUTEROL 90MCG/ACTUATION INHA  $-    250
+  RITUXIMAB 10MG/ML, 10ML VIAL  $-    250
+  GENTEAL PM LUB EYE OINT,3.5G  $-    250
+  DEXTROSE 10% 1000ML INJ  $-    250
+  PHYSOSTIGMINE SALICYLATE 1MG/M  $-    250
+  GENTAMICIN 0.3% OPHTHALMIC OIN  $-    250
+  DEXTROSE 5% ADD-VANTAGE INJ 10  $-    250
+  CLOBETASOL PROPIONATE 0.05% TO  $-    250
+  OXALIPLATIN 100MG/VIL (5MG/ML)  $-    250
+  DANTROLENE 20MG/ML VIAL  $-    250
+  AMOXICILLIN/CLAVULANATE 250MG-  $-    250
+  LAMIVUDINE 150MG & ZIDOVUDINE  $-    250
+  MAGNESIUM CHLORIDE MDV 20% 50M  $-    250
+  BUPIVACAINE 0.75% W/ DEXTROSE,  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  IODIPAMIDE MEGLUMINE 52% INJ  $-    250
+  DEXTROSE SOL 50% 1000ML,HW  $-    250
+  FACTOR VII-A (RECOMBINANT) 5,0  $-    250
+  BERACTANT INTRATRACHEAL SUSP,8  $-    250
+  SODIUM CHLORIDE 0.9% NASAL SOL  $-    250
+  THERACYS BCG LIVE SDV  $-    250
+  DIAZEPAM 10MG/2ML INJ  $-    250
+  DECAVAC TETANUS & DIPTH TOXOID  $-    250
+  TETRACAINE 1% 2ML INJ, AKOR  $-    250
+  IPRATROPIUM BR 17MCG/ACTUATION  $-    250
+  DDAVP DESMOPRESSIN RHINAL TUBE  $-    250
+  HYALURONIDASE VITRASE OVINE US  $-    250
+  FULVESTRANT 50MG/ML 5ML SYRING  $-    250
+  FLUORESCEIN 2% OPHTHALMIC STRI  $-    250
+  CIPROFLOXACIN 0.3% OPHTHALMIC  $-    250
+  HEPARIN 1,000 UNITS/ML,  10ML  $-    250
+  FLUNISOLIDE 0.025% NASAL SOLN  $-    250
+  MYCOPHENOLATE MOFETIL 250MG CA  $-    250
+  CHLORHEXIDINE GLUCONATE 0.12%  $-    250
+  FUROSEMIDE 10MG/ML , 60ML LIQ  $-    250
+  TICARCILLIN/CLAVULANTE 3.1GM I  $-    250
+  HEPARIN NA 1000 UNITS/ML VIAL  $-    250
+  MICAFUNGIN SODIUM MYCAMINE 100  $-    250
+  FLUTICASONE 110MCG/ACTUATION I  $-    250
+  BELLADONNA/PHENOBARBITAL 7.5MG  $-    250
+  BETAMETHASONE DIPROPIONATE 0.0  $-    250
+  TOBRAMYCIN/DEXAMETHASONE 0.3%-  $-    250
+  LIDOCAINE 1% W/EPI , 20ML INJ  $-    250
+  PANTOPRAZOLE SOD DR 40MG UD  $-    250
+  DEXAMETHASONE 0.1% OPHTHALMIC  $-    250
+  PENTAMIDINE 300MG VIAL  $-    250
+  CEFTAZIDIME 6GM INJ  $-    250
+  RANITIDINE 50MG/0.45% NACL 50M  $-    250
+  METHOTREXATE 25MG/ML (2ML) PRE  $-    250
+  KOATE DVI (510U/VIAL)  $-    250
+  POTASSIUM CHLORIDE 10MEQ E/R T  $-    250
+  ACETAMINOPHEN WITH CODEINE 30M  $-    250
+  TOTAL PARENTERAL NUTRITION 250  $-    250
+  CARBOPROST TROMETHAMINE 250MCG  $-    250
+  DECITABINE 50MG VIAL  $-    250
+  METHOTREXATE 25MG/ML, 2ML VIAL  $-    250
+  ELSPAR ASPARAGINASE 10,000 UNI  $-    250
+  NONDC-PRESCRIPTIONS  $-    250
+  BECLOMETHASONE 80MCG INHALER  $-    250
+  SORBITOL 70% SOLN  $-    250
+  CYANOCOBALAMIN 1000MCG/ML INJ  $-    250
+  BUDESONIDE 0.5MG/2ML NEBULIZER  $-    250
+  TOBRAMYCIN 0.3% OPHTHALMIC SOL  $-    250
+  METHOTREXATE 25MG/ML (10ML) PR  $-    250
+  LIDOCAINE 2% PF (20MG/ML), 5ML  $-    250
+  POTASSIUM PHOSPHATE 4.4MEQ/ML  $-    250
+  DIATRIZOATE (MEGLUMINE & SODIU  $-    250
+  DOBUTAMINE 250MG/250ML INJ  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  IPRATROPIUM BROMIDE 0.02% NEBU  $-    250
+  TETRACAINE 0.5% OPHTHALMIC SOL  $-    250
+  MPB FEIBA ANTI-INHIBITOR COAGU  $-    250
+  CARBACHOL 0.01% INTRAOCULAR SO  $-    250
+  QUINIDINE GLUCONATE 324MG ER T  $-    250
+  PEG-INTRON REDIP 120MCG/0.5ML  $-    250
+  INDOMETHACIN INJ 1MG/AMP  $-    250
+  OLANZAPINE 10MG RAPID-DISINTEG  $-    250
+  IPRATROPIUM 0.5MG/ALBUTEROL 3M  $-    250
+  ISOFLURANE (ANESTHETIC) INHALA  $-    250
+  DIGOXIN IMMUNE FAB 40MG/ML INJ  $-    250
+  ORTHO EVRA 150MCG-20MCG/24 HOU  $-    250
+  ALBUTEROL 0.5% NEBULIZER SOLUT  $-    250
+  CYANIDE KIT  $-    250
+  NUVARING 0.12MG/0.015MG/24 HOU  $-    250
+  DOXOrubicin CONVENTIONAL 2MG/M  $-    250
+  VINCRISTINE 1MG/1ML INJ  $-    250
+  OLANZAPINE ZYPREXA IM SDV 10MG  $-    250
+  IXABEPILONE 15MG KIT INJ  $-    250
+  PREDNISOLONE 0.12% OPHTHALMIC  $-    250
+  BACITRACIN 500 UNITS/GM OPHTHA  $-    250
+  CETUXIMAB 2MG/ML, 50ML VIAL  $-    250
+  EPOETIN  10,000 UNITS/ML, 2 ML  $-    250
+  MEPERIDINE 100MG/ML VIAL  $-    250
+  MULTI-AD FLUID TRANSFER SET  $-    250
+  DOCETAXEL 80MG/VIAL INJ  $-    250
+  PEGINTERFERON 120MCG/0.5ML KIT  $-    250
+  NAPHAZOLINE/ANTAZOLINE 0.05%-0  $-    250
+  MIDAZOLAM 1MG/ML 5ML/VIAL INJ  $-    250
+  DARBEPOETIN ALFA 25 MCG/0.42ML  $-    250
+  DARBEPOETIN ALFA 60MCG/0.3ML P  $-    250
+  ALPROSTADIL (PGE-1) 500MCG/ML  $-    250
+  TETANUS TOXOID ADULT 0.5ML VL  $-    250
+  CHORIONIC GONADOTROPIN 10,000  $-    250
+  EPOETIN ALFA 10,000 UNITS/ML,  $-    250
+  MORPHINE 1MG/ML 10ML/AMP INJ  $-    250
+  PHENOBARBITAL 30MG/7.5ML ELIXI  $-    250
+  PHENYLEPHRINE 1% OPHTHALMIC SO  $-    250
+  EPINEPHRINE 1:1,000 TUBEX  $-    250
+  NEOSTIGMINE 1:1000 (1MG/ML), 1  $-    250
+  BUPIVACAINE 0.5% W/EPI,MPF 30M  $-    250
+  CHLORPROMAZINE 25MG/ML INJ  $-    250
+  BEVACIZUMAB 25MG/ML, 4ML VIAL  $-    250
+  LIDOCAINE 1% MDV 10ML  $-    250
+  PAMIDRONATE 90MG INJ  $-    250
+  AMINO ACIDS/DEXTROSE 4.25%-10%  $-    250
+  SODIUM PHOSPHATE 3MMOL/ML 15ML  $-    250
+  ESTROGENS, CONJUGATED 0.625MG  $-    250
+  DOBUTAMINE  12.5MG/ML, 20ML IN  $-    250
+  DALTEPARIN 25,000 UNITS/ML INJ  $-    250
+  LIDOCAINE XYLOCAINE MDV 2% 10M  $-    250
+  IRINOTECAN HCL 20MG/ML, 5ML VI  $-    250
+  DILTIAZEM 180MG CD  $-    250
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  LANSOPRAZOLE 30 MG INJ. SDV  $-    250
+  DILTIAZEM SDV 5MG/ML 5ML  $-    250
+  CYCLOPENTOLATE 1% OPH SOL 15ML  $-    250
+  BISMUTH SUBSALICYLATE 262MG CH  $-    250
+  VERAPAMIL 2.5MG/ML, 2ML SDV IN  $-    250
+  NOREPINEPHRINE 1MG/ML ,4ML VIA  $-    250
+  POTASSIUM CL 10MEQ IN 100ML BA  $-    250
+  MULTI TRACE 5 SDV 1ML  $-    250
+  ERYTHROMYCIN 500MG VIAL  $-    250
+  RACEPINEPHRINE INH. 2.25%, 0.5  $-    250
+  GUIAFENESIN 100MG/CODEINE 10MG  $-    250
+  EDROPHONIUM 10MG/ML, 15ML MDV  $-    250
+  CALCIUM GLUCONATE SDV 10% 50ML  $-    250
+  MILRINONE 1MG/ML, 20 ML VIAL  $-    250
+  LACTATED RINGERS 1000ML INJ  $-    250
+  WATER FOR INJ, B-STATIC  30ML  $-    250
+  WATER FOR INJ., STERILE  500ML  $-    250
+  FAT EMULSION 20% 500ML  $-    250
+  NOVO-SEVEN RT 5MG VIAL  $-    250
+  FAT EMULSION 20% 250ML BAG  $-    250
+  TEST 25MG/ML 4ML VIAL INJ  $-    250
+  CYCLOPENTOLATE 1% U/U, 2ML  $-    250
+  DIVALPROEX 250MG  $-    250
+  FLUMAZENIL 0.1MG/ML, 10ML  $-    250
+  WATER FOR INJ, STERILE  1000ML  $-    250
+  AMOXICILLIN 500MG W/CLAV 125MG  $-    250
+  IMIPENEM-CILASTATIN 500MG INJE  $-    250
+  MYDFRIN 2.5% OPTH DROPS, 5ML  $-    250
+  MINERAL OIL HEAVY, 480ML  $-    250
+  RISPERDAL RISPERDONE 2MG, U/D  $-    250
+  OXYCODONE 40MG EXTENDED-RELEAS  $-    250
+  PANCURONIUM 1MG/ML , 10ML INJ  $-    250
+Q9966  LOCM 200-299MG/ML IODINE 1ML  $-    255
+Q9967  ISOVUE 300-150 ML  $149.00  255
+Q9957  INJ PERFLUTREN LIP MICROS 1ML  $-    255
+Q9965  LOCM 100-199MG/ML IODINE 1ML  $-    255
+Q9967  ISOVUE 370 76% 200ML BTL  $139.00  255
+Q9955  INJ PERFLEXANE LIP MICROS 1ML  $-    255
+A9576  INJ PROHANCE MULTIPACK PER 1 ML  $194.00  255
+Q9967  ISOVUE 370 76% 50ML VIAL  $39.00  255
+Q9950  INJ SULF HEXA LIPID MICROSPH  $-    255
+Q9956  INJ OCTAFLUOROPROPANE MIC 1ML  $-    255
+  POTASSIUM CL 20MEQ/0.9% SODIUM  $-    258
+  DEXTROSE 10% 500ML INJ  $-    258
+  DEXTROSE 5%/SODIUM CHLORIDE 0.  $-    258
+J7070  DEXTROSE 5% 1000ML INJ  $-    258
+J7050  SODIUM CHLORIDE 0.9% 250ML INJ  $-    258
+J7121  DEXTROSE 5% IN LACTATED RINGERS  $-    258
+J7060  DEXTROSE 5% 500ML BAG INJ  $-    258
+J7030  SODIUM CHLORIDE 0.9% 1000ML IN  $-    258
+  SODIUM CHLORIDE 0.9% 50ML INJ  $-    258
+  MANNITOL 20% INJ 500ML  $-    258
+J7120  RINGERS LACTATE INFUSION TO 1000 CC  $-    258
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SODIUM CHLORIDE 0.9% 100ML INJ  $-    258
+J7042  DEXTROSE 5%/SODIUM CHLORIDE 0.  $-    258
+  DEXTROSE 5%/SODIUM CHLORIDE 0.  $-    258
+J7060  DEXTROSE 5% 50ML INJ  $-    258
+J3490  SODIUM CHLORIDE 0.45% 500ML IN  $-    258
+  DEXTROSE 50% 500ML  $-    258
+  DEXTROSE 5% /SODIUM CHLORIDE 0  $-    258
+J7040  SODIUM CHLORIDE 0.9% 500ML INJ  $-    258
+  BELT PELVIC TRACTION 26X30  $75.00  270
+  SUTURE PROLENE 0 CT-1 36/BX  $-    270
+  INCENTIVE SPIROMETER  $58.00  270
+  COBAN 2"  $17.00  270
+  CATHETER URETHRAL 8FR  $10.00  270
+  VENOUS PRESSURE  $51.00  270
+  IRRIGATION SET Y TYPE TUR/  $-    270
+  ENDOTRACH TUBE 9.5 CUFF  $-    270
+  TROCAR CATH 20FR 10/BX  $-    270
+  TROCAR 10MM  $569.00  270
+  BLADE,SZ 11 STAINLESS SURGICAL  $-    270
+  BANDAGE PLASTER PARIS 2"  $11.00  270
+  CATHETER FOLEY 26FR 5CC  $20.00  270
+  BANDAGE WEBRIL 4"  $6.00  270
+  SYRINGE SLIP TIP 20CC  $10.00  270
+  OXYGEN/HR-12 LITER  $10.00  270
+  NEEDLE EAR SUCTION  $70.00  270
+  TROCAR CATHETER  $24.00  270
+  CERVICAL COLLAR SMALL  $19.00  270
+  TUBE SALEM SUMP W/ SENT 12FR  $22.00  270
+  OXY TANK REFILL /22 CU FT  $35.00  270
+  TUBING PENROSE 1/2"X18"  $8.00  270
+  MASK AEROSOL-PEDS  $11.00  270
+  HUMIDIFICATION CHAMBER II AUTO  $-    270
+  CASTING,4"X4YD FIBERGLASS  $-    270
+  MENISCUS MENDER II #10714  $107.00  270
+  LUNG VOLUMES  $44.00  270
+  SET ADMIN VENTED PRIM 60DR  $29.00  270
+  DISP. NDL 22Gx1-1/4",10BX/CS  $-    270
+  SPLINT,1/2X9 ALUMINUM FOAM  $-    270
+  CATHETER URETHRAL 10FR  $10.00  270
+  MICROBORE 60" EXT SET  $14.00  270
+  SPANDAGE ALL SIZES  $5.00  270
+  TUBE STOMACH 18FRX50"  $9.00  270
+  BANDAGE WEBRIL 2"  $7.00  270
+  PACK NASAL RHINO 7.5CM A-P BIL #752  $150.00  270
+  CATHETER FOLEY 30FR 35CC  $23.00  270
+  TROCAR,VERSAPORT V2 W/FIXATION  $-    270
+  NEONATAL PERCUSSOR 12/CS  $-    270
+  NEEDLE,18Gx1-1/2 FILTER  $-    270
+  SUTURE PROLENE 3-0 RB-1 36/BX  $-    270
+  TUBE ENDOTRACH W/ HOLDER 3.0MM  $41.00  270
+  SUSPENSORY SCROTAL SUPPORT SML  $41.00  270
+  READI-CAT 2 BARIUM SULFATE  $-    270
+  SPONGE RHINO ROCHET MED  $60.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  INTUBATION SET JACKSON  $-    270
+  SUTURE PLAIN 0 54" STD  $17.00  270
+  TRAY OB PRECIPITATE  $61.00  270
+  TUBE FEEDING 8FRX42"  $9.00  270
+  KIT CHOLECYSTECTOMY LK001  $1,080.00  270
+  DRESSING ADAPTIC  $10.00  270
+  STRAP CLAVICLE-MEDIUM  $75.00  270
+  K MOD HEAT THERAPY PUMP  $7.00  270
+  MONOSOF 2-0,30",C17 CUTTING,  $-    270
+  TUBE TRACH WITH VALVE AND CANNULA  $1,061.00  270
+  RESUSCITATOR-AMBU SET DISP-ADULT  $152.00  270
+A4565  SLING,SMALL PERSONAL ARM  $19.00  270
+  BELT RIBS 30"X36" FEMALE  $55.00  270
+  SOFSILK 3-0,18",C14 CUTTING,  $-    270
+  TUBE ENDOTRACH W/CUFF 8.5M  $27.00  270
+  CATHETER HYSTERO SBH 6.8  $37.00  270
+  TRAY MINOR SET  $185.00  270
+  ENDOTRACH TUBE 6.0 CUFF  $-    270
+  TRAY STEINMANN PIN  $76.00  270
+  PIN RUSH  $56.00  270
+  FULL FACE MASK  $219.00  270
+  BLADE,SZ 10 SURGICAL 100/BX  $-    270
+  NEEDLE INFUS INTRAOSSEOUS  $130.00  270
+  CATHETER SUCTION 5/6FR  $9.00  270
+  KIT CATHETER INTRODUCER  $321.00  270
+  CATHETER FOLEY 8FR 3CC  $33.00  270
+  ENDOTRACH TUBE 8.5 CUFF  $-    270
+  TRAY TROCATH-ADULT  $53.00  270
+  CATHETER FOLEY 26FR 30CC  $23.00  270
+A4414  STOMAHESIVE WAFER W/FLEXI.  $-    270
+  NDL,25Gx3/4 BLOOD COLLECTION  $-    270
+  BANDAGE PLASTER PARIS 5"  $39.00  270
+  NUGAUZE PLAIN 2"  $39.00  270
+  TUBE TRACHEOSTOMY 26FR SZ-4  $482.00  270
+  SPLINT REV FING KNUCK BEND  $20.00  270
+  SLIPPER FOAM ADULT MED  $9.00  270
+  PACK VAGINAL FURACIN  $21.00  270
+A6457  BANDAGE,TUBIGRIP SZ-B ELAS-  $-    270
+  CATHETER FOLEY 22FR 5CC  $27.00  270
+  CATHETER MALECOT  $25.00  270
+  HEEL TIP WALKING  $6.00  270
+  BONE CEMENT HIP  $308.00  270
+  MASK AEROSOL-ADULT  $16.00  270
+  CUFF WRIST RESTRAINT  $175.00  270
+  CLOSED INJECTATE DELIVERY  $-    270
+  SILK BLK BR 30" 2-0  $12.00  270
+  LEAD PACING  $882.00  270
+  IMMOBILIZER,X-LG SHOULDER 1/EA  $-    270
+  DISP. NDL 21Gx1",10BX/CS  $-    270
+  ENDOCLIP II 10M 6/CS  $-    270
+  TUBE,14FR VENTROL LEVIN 50/CS  $-    270
+  PEEP VALVE ADJUSTABLE  $29.00  270
+  TUBE STOMACH 14FR  $9.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  PAD DUO THERM HEAT DISP  $41.00  270
+  TRAY NEO V-CATH SINGLE-LUMEN 2.0FR  $532.00  270
+  DIALYZER DIACAPS LOPS15 20/CS  $-    270
+  GAUZE STRETCH 6"  $7.00  270
+  TROCAR REDUCER 5MM  $39.00  270
+  SODIUM CL IRRIG 3000CC BAG  $30.00  270
+  LUMBO SACRO CORSETT  $268.00  270
+  GRAFT DEBAK BIF 19X9.5MM  $381.00  270
+  GAUZE STRETCH 2"  $7.00  270
+  DYNAFLEX MULTILAYER COMPRESS.  $-    270
+  GAUZE PETROLATUM 1/2"X72"  $13.00  270
+  INSYTE CATH. 24Gx3/4"  $-    270
+  SUTURE BOOTIES  $11.00  270
+  TUBE TRACHEOSTOMY 39FR SZ-10  $256.00  270
+  BELT RIBS 42"X48" MEN  $76.00  270
+  NEEDLE A-V FISTULA  $9.00  270
+  ACO-P ANTI COAG SOLUTION  $55.00  270
+  PENROSE DRAIN,SZ 18X3/4 10/BX  $-    270
+  SUTURE VICRYL 2-0 12/BX  $-    270
+  HUMIDIFIER BUBBLE  50/CS  $-    270
+  TUBE ENDOTRACH W/ HOLDER 2.0MM  $19.00  270
+  ETHILON BLK MONO 18" 3-0  $41.00  270
+A6449  BANDAGE,4" ELASTIC 10BX 5BX/CS  $-    270
+  POLYSORB 2-0,60",LIGATING REEL  $-    270
+  COLOSTOMY BAG-ADULT  $20.00  270
+  CATHETER SUCTION 14FR 22"  $8.00  270
+  BANDAGE WEBRIL 6"  $11.00  270
+  E4546DK 200ML QUICK-FIT TRIPAK  $-    270
+  MONOSOF 3-0,30",C13 CUTTING,  $-    270
+  PACK ARTHROSCOPY  $128.00  270
+  IRRIGATION SPIKE, VENTED  $40.00  270
+  SPLINT,ACROMIOCLAVICULAR 1/EA  $-    270
+  IV EXTENSION  $8.00  270
+  SPLINT,4X15 ONE-STEP SCOTCH-  $-    270
+  TUBE CONICAL GRADUATED 50ML  $9.00  270
+  TUBE,YANKAUER SUCTION HANDLE  $-    270
+  TUBE ENDOTRACH W/ CUFF 9MM  $25.00  270
+  HAND EXERCISER FOAM  $11.00  270
+  SILASTIC SPG-1/4 BLOCK  $29.00  270
+  POUCHES,3X8 TOWER DUAL PEEL  $-    270
+  NEBULIZER REFILL  $17.00  270
+  NEEDLE ARGYLE 3/16  $26.00  270
+  SPLINT ONE-STEP 5"X30"  $116.00  270
+  TRAY W/ BETADINE SKIN PREP  $23.00  270
+  BAIR HUGGER BLANKET UPPERBODY  $-    270
+  PACEMAKER LEAD INTRO TEMP  $53.00  270
+  DRAINABLE POUCH 1-1/4  $-    270
+  CRUTCH CUSHION  $16.00  270
+  REGULATOR,LARGE 2-15 LP  $-    270
+  PACK CYSTOSCOPY  $23.00  270
+  SET EXTENSION SECUR-LOK MIC  $70.00  270
+  CATH,3.5FR UMB VESSEL 10/BX  $-    270
+  TUBING PENROSE 5/8"X18"  $11.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  MONOSOF 3-0,30",C17 CUTTING,  $-    270
+  IV EXTENSION W/ LUER LOCK PEDS  $9.00  270
+  SET REPL PERCUT 8.3FR  $86.00  270
+  CATHETER BARTHOLIN GLAND 10/12FR  $100.00  270
+  MONOSOF 1,60",GS26 TAPER,  $-    270
+  POUCHES,7.5x13 DUALPEEL  $-    270
+  DUODERM DRESSING 2.5"X2.5"  $30.00  270
+  BANDAGE CASTING TAPE 4"X 4 YD  $34.00  270
+  SPLINT ONE-STEP 3"X12"  $54.00  270
+A4414  STOMAHESIVE 1-3/4(45MM)  $-    270
+  COLOSTOMY FLANGE-PEDS  $30.00  270
+  Disposable Oximeter Probe  $-    270
+  BANDAGE WEBRIL 3"  $8.00  270
+  CATHETER SILASTIC  $54.00  270
+  MONITORING KIT PRESSURE INTRA-  $-    270
+A6456  BANDAGE,3" GELOCAST 12BX/CS  $-    270
+  SET IV-PEDS  $11.00  270
+  OXYGEN/HR-14 LITER  $11.00  270
+A4565  SLING,X-SMALL PERSONAL ARM  $19.00  270
+  TUBE,3.0MM UNCUFF M/E TRACHEAL  $-    270
+  DISP. NDL 22Gx1-1/2",10BX/CS  $-    270
+  NUGAUZE PLAIN 1/4"  $27.00  270
+  TUBE LUKENS 14FR  $11.00  270
+  DIALYZER HIPS20 20/CS  $-    270
+A6448  BANDAGE,2" ELASTOPLAST 36BX/CS  $17.00  270
+  DISP. NDL 26Gx1/2",10BX/CS  $-    270
+  TUBE,28FR RECTAL 50/BX  $-    270
+A4657  SYRINGE W/WO NDL  $84.00  270
+  TUBE ENDOTRACH W/CUFF 10MM  $25.00  270
+  CERVICAL COLLAR LARGE  $19.00  270
+  CATH,14FR FOLEY 5CC 2WAY  $-    270
+  TUBING PENROSE 5/16"X18"  $9.00  270
+  ENDOTRACH TUBE 5.0 CUFF  $-    270
+  TRAY EAR IRRIGATION  $12.00  270
+  LIMB HOLDER-FOAM CUFF /PR  $26.00  270
+  MECONIUM ASPIRATOR  $33.00  270
+  TUBE,3/8 I.D. PENROSE DRAIN  $-    270
+  AIRWAY,ADULT SMALL ORAL 80MM  $-    270
+  NEPHRO PERCUTANEOUS 8.3FR  $169.00  270
+  CATHETER FOLEY 16FR 5CC  $22.00  270
+  OXYGEN, LARGE  $150.00  270
+A4320  IRRIGATION TRAY PISTON SYR  $-    270
+  BLADE MICRO SUPER SHARP  $11.00  270
+  Venti-Mask  $-    270
+  OXYGEN/HR-5 LITER  $10.00  270
+  EXTERNAL CSF DRAINAGE SYSTEM  $654.00  270
+  TUBE ORAL SUCTION ORAVAC  $9.00  270
+  ILLIOSTOMY DRAINABLE POUCH  $-    270
+  SPONGE RHINO ROCKET LGE  $70.00  270
+  KIT CHOLECYSTECTOMY LK007  $1,080.00  270
+  SYSTEM AEROSOL DRAINAGE  $-    270
+A6457  BANDAGE,TUBIGRIP SZ-G ELAS-  $-    270
+  EXER-TUBING (PER 1 FT)  $6.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  NUGAUZE PLAIN 1/2"  $30.00  270
+  PAD DEFIBRILLATOR  $34.00  270
+  BELT RIBS 42"X48" FEMALE  $48.00  270
+  HANDHELD NEBULIZER KIT  $11.00  270
+  SUPPORT WAIST/VEST/CHEST  $99.00  270
+  NIPPLES, SINGLE HOLE 240/CS  $-    270
+  TAPE DRESS MICROPORE 1/2X1  $8.00  270
+  DISP. NDL 21Gx1-1/2",10BX/CS  $-    270
+  TUBE ENDOTRACH W/CUFF 6.5M  $24.00  270
+  MOTOR PUMP ALTERNATOR  $482.00  270
+  CATH,8FR DELEE SUCT. W/MUCUS  $-    270
+  LESSONS RT BRAIN-READ/WRT  $33.00  270
+  NASAL RAE 4.5 (UNCUFFED)  $-    270
+  INFANT BREATHING CIRCUIT  $287.00  270
+  LARYNGEAL MASK AIRWAY S-5  $225.00  270
+  TRAY MYELOGRAM  $92.00  270
+  SPLINT,L&L LARGE ANKLE DELUXE  $-    270
+  SPLINT,RIGHT/MED WRIST/FOREARM  $-    270
+  DRAIN BAG F/APD 15LITER  $-    270
+  SUTURE TACIT QUICK ANCHOR  $905.00  270
+  TUBE RECTAL  $9.00  270
+  ARMBOARD W/ COVER 5"  $10.00  270
+  SHUNT HYDROCEPHALUS  $833.00  270
+  DISP. NDL 21Gx1-1/4",10BX/CS  $-    270
+  LEAD INTRO SUBCLAVIAN 11FR  $520.00  270
+  CATHETER FOLEY 18FR 30CC  $30.00  270
+  KIT,MONITORING W/DOME SINGLE  $-    270
+  INSYTE CATH. 22Gx1"  $-    270
+  SB123 CONCENTRATE K0 CA 2.5  $-    270
+  TUBE ENDOTRACH W/ CUFF 8MM  $24.00  270
+  TRAY BURN DRESSING  $25.00  270
+  ETHILON BLK MONO 30" 3-0  $22.00  270
+  MECONIUM ASPIRATOR 40/CS  $-    270
+  CENTRAL VENOUS ACCESS KIT  $28.00  270
+A4367  OSTOMY BELT 29-49" LARGE 10/BX  $-    270
+  DISPOSABLE TRANSDUCER KIT  $-    270
+  HOLDER,PERSONAL LIMB 16/BX  $-    270
+  SET SUCTION YANKAUER  $20.00  270
+  NEEDLE BIOPSY  $27.00  270
+  TROCAR CATH 8FR 10/BX  $-    270
+  AIRWAY,ADULT LARGE ORAL 100MM  $-    270
+  HEMO EXIT SITE CHARGE  $205.00  270
+  TRAY TRACHEOTOMY  $38.00  270
+  COBAN 1"  $12.00  270
+  DRESSING TRANSP 2X3  $6.00  270
+  CATHETER URETHRAL 18FR  $13.00  270
+  TRAY I&D  $22.00  270
+  SET TRACHEA CARE  $17.00  270
+  PADDING,3X4YD SYNTHETIC CAST  $-    270
+  NEEDLE,15GX1 FISTULA 50/BX  $-    270
+  IV PUMP SET (TUBING)  $29.00  270
+  SET UROGATE  $14.00  270
+  PAD EYE DRESSING  $7.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  DISP. NDL 22Gx1",10BX/CS  $-    270
+  SET UNDERWATER DRAIN  $65.00  270
+  SUCTION CANNISTER 2000CC  $25.00  270
+  SUTURE STANDARD  $20.00  270
+  TUBE,14FR STOMACH 50/CS  $-    270
+  TUBING PENROSE 7/8"X18"  $9.00  270
+A4371  STOMAHESIVE POWDER 1OZ  $-    270
+  TUBE,12FRX43 FEEDING 10/BX  $-    270
+  COLOSTOMY CLAMP-ADULT  $19.00  270
+  ARMBOARD 7" CHILD  $12.00  270
+  PACKING NASAL  $10.00  270
+  RADIAL ARTERY CATH KIT 50S  $-    270
+  NDL,PRO BLOC II,INSULATED 80MM  $-    270
+  VEST CRISS-CROSS RESTRAINT XLG  $109.00  270
+  STOCKING,LARGE ELASTIC 12PR/CS  $-    270
+  LIGACLIP LT300 MED/LGE TITANIUM  $54.00  270
+  INFUSION 19GAx7/8 SET  $-    270
+  CONCHA PAK  $108.00  270
+  THERAPLAST  CENTRAL SUPPLY ROOM  $14.00  270
+  OXYGEN/HR VENTILATOR  $31.00  270
+  TRAY EPIDURAL ANESTHESIA  $52.00  270
+  BLADE,SZ 21 SURGICAL 100/BX  $-    270
+  GAUZE TUBEGAUZE W/ APPL #4  $240.00  270
+  CATHETER IUP MONITORING  $218.00  270
+  SPLINT,5X30 ONE-STEP SCOTCH-  $-    270
+  SYRINGE IRRIG C/TIP 50CC  $8.00  270
+  HUMID-VENT-1  $80.00  270
+  TRAY, PED/INFANT LUM/PUNCTURE  $-    270
+  BANDAGE CASTING TAPE 3"X 4 YD  $34.00  270
+  DISP. NDL 23Gx1",10BX/CS  $-    270
+  CATHETER URETHRAL 16FR  $13.00  270
+A6457  BANDAGE,TUBIGRIP SZ-A ELAS-  $-    270
+  AIRWAY 60MM-PEDS  $10.00  270
+  TUBE NASOGAST W/ SENT 18FR  $21.00  270
+  ARMBOARD W/ COVER 2.5"  $10.00  270
+  CERVICAL COLLAR MEDIUM  $19.00  270
+  AIRWAY,60MM NS CHILD ORAL  $-    270
+A4413  DRAINABLE POUCH W/FILTER 44MM  $-    270
+  DRESSING TRANSP 4X5  $8.00  270
+  KIT CATHETER CARE  $6.00  270
+  PACK,LAPAROTOMY 6PK/CS  $-    270
+  P.E. TUBE  $54.00  270
+  HOLLOW FIBER DIALYZER  $254.00  270
+  TUBE,4.0MM ORAL RAE TRACHEAL  $-    270
+  HOPE ADULT NEBULIZER WITH  $-    270
+  SEC. SET 20DRP VENT/UNVENT  $-    270
+  CATHETER THORACIC 24FR  $29.00  270
+  TUBE ENDOTRACH W/OCUFF 3MM  $16.00  270
+  CIRCUIT VENTILATOR-ADULT  $58.00  270
+  TOWER DUAL PEEL TUBING 6IN  $-    270
+  SUTURE SUTUPAK 6-12X18"  $15.00  270
+  HEMO EMERGENGY CARE  $80.00  270
+  NEBULIZER W/TEE ADAPTER 50/CS  $-    270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SUTURE VICRYL 1 CT-1 36/BX  $-    270
+  SKIN STAPLES 4BX/CS  $-    270
+A4413  DRAINABLE POUCH W/FILTER 70MM  $-    270
+  TRAY LUMBAR PUNCTURE-ADULT  $48.00  270
+  RESUSCITATOR-AMBU SET DISP-PEDS  $148.00  270
+  AIRWAY,TOMAC SINGLE USE  $-    270
+  GAUZE STRETCH 4"  $8.00  270
+  SPLINT,3X12 ONE-STEP SCOTCH-  $-    270
+  SET TUR SINGLE  $43.00  270
+  ADAPTER MALE DBL LL CLEAR CBP  $25.00  270
+  TUBE,4.5MM ORAL RAE TRACHEAL  $-    270
+  SB111 CONCENTRATE K2 CA3  $-    270
+  CRUTCH,5'10"-6'6" LARGE ADULT  $-    270
+A6453  BANDAGE, ELASTOPLAST 1X5YD  $-    270
+  PRESSURE MONITOR  $205.00  270
+  I.M.V. SYSTEM COMPLETE 15/CS  $-    270
+  ARMBOARD W/ COVER 18"  $10.00  270
+  SCALPEL BLADE #10 W/ HANDLE  $10.00  270
+  BANDAGE ACE 3"  $13.00  270
+  CATHETER SUCTION 18FR 22"  $7.00  270
+  GAUZE DRESSING 2X2  $7.00  270
+  BLADE SURGICAL #10,11,15  $6.00  270
+  HANDLE, YANKAUER SUCTION  $-    270
+  TRAY THORACOTOMY  $38.00  270
+  NEEDLE,21Gx1 MULTISAMPLE  $-    270
+  HEMOVAC 400ML D.D. 1/4" 19F  $212.00  270
+  BELT RIBS 30"X36" MEN  $54.00  270
+  SPONGE,12-7MM GELFOAM STERILE  $-    270
+  GAUZE TUBEGAUZE W/ APPL #1  $15.00  270
+  AEROCHAMBER W/MASK PEDIATRIC  $-    270
+  TUBE,6.0MM ORAL RAE TRACHEAL  $-    270
+  CRUTCH,3'5"-4' CHILD 10PR/CS  $-    270
+  SPLINT FINGER WIRE FOAM  $35.00  270
+  BUTTERFLY 23GAX3/4"  $9.00  270
+  SURGICAL SPEARS-WECK CEL  $5.00  270
+  TUBE ENDOTRACH W/ CUFF 4MM  $31.00  270
+  SET ENTERAL PUMP W/ BAG 1000CC  $29.00  270
+  PACK NASAL RHINO 7.5CM A-P BIL #755  $475.00  270
+  PIN HOLDER BOHLER  $96.00  270
+  PEDS INTUBATION KIT 3.5  $32.00  270
+A4615  NASAL CANNULA ADULT W/TUBING  $14.00  270
+  CRUTCH TIP  $13.00  270
+  PACK ORTHO  $63.00  270
+  MASK BILIRUBIN  $27.00  270
+  RESUSCITATOR MANUAL DISP  $15.00  270
+  CANNISTER SUCTION 1500CC  $20.00  270
+  SUTURE CHROMIC 1 CTX 36/BX  $-    270
+  TUBE-T CATTELL 12FR  $100.00  270
+  THERABAND (PER 1 FT)  $6.00  270
+  MICRODON  $54.00  270
+  NEEDLE SPINAL 18GAX5.0"  $66.00  270
+  TRAY CUTDOWN  $25.00  270
+  TUBE SALEM SUMP W/ SENT 10FR  $22.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SB111CENTRISOLCA-3.0K20 4GA/CS  $-    270
+  CASTING,3"X4YD FIBERGLASS  $-    270
+  TUBE ENDOTRACH W/ CUFF 6MM  $21.00  270
+  CANNULA NASAL O2 7FT-INFANT  $16.00  270
+  TROCAR CATH 12FR 10/BX  $-    270
+  SET SCALP VEIN  $8.00  270
+  SYRINGE BULB  $17.00  270
+  PACK,CESAREAN BIRTH  4PK/CS  $-    270
+  TROCAR CATH 16FR 10/BX  $-    270
+  LIGACLIP TC200 MED TITANIUM  $31.00  270
+  TRAY IRRIGATION  $15.00  270
+  SYRINGE CATHETER TIP 60CC DISP  $9.00  270
+  TUBE,16FR VENTROL LEVIN 50/CS  $-    270
+  SPLINT FINGER ALUM 1/2"X9"  $15.00  270
+  PLASTIBELL  $6.00  270
+  SET ARTERIAL  $19.00  270
+  P.E. BOBBIN  $67.00  270
+A4657  SYRINGE W/WO NEEDLE  $-    270
+  DISPOSIBLE NEEDLE 25GX5/8  $-    270
+  BLADE SCALPEL #15  $6.00  270
+  SPLINT,SZ 4 PLASTIC FINGER  $-    270
+  STOPCOCK 4-WAY W/MALE LUER  $-    270
+  SPLINT,LFTHAND/LARGE COLLES  $-    270
+  SET HALF Y MEDSYSTEM III  $39.00  270
+  PEDS INTUBATION KIT 3.0  $32.00  270
+  TUBE ENDOTRACH W/CUFF 5.5M  $24.00  270
+  SPLINT,1X7 SML THUMB FINGER  $-    270
+  SET METRI BURRETRO  $36.00  270
+  BANDAGE ACE 6"  $19.00  270
+  TRAY PARACENTESIS  $38.00  270
+  AIRWAY,26FR NASOPHARYNGEAL  $-    270
+  TRACTION STRIP (SKIN TRAC) LGE  $142.00  270
+  LEAD INTRO SUBCLAVIAN 10FR  $520.00  270
+  FEMALE CATHETER KIT  $44.00  270
+  NEURO PATTIES 3/4X3/4  $19.00  270
+  VEST CRISS-CROSS RESTRAINT LGE  $109.00  270
+  MASK OXYGEN-INFANT  $27.00  270
+  PEDIATRIC BREATHING CIRCUIT  $-    270
+  SUTURE CHROMIC 2-0 CT-1 36/BX  $-    270
+A6449  STA-TITE 3X5 ELASTIC BANDAGE  $-    270
+  TUBE ENDOTRACHEAL HOLDER 10/BX  $-    270
+  SUTURE VICRLY 4-0 36/BX  $-    270
+  OXYGEN, SMALL  $55.00  270
+  VELCRO (PER 6")  $6.00  270
+  TRAY SKIN PREP GEL PVP CBP  $25.00  270
+  SYRINGE LUER LOCK TIP 60CC  $7.00  270
+  SUTURE MINI QUICK ANCHOR  $880.00  270
+99070  SPECIAL SUPPLIES PHYS/QHP  $-    270
+  DRESSING TEGADERM 8INX12IN  $28.00  270
+  HEAD-HALTER W/O BAR-YOUTH  $97.00  270
+  SPLINT FINGER SPRING COIL  $35.00  270
+  TRAY VENISECTION  $38.00  270
+  PACK PERI/GYN  $44.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SET IV-ADULT  $12.00  270
+  ETHILON BLK MONO 18" 2-0  $23.00  270
+  MOUTHPIECE FLOW METER DISP  $-    270
+  BUCK TRACTION SM 1/EA  $-    270
+  TUBING PENROSE 1"X18"  $9.00  270
+  NEEDLE, DISP. 23GX3/4 100/BX  $-    270
+A6457  BANDAGE,TUBIGRIP SZ-C ELAS-  $-    270
+  KIT ELECTRIC BREAST PUMP  $48.00  270
+  SPLINT CAP COIL EXT WIRE FOAM  $35.00  270
+  TUBE O2 CONNECTING  $9.00  270
+  CANOPIES TENT OXYGEN AERSOL  $-    270
+  DISP. NDL 18Gx1-1/2",10BX/CS  $-    270
+A6457  STOCKINETTE,6X30 IMPERVIOUS  $-    270
+  DISP. NDL 30Gx1",10BX/CS  $-    270
+  SYRINGE CANNISTER 2GAL  $23.00  270
+  NEURO PATTIES 1/2X1/2  $19.00  270
+  IV EXTENSION W/ STP COCK  $15.00  270
+  LARYNGEAL MASK AIRWAY SZ-1.5  $227.00  270
+  TUBING CONNECTING 1/4"X12'  $17.00  270
+  SUTURE PROLENE 3-0 KS 36/BX  $-    270
+  CATHETER FOLEY 12FR 30CC  $25.00  270
+  CATHETER URETHRAL 12FR  $10.00  270
+  OXISENSOR-INFANT  $114.00  270
+  SURGIGUT 4-0,18",P12 CUTTING,  $-    270
+  SUTURE VICRYL 4-0 KS 36/BX  $-    270
+A6449  BANDAGE,3" ELASTIC 10BX 5BX/CS  $32.00  270
+  SPLINT,X-LARGE CLAVICAL 4-WAY  $-    270
+
+[Rows 16001-17000:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+  NDL,22Gx3/4 GRIPPER PORT-A-  $-    270
+  AIRWAY,32FR NASOPHARYNGEAL  $-    270
+  SIGMOIDOSCOPE  $20.00  270
+  MASK OXYGEN-PEDS  $16.00  270
+  SUTURE RETENTION BRIDGE  $54.00  270
+  SET REPL PERCUT 10FR  $86.00  270
+  WRAP,ANKLE ELASTIC SZ UNIV  $-    270
+  TRAY NASAL  $11.00  270
+  TUBE,5FRX36"FEEDING 50/BX  $-    270
+  Non-Rebreather Mask  $-    270
+  SET SUCTION POOLE  $30.00  270
+  SUPPORT,SMALL CRISSCROSS/LUMBO  $-    270
+  NIPRO FISTULA NEEDLE 15G X 1  $-    270
+  IRRIGATION SPIKE, NONVENTED  $45.00  270
+  NEEDLE MULTI-SAM 21GAX1"  $6.00  270
+  CLAMP INSERTS 86MM F/F CBP  $220.00  270
+  ENDOLOOP VICRYL  $169.00  270
+  FILTER-MASK POCKET  $12.00  270
+  TUBE TRACHEOSTOMY 30FR SZ-6  $346.00  270
+  SILK BLK BR 18" 4-0  $22.00  270
+  DRAINABLE POUCH 1-3/4"  $-    270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+A6450  STA-TITE 6X5 ELASTIC BANDAGE  $-    270
+  CATHETER THORACIC 32FR  $28.00  270
+  DRESSING MICROSURG 2X4  $10.00  270
+  AIRWAY,24FR NASOPHARYNGEAL  $-    270
+  FELT ORTHO 1/4"  $26.00  270
+  SET SUTURE REMOVAL DISP  $11.00  270
+  MONOSOF 5-0,18",C13 CUTTING,  $-    270
+  CATHETER FOLEY 20FR 30CC  $22.00  270
+  LIGACLIP TC300 LGE TITANIUM  $40.00  270
+A4206  1 CC sterile syringe&needle  $-    270
+Q4029  CAST SUP LONG LEG ADULT PLASTER  $-    270
+  SPLINT COLLES (ZIMMER)  $35.00  270
+  TROCAR 5MM  $582.00  270
+  NUGAUZE IODOFORM 1/4"  $29.00  270
+  LEAD INTRO SUBCLAVIAN 12FR  $520.00  270
+  TUBE,CLEAR N/CONDUCTIVE CONN.  $-    270
+  OXYGEN ANALYSIS/ANALYSER  $38.00  270
+  CUFF ANKLE RESTRAINT  $175.00  270
+  CUSHION INVALID RING  $23.00  270
+  BLADE SURGICAL CLIPPER #9660  $26.00  270
+  CATHETER FOLEY 12FR 5CC  $20.00  270
+  CATHETER PLUG  $7.00  270
+  T-CONNECTOR WITH M.L.S.  $12.00  270
+  CATH,5FR UMB VESSEL 10/BX  $-    270
+  TUBING PENROSE 1/4"X18"  $9.00  270
+  SODASORB 12/CS  $-    270
+  BANDAGE CASTING TAPE 5"X 4 YD  $40.00  270
+  HEAD-HALTER W/O BAR-ADULT  $97.00  270
+  SUTURE VICRYL 3-0 CT-1 12/BX  $-    270
+  DIALYZER DIACAP HIFLO23 20/CS  $-    270
+  TRAY MINOR SUTURE  $27.00  270
+  CATHETER UMBILICAL ART 3.5FR  $63.00  270
+  TUBE TRACHEOSTOMY 36FR SZ-8  $439.00  270
+  STUMP SOCK  $34.00  270
+  SPLINT ONE-STEP 4"X15"  $77.00  270
+  SKIN BARRIER W/FLOATING 57MM  $-    270
+  ADULT,LUMBER PUNCTURE TRAY  $-    270
+  NEEDLE,16Gx1 FISTULA 50/BX  $-    270
+  SURGIPRO 3-0,36",V20 TAPER,  $-    270
+A4565  SLING,MEDIUM PERSONAL ARM  $19.00  270
+  KIT IV PREP W/ CHLORAPREP  $7.00  270
+  MINICATH W/O 19-21  $8.00  270
+  BREAST PUMP  $23.00  270
+  CATHETER FOLEY 24FR 30CC  $23.00  270
+  TUBE ENDOTRACH W/CUFF 7.5M  $21.00  270
+  SET ENEMA DISP  $13.00  270
+  MONOSOF 6-0,18",C12 CUTTING,  $-    270
+  DISP. LARGE VOLUME NEBULIZER  $-    270
+A6449  BANDAGE,4" ELASTOPLAST 36BX/CS  $26.00  270
+  SLIPPER FOAM YOUTH  $7.00  270
+  TUBE ESOPHAGEAL COMBITUBE  $260.00  270
+  CATHETER SUCTION ARGYLE 10FR  $68.00  270
+  CVP CATHETER  $107.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  RESUSCITATOR INFANT W/RELIEF  $-    270
+  POUCHES,5-1/2X10 TOWER SELF  $-    270
+  CERVICAL COLLAR-PEDS  $38.00  270
+  NASAL RAE 4.0 (UNCUFFED)  $-    270
+  OXYGEN/HR-10 LITER  $15.00  270
+  KANGAROO FEEDING BAG 1600ML  $-    270
+  BANDAGE CASTING TAPE 2"X 4 YD  $23.00  270
+A4615  NASAL CANNULA PED 50/CS  $13.00  270
+  CRUTCHES ADJ-YOUTH  $86.00  270
+  SPINAL NEEDLE 25G X 3-1/2  $-    270
+A6449  STA-TITE 4X5 ELASTIC BANDAGE  $-    270
+A6448  BANDAGE,2" ELASTIC 10BX 5BX/CS  $-    270
+  TRAY CERVICAL BIOPSY  $27.00  270
+  TRAY, BASIC BIOPSY 10/CS  $-    270
+  TRAY PER-Q-CATH SINGLE-LUMEN 2.0FR  $213.00  270
+  BLADE SCALPEL #12  $6.00  270
+  TRAY LIVER BIOPSY  $22.00  270
+  CATHETER THORACIC 28FR  $24.00  270
+  MINI RESUSCITATION EQUIP BAG  $-    270
+  DISP. NDL 18Gx1",100BX 10BX/CS  $-    270
+  VENTILATOR,CIRCUIT DISPOSABLE  $-    270
+  SPLINT,RGHTHAND/MED COLLES  $-    270
+  REGULATOR,SMALL 2-15 LP  $-    270
+  DIALYZER HIPS15 20/CS  $-    270
+  ADAPTER,AEROSOL T 50/CS  $10.00  270
+  GAUZE VASELINE PRE-PACK  $8.00  270
+  REGULATOR,OXYGEN SMALL 1/EA  $-    270
+  CRUTCH,4'1"-4'10" YOUTH  $-    270
+  ENDOTRACH TUBE 6.5 CUFF  $-    270
+  TUBE ENDOTRACH REINFORCED 7.5 FR  $330.00  270
+  SUTURE VICRYL 2-0 CT-1 12/BX  $-    270
+  LARYNGEAL MASK AIRWAY SZ-3  $227.00  270
+  INTUBATION SET CATALAND LACH  $-    270
+  ARMBOARD 5"x1FTx7" COVERS  $-    270
+  KIT EPIDURAL CATH REPAIR  $555.00  270
+  ULTRA TUBING Y-SET  $35.00  270
+A4414  STOMAHESIVE WAFER SZ-32(1-1/4)  $-    270
+  HOPE PEDIATRIC NEBULIZER  $-    270
+  MORGAN MEDI-FLO LENS  $125.00  270
+  ETHILON BLK MONO 18" 4-0  $42.00  270
+  NEEDLE INTRACATH  $24.00  270
+  NEEDLE,25GX5"TW WHITACRE  $-    270
+  NEEDLE,19Gx1-1/2 FILTER THIN  $-    270
+  SKIN BARRIER W/FLOATING 70MM  $-    270
+  BIPAP CIRCUIT ADULT  $62.00  270
+  GAUZE XEROFORM 5"X9"  $10.00  270
+  BELT PELVIC TRACTION 48X64  $84.00  270
+  AIRWAY,20FR NASOPHARYNGEAL  $-    270
+  SUPPORT LUMBOSACRAL MED/LGE  $131.00  270
+  BLADE GIGLI SAW  $35.00  270
+  NUGAUZE IODOFORM 8"X10YD  $161.00  270
+  TUBE TRACHEOSTOMY NEO 3.0  $355.00  270
+  JUGULAR GRNFLD V.CAVA FILT  $1,960.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  COLOSTOMY BAG-PEDS  $24.00  270
+A6266  IODOFORM PACKING STRIP 1/4IN  $-    270
+  TRAY GAUZE 4X4  $9.00  270
+  CONNECTOR-T W/ MALE LUER  $10.00  270
+  GAUZE FURACIN  $9.00  270
+  GRADUATED CONTAINER  $7.00  270
+  FINGER PRESSURE WRAP  $22.00  270
+  TOWER DUAL PEEL TUBING 4IN 1ML  $-    270
+  COBAN 3"  $20.00  270
+  CRUTCH,5'2"to 5'10" MEDIUM  $-    270
+  PADDING,6X4YD SYNTHETIC CAST  $-    270
+  RESERVOIR SUCTION 100ML S  $-    270
+  DRESSING TEGADERM 6INX6IN  $23.00  270
+  ADAPTER,METER DOSE INHALER  $-    270
+A6448  Lt compres band <3"/yd  $-    270
+  TUBING CONNECTING 3/16"X6'  $10.00  270
+  SET PUMP FLEXIFLO  $15.00  270
+  SPIRAL ELECTRODE 50/CS  $-    270
+  BLADE STR FLUTE STERNUM  $128.00  270
+  STOCKING,MEDIUM ELASTIC  $-    270
+  BANDAGE SLING  $10.00  270
+  CATHETER URETERAL CONE TIP 6FR  $55.00  270
+  LARYNGEAL MASK AIRWAY SZ-1  $227.00  270
+  BANDAGE PLASTER PARIS 4"  $20.00  270
+  POLYCUSHION 6"X6"  $6.00  270
+  TROCAR CATH 32FR 10/BX  $-    270
+  BAIR HUGGER BLANKET PEDIATRIC  $-    270
+  TUBE,3.5MM ORAL RAE TRACHEAL  $-    270
+C2627  CATH SUPRAPUBIC/CYSTOSCOPIC  $-    270
+  KIT FETAL SCALP PH  $18.00  270
+  PACK C/S BIRTH  $117.00  270
+  TRAY, PARACERVICAL PUDENDAL  $-    270
+  SHUNT VENTRI PERITONEAL  $741.00  270
+  NEEDLE LOOSE EYE  $7.00  270
+  MITTS SECURE  $179.00  270
+  IV SM20-D STAT MASTER  $9.00  270
+  TRAY TRACH INTRODUCER 100-A-HC  $896.00  270
+  PACK,OBSTETRICAL 6PK/CS  $-    270
+  SPLINT,LEFT/LG WRIST/FOREARM  $-    270
+  MONOSOF 6-0,18",C13 CUTTING,  $-    270
+  SUPPORT LUMBOSACRAL SML/MED  $258.00  270
+  OXYGEN/HR-4 LITER  $9.00  270
+  HEMO ACUTE CARE 1HR  $194.00  270
+  JET-OXYGEN HUDSON HUMIDIFIER  $-    270
+  PLASTER ORTHOPLEX  $25.00  270
+  NASAL RAE 6.0 (UNCUFFED)  $-    270
+  CRUTCH HAND GRIP  $16.00  270
+  HAND GRIP SPRING  $14.00  270
+  CATH,8FR UMB VESSEL 10/BX  $-    270
+  HEMODIALYSIS CATHERIZATION  $-    270
+  SUSPENSORY SCROTAL X-LGE  $50.00  270
+  NEEDLE SPINAL 20GAX3-1/2"  $13.00  270
+  AMNIHOOK AMNIOTIC MEMBRANE  $22.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+A6457  BANDAGE,TUBIGRIP SZ-F ELAS-  $-    270
+A6457  BANDAGE,TUBIGRIP SZ-E ELAS-  $-    270
+  CATH-URETERAL CONE TIP 8FR  $165.00  270
+  NEEDLE,18Gx3-1/2 SPINAL 25/BX  $-    270
+  TUBE ENDOTRACH W/ HOLDER 2.5MM  $44.00  270
+  GAUZE TUBEGAUZE W/ APPL #2  $15.00  270
+  SPLINT FINGER EXT WIRE FOAM  $34.00  270
+  CATHETER FOLEY 14FR 30CC  $26.00  270
+  DIANEAL SOLN 1.5% 2L BAG  $45.00  270
+  NUGAUZE PLAIN 1"  $28.00  270
+  INSYTE CATH. 18Gx1-1/4"  $-    270
+  FLEXIBLE ENEMA ADMIN UNIT  $-    270
+  CATHETER FOLEY 10FR 5CC  $25.00  270
+  SPLINT,SZ 1 PLASTIC FINGER  $-    270
+  STOCKING,X-LARGE ELASTIC  $-    270
+  INJECTOR STERILE DISP  $461.00  270
+  SLIPPER FOAM ADULT X-LGE  $8.00  270
+  STAPLE ZIMALOY  $67.00  270
+  NASAL CANNULA INFANT OXYGEN  $-    270
+  HEMO KIT W/OUT DIALYZER  $-    270
+  CERVICAL COLLAR-INFANT  $38.00  270
+  PACK,EXTREMITY 6PK/CS  $-    270
+  CASTING,2"X4YD FIBERGLASS  $-    270
+  STERILE,LAP SPONGE 18X18 5PK  $-    270
+  OXYGEN/HR-13 LITER  $11.00  270
+  STRAP,SMALL CLAVICLE 4-WAY  $-    270
+  NEEDLE,17Gx1 FISTULA 50/BX  $-    270
+  RU60 RELOAD  $66.00  270
+  SUPPORT LUMBOSACRAL LGE  $117.00  270
+  NASAL RAE 3.5 (UNCUFFED)  $-    270
+  CATHETER THORACIC 20FR  $20.00  270
+  SPLINT,L&L MED ANKLE DELUXE  $-    270
+  ARMBOARD FOAM ADULT 100/CS  $-    270
+  SPLINT,1X18 ALUMINUM FOAM  $-    270
+  TUBE GASTROSTOMY 14FR  $110.00  270
+  NEEDLE SPINAL 25GAX3-1/2"  $14.00  270
+  OXYGEN/HR-1 LITER  $6.00  270
+  PACK,CYSTO  14PK/CS  $-    270
+  CONNECTOR PLASTIC  $7.00  270
+  AIRWAY 100MM-ADULT  $10.00  270
+  CERVICAL COLLAR FOAM LGE  $46.00  270
+  SET ADMIN GRAVITY FLOW  $40.00  270
+  NEPHRO PERCUTANEOUS 10FR  $184.00  270
+  DISP. NDL 19Gx1-1/2",10BX/CS  $-    270
+  DISP. NDL 27Gx1/2",10BX/CS  $-    270
+  CIRCUIT, NC 3L 20/CS VITALSIGN  $-    270
+  CRUTCHES ADJ-ADULT MED  $90.00  270
+  ENDOTRACH TUBE 9.0 CUFF  $-    270
+  SILK BLK BR 18" 2-0  $22.00  270
+  OXYGEN, MEDIUM  $100.00  270
+  TUBE NASOGAST W/ SENT 14FR  $17.00  270
+  PACE AID MACHINE  $128.00  270
+  TUBING PRESSURE 48" CBP  $20.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  BOOTS,LARGE VINYL CAST  $-    270
+  NASAL RAE 5.5 (UNCUFFED)  $-    270
+  SPLINT,3/4X18 ALUMINUM FOAM  $-    270
+  REGULATOR,OXYGEN LARGE 1/EA  $-    270
+  SUTURE SUPER QUICK ANCHOR  $955.00  270
+  NEEDLE,MAGNETIC MAT DISP 20CT  $-    270
+  SUTURE VICRYL 4-0 FS-2 36/BX  $-    270
+  BRONCHIAL DOUBLE-LUMEN TUBE  $-    270
+  BLADE SCALPEL #10  $6.00  270
+  SLIPPER FOAM SMALL  $7.00  270
+  BELT RIBS 36"X42" FEMALE  $44.00  270
+  SPLINT ONE-STEP 2"X10"  $47.00  270
+  KIT,5.5FR PED. MULTI-LUMEN  $-    270
+  SPLINT,SET PLASTIC FINGER  $-    270
+  PT-HOT PACKS-15 MIN  $32.00  270
+  CASTING,5"X4YD FIBERGLASS  $-    270
+  NEEDLE BX TRAVENOL  $154.00  270
+  BLADE HALL STRAIGHT  $39.00  270
+  PLEUR EVAC ADULT/PEDIATRIC  $-    270
+  CATHETER TROCAR 10FR  $90.00  270
+  PLUG DECANNULATION  $44.00  270
+  SPLINT,RIGHT/LG WRIST/FOREARM  $-    270
+  COMPRESSOGRIP BAND (/1 FT)  $9.00  270
+  SHEENY INCUS REPLACE  $210.00  270
+  HEAD-HALTER  $27.00  270
+  HEMO ACUTE CARE AFTER 1ST HOUR  $144.00  270
+  NIPPLE NEWBORN ORTHO 250/CS  $-    270
+  STRAP CLAVICLE-XLARGE  $85.00  270
+  HME-ADULT FLEX 50/CS  $-    270
+  IV ANGIOCATH 20GAX1-1/4  $13.00  270
+  SET CONT BLADDER IRRIG  $26.00  270
+  CATHETER FOLEY 24FR 5CC  $20.00  270
+  BLADE SCALPEL #11  $6.00  270
+  CATH,10FR SUCTION CATH/GLOVE  $-    270
+  LANCET FINGER BLOOD  $6.00  270
+  CIRCUIT BIPAP DISPOSABLE 10/CS  $-    270
+  TUBE,7.5MM ORAL RAE TRACHEAL  $-    270
+  TUBING PLASTIC EMERSON  $76.00  270
+  SPLINT,SZ 2 PLASTIC FINGER  $-    270
+  DISP. NDL 25Gx1",10BX/CS  $-    270
+  HUBER INFUSION SET(GRIPPER)  $-    270
+  CIRCUIT,4FT. INFANT RESP.  $-    270
+  MDI INLINE MULTI ADAPTOR  $12.00  270
+  TUBE,5.0MM ORAL RAE TRACHEAL  $-    270
+  ANALYZER-AV PACING SYSTEM  $698.00  270
+  STOMA ADHESIVE 4X4 /EA  $25.00  270
+  SPLINT ONE-STEP 5"X45"  $142.00  270
+  COLLAR TRACH  $49.00  270
+  NEEDLE,20Gx3-1/2 SPINAL 25/BX  $-    270
+  TUBE STOMACH 16FRX50"  $9.00  270
+  VEST CRISS-CROSS RESTRAINT MED  $109.00  270
+  SPONGE RHINO ROCKET XLGE  $85.00  270
+  GAUZE SURGITUBE 5/8"/2FT  $1.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SPLINT,MEDIUM CLAVICAL 4-WAY  $-    270
+  NEBULIZER W/ T-ADAPTOR  $12.00  270
+  TUBE GASTROSTOMY 24FR  $113.00  270
+  CATHETER SUCTION 10FR 22"  $8.00  270
+  TUBE ENDOTRACH REINFORCED 7.0 FR  $330.00  270
+  CONT POS AIRWAY PRESSURE  $16.00  270
+  TIP SUCTION YANKAUER  $10.00  270
+  CATHETER FOLEY 30FR 5CC  $23.00  270
+  FILTER PALL  $22.00  270
+  NASAL RAE 7.0 (CUFFED)  $-    270
+  INJECTION CAP  $6.00  270
+  SUSPENSORY SCROTAL LGE  $34.00  270
+  SUPPORT,12" MED LUMBOSACRAL  $-    270
+Q4025  CAST SUP HIP SPICA ADULT PLASTER  $-    270
+  CATHETER DUAL LUMEN 11.5FRX13.5CM  $524.00  270
+  NIPPLE PREMATURE 250/CS  $-    270
+  BUTTERFLY 25GAX3/8"  $10.00  270
+A6449  BANDAGE,3" ELASTOPLAST 36BX/CS  $-    270
+  MINICATH WTIH 19-21  $13.00  270
+  CATHETER URETERAL FLEXI TIP RT  $80.00  270
+  TUBE ENDOTRACH W/O CUFF 3.5MM  $29.00  270
+  GAUZE GELFOAM  $31.00  270
+  TUBE-T CATTELL 16FR  $100.00  270
+  CATHETER URETERAL CONE TIP 5FR  $85.00  270
+  PEDS INTUBATION KIT 2.5  $41.00  270
+  CATHETER URETHRAL 20FR  $13.00  270
+  TUBE, VACUTAINER LI HEP PLASMA  $-    270
+  TROCAR CATH 24FR 10/BX  $-    270
+  TUBE,3.0MM ORAL RAE TRACHEAL  $-    270
+  AIRWAY 80MM-ADULT  $10.00  270
+  OXYGEN/HR-3 LITER  $8.00  270
+  FINGER COT-SML  $14.00  270
+  LIGACLIP LS300 LGE STEEL  $44.00  270
+  MINI MASSAGER  $100.00  270
+  CANNISTER SUCTION 1200CC  $30.00  270
+  VELAFOAM (PER 6")  $9.00  270
+  ENDOTRACH TUBE 5.5 CUFF  $-    270
+  CATH,12FR FOLEY 5CC 12/BX  $-    270
+  SET IV BLOOD-VI9  $18.00  270
+  SET URETERAL BRUSH BIOPSY  $71.00  270
+  RESUSCITATOR ADULT W/RELIEF  $-    270
+  BELT RIBS 24"X30" FEMALE  $40.00  270
+  SILK BLK BR 18" 3-0  $18.00  270
+  TUBE ENDOTRACH W/ CUFF 5MM  $23.00  270
+  POUCHES,4X8 TOWER DUAL PEEL  $-    270
+  POLYSORB 3-0,36"GS21 TAPER,  $-    270
+  TUBE ENDOTRACH UNCUFF 4.0MM  $41.00  270
+  SPLINT,LARGE CLAVICAL 4-WAY  $-    270
+  TRACTION STRIP (SKIN TRAC) MED  $61.00  270
+  CATHETER UMBILICAL ART 5FR  $15.00  270
+  CYSTO SUPUB DRAIN #330-8  $97.00  270
+  NEEDLE VERESS 150MM DISP  $256.00  270
+  CATHETER THERMOD VIP  $735.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  BANDAGE PLASTER PARIS 6"  $45.00  270
+  GRAFT DEBAKEY BIF 16X8MM  $381.00  270
+  KIT,BRIDGE TRANSDUCER  $-    270
+  PROMPT INOCULATION SYSTEM-D  $-    270
+  LEAD INTRO SUBCLAVIAN 9FR  $1,056.00  270
+  INFANT DISPOSABLE SENSOR  $-    270
+  NASAL RAE 7.5 (CUFFED)  $-    270
+  SUTURE VICRYL 0 CT-1 36/BX  $-    270
+  BELT RIBS 36"X42" MEN  $72.00  270
+  COLLAR,SMALL CERVICAL 1/EA  $-    270
+  TROCAR CATH 28FR 10/BX  $-    270
+  SUSPENSORY SCROTAL MED  $47.00  270
+  SB152 CONCENTRATE LOW CALCIUM  $-    270
+  CATHETER DUAL LUMEN 11.5FRX19.5CM  $557.00  270
+  BLADE DERMATONE  $41.00  270
+  SURGIGUT 1,60",LIGATING REEL,  $-    270
+  FLEXI CUFF W/RETENTION 48/CS  $-    270
+  TUBE ENDOTRACH W/CUFF 4.5M  $31.00  270
+  AIRWAY,ADULT MEDIUM ORAL 90MM  $-    270
+  SPLINT KNUCKLE BENDER  $20.00  270
+  BALL URET DIL SET 5FRX65CM  $200.00  270
+  SCALPEL BLADE #15 W/ HANDLE  $10.00  270
+  CATHETER CUTDOWN  $9.00  270
+  ARMBOARD W/ COVER 4"  $10.00  270
+  STRAP,LARGE CLAVICLE 1/EA  $-    270
+  NIPRO FISTULA NEEDLE 17GA  $-    270
+  TAPE UMBILICAL 1/8"X18"  $7.00  270
+  BONE CEMENT KNEE  $219.00  270
+  NEBULIZER PREFILLED  $15.00  270
+  OXYGEN/HR-9 LITER  $14.00  270
+  CATHETER SUCTION 8FR DELEE  $13.00  270
+  SUPPORT,LARGE CRISSCROSS/LUMBO  $-    270
+  BLOOD PUMP  $31.00  270
+  STOCKING,SMALL ELASTIC 12PK/BX  $-    270
+  CATHETER FOLEY 28FR 5CC  $20.00  270
+  ARTERIAL-VENOUS TUBING  $70.00  270
+  TRACHTALK  $69.00  270
+  AIRWAY,40MM NEONATAL 12/BX  $10.00  270
+  NEEDLE INTRAOSSEOUS  $29.00  270
+  AEROCHAMBER ADULT  $-    270
+  NEEDLE, DISP. 23GX1 100/BX  $-    270
+  SUTURE VICRYL 2-0 SH 12/BX  $-    270
+A6209  Foam drsg <=16 sq in w/o bdr  $-    270
+  PADDING,4X4YD SYNTHETIC CAST  $-    270
+  LIGACLIP TC400 XLGE TITANIUM  $51.00  270
+  SYRINGE INSULIN 1CC M/FINE  $6.00  270
+  TRAY TROCATH-INFANT  $53.00  270
+  BLADE SCALPEL #20  $6.00  270
+  SET H4500 FEED  $17.00  270
+  NEEDLE BONE MARROW 18GA  $128.00  270
+  GAUZE SURGITUBE 1"/2FT  $2.00  270
+  Y & ELBOW W/PRESSURE SENSOR  $-    270
+  IMMOBILIZER,18" PERFORATED  $-    270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  PACK LAP  $51.00  270
+  TUBE TRACHEOSTOMY XLT 6.0MM  $555.00  270
+  TUBE LARYNGECTOMY W/ROT LO  $58.00  270
+  ARTERIAL LINE ARROW  $51.00  270
+  SUTURE VICRYL 3-0 12/BX  $-    270
+  RESUSCITATOR-AMBU SET DISP-INFANT  $93.00  270
+  TROCAR BLUNT TIP 12 MM DISP  $905.00  270
+  TUBE ORAL RAE CUFFED 5.0MM  $30.00  270
+  SET IV CARTRIDGE-NEONATAL  $16.00  270
+  CATHETER TROCAR 16FR STRL  $36.00  270
+  DISP. NDL 20Gx1-1/2",10BX/CS  $-    270
+  ENDOLOOP CHROMIC  $154.00  270
+  KIT VESSEL CATHETERIZATION 20GA  $131.00  270
+  TUBE,5.5MM ORAL RAE TRACHEAL  $-    270
+  SPLINT,L&L SMALL ANKLE DELUXE  $-    270
+  LARYNGEAL MASK AIRWAY S-4  $225.00  270
+  KIT,PERCATHANEOUS SHEATH  $-    270
+  SET 2 Y MEDSYSTEM III  $69.00  270
+  TRAY URETHRAL CATHETERIZATION 14FR  $20.00  270
+  STAPLE SKIN EXTRACTOR  $41.00  270
+  AIRWAY,34FR. NASOPHARYNGEAL  $-    270
+  TUBE ENDOTRACH W/ CUFF 7MM  $23.00  270
+  ANOSCOPE DISP  $12.00  270
+A4406  STOMAHESIVE TUBE SQ1830  $-    270
+  Partial Rebreather Mask  $-    270
+  NEEDLE SPINAL 22GAX1-1/2"  $15.00  270
+  BLADE,SZ 22 SURGICAL 100/BX  $-    270
+  SURGIGUT 3-0,30",GS21 TAPER,  $-    270
+  DISP. NDL 23Gx3/4",10BX/CS  $-    270
+  SPONGE KITNER  $23.00  270
+  JACKSON-PRATT SILICONE DRAIN  $-    270
+  SET IV CARTRIDGE-ADULT  $16.00  270
+A6456  BANDAGE,4" GELOCAST 12BX/CS  $-    270
+  TUBE TRACHEOSTOMY NEO 3.5  $355.00  270
+  SPLINT HAND COCK-UP  $94.00  270
+  HEMORRHOID O-RINGS 1-10  $15.00  270
+  OXYGEN/HR-8 LITER  $13.00  270
+  KIT,ARROW VESSEL CATH.(SL,20G)  $-    270
+  SUTURE LABRYNTH 12X18"  $70.00  270
+  GAUZE STRETCH 3"  $8.00  270
+  TRAY MAJOR SET  $233.00  270
+  DISP. NDL 25Gx1-1/2",10BX/CS  $-    270
+  SYRINGE SLIP TIP 30CC  $10.00  270
+  KIT PORT-A-CATH 9FR-PREASBL  $1,030.00  270
+  STOPCOCK, 3 WAY W/FEMALE LL  $-    270
+  PEAK FLOWMETER, SUBSEQUENT  $38.00  270
+  PEDS INT JUG PUNCT KIT  $45.00  270
+  CATHETER FOLEY 10FR 30CC  $20.00  270
+  HEMO KIT 20/CS  $-    270
+  CATH KIT INFANT 5FR  $23.00  270
+  CATHETER FOLEY 28FR 30CC  $22.00  270
+  SET IV ADMIN HEMO  $9.00  270
+  TUBE ENDOTRACH W/CUFF 9.5M  $26.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  ADAPTER,TRACH T 50/CS  $-    270
+  NEEDLE SPINAL 22GAX3-1/2"  $13.00  270
+  PURSE STRING DEVICE  $143.00  270
+  CABLE,INVASIVE MONITORING,  $-    270
+A4358  Urinary leg or abdomen bag  $-    270
+  HEAT REFLECTING PATCHES 100BX  $-    270
+  STRAP CLAVICLE-SMALL  $70.00  270
+  STRAP CLAVICLE-LARGE  $80.00  270
+  NDL,23Gx3/4 BLOOD COLLECTION  $-    270
+  WET MOUNT, BACTERIA FUNGI  $28.00  270
+  CERVICAL COLLAR FOAM MED  $57.00  270
+  TUBE ENDOTRACH W/CUFF 3.5M  $17.00  270
+  AIRWAY 90MM-ADULT  $10.00  270
+  TUBE,4.0MM ENDOTRACHEAL 10/BX  $-    270
+  TUBE NASAL RAE CUFFED 3.5MM  $33.00  270
+  DIANEAL SOLN 4.25% 2L BAG  $45.00  270
+  SPLINT,1X19 MED THUNB FINGER  $-    270
+  DRAINABLE POUCH 1-1/4 W/ 10  $-    270
+  SUTURE VICRYL 3-0 SH 12/BX  $-    270
+  BLADE SCALPEL #21  $6.00  270
+  STOPCOCK, 3 WAY W/EXTENSION  $-    270
+  MAI CIRCUIT DISP  $34.00  270
+  PROTECTION PACK  $11.00  270
+  AIRWAY,30FR NASOPHARYNGEAL  $-    270
+  OXYGEN/HR-11 LITER  $10.00  270
+  DPT-448 DELTRAN IV DISPOSIBLE  $-    270
+  IRRIGATION PUMP  $25.00  270
+  LEAD INTRO SUBCLAVIAN 8FR  $114.00  270
+  IV SM60-D STAT MASTER  $9.00  270
+  PROLENE 5.0 30IN 36/BX  $-    270
+  TUBE NASOGASTRIC 20FR-ADULT  $485.00  270
+  TUBING PENROSE 3/8"X18"  $14.00  270
+  CERVICAL COLLAR-FELT  $72.00  270
+  OXY TANK REFILL /11 CU FT  $21.00  270
+  CATHETER URETHRAL 26FR  $10.00  270
+A4565  Slings  $-    270
+  SPLINT,X-SMALL CLAVICAL 4-WAY  $-    270
+  FINGER COT-MED  $14.00  270
+  CATHETER FOLEY 3-WAY  $107.00  270
+  KIT SUCTION CATHETER  $28.00  270
+  NEEDLE SPINAL 18GAX3-1/2"  $17.00  270
+  TUBE ENDOTRACH UNCUFF 5.0MM  $44.00  270
+A4913  MISC DIALYSIS SUPPLY  $27.00  270
+  KIT-MON-1295KM SINGLE LINE  $229.00  270
+  PEAK FLOWMETER, INITIAL  $166.00  270
+  ENDOTRACH TUBE 8.0 CUFF  $-    270
+A4615  Cannula nasal  $-    270
+  TUBING CORRUGATED  $16.00  270
+  SET PUMP KANGAROO SCREW CAP  $19.00  270
+  TRAY LUMBAR PUNCTURE-PEDS  $53.00  270
+  PACK,LAPAROSCOPY 10PK/CS  $-    270
+  BANDAGE ACE 4"  $14.00  270
+  SUTURE VICRYL 0 UR-6 36/BX  $-    270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  CERVICAL COLLAR X-LARGE  $19.00  270
+  ARMBOARD W/ COVER 9" DISP  $10.00  270
+  TUBE-T CATTELL 18FR  $105.00  270
+  NEEDLE GRIPPER PORT-A-CATH  $35.00  270
+  CRUTCH TIP WIDE BASE  $17.00  270
+  BLADE,SZ 15 SURGICAL 100/BX  $-    270
+  TUBE SALEM SUMP W/ SENT 16FR  $7.00  270
+  TUBE ENDOTRACH W/O CUFF 2.5MM  $12.00  270
+  GAUZE XEROFORM 1"X8"  $15.00  270
+  KIT OB VACUUM DELIVERY  $321.00  270
+  SLIPPER FOAM-ADULT  $8.00  270
+A6450  BANDAGE,6" ELASTIC 50/CS  $-    270
+  TRAY TRACH INTRODUCER 100-HC  $922.00  270
+A6457  BANDAGE,TUBIGRIP SZ-D ELAS-  $-    270
+  INSYTE CATH. 20Gx1-1/4"  $-    270
+  SUCTION CANNISTER LINER 1500CC  $16.00  270
+  TUBE,7.0MM ORAL RAE TRACHEAL  $-    270
+  NEEDLE,14Gx4.5 BIOPSY 10/BX  $-    270
+  SUTURE PLAIN GUT 0 12/BX  $-    270
+  CIRCUIT VENTILATOR-INFANT  $42.00  270
+  TUBE LARYNGECTOMY S-10 STN  $47.00  270
+  SPLINT,LEFT/MED WRIST/FOREARM  $-    270
+  CATHETER FOLEY 18FR 5CC  $29.00  270
+  TUBE FEEDING 5FR  $9.00  270
+  GAUZE VASELINE PETROLATUM 3"X8"  $8.00  270
+  SUTURE VICRYL 1 12/BX  $-    270
+  NUGAUZE IODOFORM 1/2"  $31.00  270
+  INFUSION SET 20DRP CHECK VALVE  $-    270
+  OXYGEN/HR-7 LITER  $12.00  270
+  SPLINT,ADULT LG CLAVICAL 4-WAY  $-    270
+  SPONGE,SZ 100 GELFOAM STERILE  $-    270
+  SYRINGE ECCENTRIC TIP 60CC  $9.00  270
+  MASK OXYGEN-ADULT  $9.00  270
+  SYRINGE SLIP TIP 10CC  $10.00  270
+  Respiraguard Nebulizer  $-    270
+  SURGIGUT 4-0,30",V20 TAPER,  $-    270
+  BANDAGE ACE 2"  $9.00  270
+  ADAPTOR,NEONATAL TEMP. PROBE  $-    270
+  SPLINT,SZ 5 PLASTIC FINGER  $-    270
+A4426  POUCH,2-PIECE OSTOMY SYS.  $-    270
+  DIANEAL SOLN 2.5% 2L BAG  $45.00  270
+  NEEDLE VERESS 120MM DISP  $249.00  270
+  PADDING,2X4YD SYNTHETIC CAST  $-    270
+  PAD ABDOMINAL  $7.00  270
+  CATHETER URETHRAL 24FR  $10.00  270
+  PACING ELECTRODE EXTERNAL  $59.00  270
+A6449  Lt compres band >=3" <5"/yd  $-    270
+A4624  Tracheal suction tube  $-    270
+  NUGAUZE IODOFORM 1"  $32.00  270
+  DISP. NDL 25Gx5/8",10BX/CS  $-    270
+  SUCTION (PROCEDURE)  $38.00  270
+  STOMA ADHESIVE 8X8 /EA  $30.00  270
+  KIT TRANSCERV INTRAUTERINE  $25.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SUTURE VICRYL 4-0 SH-1 36/BX  $-    270
+A4565  SLING,X-LARGE PERSONAL ARM  $19.00  270
+  TUBE,6.5MM ORAL RAE TRACHEAL  $-    270
+  SPLINT,1/2X18 ALUMINUM FOAM  $-    270
+  TUBE,18FR VENTROL LEVIN 50/CS  $-    270
+  TUBE,8FRX15 FEEDING 50/BX  $-    270
+  WIRE DRILL PASS  $89.00  270
+  ASSESS PEAK FLOW METER 12/CS  $-    270
+  KIT MONITOR SORENSON  $103.00  270
+  MINICAP WITH PROVIDINE  $15.00  270
+  SB152CONCENTLOW-CAL CA-2.5 K20  $-    270
+  TUBE,EXTENSION 50/CS  $-    270
+  BLADE,SZ 20 SURGICAL 100/BX  $-    270
+  CATH,10FR DELEE SUCT. W/MUCUS  $-    270
+  SPLINT KNUCKLE BENDER REV  $20.00  270
+  CATHETER FOLEY 20FR 5CC  $22.00  270
+  TRAY, SUTURE REMOVAL 50/CS  $-    270
+  BANDAGE KERLIX  $12.00  270
+  TUBE,16FR STOMACH 50/CS  $-    270
+A4565  SLING,LARGE PERSONAL ARM  $19.00  270
+  CATHETER FOGARTY 2FR  $142.00  270
+  TROCAR,VERSAPORT DISP. 5-10MM  $-    270
+  ENDOTRACH TUBE 7.5 CUFF  $-    270
+  OXYGEN/HR-15 LITER  $12.00  270
+  KIT CHEMO PREP ADMIN  $176.00  270
+  LIMB STABILIZER WEDGE  $39.00  270
+  SPLINT,RIGHT/SML WRIST/FOREARM  $-    270
+  KIT-MON-1295KH DOUBLE LINE  $253.00  270
+  FINGER COT-LGE  $14.00  270
+  NEEDLE,22GX5" SPINAL QUINC.  $-    270
+  KIT PORT-A-CATH 9FR-UNASBL  $955.00  270
+  SPONGE,12-3MM GELFOAM STERILE  $-    270
+  CERVICAL COLLAR FOAM SML  $23.00  270
+  TROCAR CATH 10FR 10/BX  $-    270
+  THREAD ADJ STABILITY 5MM  $50.00  270
+  TUBING U.V.A.C.  $69.00  270
+  OXY TANK REFILL /200 CU FT  $58.00  270
+  SURGIGUT 0,36",GS21 TAPER,  $-    270
+  NEEDLE-FREE VALVE ALARIS  $14.00  270
+  DIALYZER HIPS12 20/CS  $-    270
+  BLADE,SZ 12 SURGICAL 100/BX  $-    270
+  CATHETER BALLOON VERI PACE  $734.00  270
+  REGULATOR & TANK FOR O2  $300.00  270
+A4618  Breathing circuits  $-    270
+  BAIR HUGGER BLANKET FULL BODY  $-    270
+  LIGACLIP LS400 XLGE STEEL  $57.00  270
+  CATHETER THORACIC 36FR  $20.00  270
+  CATHETER FOLEY 16FR 30CC  $23.00  270
+  TUBE,12FRX37 FEEDING 10/BX  $-    270
+  CATHETER FOLEY 22FR 30CC  $23.00  270
+  SET URI-METER  $24.00  270
+  FELT ORTHO 1/2"  $61.00  270
+  BANDAGE PLASTER PARIS 3"  $21.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  CRUTCHES ADJ-ADULT LGE  $97.00  270
+  TUBE SALEM SUMP W/ SENT 18FR  $14.00  270
+  DERMACARRIERS II  $47.00  270
+  DISP. NDL 19Gx1",100BX 10BX/CS  $-    270
+  COLLAR,X-LARGE CERVICAL 1/EA  $-    270
+  ADAPTOR,PRESSURE LINE 50/CS  $-    270
+  LAP SPONGE, 4X18 20PK/CS  $-    270
+  TUBE NASOGAST W/ SENT 12FR  $16.00  270
+  BUTTERFLY 25GAX3/4"  $10.00  270
+  AMNIHOOK 100/BX  $-    270
+  SYRINGE ASCEPTO DISP  $29.00  270
+  LAFAYETTE BAROBAG ENEMA KIT  $-    270
+  STUMP SHRINKER  $76.00  270
+  POLYSORB 4-0,36",P12 CUTTING,  $-    270
+  NEEDLE,22Gx1-1/2 SPINAL 25/BX  $-    270
+  MEFIX DRESSING 2"X11YD  $42.00  270
+  SPONGE RHINO ROCKET SML  $55.00  270
+  DISPENSE FILTER SYSTEM 13MM  $-    270
+  CATHETER FOLEY 30FR 30CC  $22.00  270
+  ARMBOARD 18" DISP. SLEEVE  $-    270
+  TUBING CONNECTING 1/4"X6'  $10.00  270
+  TUBE SALEM SUMP W/ SENT 14FR  $14.00  270
+  SKIN BARRIER W/FLOATING 44MM  $-    270
+  TUBE,3.5MM UNCUFF M/T TRACHEAL  $-    270
+  SURGIGUT 1,30",GS21 TAPER,  $-    270
+A6448  STA-TITE 2X5 ELASTIC BANDAGE  $-    270
+  PACE AID MACHINE PAD DISP  $36.00  270
+  TUBE IV EXTENSION  $9.00  270
+  INSYTE CATH. 16Gx1-1/4"  $-    270
+  PERI CARE  $13.00  270
+  TRESHOLD PEP VALVE  $179.00  270
+  WOOL SYNTHETIC  $78.00  270
+  ENBALMING SUPPLIES  $400.00  270
+  NEURO PATTIES 1X1  $19.00  270
+  POLYSORB 2-0,36",GS21 TAPER,  $-    270
+  TUBE,4.5 TRACHEAL 10/BX  $-    270
+  NUGAUZE IODOFORM 2"  $50.00  270
+  PACK NASAL RHINO 5.5CM ANT #550  $200.00  270
+  RESUSCITATOR CHILD 1/CS  $-    270
+  TUBE NASOGASTRIC 8FR  $77.00  270
+  ENDOTRACH TUBE 7.0 CUFF  $-    270
+  STRAP,MEDIUM CLAVICLE 4-WAY  $-    270
+  STAPLE EPHIPHISEL  $38.00  270
+  TONSIL SNARE  $6.00  270
+  OXYGEN/HR-2 LITER  $7.00  270
+  COMPRESSED AIR/HOUR  $12.00  270
+  SET EXTENSION MICROBORE QUAD-LEG  $55.00  270
+  CATHETER ARROW 3-LUMEN 7FR  $712.00  270
+  CHROMIC GUT 2-0,36",GS21 TAPER  $-    270
+  TRACTION STRIP (SKIN TRAC) SML  $104.00  270
+  3-WAY STPCOK W/O EXTN  $9.00  270
+  TUBE-T CATTELL 14FR  $100.00  270
+  CATH KIT PEDS 8FR  $23.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  CATHETER MUSHROOM  $21.00  270
+  MASK TRACHEOSTOMY  $16.00  270
+  SUTURE VICRYL 4-0 12/BX  $-    270
+  DIALYZER HIPS18 20/CS  $-    270
+  SPLINT,LFTHAND/MED COLLES  $-    270
+A4367  OSTOMY APPLIANCE BELT 42",1/EA  $-    270
+  SET CARDIAC OUTPUT  $290.00  270
+  SCALPEL BLADE #11 W/ HANDLE  $10.00  270
+  PD TRANSFER SET W/MINICAP  $355.00  270
+  NEEDLE SPINAL WHITACRE 25GAX5  $90.00  270
+  CATHETER FOLEY 14FR 5CC  $28.00  270
+  SPLINT FINGER ALUM 3/4"X18"  $13.00  270
+  LIGACLIP TC100 SML TITANIUM  $27.00  270
+  KIT CATH MAHURKAR 2 -LUMEN
+13.5FRX36CM
+ $769.00  270
+  COLOSTOMY FLANGE-ADULT  $36.00  270
+  BONE WAX  $9.00  270
+  IV PUMP SET (SYRINGE)  $33.00  270
+  AIRWAY,28FR NASOPHARYNGEAL  $-    270
+  SET NEPHROSTOMY PNS-100  $248.00  270
+  NEEDLE BONE MARROW 15GA  $69.00  270
+  SPLINT,LEFT/SML WRIST/FOREARM  $-    270
+  IMMOMILIZER,22" PERFORATED  $-    270
+  ARTHRO-FLOW IRRIGATOR  $441.00  270
+  OXYHOOD  $15.00  270
+  BODY RESTRAINT  $73.00  270
+  TUBE ENDOTRACH UNCUFF 4.5MM  $41.00  270
+  NEEDLE BX CHIBA DISP  $28.00  270
+  SPLINT,SZ 6 PLASTIC FINGER  $-    270
+  OXISENSOR-ADULT  $101.00  270
+  OXYGEN/HR-6 LITER  $11.00  270
+  HEEL/ELBOW PROTECTOR  $72.00  270
+  DISP. NDL 23Gx1-1/4",10BX/CS  $-    270
+  HOLDER BREEZELINE PELVIC LGE  $76.00  270
+A4413  DRAINABLE POUCH W/FILTER 57MM  $-    270
+  SURGIGUT 1,36",GS25 TAPER,  $-    270
+  HUMIDIFIER  $17.00  270
+  SPLINT,SZ 3 PLASTIC FINGER  $-    270
+  SUTURE VICRYL 0 DS-4 36/BX  $-    270
+  TROCAR 12MM  $645.00  270
+  CATHETER SUCTION 8FR 15"  $8.00  270
+  TUBE NASOGAST W/ SENT 16FR  $17.00  270
+  SPLINT,ANKLE AIR 1/EA  $-    270
+  TUBING PENROSE 3/4"X18"  $10.00  270
+  CATHETER URETHRAL 14FR  $10.00  270
+  GAUZE DRESSING 4X4  $7.00  270
+  CATHETER URETERAL SPIRAL TIP  $85.00  270
+  SET NEPHROSTOMY PNS-100A  $77.00  270
+  HOLDER BREEZELINE PELVIC MED  $76.00  270
+  MESH MARLEX 10"X14"  $94.00  270
+  TUBE FEEDING 8FRX15"  $9.00  270
+  KIT EPIDURAL CATHETER  $1,005.00  270
+  TUBE BLAKEMORE  $139.00  270
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  SILK 3.0 30IN 36/BX  $-    270
+  BOOTS,MEDIUM VINYL CAST  $-    270
+  DISPENSE FILTER SYSTEM 16MM  $-    270
+  SPLINT FINGER ALUM 1"X18"  $30.00  270
+  SET NEPHROSTOMY 8FR  $682.00  270
+A4570  Splint  $-    270
+A6413  ADHESIVE BANDAGE, FIRST-AID  $-    270
+A6234  DRESS,4X4 XTRA THIN DUODERM  $-    272
+A6235  DRESSING,6X6 DUODERM STERILE  $44.00  272
+A4314  TRAY, 14FR FOLEY CATH W/5CC  $-    272
+A6457  SURGILAST SZ-06 1/BX  $-    272
+A6259  OPSITE 10"X5.5" TRANSPARENT  $-    272
+A7521  TRACHEOSTOMY TUBE CUFF SZ 10  $-    272
+A6253  DRESSING,30X10 TRAUMA 50/CS  $-    272
+A6224  DRESSING,6X36 PETROLATUM GAUZE  $-    272
+A4338  CATH,16FR FOLEY 30CC 12/BX  $-    272
+A6457  SURGILAST SZ-02 1/BX  $-    272
+C1751  TWIN CATH MULTIPLE LUMEN PERI-  $-    272
+C1751  KIT,MULTI LUMEN CENTRAL VENOUS  $-    272
+  ACTICOAT ANTIMICROBIAL DRESSIN  $-    272
+  5M1735 DIALYZER CA170  $-    272
+C1729  TRAY, THORACENTESIS 16Gx3"  $165.00  272
+  ACL 100 ROTORS  $-    272
+A7520  TRACHEOSTOMY TUBE W/LOW  $-    272
+A7521  TRACHEOSTOMY TUBE CUFF SZ 6  $-    272
+A6257  BIOCLUSIVE 3"X4" TRANSPARENT  $-    272
+A7521  TRACHEOSTOMY TUBE CUFF SZ 8  $-    272
+A6222  DRESS,4X4 XEROFORM PETROLATUM  $-    272
+A7520  TRACHEOSTOMY PED. SIZE0  $-    272
+A7520  TRACHEOSTOMY NEO SIZE 4.0  $-    272
+A4314  TRAY, 16FR FOLEY CATH W/5CC  $-    272
+A4624  CATH,12FR SUCTION MINI PACK  $-    272
+A6216  SPONGE GAUZE 3X3 4PLY 50/BX  $-    272
+A6235  DRESS,6X6 XTRA THIN DUODERM  $44.00  272
+A6457  SURGILAST SZ-05 1/BX  $-    272
+A4624  CATH,18FR SUCTION CATH/GLOVE  $-    272
+A6457  SURGILAST SZ-01 1/BX  $-    272
+A7520  TUBE,2.0MM UNCUFF M/T TRACHEAL  $19.00  272
+C1751  KIT,TWO LUMEN CENTRAL VENOUS  $591.00  272
+A7521  TRACHEOSTOMY TUBE CUFF SZ 4  $-    272
+A4351  CATH,8FR ROBINSON 12/BX  $-    272
+A4624  CATH,8FR SUCTION MINI TRAY  $-    272
+A4338  CATH,22FR FOLEY 5CC 12/BX  $-    272
+A7520  TRACHEOSTOMY PED. SIZE2  $-    272
+C1751  TWIN CATH MULTIPLE LUMEN  $-    272
+A6223  DRESS,5X9 XEROFORM PETROLATUM  $-    272
+A4346  CATH,22FR FOLEY 30CC 3WAY  $-    272
+A6222  DRESS,2X2 XEROFORM PETROLATUM  $-    272
+A4338  CATH,8FR FOLEY 3CC 10/BX  $-    272
+A6253  ACCU-SORB 8X7.5 STER. COMBINE  $-    272
+A6234  DRESSING,4X4 DUODERM STERILE  $-    272
+A6457  SURGILAST SZ-10 1/BX  $-    272
+A4624  CATH,14FR SUCTION MINI TRAY  $-    272
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+A7520  TRACHEOSTOMY PED. SIZE 3  $-    272
+A4338  CATH,18FR FOLEY 5CC 2WAY  $-    272
+A4338  CATH,24FR FOLEY 30CC 12/BX  $-    272
+A4351  CATH,16FR ROBINSON 12/BX  $-    272
+A4351  CATH,14FR VINYL URETHRAL  $-    272
+C1751  SWAN GANZ CATHETER 7.5F  $-    272
+A4334  CATH,MEDIUM EXTERNAL MALE  $-    272
+A7520  TRACHEOSTOMY PED. SIZE1  $-    272
+A7520  TRACHEOSTOMY PED. SIZE00  $-    272
+A6257  BIOCLUSIVE 4"X5" TRANSPARENT  $-    272
+A4605  CATH,14FR CLOSED TRACHEAL  $-    272
+A4605  CATH,8FR SUCTION (PED) 50/BX  $-    272
+A4562  NON-RUBBER PESSARY ANY TYPE  $-    272
+A4344  CATH,16FR FOLEY 5CC 10/BX  $-    272
+A4338  CATH,18FR FOLEY 30CC 12/BX  $-    272
+A6457  SURGILAST SZ-09 1/BX  $-    272
+A6253  ACCU-SORB 8X10 STERILE COMBINE  $-    272
+A4561  RUBBER PESSARY ANY TYPE  $-    272
+A6196  ALGINATE DRESSING, SORBSAN 4X4  $-    272
+  5M1732 DIALYZER CA110  $-    272
+A7520  TRACHEOSTOMY NEO SIZE 3.0  $-    272
+A6457  SURGILAST SZ-03 1/BX  $-    272
+A6402  PAD,SZ 3X4 STER. TELFA 12BX/CS  $6.00  272
+A6222  DRESS,1X8 XEROFORM PETROLATUM  $-    272
+A6219  PAD,SZ 2X3 STER. TELFA 12BX/CS  $5.00  272
+A6259  OPSITE 6"X11"TRANSPARENT  $-    272
+A6403  PAD,SZ 3X8 STER. TELFA 12BX/CS  $5.00  272
+A4351  CATH,18FR ROBINSON 50/BX  $-    272
+A4624  CATH,5/6FR SUCTION CATH/GLOVE  $-    272
+A6222  DRESSING,1/2X72 PETROLATUM  $-    272
+  5M1736 DIALYZER CA210  $-    272
+A7520  TRACHEOSTOMY PED. SIZE 4  $-    272
+A4624  CATH,10FR SUCTION W/INFECT  $-    272
+  5M1734 DIALYZER CA150  $-    272
+A6258  OPSITE 4X4-3/4" TRANSPARENT  $-    272
+A6457  SURGILAST SZ-08 1/BX  $-    272
+A6457  SURGILAST SZ-04 1/BX  $-    272
+A6222  DRESSING,1X8 PETROLATUM GAUZE  $-    272
+A7520  TRACHEOSTOMY NEO SIZE 0  $-    272
+A6223  DRESSING,3X9 PETROLATUM GAUZE  $-    272
+A4338  CATH,10FR FOLEY 3CC 2WAY(PED)  $-    272
+A4351  CATH,12FR ROBINSON 10/BX  $-    272
+A6257  BIOCLUSIVE 1.5X1.5 TRANSPARENT  $-    272
+A4351  CATH,14FR ROBINSON 12/BX  $-    272
+A6257  OPSITE 2"X3" TRANSPARENT  $-    272
+A6257  OPSITE 2"X4" TRANSPARENT  $-    272
+A6457  SURGILAST SZ-07 1/BX  $-    272
+A4605  CATH,10FR CLOSED TRACHEAL  $-    272
+L0120  Cerv flex n/adj foam pre ots  $-    274
+L0120  COLLAR,SM XWIDE SERPENTINE  $-    274
+L0120  COLLAR,MEDIUM XLONG SERPENTINE  $-    274
+L1830  IMMOBILIZER,SMALL KNEE  $233.00  274
+L1830  IMMOBILIZER,MEDIUM KNEE  $198.00  274
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+L3670  IMMOBILIZER,SMALL SHOULDER  $-    274
+L3670  IMMOBILIZER,LARGE SHOULDER  $-    274
+L0120  COLLAR,MEDIUM SERPENTINE FOAM  $-    274
+L3670  IMMOBILIZER,LARGE SHOULDER  $-    274
+L1830  IMMOBILIZER,LARGE KNEE  $208.00  274
+L0120  SERPENTINE FOAM CERVICAL  $-    274
+L3650  IMMOBILIZER,UNIV ADULT SHOULD  $-    274
+L3670  IMMOBILIZER,MEDIUM SHOULDER  $-    274
+L1830  IMMOBILIZER,X-LARGE KNEE  $308.00  274
+V2632  POSTERIOR CHAMBR IOL  $-    276
+C1750  HICKMAN CATH 13.5FR 36CMX19CM  $-    278
+C1788  IMPL INDWELLING PORT  $-    278
+C1750  HEMO CATH(HEMOSTAR)14.5FR  $-    278
+A4648  IMPLANTABLE TISSUE MARKER  $-    278
+C1768  VENAFLO II VASCULAR GRAFT  $-    278
+C1781  MESH (IMPLANTABLE)  $-    278
+99002  DEVICE HANDLING PHYS/QHP  $35.00  279
+96549  UNLISTED CHEMOTHERAPY PROCEDURE  $220.50  280
+E0110  CRUTCH FOREARM PAIR  $-    290
+E0114  Crutch underarm pair no wood  $-    290
+E0424  Stationary compressed gas 02  $-    290
+90296  DIPHTHERIA ANTITOXIN EQUINE  $-    636
+J1885  KETOROLAC 30MG/ML (1ML/VI) INJ  $-    636
+90661  FLU VACC CELL CULT PRSV FREE  $-    636
+90686  FLU VAC NO PRRV 4 VAL 3 YRS +  $-    636
+J1050  MEDROXYPROGESTERONE 150MG/ML I  $40.00  636
+J1050  Medroxyprogesterone acetate  $40.00  636
+J2543  PIPERACILLIN/TAZOBACTAM 2.25GM  $-    636
+J1956  LEVOFLOXACIN 500MG IN D5W 100M  $-    636
+J2540  PENICILLIN G POTASSIUM 20MIL.U  $-    636
+J9171  DOCETAXEL INJECTION 1 MG  $-    636
+90396  VARICELLA-ZOSTER IG IM  $-    636
+J0290  AMPICILLIN SODIUM 500MG/VIAL I  $-    636
+J3475  MAGNESIUM SULFATE 5GM/10ML 50%  $-    636
+90378  RSV IG IM 50MG  $-    636
+J2765  METOCLOPRAMIDE HCL TO 10 MG  $-    636
+J3490  ETOMIDATE 2MG/ML  $-    636
+J2310  NALOXONE 0.4MG/ML INJ  $-    636
+J2550  PROMETHAZINE 25MG/ML INJ  $-    636
+J2250  MIDAZOLAM 1MG/ML 2ML/VIAL PF I  $-    636
+J1644  HEPARIN 5,000 UNITS/ML (10 ML)  $-    636
+J3430  PHYTONADIONE 1MG/0.5ML INJ  $-    636
+J2930  METHYLPREDNISOLONE SOD.SUCC. 5  $-    636
+J2430  PAMIDRONATE DISODIUM 30MG INJ.  $-    636
+C9290  SPINAL ANESTHESIA(BUPIVACINE)  $-    636
+J3480  POTASSIUM CHLORIDE 20MEQ/10ML  $-    636
+J1165  PHENYTOIN 100MG/2ML AMPULE INJ  $-    636
+J1650  ENOXAPARIN 30MG/0.3ML INJ  $-    636
+J3430  PHYTONADIONE 10MG/ML INJ  $-    636
+J3411  THIAMINE 100MG/ML INJ  $-    636
+90672  FLU VACCINE 4 VALENT NASAL  $-    636
+J3370  VANCOMYCIN 500MG INJ  $-    636
+J9000  DOXORUBICIN HCL INJECTION 10 MG  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90687  IIV4 VACCINE 6-35MONTHS IM  $-    636
+J9305  INJ PEMTREXED 10 MG  $-    636
+J3490  BUPIVACAINE 0.5% PF INJ., 30ML  $-    636
+J3490  SODIUM BICARBONATE 8.4% VIAL I  $-    636
+J0690  CEFAZOLIN SODIUM INJECTION  500 MG  $-    636
+J2405  ONDANSETRON 2MG/ML, 2ML VIAL  $-    636
+J2001  LIDOCAINE 1%, 20ML VIAL  $-    636
+90744  HEPB VACC PED/ADOL 3 DOSE IM  $-    636
+J3490  DEXTROSE 50% 25GM SYRINGE INJ  $-    636
+90714  TD VACC NO PRESV >=7 YRS IM  $-    636
+J3315  INJ TRIPTORELIN PAMOATE 3.75 MG  $-    636
+J1750  IRON DEXTRAN 50MG/ML 2ML/VIAL  $-    636
+J1940  LASIX INJ TO 20 MG  $-    636
+J0702  BETAMETHASONE 6MG/ML INJ, 5ML  $-    636
+J3490  METRONIDAZOLE 500MG/100ML INJ  $-    636
+90477  ORAL LIVE TYPE 7 ADENOVIRUS  $-    636
+90654  FLU VACCINE NO PRESERV ID  $-    636
+P9047  ALBUMIN (HUMAN) 25% 50ML INJ  $-    636
+J0881  DARBEPOETIN ALFA 100MCG/ML VIA  $-    636
+90716  CHICKEN POX VACCINE SC  $-    636
+90698  DTAP-HIB-IP VACCINE IM  $-    636
+C9113  PANTOPRAZOLE 40MG INJ.  $-    636
+J1650  INJ LOVENOX 10 MG  $-    636
+J1200  BENADRYL INJECTION TO 50 MG  $-    636
+J2250  MIDAZOLAM 5MG/ML 10ML/VIAL  IN  $-    636
+J3490  FAMOTIDINE 20MG/0.9% NACL 50ML  $-    636
+J0561  PEN-G BENZATHINE 1.2 MIL UNIT  $-    636
+J1580  GENTAMICIN 20MG/2ML INJ  $-    636
+90653  IIV ADJUVANT VACCINE IM  $-    636
+90680  RV5 VACC 3 DOSE LIVE ORAL  $-    636
+P9041  ALBUMIN, PLASBUMIN (HUMAN) 5%,  $-    636
+90740  Hepb vacc ill pat 3 dose im  $-    636
+J2270  MORPHINE SULFATE INJ TO 10 MG  $-    636
+J1940  FUROSEMIDE 10MG/ML INJ 4ML  $-    636
+J0696  CEFTRIAXONE 1GM INJ  $-    636
+J1631  HALOPERIDOL DECANOATE 100MG/ML  $-    636
+90732  Pneumococcal vaccine >=2 yrs  $-    636
+90691  TYPHOID VACCINE IM  $-    636
+J3490  AMINOCAPROIC ACID 250MG/ML INJ  $-    636
+J0698  CEFOTAXIME 2GM INJ  $-    636
+90660  FLU VACCINE NASAL  $-    636
+J2560  PHENOBARBITAL 130MG/ML, 1ML VI  $-    636
+90743  HEP B VACC ADOL 2 DOSE IM  $-    636
+J1100  DEXAMETHASONE 4MG/ML, 5ML INJ  $-    636
+J1642  HEPARIN LOCK 10 UNIT/ML PF, 10  $-    636
+J3490  VASOPRESSIN 20 UNITS/ML INJ  $-    636
+J0696  CEFTRIAXONE 1GM ADD-VANTAGE IN  $-    636
+J2405  ZOFRAN INJ PER 1 MG  $-    636
+Q0163  DIPHENHYDRAMINE 12.5MG/5ML ORA  $-    636
+J1410  ESTROGENS, CONJUGATED 25MG INJ  $-    636
+90633  HEPA VACC PED/ADOL 2 DOSE IM  $-    636
+J9206  IRINOTECAN INJECTION 20 MG  $-    636
+J0885  EPOETIN  10,000 UNITS/ML INJ  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+J3490  NITROGLYCERIN 5MG/ML 10ML INJ  $-    636
+J2790  RHO D IMMUNE GLOBULIN INJ 300
+MICROGRAMS  (1500 IU)
+ $-    636
+90655  FLU VACCINE NO PRESERV 6-35M  $-    636
+J0295  AMPICILLIN/SULBACTAM 1.5GM/VIA  $-    636
+J2997  TPA INJ 1 MG  $-    636
+J1885  KETOROLAC 60MG/2ML SYRINGE INJ  $-    636
+90376  RABIES IG HEAT TREATED  $-    636
+J0698  CEFOTAXIME 1GM INJ  $-    636
+J3490  NICARDIPINE IV 20MG/200ML PREM  $-    636
+J2997  ALTEPLASE 2MG/2ML CATHFLOW  $-    636
+J2540  PENICILLIN G POTASSIUM 5MIL.UN  $-    636
+90681  ROTAVIRUS VACC 2 DOSE ORAL  $-    636
+90586  IV BCG FOR BLADDER CA  $-    636
+J3475  MAGNESIUM SULFATE 1GM/2ML, 50%  $-    636
+J3420  VITAMIN B-12 INJECTION TO 1000 MCG  $-    636
+J3490  FOLIC ACID 5MG/ML, 10ML MDV  $-    636
+J1950  LUPRON DEPOT INJ PER 3.75 MG  $-    636
+J3490  SODIUM CHLORIDE 0.45% 1000ML I  $-    636
+90734  MENINGOCOCCAL VACCINE IM  $-    636
+90688  FLU VACC 4 VAL 3 YRS PLUS IM  $-    636
+J0640  Leucovorin calcium injection  $-    636
+J3105  TERBUTALINE 1MG/ML AMP  $-    636
+J2543  PIPERACILLIN/TAZOBACTAM 2.25GM  $-    636
+J3490  CLINDAMYCIN 900MG/6ML VIAL INJ  $-    636
+J0702  BETAMETHASONE MDV 6MG/ML 5ML I  $-    636
+J0834  COSYNTROPIN 0.25MG INJ  $-    636
+J3490  DILTIAZEM 100MG ADD-VANTAGE VI  $-    636
+J2270  MORPHINE SULFATE INJ TO 10 MG  $-    636
+J1580  GENTAMICIN 40MG/ML 20ML/VIAL I  $-    636
+J9355  TRASTUZUMAB INJECTION 10 MG  $-    636
+90739  HEPB VACC 2 DOSE ADULT IM  $-    636
+Q0169  PROMETHAZINE 25MG TAB  $-    636
+J0456  AZITHROMYCIN 500MG INJ  $-    636
+90710  MMRV VACCINE SC  $-    636
+J1100  Dexamethasone sodium phos  $-    636
+J1644  HEPARIN 5000 UNITS/ML, 1ML MDV  $-    636
+J2501  PARICALCITOL INJ 1 MCG  $-    636
+J3490  KETAMINE 100MG/ML VL 5ML  $-    636
+90697  DTAP-IPV-HIB-HEB VACCINE IM  $-    636
+J3260  TOBRAMYCIN 80MG/2ML INJ  $-    636
+J3490  LABETALOL 5MG/ML, 20ML/VIAL IN  $-    636
+90647  HIB VACCINE PRP-OMP IM  $-    636
+J9395  FULVESTRANT 25 MG INJ  $-    636
+J0713  CEFTAZIDIME 1GM INJ  $-    636
+J2501  PARICALCITOL 5MCG/ML, 1ML/VIAL  $-    636
+J2430  Pamidronate disodium /30 MG  $-    636
+P9046  ALBUMIN, MPB VA PLASBUMIN 25%  $-    636
+J2185  MEROPENEM 500MG INJ  $-    636
+J3380  INJECTION, VEDOLIZUMAB 1 MG  $-    636
+J0881  DARBEPOETIN ALFA NON -ESRD 1
+MICROGRAM
+ $-    636
+J3475  MAGNESIUM SULFATE 4GM/100ML ST  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+J0280  AMIODARONE HCL 50MG/ML, 3ML AM  $-    636
+J1756  IRON SUCROSE 20MG/ML 5ML/VIAL  $-    636
+J1631  HALOPERIDOL DECANOATE 50MG/MLI  $-    636
+J7512  PREDNISONE 10MG TAB  $-    636
+J1726  HYDROXYPROGESTERONE 250MG/ML  $-    636
+90732  PNEUMOCOCCAL VACCINE 0.5ML SYR >=2
+YRS
+ $-    636
+90649  H PAPILLOMA VACC 3 DOSE IM  $-    636
+J0171  EPINEPHRINE 1:1,000 (1MG/ML) A  $-    636
+J2930  METHYLPREDNISOLONE INJ TO 125 MG  $-    636
+J3370  VANCOMYCIN 1GM ADD-VANTAGE INJ  $-    636
+J0330  SUCCINYLCHOLINE 20MG/ML, 10ML  $-    636
+90673  RIV3 VACCINE NO PRESERV IM  $-    636
+J1120  ACETAZOLAMIDE 500MG INJ  $-    636
+J1265  DOPAMINE 400MG/250ML D5W INJ  $-    636
+J2274  MORPHINE 1MG/ML 10ML PRESERVAT  $-    636
+J0131  ACETAMINOPHEN 1000MG/100ML OFI  $-    636
+90702  DT VACCINE UNDER 7 YRS IM  $-    636
+J0696  CEFTRIAXONE 250MG INJ  $-    636
+J2310  NALOXONE 1MG/ML INJ  $-    636
+90676  RABIES VACCINE ID  $-    636
+J0132  ACETYLCYSTEINE 200MG/ML 30ML I  $-    636
+J1170  HYDROMORPHONE 2MG/ML INJ  $-    636
+Q0163  DIPHENHYDRAMINE 25MG CAP  $-    636
+J2060  LORAZEPAM 2MG/ML (1ML/VIAL) IN  $-    636
+Q0162  ONDANSETRON 4MG TAB  $-    636
+90585  PERC BCG FOR TB  $-    636
+J0461  ATROPINE SULFATE 0.4MG/1ML, 20  $-    636
+J3480  POTASSIUM CL 20MEQ IN D5/0.45N  $-    636
+
+[Rows 17001-17967:]
+CPT/HCPCS
+CODE
+MODIFIER CHARGE DESCRIPTION PRICE REVENUE
+CODE
+J1650  ENOXAPARIN 40MG/0.4ML INJ  $-    636
+J1020  DEPO-MEDROL 20 MG INJ  $-    636
+90644  HIB-MENCY VACC 6WK-18MO IM  $-    636
+J3010  FENTANYL 100MCG/2ML INJ  $-    636
+90650  2VHPV VACCINE 3 DOSE IM  $-    636
+90656  FLU VACCINE NO PRESERV 3 & >  $-    636
+90736  ZOSTER VACC SC  $-    636
+J9280  MITOMYCIN 5MG VIAL INJ  $-    636
+J7512  PREDNISONE 2.5MG TAB  $-    636
+J1094  Inj dexamethasone acetate  $-    636
+J7190  ANTIHEMOPHILIC FACTOR VIII  $-    636
+J2280  AVELOX MOXIFLOXACIN HCL 400MG  $-    636
+J3262  TOCILIZUMAB INJECTION 1 MG  $-    636
+J9060  Cisplatin 10 MG injection  $-    636
+J3010  FENTANYL 250MCG/5ML VIAL INJ  $-    636
+J2250  MIDAZOLAM 5MG/ML 2ML/VIAL INJ  $-    636
+J2270  MORPHINE 25MG/ML 20ML SDV INJ  $-    636
+90670  PNEUMOCOCCAL VACC 13 VAL IM  $-    636
+J0696  ROCEPHIN INJECTION PER 250 MG  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+J0280  AMIODARONE 360MG/200ML DEXTROS  $-    636
+J0690  CEFAZOLIN 1GM ADD-VANTAGE VIAL  $-    636
+J2543  PIPERACILLIN/TAZOBACTAM 3.375G  $-    636
+J0456  AZITHROMYCIN 500 MG INJ  $-    636
+J3490  METOPROLOL 1MG/ML 5ML/VIAL INJ  $-    636
+J3475  MAGNESIUM SULFATE 1GM/100ML DE  $-    636
+J2597  DESMOPRESSIN (DDAVP) 4MCG/ML I  $-    636
+J0289  AMPHOTERICIN-B LIPOSOME 50MG I  $-    636
+J9070  CYCLOPHOSPHAMIDE 500MG/VIAL IN  $-    636
+J1040  METHYLPREDNISOLONE ACETATE 80M  $-    636
+J2543  PIPERACILLIN/TAZOBACTAM 3.375G  $-    636
+J3490  NITROGLYCERIN 50MG/DEXTROSE 5%  $-    636
+90371  HEPATITIS-B IMMUNE GLOBULIN 5M  $-    636
+90715  TDAP VACCINE >7 YRS IM  $-    636
+J0882  DARBEPOETIN ALFA ESRD USE 1
+MICROGRAM
+ $-    636
+J2680  PROLIXIN DECANOATE INJ TO 25 MG  $-    636
+J3490  SODIUM BICARBONATE 8.4% 50ML S  $-    636
+90630  FLU VACC IIV4 NO PRESERV ID  $-    636
+J7042  5% dextrose/normal saline  $-    636
+J3490  GLYCOPYRROLATE 0.2MG/ML INJ, 5  $-    636
+J1940  FUROSEMIDE 10MG/ML INJ  2ML  $-    636
+90476  ORAL ADENOVIRUS TYPE 4  $-    636
+Q9968  METHYLENE BLUE 1% 10ML/VIAL IN  $-    636
+J1650  ENOXAPARIN 100MG/ML INJ  $-    636
+90707  MEASLES/MUMPS/RUBELLA VACCINE  $-    636
+90700  DTAP VACCINE < 7 YRS IM  $-    636
+J2354  OCTREOTIDE 100MCG/ML INJ  $-    636
+J1756  IRON SUCROSE INJ 1 MG  $-    636
+J2765  METOCLOPRAMIDE 5MG/ML 2ML/VIAL  $-    636
+P9041  ALBUMIN,NORMAL HUMAN SERUM, 5%  $-    636
+J3490  DOXYCYCLINE 100MG INJ  $-    636
+J2405  ONDANSETRON 2MG/ML 20ML/VIAL I  $-    636
+J3490  FAMOTIDINE 10MG/ML, 4ML VIAL I  $-    636
+J0610  CALCIUM GLUCONATE 100MG/ML INJ  $-    636
+J7512  PREDNISONE 20MG TAB  $-    636
+J0280  AMIODARONE 150MG/100ML DEXTROS  $-    636
+J3475  MAGNESIUM SULFATE 2GM/50ML STE  $-    636
+J2250  VERSED INJ PER 1 MG  $-    636
+J3370  VANCOMYCIN 1GM/VIAL INJ  $-    636
+J9055  INJ CETUXIMAB 10 MG  $-    636
+J1644  HEPARIN 10,000 UNITS/ML 1ML  $-    636
+J2185  MEROPENEM 1GM INJ  $-    636
+J1442  Inj, filgrastim g-csf 1mcg  $-    636
+J3490  FLUMAZENIL 0.1MG/ML ,5ML VIAL  $-    636
+J1644  HEPARIN 1,000 UNITS/ML,  10ML  $-    636
+J0278  AMIKACIN SULFATE 500MG/2ML INJ  $-    636
+J1165  PHENYTOIN 50MG/ML, 5ML VIAL IN  $-    636
+J1720  HYDROCORTISONE 250MG/2ML INJ  $-    636
+J9035  INJ BEVACIZUMAB 10 MG  $-    636
+90648  HIB VACCINE PRP-T IM  $-    636
+J0744  CIPROFLOXACIN 400MG/200ML IVPG  $-    636
+J1940  FUROSEMIDE 10MG/ML 10ML INJ  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90723  DTAP-HEP B-IPV VACCINE IM  $-    636
+90634  HEP A VACC PED/ADOL 3 DOSE  $-    636
+J3101  TENECTEPLASE 50MG INJ  $-    636
+J2590  OXYTOCIN 10 UNITS/ML INJ  $-    636
+90713  POLIOVIRUS IPV SC/IM  $-    636
+Q0162  ONDANSETRON 4MG ORAL-DISINTEGR  $-    636
+J9201  GEMCITABINE 200MG VIAL INJ  $-    636
+P9046  ALBUMIN, HUMAN 25% 100ML  $-    636
+J2210  METHYLERGONOVINE  0.2MG/ML INJ  $-    636
+J0290  AMPICILLIN SODIUM 1GM/VIAL INJ  $-    636
+J3475  MAGNESIUM SULFATE 40MG/ML 1000  $-    636
+J2250  MIDAZOLAM 5MG/ML 1ML/VIAL INJ  $-    636
+J3301  TRIAMCINOLONE ACETONIDE 40MG/M  $-    636
+90632  HEPATITIS A VACC 1440U, 1ML VI  $-    636
+90662  FLU VACC PRSV FREE INC ANTIG  $-    636
+J2354  OCTREOTIDE 500 MCG/ML INJ  $-    636
+J1050  MEDROXYPROGESTERONE 150MG/ML I  $40.00  636
+J2704  PROPOFOL 1% 10MG/ML, 20ML  $-    636
+90747  Hepb vacc ill pat 4 dose im  $-    636
+J1670  TETANUS IMMUNE GLOB 250 UNITS  $-    636
+90657  FLU VACCINE 3 YRS IM  $-    636
+90717  SQ LIVE YELLOW FEVER VACCINE  $-    636
+J7515  CYCLOSPORINE 100MG CAP  $-    636
+J1630  HALOPERIDOL LACTATE 5MG/ML (PL  $-    636
+J0153  ADENOSINE 6MG/2ML VIAL INJ  $-    636
+J0706  CAFFEINE CITRATE 20MG/ML 3ML/V  $-    636
+J9025  AZACITIDINE  100MG VIAL INJ  $-    636
+J2175  MEPERIDINE 50MG/VIAL INJ  $-    636
+J1953  LEVETIRACETAM 100MG/ML, 5ML VI  $-    636
+90620  MENB RP W/OMV VACCINE IM  $-    636
+J3490  CLINDAMYCIN 600MG/4ML VIAL INJ  $-    636
+J3010  FENTANYL 100MCG VIAL  $-    636
+J0171  EPINEPHRINE 1MG/10ML SYRINGE I  $-    636
+90715  Tdap vaccine >=7 yrs im  $-    636
+90621  MENB-FHBP VACC 2/3 DOSE IM  $-    636
+90690  ORAL LIVE TYPHOID VACCINE  $-    636
+J3480  POTASSIUM CHLORIDE 10MEQ 100ML  $-    636
+90675  RABIES VACCINE IM  $-    636
+J1580  GENTAMICIN 40MG/ML/2ML VIAL IN  $-    636
+J3490  NICARDIPINE 2.5MG/ML 10ML VIAL  $-    636
+J0133  ACYCLOVIR 500MG/VIAL INJ  $-    636
+J2930  METHYLPREDNISOLONE SOD.SUCC. 2  $-    636
+90685  FLU VAC NO PRCV 4 VAL 6-35 M  $-    636
+90375  RABIES IG INJECTION IM/SQ  $-    636
+J0515  BENZTROPINE 1MG/ML, 2ML AMP  $-    636
+J1750  INJ IRON DEXTRAN 50 MG  $-    636
+90651  9VHPV VACCINE 3 DOSE IM  $-    636
+90733  MENINGOCOCCAL VACCINE SC  $-    636
+J1200  DIPHENHYDRAMINE 50MG/ML VIAL,  $-    636
+90738  INACTIVATED JE VACC IM  $-    636
+90371  HEPATITIS B IMMUNE GLOBULIN 0.  $-    636
+J0690  CEFAZOLIN 1GM INJ  $-    636
+J7510  PREDNISOLONE 15MG/5ML ORAL SOL  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90746  HEPB VACCINE 3 DOSE ADULT IM  $-    636
+J1170  DILAUDID UP TO 4 MG  $-    636
+J3490  NITROGLYCERIN 100MG IN D5W, 25  $-    636
+J0696  CEFTRIAXONE 2GM INJ  $-    636
+J9041  BORTEZOMIB 3.5MG VIAL INJ  $-    636
+J3490  ROCURONIUM 10MG/ML, 5ML MDV IN  $-    636
+90696  DTAP-IPV VACC 4-6 YR IM  $-    636
+J1160  DIGOXIN 0.5MG/2ML INJ  $-    636
+J0694  CEFOXITIN 1GM VIAL  $-    636
+J1642  HEPARIN P.F. 100 UNITS/ML SDV  $-    636
+J2920  METHYLPREDNISOLONE INJ TO 40 MG  $-    636
+J3420  CYANOCOBALAMIN 1000MCG/ML INJ  $-    636
+J1100  DEXAMETHASONE 4MG/ML , 1ML INJ  $-    636
+J7512  PREDNISONE 5MG TAB  $-    636
+J2060  LORAZEPAM 2MG/ML, 10ML MDV  $-    636
+J3301  TRIAMCINOLONE ACETONIDE 40MG/M  $-    636
+J0360  HYDRALAZINE 20MG/ML INJ  $-    636
+J0295  AMPICILLIN/SULBACTAM 3GM/VIAL  $-    636
+J0461  ATROPINE 0.1MG/ML 10ML SYRINGE  $-    636
+90385  RHO IG HUMAN MINI-DOSE IM  $-    636
+J0290  AMPICILLIN 250MG/VIAL INJ  $-    636
+J9264  PACLITAXEL PROTEIN BOUND 1 MG  $-    636
+J3480  POTASSIUM CHLORIDE 40MEQ/20ML  $-    636
+90636  HEP A/HEP B VACC ADULT IM  $-    636
+J1450  FLUCONAZOLE 200MG/100ML INJ  $-    636
+Q0163  DIPHENHYDRAMINE 50MG CAP  $-    636
+J9190  FLUOROURACIL INJECTION 500 MG  $-    636
+J3490  DILTIAZEM 5MG/ML INJ., 10ML  $-    636
+90674  CCII4 VAC NO PRSV 0.5ML IM  $-    636
+J2175  DEMEROL 100MG/ML INJ  $-    636
+J0744  CIPROFLOXACIN 200 MG /100 ML D  $-    636
+J1720  HYDROCORTISONE 100MG/2ML VIAL  $-    636
+J9263  OXALIPLATIN INJ 0.5 MG  $-    636
+J0171  EPINEPHRINE 0.3MG/0.3ML AUTO-I  $-    636
+J3430  PHYTONADIONE 1MG/0.5ML DISP SY  $-    636
+J2020  LINEZOLID I.V. 600MG/300ML  $-    636
+J2370  PHENYLEPHRINE 10MG/ML INJ  $-    636
+90658  FLU VACCINE 3 YRS & > IM  $-    636
+90384  RHO IG HUMAN FULL DOSE IM  $-    636
+J7298  LEVONORGESTREL IU MIRENA, 52 MG  $-    636
+J7300  Intraut copper contraceptive  $-    636
+J7304  Contraceptive supply, patch  $-    636
+J7301  Levonorgestrel iu 13.5 mg  $-    636
+90748  HEP B/HIB VACCINE IM  $-    636
+J1561  IMMUNE GLOBULIN I.V. 20GM (10%  $-    636
+90666  FLU VAC PANDEM PRSRV FREE IM  $-    636
+J7307  ETONOGESTREL IMPLANT SYSTEM  $771.50  636
+90281  HUMAN IG IM VACCINE  $-    636
+90283  IGIV HUMAN FOR IV USE  $-    636
+J7303  Contraceptive supply, ring  $-    636
+J7300  PARAGARD INTRAUTERINE COPPER C  $-    636
+J7307  ETONOGESTREL 68MG IMPLANT  $-    636
+J7297  LILETTA (LEVONORGESTREL) 52MG  $-    636
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+90389  TETANUS IG HUMAN  IM  $-    636
+90668  FLU VAC PANDEMIC SPLIT IM  $-    636
+J9031  Bcg live intravesical vac  $-    636
+J9310  RITUXIMAB 10MG/ML, 50ML VIAL I  $-    636
+J1030  METHYLPREDNISOLONE ACETATE 40M  $-    636
+J1610  Glucagon hydrochloride/1 MG  $-    636
+J1610  GLUCAGON 1MG INJ  $-    636
+  POTASSIUM CHLORIDE 20 MEQ ER T  $-    637
+  NITROGLYCERIN 0.2MG/HOUR TRANS  $-    637
+  GUIAFENESIN 100MG/5ML ORAL SYR  $-    637
+  IRBESARTAN/HYDROCHLOROTHIAZIDE  $-    637
+  FELODIPINE ER 5MG TAB  $-    637
+  HALOPERIDOL 1MG TAB  $-    637
+  MISOPROSTOL 200MCG TAB  $-    637
+  VALPROIC ACID 250MG/5ML ORAL S  $-    637
+  MULTIVITAMINS W/MINERALS TAB  $-    637
+  MULTIVITAMIN PEDIATRIC 5ML SDV  $-    637
+  TRIAMCINOLONE 0.5% TOPICAL CRE  $-    637
+  SODIUM BIPHOSPHATE/SODIUM PHOS  $-    637
+  PROPOXYPHENE HCL 65MG CAP.  $-    637
+  CHLORPROMAZINE 25MG TAB  $-    637
+  ZINC OXIDE TOPICAL OINTMENT  $-    637
+  SULFAMETHOXAZOLE/TRIMETHOPRIM  $-    637
+  DOCUSATE SODIUM 100MG/10ML ORA  $-    637
+  PYRIDOXINE 50MG TAB  $-    637
+  CLONIDINE 0.1MG TAB  $-    637
+  ZIPRASIDONE GEODON 40MG CAP  $-    637
+  FOLIC ACID 1MG TAB  $-    637
+  LIDOCAINE/PRILOCAINE 2.5%-2.5%  $-    637
+  ACYCLOVIR 400MG TAB  $-    637
+  CEPHALEXIN 125MG/5ML ORAL SUSP  $-    637
+  CLOZAPINE 100MG TAB U/D  $-    637
+  WARFARIN 2.5MG TAB  $-    637
+  TRIAZOLAM 0.25MG TAB U/D  $-    637
+  LEVOTHYROXINE 0.075MG TAB  $-    637
+  CLONIDINE 0.3MG/24 HOURS TRANS  $-    637
+  TAMSULOSIN CAP 0.4MG, 90/BT  $-    637
+  METOPROLOL 50MG ER TAB  $-    637
+  IRON/VITAMIN B12/FOLIC ACID 15  $-    637
+  NYSTATIN TOPICAL POWDER, 15GM  $-    637
+  CLINDAMYCIN 1% TOPICAL GEL  $-    637
+  NIFEDIPINE 30MG ER TAB  $-    637
+  TRINESSA 28-DAY TAB  $-    637
+  HYDROCORTISONE POWDER USP, 25G  $-    637
+  GENTIAN VIOLET 2% TOPICAL SOLN  $-    637
+  LORAZEPAM 1MG TAB  $-    637
+  DEMECLOCYCLINE HCL 300MG TAB  $-    637
+  AMIODARONE 200MG TAB  $-    637
+  POTASSIUM CHLORIDE 10MEQ TAB  $-    637
+  THEOPHYLLINE 200MG ER TAB  $-    637
+  ALUMINUM/MAGNESIUM/SIMETHICONE  $-    637
+  METHOTREXATE 2.5MG TAB  $-    637
+  AMOXICILLIN/CLAVULANATE 875MG-  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  HYDROCORTISONE 5MG TAB  $-    637
+  BENZTROPINE 2MG TAB  $-    637
+  TRIAZOLAM 0.125MG TAB  $-    637
+  IBUPROFEN 100MG/5ML ORAL SUSP  $-    637
+  CARVEDILOL 6.25MG TAB  $-    637
+  ATRIPLA 600MG-200MG-300MG TAB  $-    637
+J8540  DEXAMETHASONE 1MG TAB  $-    637
+  RISPERIDONE 1MG TAB  $-    637
+  HEMORRHOIDAL HYDROCORTISONE 25  $-    637
+  SOTALOL 80MG TAB  $-    637
+  CLARITHROMYCIN 250MG/5ML ORAL  $-    637
+  PERMETHRIN 1% TOPICAL LIQUID  $-    637
+  OLANZAPINE 5MG TAB  $-    637
+  SIMETHICONE 40MG/0.6ML ORAL DR  $-    637
+  ORA-PLUS ORAL SUSPENDING VEHIC  $-    637
+  PERMETRIN 5% TOPICAL CREAM  $-    637
+  CHERRY SYRUP  $-    637
+  HYDRALAZINE 10MG TAB  $-    637
+  OSELTAMIVIR 30MG CAP  $-    637
+  HALOPERIDOL 2MG/ML ORAL SOLN  $-    637
+  OLANZAPINE 15MG TAB  $-    637
+  POTASSIUM CHLORIDE 10MEQ CAP.  $-    637
+  STERILE TALC POWDER 5 G  $-    637
+  ACIDOPHILUS CAPTAB WAT,100  $-    637
+  ACETAMINOPHEN 160MG/5ML ORAL E  $-    637
+  CLINDAMYCIN 600MG/50ML IVPG  $-    637
+  FLUDROCORTISONE 0.1MG TAB  $-    637
+  FUROSEMIDE 20MG TAB  $-    637
+  VERAPAMIL 240MG ER TAB  $-    637
+  FENTANYL 75MCG/HOUR TRANSDERMA  $-    637
+  AMOXICILLIN 125MG/5ML ORAL SUS  $-    637
+  HEMORRHOIDAL RECTAL SUPPOSITOR  $-    637
+  VERAPAMIL 180MG ER TAB  $-    637
+  AZITHROMYCIN 200MG/5ML ORAL SU  $-    637
+  PHENYTOIN 30MG CAP  $-    637
+  AMIODARONE 200MG TAB  $-    637
+  TAMSULOSIN 0.4MG CAP  $-    637
+  PHENOBARBITAL 30MG TAB, U/D  $-    637
+  NICOTINE 21MG/24 HOUR TRANSDER  $-    637
+  HYDRALAZINE 50MG TAB  $-    637
+  CALAMINE TOPICAL LOTION  $-    637
+  SODIUM BICARBONATE 4.2% SYRING  $-    637
+  DRONABINOL 2.5 MG CAPSULE  $-    637
+  ASCORBIC ACID 500MG TAB  $-    637
+  RANITIDINE 150MG TAB  $-    637
+  LACTULOSE 10GM/15ML ORAL SOLN  $-    637
+  OLANZAPINE TAB 20MG UD,100  $-    637
+  DILTIAZEM 120MG ER CAP  $-    637
+  ONDANSETRON 8MG ORAL-DISINTEGR  $-    637
+  ALBUTEROL 2MG/5ML ORAL SYRUP  $-    637
+  PHENOBARBITAL 32.4MG TAB  $-    637
+  HYDROMORPHONE 4MG TAB  $-    637
+  MINOXIDIL 10MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  AMOXICILLIN/CLAVULANATE 500MG-  $-    637
+  FLUCONAZOLE 100MG TAB  $-    637
+  NEOMYCIN/POLYMYXIN/HYDROCORTIS  $-    637
+  TERBUTALINE 5MG TAB  $-    637
+  SUNITINIB SUTENT 12.5MG CAP, 2  $-    637
+  TRIAMCINOLONE CREAM 0.1% 30 GR  $-    637
+  CLOZAPINE 25MG TAB  $-    637
+  NYSTATIN 100,000 UNITS/GM TOPI  $-    637
+  NEOMYCIN/POLYMYXIN/HYDROCORTIS  $-    637
+  MORPHINE 20MG/5ML ORAL SOLN  $-    637
+  CHLORPROMAZINE 100MG TAB  $-    637
+  HYDRALAZINE 25MG TAB U/D  $-    637
+  LEVETIRACETAM 100MG/ML ORAL SO  $-    637
+  IBUPROFEN 600MG TAB  $-    637
+  NYSTATIN 100,000 UNITS/ML ORAL  $-    637
+  HYDRALAZINE 10MG TAB, U/D 100  $-    637
+  ALUMINUM/MAGNESIUM/SIMETHICONE  $-    637
+  CHARCOAL,ACTIVATED 25GM SUSP  $-    637
+  MEPERIDINE 50MG TAB  $-    637
+  BROMOCRIPTINE 2.5MG TAB  $-    637
+  LEVONORGESTREL 0.75MG TAB  $-    637
+  LEVOTHYROXINE 0.1MG TAB  $-    637
+  BACITRACIN/POLYM/NEOM OINT, 1/  $-    637
+  PROMETHAZINE 6.25MG/5ML ORAL S  $-    637
+  LACTULOSE 20GM/30ML CUP ORAL S  $-    637
+  DILTIAZEM 240MG ER CAP  $-    637
+  NICOTINE POLACRILEX 4MG CHEWIN  $-    637
+  CHLOROSEPTIC ORAL LOZENGE  $-    637
+  LEVOTHYROXINE 0.025MG TAB  $-    637
+  CALCITRIOL 0.25MCG CAP  $-    637
+  LUER LOCK W/TIP CAP  $-    637
+  NITROGLYCERIN 2% OINTMENT 20GM  $-    637
+  PROPRANOLOL 20MG TAB  $-    637
+  MORPHINE 15MG TAB U/D  $-    637
+  MULTIVITAMINS /MINERALS/FOLIC  $-    637
+  MUPIROCIN 2% TOPICAL OINTMENT  $-    637
+  LORAZEPAM 2MG TAB  $-    637
+  PANTOPRAZOLE 40MG EC TAB  $-    637
+  PERMETHRIN 1% LOTION, 60ML/BT  $-    637
+J8540  DEXAMETHASONE 0.5MG TAB  $-    637
+  SODIUM POLYSTYRENE 15GM/60ML S  $-    637
+  PHENOBARBITAL 20MG/5ML ORAL EL  $-    637
+  OLANZAPINE 15MG TAB U/D  $-    637
+  MONTELUKAST IR TAB 10MG, 90  $-    637
+  ACYCLOVIR 200MG CAP  $-    637
+  ALUMINUM/MAGNESIUM/SIMETHICONE  $-    637
+  ABILIFY 10MG UD,100  $-    637
+  CLONIDINE 0.2MG/24 HOURS TRANS  $-    637
+  NIFEDIPINE 60MG ER TAB  $-    637
+  CIPROFLOXACIN 500MG TAB  $-    637
+  ZIDOVUDINE 50MG/5ML ORAL SYRUP  $-    637
+  DIAZEPAM 5MG TAB U/D  $-    637
+  NICOTINE 14MG/24 HOUR TRANSDER  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  LINEZOLID 600MG TAB  $-    637
+  HYDROXYZINE HCL 25MG TAB  $-    637
+  CIPROFLOXACIN 250MG TAB  $-    637
+  BACITRACIN 500 UNITS/GM TOPICA  $-    637
+J1815  INSULIN HUMAN 70/30 (REGULAR/N  $-    637
+  TAMOXIFEN CITR TAB 10MG, 60  $-    637
+  CODEINE SULFATE 30MG TAB  $-    637
+  LORAZEPAM 1MG TAB  $-    637
+  HALOPERIDOL 5MG TAB  $-    637
+  SUMATRIPTAN 50MG TAB  $-    637
+  MORPHINE 30MG ER TAB U/D  $-    637
+  MEGESTROL ACETATE 200MG/5ML OR  $-    637
+  RECLIPSEN 28-DAY TAB  $-    637
+  LORAZEPAM 2MG TAB U/D  $-    637
+  ACYCLOVIR 800MG TAB  $-    637
+  TRIAMCINOLONE 0.1% TOPICAL CRE  $-    637
+  ISONIAZID 50MG/5ML ORAL SYRUP  $-    637
+  PSYLLIUM 12GM/PACKET ORAL POWD  $-    637
+  OSELTAMIVIR 75MG CAP  $-    637
+  LOPERAMIDE HCL 1MG/5ML ORAL SO  $-    637
+  TAMOXIFEN 10MG TAB  $-    637
+  NOR-QD 0.35MG 28-DAY TAB  $-    637
+  DINOPROSTONE CERVICAL GEL 0.5M  $-    637
+  CARVEDILOL 3.125MG TAB  $-    637
+  SENNA LAX TAB, 100  $-    637
+  AMITRIPTYLINE 10MG TAB  $-    637
+  LEVONORGESTREL 1.5MG TAB  $-    637
+  NITROGLYCERIN 0.1MG/HOUR TRANS  $-    637
+  CLINDAMYCIN 900MG/50ML IVPG  $-    637
+  LUBRICANT (MINERAL OIL/PETROLA  $-    637
+  CEPHALEXIN 250MG/5ML ORAL SUSP  $-    637
+  POTASSIUM CHLORIDE 20MEQ/15ML  $-    637
+  ITRACONAZOLE 100MG CAPSULE  $-    637
+  THROMBIN 5,000 UNITS/VIAL INJ  $-    637
+  GABAPENTIN 250MG/5ML ORAL SOLN  $-    637
+  ACIDOPHILUS 25 MILLION LIVE CE  $-    637
+  HYOSCYAMINE 0.125MG SL TAB  $-    637
+  EMOQUETTE 28-DAY TAB  $-    637
+  ZINC SULFATE 220MG CAP  $-    637
+  ACETAMINOPHEN 325MG RECTAL SUP  $-    637
+  AMLODIPINE 1MG/ML ORAL SUSPENS  $-    637
+  PREDNISONE 1MG TAB  $-    637
+  RANITIDINE 75MG/5ML ORAL SUSP  $-    637
+  CADEXOMER IODINE 0.9% TOPICAL  $-    637
+  HYDRALAZINE 25MG TAB  $-    637
+  PROMETHAZINE 12.5MG RECTAL SUP  $-    637
+  GUAIFENESIN 200MG/10ML SYRUP U  $-    637
+  PANTOPRAZOLE 40MG/PACKET ORAL  $-    637
+  FLUTICASONE 50MCG/ACTUATION NA  $-    637
+  DILTIAZEM 180 ER CAP  $-    637
+J1815  INSULIN INJ PER 5 UNITS  $-    637
+  SODIUM CHLORIDE 1GM TAB  $-    637
+  HYDROCHLOROTHIAZIDE 12.5MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  METOPROLOL SUCCINATE 50MG ER T  $-    637
+  LITHIUM CITRATE SYRUP  $-    637
+  NIFEDIPINE 90MG ER TAB  $-    637
+  ONDANSETRON 4MG ODT TAB  $-    637
+  METOPROLOL SUCCINATE 25MG ER T  $-    637
+  AMITRIPTYLINE 25MG TAB  $-    637
+  POLYETHYLENE GLYCOL 3350 ORAL  $-    637
+J1815  INSULIN REGULAR 100 UNITS/ML I  $-    637
+  HYOSCYAMINE 0.125MG SL TAB  $-    637
+  TRIAMCINOLONE 0.1% TOPICAL OIN  $-    637
+  BUPROPION 300MG (XL) ER TAB  $-    637
+  NAPROXEN 125MG/5ML ORAL SUSP  $-    637
+  ACETAZOLAMIDE 500MG ER CAP  $-    637
+  EYE WASH IRRIGATING SOLN  $-    637
+  PYRIDOXINE 50MG TAB  $-    637
+  ACYCLOVIR 5% TOPICAL OINTMENT  $-    637
+  MINOXIDIL 2.5MG TAB  $-    637
+  FUROSEMIDE 40MG TAB  $-    637
+  PHENOBARBITAL TAB 32.4MG UD  $-    637
+  MAGNESIUM HYDROXIDE ORAL LIQUI  $-    637
+  FERROUS SULFATE DROPS 15MG/0.6  $-    637
+  PHENYTOIN 100MG ER CAP  $-    637
+  HYDROCERIN CREAM, 4OZ  $-    637
+  NICOTINE POLACRILEX 4MG MINT L  $-    637
+  ACETAMINOPHEN 80MG/0.8ML ORAL  $-    637
+  CARVEDILOL 12.5MG TAB  $-    637
+  CHLORAL HYDRATE 500MG/5ML  ORA  $-    637
+  HALOPERIDOL 2MG TAB  $-    637
+  PROPRANOLOL 10MG TAB  $-    637
+  BISMUTH SUBSALICYLATE 262MG/15  $-    637
+  METHYLERGONOVINE 0.2MG TAB  $-    637
+  ZIPRASIDONE 40MG CAP  $-    637
+  NITROGLYCERIN 0.4MG/HOUR TRANS  $-    637
+  GLIPIZIDE ER 2.5MG TAB  $-    637
+  DEXAMETHASONE 0.75MG TAB  $-    637
+  SODIUM HYALURONATE/CHONDROITIN  $-    637
+  VERAPAMIL 120MG ER TAB  $-    637
+  CLINDAMYCIN 75MG/5ML ORAL SOLN  $-    637
+  FERROUS SULFATE 325MG TAB  $-    637
+  MISOPROSTOL 100MCG TAB  $-    637
+  ZIPRASIDONE 20MG CAP  $-    637
+  HYDROPHILIC TOPICAL OINTMENT  $-    637
+  ACETAMINOPHEN 650MG RECTAL SUP  $-    637
+  HYDROCORTISONE 2.5% RECTAL CRE  $-    637
+  METHYLPHENIDATE 20MG ER TAB  $-    637
+  NECON 777 28-DAY TAB  $-    637
+  LEVOFLOXACIN 750MG TAB  $-    637
+  NITROGLYCERIN 2% TOPICAL OINTM  $-    637
+  DIMENHYDRINATE 50MG TAB, U/D  $-    637
+  CLARITHROMYCIN 500MG ER TAB  $-    637
+  LEVOTHYROXINE 0.15MG TAB  $-    637
+  ALPRAZOLAM 0.5MG TAB  $-    637
+  LISINOPRIL 2.5MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  MISOPROSTOL 100MCG TAB  $-    637
+  COAL TAR 5% SHAMPOO  $-    637
+  DEMECLOCYCLINE HCL 150MG TAB  $-    637
+  CLONAZEPAM 0.5MG TAB, U/D  $-    637
+  ACETAMINOPHEN 325MG TAB  $-    637
+  AZITHROMYCIN 250MG TAB  $-    637
+  LEVORA 0.15/30 28-DAY TAB  $-    637
+  IBUPROFEN 800MG TAB  $-    637
+  TACROLIMUS 1MG CAP  $-    637
+  SSD CREAM 1% JAR, 50GM  $-    637
+  FUROSEMIDE 20MG TAB  $-    637
+  RANITIDINE 150MG TAB  $-    637
+  OXYCODONE/ACETAMINOPHEN 5MG-32  $-    637
+  FENTANYL CITRATE 600 MCG ORAL  $-    637
+  BENZTROPINE 1MG TAB  $-    637
+  METHADONE 10MG TAB  $-    637
+  TACROLIMUS 1MG CAP, 100/BT  $-    637
+  ZIPRASIDONE 20MG CAP, 60  $-    637
+  FLUCONAZOLE 150MG TAB  $-    637
+  RISPERIDONE 2MG TAB  $-    637
+  ARIPIPRAZOLE 15MG TAB  $-    637
+  AMMONIUM LACTATE 12% TOPICAL L  $-    637
+  AMOXICILLIN/CLAVULANATE 400MG-  $-    637
+  THEOPHYLLINE 100MG ER TAB  $-    637
+  CYCLOSPORINE 100MG/ML ORAL SOL  $-    637
+  POTASSIUM CHLORIDE 10MEQ ER CA  $-    637
+  TRIAZOLAM 0.125MG TAB U/D  $-    637
+  FINASTERIDE 5MG TAB  $-    637
+  LIDOCAINE 4% TOPICAL SOLN, 50M  $-    637
+  HYDROCHLOROTHIAZIDE 12.5MG CAP  $-    637
+  ARIPIPRAZOLE 30MG TAB  $-    637
+  PROMETHAZINE 25MG RECTAL SUPPO  $-    637
+  CALCIUM ALGINATE 4.4 TOPICAL W  $-    637
+  EUCERIN TOPICAL CREAM  $-    637
+  PETROLATUM TOPICAL OINTMENT  $-    637
+  AZITHROMYCIN 200MG/5ML ORAL SU  $-    637
+  ARIPIPRAZOLE 10MG TAB  $-    637
+  DIVALPROEX SODIUM 250MG TAB U/  $-    637
+  POTASSIUM IODIDE 1GM/ML ORAL S  $-    637
+  FERROUS SULFATE 325MG TAB  $-    637
+  SELENIUM SULFIDE 2.5% TOPICAL  $-    637
+  SILVER SULFADIAZINE 1% TOPICAL  $-    637
+  BACITRACIN 500 UNITS/GM TOPICA  $-    637
+  ACETAMINOPHEN 120MG RECTAL SUP  $-    637
+  ASCORBIC ACID 250MG TAB  $-    637
+  GUAIFENESIN DM 100MG-10MG/5ML  $-    637
+  NICOTINE POLACRILEX 2MG MINT L  $-    637
+  PHENYTOIN 50MG CHEWABLE TAB  $-    637
+  OXYCODONE HCL 5MG TAB.  $-    637
+  LEVOTHYROXINE 0.1MG TAB, U/D  $-    637
+  OLANZAPINE 10MG TAB  $-    637
+  PHYTONADIONE 5MG TAB  $-    637
+  LORAZEPAM 1MG TAB U/D  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  METRONIDAZOLE 250MG TAB  $-    637
+  PANTOPRAZOLE DR 40MG TAB  $-    637
+  ZIDOVUDINE 100MG CAP  $-    637
+  CLOZAPINE 100MG TAB  $-    637
+  SULFAMETHOXAZOLE/TRIMETHOPRIM  $-    637
+  ACETAMINOPHEN 120MG RECTAL SUP  $-    637
+  NICOTINE 7MG/24 HOUR TRANSDERM  $-    637
+  GUAIFENESIN 100MG/5ML ORAL SYR  $-    637
+  DIAZEPAM 5MG TAB  $-    637
+  NITROGLYCERIN 0.4MG SL TAB  $-    637
+  METHADONE 10MG TAB U/D  $-    637
+  ACETAMINOPHEN/CODEINE 120MG-12  $-    637
+  DOCUSATE SODIUM 100MG CAP  $-    637
+  ACYCLOVIR 200MG CAP, U/D  $-    637
+J1815  INSULIN LISPRO 100 UNITS/ML IN  $-    637
+  HYDROXYZINE HCL 10MG TAB  $-    637
+  KETOCONAZOLE 2% TOPICAL CREAM  $-    637
+  AZATHIOPRINE 50MG TAB  $-    637
+  LEUCOVORIN CALCIUM 5MG TAB  $-    637
+  CIPROFLOXACIN 250MG TAB, BT  $-    637
+  GLIPIZIDE 5MG ER TAB  $-    637
+  CLINDAMYCIN 1% TOPICAL SOLN  $-    637
+  CLONIDINE 0.3MG TAB  $-    637
+J3590  COLLAGENASE SANTYL TOPICAL OIN  $-    637
+  AMOXICILLIN 250MG/5ML ORAL SUS  $-    637
+  GEODON ZIPRASIDONE 80MG CAP, 6  $-    637
+  NICOTINE POLACRILEX 2MG CHEWIN  $-    637
+  OXYCODONE/ACETAMINOPHEN TAB 5M  $-    637
+  GLYBURIDE 2.5MG TAB  $-    637
+  AMOXICILLIN/CLAVULANATE 875MG-  $-    637
+  THIAMINE 100MG TAB  $-    637
+  AZITHROMYCIN 500MG TAB  $-    637
+  CARBAMAZEPINE 200MG ER TAB  $-    637
+  IBUPROFEN 400MG TAB  $-    637
+  OXYMETAZOLINE 0.05% NASAL SOLN  $-    637
+J1815  INSULIN GLARGINE 100 UNITS/ML  $-    637
+  FERROUS SULFATE 15MG ELEMENTAL  $-    637
+  BACITRACIN/POLYMYXIN/NEOMYCIN  $-    637
+  SUCRALFATE 1GM TAB  $-    637
+  CYANOCOBALAMIN 1,000MCG TAB  $-    637
+  CLONIDINE 0.2MG TAB  $-    637
+  DIAZEPAM 2MG TAB  $-    637
+  METHOCARBAMOL 750MG TAB  $-    637
+  SCOPOLAMALINE 0.33MG/24 HOUR T  $-    637
+  FERROGELS FORTE CAP  $-    637
+  CLINDAMYCIN 2% VAGINAL CREAM  $-    637
+  FENTANYL 100MCG/HOUR TRANSDERM  $-    637
+  RISPERIDONE 4MG TAB  $-    637
+  CALCIPOTRIENE 0.005% TOPICAL O  $-    637
+  GLYCERIN SUPP. (INFANTS)  $-    637
+  DIVALPROEX SODIUM 500MG TAB U/  $-    637
+  PENTOXYFYLLINE 400MG ER TAB  $-    637
+  IMATINIB 400MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  TRANEXAMIC ACID 1000MG/10ML IN  $-    637
+  ATAZANAVIR SULFATE 300 MG CAPS  $-    637
+  TRIAMCINOLONE 0.025% TOPICAL C  $-    637
+  DIGOXIN 0.125MG TAB  $-    637
+  ZIPRASIDONE 80MG CAP  $-    637
+  LEVETIRACETAM 500MG TAB  $-    637
+  MEDROXYPROGESTERONE 2.5MG TAB  $-    637
+  GLYCERIN PEDIATRIC RECTAL SUPP  $-    637
+  DIPHENOXYLATE/ATROPINE TAB U/D  $-    637
+  HYDROCORTISONE 2.5% TOPICAL CR  $-    637
+  CARBIDOPA/LEVODOPA 25/100 TAB  $-    637
+  DILTIAZEM 300MG ER CAP  $-    637
+  SODIUM CITRATE/CITRIC ACID 500  $-    637
+  ISOSORBIDE MONONITRATE 60MG ER  $-    637
+  POTASSIUM CITRATE 1,080MG ER T  $-    637
+  METOCLOPRAMIDE 10MG TAB  $-    637
+  COLCHICINE 0.6MG TAB  $-    637
+  FLUCONAZOLE 100MG TAB, 100  $-    637
+  HYDRALAZINE 50MG TAB U/D  $-    637
+  METRONIDAZOLE 500MG TAB  $-    637
+  PEG-3350/ELECTROLYTES ORAL POW  $-    637
+  HYDROXYUREA 500MG CAP  $-    637
+  HYDROXYZINE CAP 25MG  $-    637
+  ACYCLOVIR 5% TOPICAL OINT (30G  $-    637
+  NELFINAVIR MESYLATE 625MG TAB  $-    637
+  SODIUM BICARBONATE 650MG TAB  $-    637
+  MULTIVITAMIN ORAL DROPS  $-    637
+  MINOCYCLINE 100MG CAP  $-    637
+  NORETHINDRONE 0.35MG TAB  $-    637
+  POVIDONE IODINE 10% TOPICAL OI  $-    637
+  LIDOCAINE 5% PATCH  $-    637
+  DIPYRIDAMOLE 25MG TAB  $-    637
+J1815  INSULIN HUMULIN 70/30 (NPH/REG  $-    637
+  LEVOTHYROXINE 0.125MG TAB  $-    637
+J8540  DEXAMETHASONE 4MG TAB  $-    637
+  GLUCOTROL XL TAB 2.5MG, 30  $-    637
+  HYDROXYZINE 10MG TAB U/D  $-    637
+  AMITRIPTYLINE 50MG TAB  $-    637
+  DIGOXIN 0.25MG TAB  $-    637
+  SAQUINAVIR MESYLATE 500MG TAB  $-    637
+  GLYCERIN ADULT RECTAL SUPPOSIT  $-    637
+  NYSTATIN 500,000 UNIT TAB  $-    637
+  GLIPIZIDE 10MG ER TAB  $-    637
+  ISOSORBIDE MONONITRATE 30MG ER  $-    637
+  CHLORHEXIDINE GLUCONATE 0.12%  $-    637
+  METHOCARBAMOL 500MG TAB  $-    637
+  FLUTICASONE/SALMETEROL 250MCG/  $-    637
+  VITAMIN E 400 UNIT CAP  $-    637
+  LEVOTHYROXINE 0.25MG TAB U/D  $-    637
+  DIBUCAINE 1% RECTAL OINTMENT  $-    637
+  LEVOTHYROXINE 0.025MG TAB U/D  $-    637
+  OLANZAPINE 20MG TAB  $-    637
+  IODINE,STRONG TINCTURE, 473ML/  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  AMINOCAPROIC ACID 500MG TAB  $-    637
+  ACETAMINOPHEN/CODEINE 300MG-30  $-    637
+  LEVOFLOXACIN 500MG TAB  $-    637
+  BENZOCAINE W/TETRACAINE AEROSO  $-    637
+  CALCIUM CITRATE+ VIT D CAPL, 6  $-    637
+  IBUPROFEN 800MG TAB  $-    637
+  CAPSAICIN 0.025% TOPICAL CREAM  $-    637
+  ISOPROTERENOL 1MG/5ML AMPULE I  $-    637
+  CLOTRIMAZOLE 1% TOPICAL CREAM  $-    637
+  HYDROCORTISONE 1% TOPICAL CREA  $-    637
+  KETOROLAC 10MG TAB  $-    637
+  CYCLAFEM 1/35 28-DAY TAB  $-    637
+  RENAL VITAMIN CAP  $-    637
+  LIDOCAINE 5% TOPICAL OINTMENT  $-    637
+  ALPRAZOLAM TAB 0.25MG  $-    637
+J1815  INSULIN NPH 100 UNITS/ML INJEC  $-    637
+  PROPRANOLOL 40MG TAB  $-    637
+  CLONIDINE 0.1MG/24 HOURS TRANS  $-    637
+  NORINYL 1/35 28-DAY TAB  $-    637
+  COAL TAR 2.5% TOPICAL SHAMPOO  $-    637
+  SODIUM BICARBONATE 10GR UD TAB  $-    637
+  CHLORPROMAZINE 50MG TAB  $-    637
+  METOPROLOL SUCCINATE 100MG ER  $-    637
+  BACI/POLY/NEOMYCIN OINT 1/32 O  $-    637
+  DIPYRIDAMOLE 50MG TAB  $-    637
+  AMOXICILLIN 400MG/5ML ORAL SUS  $-    637
+  METOCLOPRAMIDE 5MG/5ML ORAL SY  $-    637
+  MAGNESIUM OXIDE 400MG TAB  $-    637
+  MAGNESIUM CITRATE ORAL SOLN  $-    637
+  LEVOTHYROXINE 0.2MG TAB  $-    637
+  CLONAZEPAM 0.5MG TAB  $-    637
+  TRIAZOLAM 0.25MG TAB  $-    637
+  HYDROXYZINE 25MG CAP U/D  $-    637
+  CARBAMIDE PEROXIDE 6.5% OTIC S  $-    637
+  PHENYTOIN 125MG/5ML ORAL SUSP  $-    637
+  BACLOFEN 10MG TAB  $-    637
+  AMANTADINE 100MG CAP  $-    637
+  GUAIFENESIN/CODEINE 100MG/10MG  $-    637
+  ACETAMINOPHEN 80MG CHEWABLE TA  $-    637
+  NITROGLYCERIN 2% TOPICAL OINTM  $-    637
+  SENNOSIDES 8.6MG TAB  $-    637
+J7297  MIRENA (LEVONORGESTREL) 52MG I  $-    637
+  FLUOXETINE 20MG CAP  $-    637
+  TOPIRAMATE 100MG TAB  $-    637
+  DILTIAZEM 240MG CD CAP  $-    637
+  ACARBOSE 100MG TAB  $-    637
+  METFORMIN 850 MG TAB. U/D  $-    637
+  SERTRALINE 25MG TAB  $-    637
+  THIOTHIXENE 10MG CAP  $-    637
+  WARFARIN 6MG TAB  $-    637
+  BENZOCAINE 15MG LOZENGES  $-    637
+  GLIPIZIDE 10MG TAB  $-    637
+  CITALOPRAM 20MG TAB UD, 100  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  GABAPENTIN 300MG CAP  $-    637
+  ESCITALOPRAM 10MG TAB  $-    637
+  TEMAZEPAM 30MG CAP  $-    637
+  BETHANECHOL 10MG TAB  $-    637
+  LABETALOL 300MG TAB  $-    637
+  MIRTAZAPINE 30MG TAB  $-    637
+  TERBINAFINE 250MG TAB  $-    637
+  OXAZEPAM 10MG CAP  $-    637
+  GLIPIZIDE 5MG TAB  $-    637
+  ALLOPURINOL 300MG TAB  $-    637
+  BISOPROLOL 10MG TAB  $-    637
+  ISONIAZID 300MG TAB U/D  $-    637
+  MEBENDAZOLE 100MG CHEW  $-    637
+  TENOFOVIR 300MG TAB  $-    637
+  PENICILLAMINE 250MG CAP  $-    637
+  IMIPRAMINE 25MG TAB  $-    637
+  LISINOPRIL 10MG TAB  $-    637
+  ZOLPIDEM 10MG TAB  $-    637
+  QUETIAPINE 200MG TAB  $-    637
+  DILTIAZEM 300MG CD CAP  $-    637
+  LITHIUM CARBONATE 300MG TAB  $-    637
+  ATORVASTATIN 80MG TAB  $-    637
+  CLARITHROMYCIN 500MG TAB  $-    637
+  WARFARIN 4MG TAB  $-    637
+  METFORMIN 1000MG TAB  $-    637
+  PENICILLIN VK 500MG TAB  $-    637
+  CEPHALEXIN 500MG CAP  $-    637
+  FOSINOPRIL 20MG TAB  $-    637
+  DAPSONE 100MG TAB UD,30  $-    637
+  DOXYCYCLINE 100MG CAP  $-    637
+  OXYCODONE 10MG SR TAB  $-    637
+  ASPIRIN 81MG EC TAB  $-    637
+  OMEPRAZOLE 20MG CAP U/D  $-    637
+  SERTRALINE 50MG TAB  $-    637
+  CILOSTAZOL TAB 100MG, 60  $-    637
+  DIVALPROEX 500MG EC TAB  $-    637
+  ERYTHROM 250MG TAB  $-    637
+  MEDROXYPROGESTERONE 10MG TAB  $-    637
+  ACITRETIN 10MG CAP  $-    637
+  CITALOPRAM 20MG TAB  $-    637
+  VERAPAMIL 120MG TAB  $-    637
+  AMLODIPINE 5MG TAB  $-    637
+  EFAVIRENZ 600MG TAB  $-    637
+  SIMVASTATIN TAB 10MG UD, 100  $-    637
+  PRAVASTATIN 20MG TAB  $-    637
+  PENTOXYFYLLINE 400MG TAB  $-    637
+  NADOLOL 40MG TAB  $-    637
+  PREGABALIN 50MG CAP  $-    637
+  WARFARIN 3MG TAB  $-    637
+  GUIAFENESIN DM U/D,10ML  $-    637
+  METHIMAZOLE 5MG TAB  $-    637
+  CALCIUM ACETATE 667MG CAP  $-    637
+  LABETALOL 100MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  DAPSONE 25MG TAB  $-    637
+  ETHAMBUTOL 100MG TAB  $-    637
+  ACARBOSE 50MG TAB U/D  $-    637
+  APIXABAN 5MG TAB  $-    637
+  ALPRAZOLAM 2MG TAB  $-    637
+  SILDENAFIL 50MG TAB  $-    637
+  LOVASTATIN 20 MG TAB  $-    637
+  QUETIAPINE 100MG TAB  $-    637
+  METFORMIN 500MG TAB  $-    637
+  OXYCODONE 5MG IMMEDIATE-RELEAS  $-    637
+  SIMVASTATIN 10MG TAB  $-    637
+  WARFARIN 1MG TAB  $-    637
+  CANDESARTAN 32MG TAB  $-    637
+  RIVAROXABAN 20MG TAB  $-    637
+  METOPROLOL SUCCINATE 100MG TAB  $-    637
+  METFORMIN 1000MG TAB  $-    637
+  SITAGLIPTIN 50MG TAB  $-    637
+  BISACODYL 10MG RECTAL SUPPOSIT  $-    637
+  NAPROXEN 250MG TAB U/D  $-    637
+  VENLAFAXINE 75MG TAB  $-    637
+  DOXAZOSIN 2MG TAB  $-    637
+  RIFAMPIN CAP 150MG UD,30  $-    637
+  GATIFLOXACIN 400MG TAB  $-    637
+  SEVOFLURANE 250ML, ABBOT AUSTR  $-    637
+  MECLIZINE 25MG TAB  $-    637
+  ADEFOVIR 10MG TAB  $-    637
+  LISINOPRIL 5MG TAB  $-    637
+  LAMOTRIGINE TAB 25MG UD, 100  $-    637
+  LINAGLIPTIN 5MG TAB  $-    637
+  DAPSONE 100MG TAB  $-    637
+  ULORIC FEBUXOSTAT 80MG TAB, 30  $-    637
+  BENZOCAINE 15MG LOZENGES  $-    637
+  PHOSPHOROUS 250MG TAB  $-    637
+  SIMVASTATIN 20MG UD TAB, 100  $-    637
+  URSODIOL 300MG CAP  $-    637
+  NAPROXEN 500MG TAB  $-    637
+  DILTIAZEM 30MG TAB  $-    637
+  CLONAZEPAM 2MG TAB, U/D  $-    637
+  LOVASTATIN 40MG TAB  $-    637
+  ISOSORBIDE DINITRATE 20MG TAB  $-    637
+  THIORIDAZINE 25MG TABS  $-    637
+  ATORVASTATIN TAB 40MG UD,100  $-    637
+  TRAZODONE 50MG TAB  $-    637
+  ALLOPURINOL 100MG TAB, 100'S  $-    637
+  LOPERAMIDE 2MG CAP  $-    637
+  DONEPEZIL 5MG TAB  $-    637
+  PYRAZINAMIDE 500MG TAB  $-    637
+  ISONIAZID 300MG TAB U/U,  30/B  $-    637
+  CILOSTAZOL 100MG TAB  $-    637
+  PRAZIQUANTEL 600MG TAB  $-    637
+  ORAL SYRINGE 1ML  $-    637
+  ISOSORBIDE 10MG TAB U/D  $-    637
+  METHYLPHENIDATE 5MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  NAVANE CAP 20MG  $-    637
+  CAPTOPRIL 25MG TAB  $-    637
+  ZOLPIDEM 5MG TAB U/D  $-    637
+  PREGABALIN 150MG CAP  $-    637
+  NIFEDIPINE 10MG CAP  $-    637
+  NITROFURANTOIN 100MG CAP  $-    637
+  CINACALCET 30MG TAB  $-    637
+  CLONAZEPAM 1MG TAB  $-    637
+  MIRTAZAPINE 15MG TAB  $-    637
+  METHYLPHENIDATE 10MG TAB  $-    637
+  VERAPAMIL 240MG SR TAB  $-    637
+  CYCLOBENZAPRINE 10MG TAB  $-    637
+  MYCOPHENOLATE MOFETIL 500MG TA  $-    637
+  DIVALPROEX 250MG EC TAB  $-    637
+  BENZONATATE 100MG CAP  $-    637
+  LAMOTRIGINE 100 MG TAB,  $-    637
+  RIFAMPIN 150MG CAP  $-    637
+  TICLOPIDINE 250MG TAB  $-    637
+  SEVELAMER 800MG TAB  $-    637
+  FLUOXETINE 10MG CAP  $-    637
+  GUANFACINE 1MG TAB  $-    637
+  GLYBURIDE 3MG TAB  $-    637
+  ASPIRIN 325MG TAB  $-    637
+  DABIGATRAN 150MG CAP  $-    637
+  LAMOTRIGINE 25MG TAB  $-    637
+  AMLODIPINE 10MG TAB  $-    637
+  TICAGRELOR 90MG TAB  $-    637
+  ACITRETIN 25MG CAP  $-    637
+  DOXYCYCLINE 50MG CAP  $-    637
+  WARFARIN 5MG TAB  $-    637
+  METHYLPHENIDATE 20MG TAB  $-    637
+  PRAZOSIN 1MG CAP  $-    637
+  SELEGILINE 5MG TAB  $-    637
+  ASPIRIN 81MG CHEWABLE TAB  $-    637
+  DOXAZOSIN 4MG TAB  $-    637
+  OXYBUTYNIN 5MG TAB  $-    637
+  SIMVASTATIN 40MG TAB UD,100  $-    637
+  ATENOLOL 100MG TAB  $-    637
+  CYCLOSPORINE 25MG CAP  $-    637
+  METOPROLOL TARTRATE 25MG TAB  $-    637
+  AMOXICILLIN 500MG CAP  $-    637
+  GABAPENTIN 100MG CAP  $-    637
+  LORATADINE 10MG TAB  $-    637
+  LITHIUM CARBONATE 300MG CAP  $-    637
+  EZETIMIBE 10MG TAB  $-    637
+  HYDROCHLOROTHIAZIDE 50MG TAB  $-    637
+  NAPROXEN 500MG TAB  $-    637
+  FENOFIBRATE 160MG TAB  $-    637
+  FERROUS GLUCONATE 325MG TAB  $-    637
+  LABETALOL 100MG TAB  $-    637
+  TRIHEXYPHENIDYL 2MG TAB  $-    637
+  OXYCODONE 20MG EXTENDED-RELEAS  $-    637
+  FEBUXOSTAT 40MG TAB  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  MYCOPHENOLATE CAP 250MG, 100  $-    637
+  DASATINIB 50MG TAB  $-    637
+  SILDENAFIL 25MG TAB  $-    637
+  DOXEPIN 50MG CAP  $-    637
+  THIOTHIXINE 10MG CAP, 100/BT  $-    637
+  ISOSORBIDE TAB 20MG  $-    637
+  TYLENOL 325MG TAB, UD  $-    637
+  AMOXICILLIN 250MG CAP  $-    637
+  DASATINIB 70MG TAB  $-    637
+  PREGABALIN 75MG CAP  $-    637
+  SPIRONOLACTONE 100MG TAB  $-    637
+  QUETIAPINE 200 MG TAB U/D  $-    637
+  ANASTROZOLE TAB 1MG UD  $-    637
+  ANASTROZOLE 1MG TAB  $-    637
+  ACARBOSE 25MG TAB  $-    637
+  NAPROXEN 250MG TAB  $-    637
+  PRAVASTATIN 10MG TAB  $-    637
+  METOPROLOL TARTRATE 50MG TAB  $-    637
+  GEMFIBROZIL 600MG TAB U/D  $-    637
+  MULTIVITAMIN ADULT 10ML SDV IN  $-    637
+  ZOLPIDEM 5MG TAB  $-    637
+  BUPROPION 100MG TAB  $-    637
+  RIBAVIRIN 200MG TAB, 168/BT  $-    637
+  LOPERAMIDE 2MG CAP  $-    637
+  DOXAZOSIN 1MG TAB  $-    637
+  METOLAZONE 5MG TAB  $-    637
+  ASPIRIN 81 MG SAFETY-COATED TA  $-    637
+  ALLOPURINOL 100MG TAB  $-    637
+  AMCINONIDE 0.1% LOTION, 60ML  $-    637
+  PAROXETINE 10MG TAB  $-    637
+  ERLOTINIB 150 MG TABLET  $-    637
+  LOSARTAN 100MG TAB  $-    637
+  URSODIOL CAP 300MG  $-    637
+  METOPROLOL 50MG TAB  $-    637
+  GLYBURIDE 5MG TAB  $-    637
+  TRAMADOL 50MG TAB  $-    637
+  BUPROPION SR 150MG TAB  $-    637
+  VERAPAMIL 180MG SR TAB  $-    637
+  ALLOPURINOL 300MG TAB, 100'S  $-    637
+  OXYCODONE 5MG IMMEDIATE-RELEAS  $-    637
+  CHLORTHALIDONE 25MG TAB  $-    637
+  SERTRALINE 100MG TAB  $-    637
+  SUNITINIB SUTENT 25MG CAP, 28  $-    637
+  ASPIRIN 325MG EC TAB  $-    637
+  PENICILLIN V 250MG TAB, 100  $-    637
+  LISINOPRIL 30MG TAB  $-    637
+  CHLORPHENIRAMINE 4MG TAB  $-    637
+  ISONIAZID 300MG TAB  $-    637
+  SULINDAC 200MG TAB  $-    637
+  VENLAFAXINE 100MG TAB  $-    637
+  VARENICLINE 1MG TAB  $-    637
+  CARVEDILOL 25MG TAB  $-    637
+  CLINDAMYCIN 150MG CAP  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  CAPTOPRIL 25MG  $-    637
+  NIACIN 500MG TAB  $-    637
+  INDOMETHACIN 50MG CAP  $-    637
+  ATENOLOL 25MG TAB  $-    637
+  METHIMAZOLE 10MG TAB  $-    637
+  ATORVASTATIN 80MG TAB  $-    637
+  METFORMIN 850MG TAB  $-    637
+  ASPIRIN 600MG RECTAL SUPPOSITO  $-    637
+  CYCLOSERINE 250MG CAP  $-    637
+  PYRIMETHAMINE 25MG TAB  $-    637
+  CARVEDILOL 25MG TAB UD, 100  $-    637
+  GLYBURIDE 3MG MICRON TAB, 100  $-    637
+  ACARBOSE 50MG TAB  $-    637
+  HYDROCHLOROTHIAZIDE 25MG TAB  $-    637
+  METHYLDOPA 250MG TAB  $-    637
+  SPIRONOLACTONE 25MG TAB  $-    637
+  LOSARTAN 50MG TAB  $-    637
+  ATENOLOL 50MG TAB  $-    637
+  ATORVASTATIN 40MG TAB  $-    637
+  RIFAMPIN 300MG CAP  $-    637
+  PHENAZOPYRIDINE 100MG TAB  $-    637
+  ERYTHROMYCIN BASE 500MG TAB  $-    637
+  CAPECITABINE 500MG TAB  $-    637
+  GEMFIBROZIL 600MG TAB  $-    637
+  SIMETHICONE 80MG CHEWABLE TAB  $-    637
+  SIMVASTATIN 40MG TAB  $-    637
+  ERYTHROMYCIN BASE 250MG TAB  $-    637
+  LABETALOL 300MG TAB U/D  $-    637
+  ETHAMBUTOL 400MG TAB  $-    637
+  AMLODIPINE 10MG TAB  $-    637
+  CALCIUM CARBONATE 500MG CHEWAB  $-    637
+  SILDENAFIL 20MG TAB  $-    637
+  AL & MG OH & ALG TAB  $-    637
+  CARBAMAZEPINE 100MG CHEWABLE  $-    637
+  QUETIAPINE 25MG TAB  $-    637
+  IMIPRAMINE 25MG TAB, U/D  $-    637
+  TERAZOSIN 2MG CAP  $-    637
+  GLIMEPIRIDE 2MG TAB  $-    637
+  ZOLPIDEM 10MG TAB U/D  $-    637
+  CLONAZEPAM 1MG TAB, U/D  $-    637
+  FISH OIL 1,000MG CAP  $-    637
+  PROPYLTHIOURACIL 50MG TAB  $-    637
+  CLOPIDOGREL 75MG TAB  $-    637
+  MONTELUKAST 10MG TAB  $-    637
+  ETHOSUXIMIDE 250MG CAP  $-    637
+  PSEUDOEPHEDRINE 60MG TAB  $-    637
+  SULFASALAZINE 500MG TAB  $-    637
+  LORATADINE 10MG TAB.  $-    637
+  ATORVASTATIN 20MG TAB  $-    637
+  DOXEPIN 25MG CAP  $-    637
+  NIACIN 100MG TAB  $-    637
+  LAMOTRIGINE 200MG TAB  $-    637
+  CLINDAMYCIN 300MG CAP  $-    637
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+  PRAZOSIN 2MG CAP  $-    637
+  QUETIAPINE 300MG TAB  $-    637
+  ENALAPRIL 10MG TAB  $-    637
+  LEXAPRO TAB 10MG UD NF  $-    637
+  BUSPIRONE 5MG TAB  $-    637
+  ROSUVASTATIN 20MG TAB  $-    637
+  CLONAZEPAM 2MG TAB  $-    637
+  GLIMEPIRIDE 1MG TAB  $-    637
+  NICARDIPINE 20MG CAP  $-    637
+  BISACODYL 5MG EC TAB  $-    637
+  MEFLOQUINE 250MG TAB  $-    637
+  ATORVASTATIN 10MG TAB  $-    637
+  INDOMETHACIN 25MG CAP  $-    637
+  LOSARTAN 25MG TAB  $-    637
+  NADOLOL 80MG TAB  $-    637
+  FLUOXETIN CAP 10MG  $-    637
+  GLYBURIDE 6MG TAB  $-    637
+  LORATADINE 10MG TAB UD  $-    637
+  DOXEPIN 50MG CAP U/D  $-    637
+  NIMODIPINE 30MG CAP  $-    637
+  LOSARTAN 50MG TAB, 1000  $-    637
+  HYDROXYCHLOROQUINE 200MG TAB  $-    637
+  CEPHALEXIN 250MG CAP  $-    637
+  WARFARIN 2MG TAB  $-    637
+  ASPIRIN 81MG EC TAB U/D  $-    637
+  NITROFURANTOIN 50MG CAP  $-    637
+  DOXAZOSIN 1MG TAB  $-    637
+  LABETALOL 100MG TAB, U/D  $-    637
+  OMEPRAZOLE 20MG EC CAP  $-    637
+  MECLIZINE 25MG TAB  $-    637
+  GUAIFENESIN MUCINEX 600MG TAB,  $-    637
+  COENZYME Q-10 100MG CAP  $-    637
+  CARBAMAZEPINE 200MG TAB  $-    637
+  CLARITHROMYCIN 250MG TAB.  $-    637
+  SEROQUEL QUETIAPINE 300MG TAB  $-    637
+  BUPROPION 75MG TAB  $-    637
+  LISINOPRIL 20MG TAB  $-    637
+  FOSINOPRIL 10MG TAB  $-    637
+  DILTIAZEM 60MG TAB  $-    637
+  OXYCODONE 10MG EXTENDED-RELEAS  $-    637
+  DOXYCYCLINE 100MG TAB  $-    637
+  PENICILLIN VK 250MG TAB  $-    637
+  LISINOPRIL 40MG TAB  $-    637
+  BISACODYL 5MG TAB, U/D  $-    637
+  ATORVASTATIN 20MG TAB  $-    637
+  REGORAFENIB 40MG TAB  $-    637
+  NITROFURANTOIN 50MG CAP UD  $-    637
+  LISINOPRIL 10MG TAB  $-    637
+
+[Rows 17968-18006:]
+CPT MOD Description Price COVID
+Related?
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+87635  SARS-COV-2 COVID-19 AMP PRB  $153.93  Y
+U0003  SARS-COV-2 COVID-19 AMP PRB HTT  $300.00  Y
+U0004  SARS-COV-2 COVID -19 AMP PRB HTT, NON
+CDC
+ $300.00  Y
+G2023  SPECIMEN COLLECT COVID-19  $70.38  Y
+G2024  SPEC COLL SNF/LAB COVID-19  $76.38  Y
+G2066 TC REMOTE INTEROG DEVC 30D TECHNICAL
+SUPPORT
+$114.09
+0650T  REMOTE PRGRMG DEV EVAL SCRMS $114.09
+99441  PHONE E/M BY PHYS 5-10 MIN  $66.15  Y
+99453 26 REM MNTR PHYSIOL PARAM SETUP  $63.87  Y
+99454 26 REM MNTR PHYSIOL PARAM DEV  $213.75  Y
+99457 26 REM PHYSIOL MNTR 1ST 20 MIN  $100.89  Y
+99458 26 REM PHYSIOL MNTR EA ADDL 20  $100.89  Y
+99473 26 SELF-MEAS BP PT EDUCAJ/TRAIN  $37.86  Y
+99474 26 SELF-MEAS BP 2 READG BID 30D  $27.72  Y
+G0508 26 CRIT CARE TELEHEA CONSULT 60  $658.65  Y
+G0509 26 CRIT CARE TELEHEA CONSULT 50  $604.29  Y
+G0406  INPT/TELE FOLLOW UP 15  $122.19  Y
+G0459  TELEHEALTH INPT PHARM MGMT  $129.24  Y
+G0425  INPT/ED TELECONSULT30  $313.56  Y
+G0426  INPT/ED TELECONSULT50  $426.72  Y
+G0427  INPT/ED TELECONSULT70  $632.31  Y
+U0001  2019-NCOV DIAGNOSTIC PANEL  $107.73  Y
+U0002  COVID-19 LAB TEST NON-CDC  $153.93  Y
+G2012  BRIEF CHECK IN BY MD/QHP  $41.01  Y
+G2010  REMOT IMAGE SUBMIT BY PT  $28.98  Y
+99421  ONLINE DIGITAL E/M SVC EST PT <7 D 5-10   $41.01  Y
+99422  ONLINE DIGITAL E/M SVC EST PT <7 D 11-20   $83.97  Y
+99423  ONLINE DIGITAL E/M SVC EST PT <7 D 21+   $133.59  Y
+G2061  QUAL NONMD EST PT 5-10M  $37.83  Y
+G2062  QUAL NONMD EST PT 11-20M  $66.66  Y
+G2063  QUAL NONMD EST PT 21>MIN  $103.26  Y
+81240  F2 GENE ANALYSIS 20210G >A VARIANT  $197.07  N
+81241  F5 COAGULATION FACTOR V ANAL LEIDEN  $220.11  N
+67912  CORRECT EYELID W IMPLANT  $5,805.60  N
+67912 26 CORRECT EYELID W IMPLANT  $1,578.21  N
+67900  REPAIR OF BROW PTOSIS  $5,805.60  N
+67900 26 REPAIR OF BROW PTOSIS  $1,646.73  N
+58572 TC TLH UTERUS OVER 250 G  $16,826.22  N
+58573 TC TLH W/T/O UTERUS OVER 250 G  $16,826.22  N
+96413  CHEMO IV INFUSION 1 HR  $2,305.00  N
+96416  CHEMO PROLONG 8+ HRS INFUSE W/PUMP  $2,200.00  N
+[Rows 18007-18015:]
+CPT MOD Description Price Comments
+81229  CYTOGENOM CONST MICROARRAY COPY NUMBER & SNP
+VAR
+$3,480.00
+91300  SARSCOV2 VACCINE DIL RECON 30 MCG/0.3 ML IM USE - Pfizer-Biontech
+Covid-19 Vaccine.
+A fee will be
+assigned once
+Medicare identifies
+the reimbursement
+rate.
+91301  SARSCOV2 VACCINE 100 MCG/0.5 ML IM USE - Moderna Covid -19
+Vaccine. A fee will
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+be assigned once
+Medicare identifies
+the reimbursement
+rate.
+0001A  IMM ADMIN SARSCOV2 30MCG/0.3 ML DIL RECON 1ST
+DOSE
+$50.82
+0002A  IMM ADMN SARSCOV2 30MCG/0.3 ML DIL RECON 2ND
+DOSE
+$85.17
+0011A  IMM ADMN SARSCOV2 100 MCG/0.5 ML 1ST DOSE $50.82
+0012A  IMM ADMIN SARSCOV2 100 MCG/0.5 ML 2ND DOSE $85.17
+Q0239  INJECTION, BAMLANIVIMAB, 700 MG - A fee will be
+assigned once
+Medicare identifies
+the reimbursement
+rate.
+Q0243  INJECTION, CASIRIVIMAB AND IMDEVIMAB, 2400 MG $-
+Q0245  INJECTION, BAMLANIVIMAB AND ETESEVIMAB, 2100 MG $-
+Q0247  SOTROVIMAB $7,182.00
+Q0249  TOCI LIZUMAB FOR COVID-19 $19.71
+M0201  COVID·19 VACCINE HOME ADMIN $106.50
+M0220  TIXAGEV AND CILGAV INJ $451.50
+M0221  TIXAGEV AND CILGAV I NJ HM $751.50
+M0222  BEBTELOVIMAB INJECTION $1,051.50
+M0239  INTRAVENOUS INFUSION, BAMLANIVIMAB $928.80
+M0240  CASIRI AND I MDEV REPEAT $1,350.00
+M0241  CASIRI AND I MDEV REPEAT HM $2,250.00
+M0243  INTRAVENOUS INFUSION, CASIRIVI AND IMDEVI $928.80
+M0243  CASIRIVI AND I MDEVI INJ $1,350.00
+M0244  CASIRIVI AND I MDEVI INJ HM $2,250
+M0245  INTRAVENOUS I NFUSION, BAMLAN AND ETESEV $928.80
+M0245  BAMLAN AND ETESEV INFUSION $1,350.00
+M0246  BAMLAN AND ETESEV INFUS HOME $2,250.00
+M0247  SOTROVIMAB INFUSION $1,350.00
+M0248  SOTROVIMAB INF, HOME ADMIN $2,250.00
+M0249  ADM TOCILIZU COVID-19 1ST $1,350.00
+M0250  ADM TOCILIZU COVID-19 2ND $1,350.00
+G3002 26 CHRONIC PAIN MGMT 30 MINS $225.54 960
+G3003 26 CHRONIC PAIN MGMT ADDL 15M $78.57 960
+
+Disclaimers:
+Please note that the fees listed are applicable unless the current Medicare rate is higher, in which case the current
+Medicare rate will apply instead of the rate listed above.
+
+A fee may be charged for services not specified above. Depending on the service or item, the fee will be based on the
+actual cost of providing the service plus overhead cost; and/or compared to market price.
+
+Items without a price (or a $0.00 value), will have a fee based on the actual cost of providing the service plus overhead
+costs; and/or compared to market price.
+
+SUPPLIES (Prices are subject to change, based on cost plus a markup percentage)
+
+PHARMACEUTICALS - will be based on AWP; and/or (acquisition cost of drugs + acq cost of any supplies used in
+compounding) plus a markup percentage; whichever is appropriate given the circumstances.
+
+Modified, 1 CMC § 3806(a).
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+History: Amdts Adopted 46 Com. Reg. 51459 (Nov. 15, 2024); Amdts Proposed 45 Com. Reg. 51321 (Sept. 15, 2024);
+Amdts Adopted 46 Com. Reg. 50760 (Mar. 15, 2024); Amdts Proposed 45 Com. Reg. 50547 (Oct. 28, 2023); Amdts
+Adopted 45 Com. Reg. 50325 (Sept. 28, 2023); Amdts Proposed 45 Com. Reg. 50039 (July 28, 2023); Amdts Adopted
+45 Com. Reg. 50322 (Sept. 28, 2023); Amdts Proposed 45 Com. Reg. 50032 (July 28, 2023); Amdts Adopted 44 Com.
+Reg. 49229 (Nov. 28, 2022); Amdts Proposed 44 Com. Reg. 49019 (Sept. 28, 2022); Amdts Adopted 44 Com. Reg.
+48669 (July 28, 2022); Amdts Proposed 44 Com. Reg. 48397 (Apr. 28, 2022); Amdts Adopted 43 Com. Reg. 47890
+(Nov. 28, 2021); Amdts Proposed 43 Com. Reg. 47718 (Oct. 28, 2021); Amdts Adopted 43 Com. Reg. 46395 (June
+28, 2021); Amdts Proposed 4 3 Com. Reg. 45582 (Mar. 28, 2021); Amdts Adopted 43 Com. Reg. 45069 (Feb. 28,
+2021); Amdts Proposed 42 Com. Reg. 44676 (Dec. 28, 2020); Amdts Adopted 42 Com. Reg. 43639 (June 28, 2020);
+Amdts Proposed 42 Com. Reg. 43515 (Apr. 28, 2020); Amdts Adopted 42 Com. Reg. 43064 (Jan. 28, 2020); Amdts
+Proposed 41 Com. Reg. 42881 (Nov. 28, 2019); Amdts Adopted 41 Com. Reg. 42761  (Aug. 28, 2019 ); Amdts
+Proposed 41 Com. Reg. 42071 (June 28, 2019); Amdts Adopted 41 Com. Reg. 42021 (June 28, 2019); Amdts Proposed
+41 Com. Reg. 41637 (Apr. 28, 2019); Adopted 41 Com. Reg. 041326 (Jan. 28, 2019) ) (repealing and replacing
+subchapter 140-10.8); Proposed 40 Com. Reg. 041013 (Nov. 28, 2018) (repealing and replacing subchapter 140-10.8);
+Amdts Adopted 39 Com. Reg. 40222 (Oct. 28, 2017); Amdts Proposed 39 Com. Reg. 39410 (Mar. 28, 2017); Amdts
+Adopted 39 Com. Reg. 39218 (Feb. 28, 2017); Amdts Proposed 36 Com. Reg. 35137 (July 28, 2014); Amdts Adopted
+27 Com. Reg. 25393 (Dec. 30, 2005);  Amdts Proposed 27 Com. Reg. 25239 (Nov. 25, 2005); Amdts  Adopted 26
+Com. Reg. 21895 (Feb. 23, 2004); Amdts Proposed 26 Com. Reg. 21659 (Jan. 22, 2004); Amdts Proposed 22 Com.
+Reg. 17094 (Apr. 20, 2000); Amdts Proposed 21 Com. Reg. 16899 (Aug. 23, 1999); Amdts Proposed 21 Com. Reg.
+16594 (Mar. 18, 1999); Amdts Adopted 21 Com. Reg. 16627 (Mar. 18, 1999); Amdts Proposed 21 Com. Reg. 16421
+(Jan. 18, 1999); Amdts Adopted 21 Com. Reg. 16444 (Jan. 18, 1999); Amdts  Proposed 20 Com. Reg. 16302 (Nov.
+15, 1998); Amdts Adopted 20 Com. Reg. 16300 (Nov. 15, 1998); Amdts Proposed 20 Com.  Reg. 16097 (Aug. 15,
+1998); Amdts Adopted 20 Com. Reg. 16101 (Aug. 15, 1998); Amdts Proposed 20 Com. Reg. 15922 (June 15, 1998);
+Amdts Adopted 20 Com. Reg. 15953 (June 15, 1998); Amdts Proposed 20 Com. Reg. 15861 (Feb. 15, 1998); Amdts
+Adopted 19 Com. Reg. 15733 (Oct. 15, 1997); Amdts Proposed 19 Com. Reg. 15391 (June 15, 1997); Amdts Adopted
+19 Com. Reg. 15420 (July 15, 1997); Amdts Proposed 19 Com. Reg. 15360 (May 15, 1997); Amdts Adopted 19 Com.
+Reg. 15418 (July 15, 1997); Amdts Proposed 19 Com. Reg. 15367 (May 15, 1997);  Amdts Adopted 19 Com. Reg.
+14888 (Jan. 15, 1997); Amdts Proposed 18 Com. Reg. 14383 (Oct. 15, 1996); Amdts Adopted 18 Com. Reg. 14203
+(July 15, 1996); Amdts Proposed 18 Com.  Reg. 14156 (June 15, 1996); Amdts Adopted 18 Com. Reg. 13931  (Jan.
+15, 1996); Amdts Proposed 17 Com. Reg. 13915 (Dec. 15,  1995); Amdts Adopted 17 Com. Reg. 13922 (Dec. 15,
+1995); Amdts Proposed 17 Com. Reg. 13816 (Nov. 15, 1995); Amdts Adopted 17 Com. Reg. 13717 (Sept. 15, 1995);
+Amdts Proposed 17 Com. Reg. 13657 (Aug. 16, 1995); Amdts Adopted 17 Com. Reg. 13293 (Apr. 15, 1995); Amdts
+Proposed 17 Com. Reg. 12752 (Feb. 15, 1995).
+
+Commission Comment: [Historical comments removed.]
+
+Part 200 - BEH Fees
+
+§ 140-10.8-201 BEH Fees
+
+Commonwealth Healthcare Corporation
+Bureau of Environmental Health
+Section Category Description  Rate
+101 Food or Drink Service Fixed establishment vending food/drink directly to the consumer
+101.1
+Restaurant, Fast Food, Bar & Grill,
+Snack Bar, Café/ Coffee Shop,
+Lounge, Cafeteria
+Seating Capacity: up to 20 chairs  $  90.00
+101.2 Seating Capacity: 21- 50 chairs  $225.00
+101.3 Seating Capacity: 51- 75 chairs  $340.00
+101.4 Seating Capacity: 76-100 chairs  $450.00
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+101.5 Seating Capacity: 100+ chairs  $500.00
+101.6 Bars/tavern  Without food service  $120.00
+101.7 Karaoke Lounge    $120.00
+101.8 Night Club    $120.00
+101.9 Kitchenette/ Catering On-site and off-site catering operations.  Does not include
+temporary food service operations, snack mobile, delivery
+vehicle  $140.00
+102 Retail Outlet Fixed establishment dispensing goods directly to customer
+102.1 Retail/ Convenient Store (Small) Establishment less than 500 sq. feet in size,  $  90.00
+102.2 Retail/ Convenient Store (Medium) Between 500- 1,000 sq. ft.  $180.00
+102.3 Retail/ Convenient Store (Large) Larger 1,000 sq. ft. area  $270.00
+102.4 Gift Shop  Specialty establishment vending cosmetics, vitamins,
+supplements  $  90.00
+103   Fixed or mobile roadside or temporary event sale
+103.1 Outdoor BBQ Stand Stand-alone structure, equipped with waste disposal,
+running water, refrigeration and preparation area  $  90.00
+103.2 Sale of Refreshment Sale of processed prepackage food, soup, salad &
+beverages  $  90.00
+103.3 Produced Vendor Sale of raw vegetables  $  90.00
+103.4 Fish Vendor Sale of freshly caught seafood  $  90.00
+103.5 Fish & Produce Vendor Sale of fresh (within 24 hrs. harvest) vegetable  & seafood  $  90.00
+103.6 Delivery Vehicle Transport food/drink vehicle (operating in conjunction with
+permitted base operation)  $  90.00
+103.7 Snack Mobile Mobile snack vehicle vending processed, prepackage food directly to customer .  $  90.00
+103.8 Temporary Food Service Operates for a period of no more than 30 days in
+conjunction with a single event or celebration.  $  90.00
+104 Sheltering Room accommodation  ranges from House rental (single rm.) to large hotel operation
+104.1 Hotels-Small (1-50 rooms)  $140.00
+104.2 Hotels-Medium (51-100 rooms)  $150.00
+104.3 Hotels-Large (101 & Above)  $220.00
+104.4 Motel (1-40 rooms)  $140.00
+104.5 Other room accomodations Any structure or portion of any structure containing 4 or
+more guest rooms and intended for overnight or hourly
+accomodations.  $140.00
+104.6 Staff Housing -Small (1-10 rms.)  $140.00
+104.7 Staff Housing -Medium (11-20 rms.)  $150.00
+104.8 Staff Housing -Large (21 rms. & Above)  $220.00
+104.9 Dormitory-Boarding  House (per building)  $140.00
+104.10 House Room Rental/ Guest
+House
+Each single rental unit/house
+ $140.00
+105 Bulk storage/processing plant
+105.1 Packing  Produce only  $  90.00
+105.2 Meat or other food processing  Meat Processing (Butcher & Packing) / Manufacture of
+Food  $140.00
+105.3 Water bottling Plant Water/Ice  Processing Plant  $140.00
+105.4 Bakery Other Manufactured Food (Bakery)  $140.00
+105.5 Retail/wholesome storage  Warehousing and vending site  $140.00
+105.6 Wholesale-Storage  Facility Dry/ Cold Storage only  $140.00
+106 Beautification  Shop Bodily services provided from fixed building
+106.1 Barber Shop/Beauty  Shop    $  90.00
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+106.2 Massage Parlor    $  90.00
+106.3 Facial/manicure/pedicure    $  90.00
+106.4 Tattoo and/or body piercing shops    $140.00
+107
+School,  Health centers,
+Pharmaceutical drugs and
+devices outlets & public facility
+
+107.1 Schools Private or public operated pre, qrade, middle, high & post
+HS  $220.00
+107.2 Daycare Center Pre-school center  $220.00
+107.3 Sanitariums    $140.00
+107.4 Health Clinic Private and public operated health centers  $140.00
+107.5 Dental Clinic    $140.00
+107.6 Pharmaceutical  & devices outlet Outlets dispensing  OTC and prescription drugs and/or
+medical devices  $140.00
+107.7 Optical Clinic    $140.00
+107.8 Gymnasium, Indoor Recreation
+Center
+
+ $140.00
+107.9 Sauna/spa/ bathing houses    $140.00
+107.10 Swimming Pool and water parks Does not apply to private residential property  $140.00
+107.11 Funeral Establishment/
+Crematorium/Cemetery
+Activities related to the preparation and arrangements for
+the funeral, transportation, burial, cremation or other
+disposition of dead human bodies.  $  90.00
+108
+Other BEH permits, certificates
+Issuance and administrative
+services
+Issuances of new, renew, duplicate or temporary
+permits or certificates
+108.1 Food Handlers Certificate Completes  PE & FST   $  35.00
+108.2 Duplicate  Food Handlers
+Certificate
+Copy for new employment, replacement
+ $  15.00
+108.3 Duplicate Sanitary  Permit 50% of permit fee.  May apply to existing permitted
+food/drink facilities selling at temporary events.
+108.4 Onsite Food Handlers Training Minimum of 10 participants @ $250.00,
+Additional participants @ $25.00 per person  $250.00
+108.5 Verification  of Unwholesome food
+disposal
+Require requester to submit to BEH office inventory listing.
+Disposal / per hour rate  $  90.00
+108.6 Ship Clearance Commercial Cargo Vessel  $150.00
+108.7 Deratting Certificate Inspection of potential vector on vessel  $190.00
+108.8 Cruise Ship Clearance 1 or 4 food/drink  outlets for guest with employee cafeteria  $595.00
+108.9 Cruise ship Cruise ship with <4 or more food/drink  outlets , each outlet
+would pay additional  $30.00 per outlet  $  30.00
+108.10 BEH Administrative research or
+fieldwork  verification
+Administrative cost to validate and authenticate request
+information from key CHCC offices, from files or fieldwork
+verification.   $  50.00
+108.11 Translation Language interpreter (non-English speaker) contracted  by
+BEH office to moderator/facilitate  1 time
+communication/training.  Minimum of 10 participants .  $  30.00
+108.12 Follow-up inspection Establishment management  request re-inspection to
+validate  corrective actions taken  $  90.00
+108.13 Expired Sanitary Permit 50% (half price) plus the cost of permit for the 1st month
+(after  10 days grace period); subsequent months will be
+full price of permit per month
+108.14 Noncompliant establishment Resuming Ceased Operation  $560.00
+108.15 Burial Permit P.L 11-117- plot assignment Tanapag and Marpi
+Cemetery, only  $  50.00
+108.16 Sea Burial P.L. 11-117: Cost for 1 field supervisor and trainee to
+witness burial (up to 3hrs)  $100.00
+
+TITLE 140: COMMONWEALTH HEALTHCARE CORPORATION
+
+108.17 Exhumation Permit P.L. 11-117: Cost for 1 field supervisor and trainee to
+witness exhumation (up to 3hrs)  $100.00
+109 New fees,  enforcement penalties New promulgated fees for existing services
+109.10 Copy & printing $0.75 per page and $10.00 per hour for file research and
+document preparation (Open Government Act)
+109.2 Sanitary Permit Violations Repeat offense up to $500.00, Subsequent offense- up to
+$1,000.00 for each offense
+109.3 Expired Food Handler Certificate $500.00 for each employee with an additional $500.00 for
+the employer
+109.4 Waste Container Lid Requirement P.L. 14-15: $100 for each violation and additional $50.00
+for each day
+109.5 Expedited inspection New, Renewal or Follow-up inspection within 24hrs or prior
+to the follow-up date noted on inspection report.  $500.00
+
+History: Amdts Adopted 41 Com. Reg. 42021 (June 28, 2019); Amdts Proposed 41 Com. Reg. 41637 (Apr. 28, 2019);
+Adopted 41 Com. Reg. 041326 (Jan. 28, 2019) (repealing and replacing subchapter 140-10.8); Proposed 40 Com. Reg.
+041013 (Nov. 28, 2018) (repealing and replacing subchapter 140-10.8).
+
+Commission Comment: In January, 2019, when codifying 41 Com. Reg. 041326 (Jan. 28, 2019), the Commission left
+the source history of the subchapter intact for research purposes, but removed the source history for § 140-10.8-201.
