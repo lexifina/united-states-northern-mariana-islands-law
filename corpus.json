@@ -1,14 +1,14 @@
 {
   "corpus": "us/northern-mariana-islands/acts",
   "parent": "us/federal/usc",
-  "name": "Commonwealth Code of the Northern Mariana Islands (as published by the CNMI Law Revision Commission)",
-  "label": "Northern Mariana Islands",
+  "name": "Northern Mariana Islands law: the constitution, the code, session laws, the administrative code, the register and court rules",
+  "label": "Northern Mariana Islands law",
   "language": "en",
   "history": "current-only",
-  "history_from": "1979-01-12",
-  "record_to": "2026-10-29",
-  "checked_on": "2026-10-29",
-  "record_note": "The Law Revision Commission publishes only the current text of each section of the Commonwealth Code, one PDF per section, and keeps no dated earlier versions, so each section has one version here (except 23 sections whose earlier PDF is still online at its old address: those have that earlier text first and the current text after it), dated by when the Commission made its PDF (the upload time for sections it amended or added, otherwise the PDF's modification date). That is a compilation date, not the day a law took effect. The Source notes naming each public law are kept as text and listed in data/amendments.csv. A labelled metadata-only correction set records 48 source-supported commencement dates within a conservative subset of simple, unqualified commencement statements. Complex commentary and additional or qualified amendment scope remain held; 3 CMC 4532 executive-order suspensions and 6 CMC 3501 contradictory act-year provenance remain unresolved; 10 CMC § 2933 is not dated to PL 14-41 because its current wording explicitly reflects PL 15-2, § 4. Law text is unchanged. Other sections retain compilation-based dates pending source-supported commencement evidence.",
+  "history_from": "1974-07-15",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "record_note": "The Law Revision Commission publishes only the current text of each section of the Commonwealth Code, one PDF per section, and keeps no dated earlier versions, so each section has one version here (except 23 sections whose earlier PDF is still online at its old address: those have that earlier text first and the current text after it), dated by when the Commission made its PDF (the upload time for sections it amended or added, otherwise the PDF's modification date). That is a compilation date, not the day a law took effect. The Source notes naming each public law are kept as text and listed in data/amendments.csv. A labelled metadata-only correction set records 48 source-supported commencement dates within a conservative subset of simple, unqualified commencement statements. Complex commentary and additional or qualified amendment scope remain held; 3 CMC 4532 executive-order suspensions and 6 CMC 3501 contradictory act-year provenance remain unresolved; 10 CMC § 2933 is not dated to PL 14-41 because its current wording explicitly reflects PL 15-2, § 4. Law text is unchanged. Other sections retain compilation-based dates pending source-supported commencement evidence. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-northern-mariana-islands-constitution-law, lexifina/united-states-northern-mariana-islands-regulations-law, lexifina/united-states-northern-mariana-islands-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-northern-mariana-islands-law-pre-2026-12.",
   "built": "2026-10-29",
   "baseline_trailer": "Consolidated",
   "in_force_trailer": "In-force",
@@ -44,5 +44,8 @@
   },
   "has_future_branch": false,
   "tool": "tools/in_force_on.py",
-  "date_corrections_checked_on": "2026-11-05"
+  "date_corrections_checked_on": "2026-11-05",
+  "path": "united-states/northern-mariana-islands/acts",
+  "code": "US-MP",
+  "coverage": "3,407 dated versions of 9,514 files from 1974-07-15 to 2026-11-30: constitution 26 files; code 7,195 files; session laws 1,825 files, 1995-2026; administrative code 292 files; register 136 files, 2013-2026; court rules 40 files"
 }
